@@ -349,7 +349,7 @@ validate-file:
 	  echo "File not found: $(FILE)"; \
 	  exit 1; \
 	fi
-	@./util/extract-metadata.py validate "$(FILE)"
+	@./util/extract-metadata.py validate --strict-domains "$(FILE)"
 
 # Fetch missing publication references into the linkml-reference-validator cache.
 cache-publication-references: tmp/resource-files.txt
