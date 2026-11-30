@@ -29,10 +29,10 @@ products:
   warnings:
   - 'File was not able to be retrieved when checked on 2026-11-22: HTTP 404 error
     when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-10-21: Timeout connecting
-    to URL'
   - 'File was not able to be retrieved when checked on 2026-11-24: Timeout connecting
     to URL'
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+    when accessing file'
 publications: []
 ---
 ## Description

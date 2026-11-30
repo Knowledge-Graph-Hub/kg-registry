@@ -1,6 +1,6 @@
 {
   "citations": {
-    "publication_entries_total": 1253,
+    "publication_entries_total": 1255,
     "publication_entries_with_issues": 44,
     "resources_with_citation_issues": 33,
     "resources_without_publications": 369,
@@ -12,8 +12,8 @@
     "missing_last_modified_date": 0,
     "modified_after_creation": 1046,
     "stale_over_365_days": 0,
-    "unchanged_since_creation": 183,
-    "with_both_dates": 1229
+    "unchanged_since_creation": 184,
+    "with_both_dates": 1230
   },
   "detail_lists": {
     "broken_link_page_ids": [
@@ -34,6 +34,7 @@
       "aop-db",
       "aop-db.portal",
       "aopwiki-rdf.grlc-api",
+      "aragorn.api.itrb",
       "arax.examples",
       "bila",
       "bind",
@@ -194,7 +195,6 @@
       "lipro.owl",
       "lmha.browser",
       "lncipedia",
-      "lnhpd.productlicence.json",
       "loggerhead",
       "loinc.principles",
       "mangal.api",
@@ -271,7 +271,6 @@
       "proton",
       "proton.documentation",
       "proton.ontology",
-      "psygenet.genedisease",
       "qptm",
       "qptm.web",
       "rapdb",
@@ -324,6 +323,7 @@
       "stitch.api",
       "stitch.downloads",
       "stitch.portal",
+      "strider.api.itrb",
       "tads",
       "tcdb.download.substrates",
       "tga-approved-terminology",
@@ -372,9 +372,11 @@
       "uniref.uniref50.xml",
       "uniref.uniref90.fasta",
       "uniref.uniref90.xml",
+      "venomkb",
       "vsao",
       "wikidata.sparql",
       "wikidata.tpf",
+      "wikimedia-commons.pages-articles",
       "wikipedia.eventstreams",
       "zea"
     ],
@@ -1467,6 +1469,7 @@
       "vccf",
       "vdjserver",
       "vectology",
+      "venomkb",
       "vgnc",
       "vista",
       "vo",
@@ -1662,7 +1665,6 @@
       "apollo_sv.owl",
       "aragorn",
       "aragorn.api",
-      "aragorn.api.itrb",
       "aragorn.ui",
       "araport",
       "araport.araport11",
@@ -4528,6 +4530,7 @@
       "lnhpd.api",
       "lnhpd.api-guide",
       "lnhpd.open-data",
+      "lnhpd.productlicence.json",
       "lnhpd.search",
       "loinc",
       "loinc.api.fhir",
@@ -6564,6 +6567,7 @@
       "pso.owl",
       "psygenet",
       "psygenet.corpus",
+      "psygenet.genedisease",
       "psygenet.psygenet2r",
       "ptmd",
       "ptmd.downloads",
@@ -7187,7 +7191,6 @@
       "stellar.demo",
       "strider",
       "strider.api",
-      "strider.api.itrb",
       "strider.code",
       "string",
       "string.api",
@@ -7616,6 +7619,14 @@
       "vectology",
       "vectology.api",
       "vectology.docs",
+      "venomkb",
+      "venomkb.code",
+      "venomkb.manual_venoms",
+      "venomkb.mongodb_dump",
+      "venomkb.prec_and_recall",
+      "venomkb.semantic_vextractor",
+      "venomkb.venom_ontology",
+      "venomkb.vextractor",
       "vgnc",
       "vgnc.downloads",
       "vgnc.rest-api",
@@ -7699,7 +7710,6 @@
       "wikimedia-commons.licensing",
       "wikimedia-commons.mediainfo.json",
       "wikimedia-commons.mediainfo.ttl",
-      "wikimedia-commons.pages-articles",
       "wikimedia-commons.portal",
       "wikimedia-commons.query-service",
       "wikipathways",
@@ -9283,6 +9293,7 @@
       "vccf",
       "vdjserver",
       "vectology",
+      "venomkb",
       "vgnc",
       "vhog",
       "vista",
@@ -10259,6 +10270,7 @@
       "vccf",
       "vdjserver",
       "vectology",
+      "venomkb",
       "vgnc",
       "vhog",
       "vista",
@@ -17687,6 +17699,13 @@
       "vdjserver.portal",
       "vectology.api",
       "vectology.docs",
+      "venomkb.code",
+      "venomkb.manual_venoms",
+      "venomkb.mongodb_dump",
+      "venomkb.prec_and_recall",
+      "venomkb.semantic_vextractor",
+      "venomkb.venom_ontology",
+      "venomkb.vextractor",
       "vgnc.downloads",
       "vgnc.rest-api",
       "vgnc.search",
@@ -19092,6 +19111,7 @@
       "vccf",
       "vdjserver",
       "vectology",
+      "venomkb",
       "vgnc",
       "vhog",
       "vista",
@@ -19145,6 +19165,7 @@
       "annotator",
       "aop-db",
       "aopwiki-rdf",
+      "aragorn",
       "arax",
       "bila",
       "bind",
@@ -19233,7 +19254,6 @@
       "lipro",
       "lmha",
       "lncipedia",
-      "lnhpd",
       "loggerhead",
       "loinc",
       "mangal",
@@ -19281,7 +19301,6 @@
       "propreo",
       "proteomexchange",
       "proton",
-      "psygenet",
       "qptm",
       "rapdb",
       "rdbridge",
@@ -19301,6 +19320,7 @@
       "sopharm",
       "spoke-okn",
       "stitch",
+      "strider",
       "tads",
       "tcdb",
       "tga-approved-terminology",
@@ -19309,8 +19329,10 @@
       "txpo",
       "uniprot",
       "uniref",
+      "venomkb",
       "vsao",
       "wikidata",
+      "wikimedia-commons",
       "wikipedia",
       "zea"
     ],
@@ -19978,6 +20000,7 @@
       "tsar",
       "usgs",
       "vdjserver",
+      "venomkb",
       "who-ictrp",
       "wikimedia-commons",
       "wqx",
@@ -19987,50 +20010,50 @@
     ],
     "unchecked_link_page_ids": []
   },
-  "generated_at": "2026-11-24T20:25:55Z",
+  "generated_at": "2026-11-30T17:50:27Z",
   "knowledge_graph_evaluations": {
     "knowledge_graph_total": 169,
     "with_evaluation_page": 125,
     "without_evaluation_page": 44
   },
   "links": {
-    "broken_urls": 302,
-    "cache_hits": 403,
+    "broken_urls": 304,
+    "cache_hits": 5636,
     "cache_path": "cache/quality_url_status_cache.yml",
-    "healthy_urls": 5695,
-    "live_checked_urls": 5594,
+    "healthy_urls": 5701,
+    "live_checked_urls": 369,
     "mode": "live",
-    "total_unique_urls": 5997,
+    "total_unique_urls": 6005,
     "unchecked_urls": 0
   },
   "products": {
     "missing_format": 20,
     "missing_original_source": 0,
     "missing_product_url": 21,
-    "total": 5442,
+    "total": 5449,
     "with_retrieval_warning": 62
   },
-  "resource_count": 1229,
+  "resource_count": 1230,
   "resources": {
     "contacts_with_org_connection": 271,
-    "contacts_without_org_connection": 845,
+    "contacts_without_org_connection": 846,
     "missing_contacts": 113,
     "missing_description": 0,
-    "missing_fairsharing_id": 1210,
+    "missing_fairsharing_id": 1211,
     "missing_homepage_url": 1,
-    "missing_infores_id": 959,
+    "missing_infores_id": 960,
     "missing_license": 433,
     "missing_repository": 639,
     "status_counts": {
       "active": 1063,
-      "inactive": 143,
+      "inactive": 144,
       "orphaned": 15,
       "unknown": 1,
       "unresponsive": 7
     },
     "stub_count": 1,
-    "total": 1229,
-    "with_broken_links": 177,
+    "total": 1230,
+    "with_broken_links": 179,
     "with_citation_issues": 33,
     "without_products": 10,
     "without_publications": 369
@@ -20038,7 +20061,7 @@
   "scoring": {
     "average_score": 6.91,
     "median_score": 7.0,
-    "resources_with_issues": 1188,
+    "resources_with_issues": 1189,
     "tracked_but_unscored_metrics": [
       "missing_fairsharing_id"
     ],
@@ -20071,181 +20094,181 @@
       "broken_links": [
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/alliance/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/bgee/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/bindingdb/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/chembl/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/cohd/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/ctd/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/ctkp/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/dakp/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/dgidb/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/diseases/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/drug_rep_hub/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/drugcentral/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/gene2phenotype/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/geneticskp/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/go_cam/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/goa/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/gtopdb/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/hpoa/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/icees/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/intact/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/panther/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/pathbank/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/semmeddb/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/sider/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/signor/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/tmkp/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/translator_kg/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/ttd/latest/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://kgx-storage.rtx.ai/releases/ubergraph/latest/"
         }
@@ -20376,37 +20399,37 @@
         {
           "sources": [
             "warning",
-            "live"
+            "cache"
           ],
           "url": "https://developer.imohealth.com/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://developer.imohealth.com/api-catalog/crosswalks"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://developer.imohealth.com/api-catalog/knowledge-graph"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://developer.imohealth.com/api-catalog/terminology-server-api"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://developer.imohealth.com/api-catalog/value-sets-graphql"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://developer.imohealth.com/mcp-server"
         }
@@ -20459,37 +20482,37 @@
       "broken_links": [
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=about"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=blast"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=orthologs"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=statistics"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=target"
         }
@@ -20536,37 +20559,37 @@
       "broken_links": [
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://molgenis26.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/2018-07-18_SNP_AF_for_AlleleB_combined_allele_counts_and_MAF_pos_added.txt.gz"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://molgenis26.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/2019-12-11-cis-eQTLsFDR-ProbeLevel-CohortInfoRemoved-BonferroniAdded.txt.gz"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://molgenis26.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/2019-12-11-cis-eQTLsFDR0.05-ProbeLevel-CohortInfoRemoved-BonferroniAdded.txt.gz"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://molgenis26.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/SMR_formatted/cis-eQTL-SMR_20191212.tar.gz"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://molgenis26.gcc.rug.nl/downloads/eqtlgen/trans-eqtl/2018-09-04-trans-eQTLsFDR-CohortInfoRemoved-BonferroniAdded.txt.gz"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://molgenis26.gcc.rug.nl/downloads/eqtlgen/trans-eqtl/2018-09-04-trans-eQTLsFDR0.05-CohortInfoRemoved-BonferroniAdded.txt.gz"
         }
@@ -20607,19 +20630,19 @@
       "broken_links": [
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "http://stitch-db.org/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "http://stitch-db.org/cgi/access.pl?footer_active_subpage=apis"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "http://stitch-db.org/cgi/download.pl"
         }
@@ -20718,31 +20741,31 @@
       "broken_links": [
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://bioportal.lirmm.fr/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://bioportal.lirmm.fr/annotator"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://data.bioportal.lirmm.fr/"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://data.bioportal.lirmm.fr/documentation"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://sparql.bioportal.lirmm.fr/test/"
         }
@@ -20789,7 +20812,7 @@
       "broken_links": [
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "http://www.mesquiteproject.org/ontology/Habronattus/index.html"
         }
@@ -20848,7 +20871,7 @@
       "broken_links": [
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "http://www.mesquiteproject.org/ontology/Loggerhead/index.html"
         }

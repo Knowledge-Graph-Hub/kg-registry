@@ -929,6 +929,7 @@ vbo	Vertebrate Breed Ontology	Ontology	https://github.com/monarch-initiative/ver
 vccf	Vasculature Common Coordinate Framework	Ontology	https://purl.humanatlas.io/vccf	resource/vccf/vccf.md
 vdjserver	VDJServer	DataSource	https://vdjserver.org/	resource/vdjserver/vdjserver.md
 vectology	Vectology	Resource	http://vectology.mrcieu.ac.uk/	resource/vectology/vectology.md
+venomkb	VenomKB	DataSource	http://venomkb.org	resource/venomkb/venomkb.md
 vgnc	Vertebrate Gene Nomenclature Committee (VGNC)	DataSource	https://vertebrate.genenames.org/	resource/vgnc/vgnc.md
 vhog	Vertebrate Homologous Ontology Group Ontology	Ontology	https://obofoundry.org/ontology/vhog.html	resource/vhog/vhog.md
 vista	VISTA Enhancer Browser	DataSource	https://enhancer.lbl.gov/vista/	resource/vista/vista.md

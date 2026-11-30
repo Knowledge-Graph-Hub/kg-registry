@@ -2482,7 +2482,8 @@ kgr:bioportal a schema1:Aggregator ;
         kgr:radlex.bioportal,
         kgr:sifr-bioportal.annotator,
         kgr:sifr-bioportal.api,
-        kgr:sifr-bioportal.portal ;
+        kgr:sifr-bioportal.portal,
+        kgr:venomkb.vextractor ;
     schema1:identifier "RRID:SCR_002713",
         "bioportal" ;
     schema1:name "BioPortal" ;
@@ -16543,7 +16544,7 @@ kgr:kg-monarch a schema1:KnowledgeGraph ;
     dcterms:description "The Monarch Initiative is an international consortium that leads key global standards and semantic data integration technologies. To maximize utility and impact, the Monarch platform is composed of multiple open-source, open-access components." ;
     dcterms:identifier "kg-monarch" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-11-24T20:19:35+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-11-30T17:38:42+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cpathkg.code,
         kgr:epigraphdb.graph,
         kgr:genecards.web.interface,
@@ -18191,7 +18192,9 @@ kgr:mesh a schema1:Ontology ;
         kgr:unibiomap.disease_desc,
         kgr:unibiomap.links,
         kgr:unibiomap.pred,
-        kgr:unibiomap.pred.full ;
+        kgr:unibiomap.pred.full,
+        kgr:venomkb.manual_venoms,
+        kgr:venomkb.vextractor ;
     schema1:identifier "RRID:SCR_004750",
         "mesh" ;
     schema1:name "Medical Subject Headings (MeSH)" ;
@@ -27035,6 +27038,8 @@ kgr:pubmed a schema1:Aggregator ;
         kgr:ttd.target-disease,
         kgr:ttd.target-drug,
         kgr:ttd.targets-raw,
+        kgr:venomkb.manual_venoms,
+        kgr:venomkb.vextractor,
         kgr:yeastract.ncyeastract,
         kgr:yeastract.pathoyeastract,
         kgr:yeastract.scerevisiae ;
@@ -28927,7 +28932,8 @@ kgr:semmeddb a schema1:DataSource ;
         kgr:semmeddb.semrep.tool,
         kgr:service-kp.trapi,
         kgr:translator.semmeddb.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:venomkb.semantic_vextractor ;
     schema1:identifier "semmeddb" ;
     schema1:name "Semantic MEDLINE Database (SemMedDB)" ;
     skos:inScheme "biomedical",
@@ -33053,6 +33059,32 @@ kgr:vectology a schema1:Resource ;
         "machine learning" ;
     adms:status "Inactive" ;
     foaf:homepage <http://vectology.mrcieu.ac.uk/> .
+
+kgr:venomkb a schema1:DataSource ;
+    rdfs:label "VenomKB" ;
+    dcterms:created "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "VenomKB is a knowledge base of therapeutic uses of animal venoms and venom compounds, built from manually curated literature records and from MEDLINE and Semantic MEDLINE text mining. Version 2.0 covers venom bioactivities, sequences, structures, and classifications, and is accompanied by the Venom Ontology." ;
+    dcterms:identifier "venomkb" ;
+    dcterms:isReferencedBy <doi:10.1038/sdata.2015.65>,
+        <doi:10.1101/295204> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:venomkb.code,
+        kgr:venomkb.manual_venoms,
+        kgr:venomkb.mongodb_dump,
+        kgr:venomkb.prec_and_recall,
+        kgr:venomkb.semantic_vextractor,
+        kgr:venomkb.venom_ontology,
+        kgr:venomkb.vextractor ;
+    schema1:name "VenomKB" ;
+    doap:repository <https://github.com/JDRomano2/venomkb> ;
+    skos:inScheme "chemistry and biochemistry",
+        "drug discovery",
+        "natural products",
+        "pharmacology",
+        "toxicology" ;
+    adms:status "Inactive" ;
+    foaf:homepage <http://venomkb.org> .
 
 kgr:vgnc a schema1:DataSource ;
     rdfs:label "Vertebrate Gene Nomenclature Committee (VGNC)" ;
@@ -52287,6 +52319,26 @@ kgr:vectology.docs a schema1:DocumentationProduct ;
     dcterms:description "Project information page including description, maintenance status, contacts, and publication reference" ;
     schema1:url <https://mrcieu.github.io/software/vectology/> .
 
+kgr:venomkb.code a schema1:ProcessProduct ;
+    rdfs:label "VenomKB Code" ;
+    dcterms:description "Source code for the VenomKB v2.0 web application, API, and the Python package used to build and populate the database." ;
+    schema1:url <https://github.com/JDRomano2/venomkb> .
+
+kgr:venomkb.mongodb_dump a schema1:Product ;
+    rdfs:label "VenomKB v2.0 MongoDB Dump" ;
+    dcterms:description "MongoDB dump (BSON) of the VenomKB v2.0 database, with collections for venom proteins, species, genomes, venoms, systemic effects, and the database index." ;
+    schema1:url <https://github.com/JDRomano2/venomkb/tree/master/dump/venomkb-staging> .
+
+kgr:venomkb.prec_and_recall a schema1:Product ;
+    rdfs:label "VenomKB Extraction Recall Test" ;
+    dcterms:description "Precision and recall of the VExtractor and SemanticVExtractor algorithms measured against the manually curated gold standard. FigShare data record for the VenomKB v1.0 paper." ;
+    schema1:url <https://ndownloader.figshare.com/files/1866816> .
+
+kgr:venomkb.venom_ontology a schema1:OntologyProduct ;
+    rdfs:label "Venom Ontology" ;
+    dcterms:description "The Venom Ontology (version 2.1.0-alpha), an OWL ontology for representing animal venoms and venom components, distributed in the VenomKB v2.0 repository." ;
+    schema1:url <https://raw.githubusercontent.com/JDRomano2/venomkb/master/ontology/venom_ontology_2.1.0-alpha.owl> .
+
 kgr:vgnc.downloads a schema1:Product ;
     rdfs:label "VGNC Statistics and Downloads" ;
     dcterms:description "Directory of downloadable, tab-delimited VGNC gene symbol report files and per-species nomenclature statistics." ;
@@ -57530,6 +57582,11 @@ kgr:vbo.owl a schema1:OntologyProduct ;
     dcterms:description "Vertebrate Breed Ontology in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/vbo.owl> .
 
+kgr:venomkb.semantic_vextractor a schema1:Product ;
+    rdfs:label "VenomKB SemanticVExtractor Records" ;
+    dcterms:description "Effects of venom compounds on mammalian anatomy retrieved from Semantic MEDLINE (SemMedDB) predications by the SemanticVExtractor algorithm. Frozen copy of the VenomKB v1.0 data on FigShare." ;
+    schema1:url <https://ndownloader.figshare.com/files/2398999> .
+
 kgr:wikimedia-commons.mediainfo.json a schema1:Product ;
     rdfs:label "Structured Data on Commons Dump (JSON)" ;
     dcterms:description "Weekly dump of all Structured Data on Commons MediaInfo entities (captions and statements) in JSON." ;
@@ -58716,6 +58773,11 @@ kgr:ubkg.api a schema1:ProgrammingInterface ;
     dcterms:description "REST API with endpoints that abstract common types of queries against a UBKG neo4j knowledge graph database. Requires UMLS API key to access." ;
     schema1:url <https://smart-api.info/ui/96e5b5c0b0efeef5b93ea98ac2794837> .
 
+kgr:venomkb.manual_venoms a schema1:Product ;
+    rdfs:label "VenomKB Manually Curated Venoms" ;
+    dcterms:description "Manually curated table of 275 putative and established venom therapies, each supported by a MEDLINE article indexed with the MeSH term 'Venoms/therapeutic use'. Frozen copy of the VenomKB v1.0 data on FigShare." ;
+    schema1:url <https://ndownloader.figshare.com/files/1863771> .
+
 kgr:wikimedia a "Organization" ;
     rdfs:label "Wikimedia Foundation" .
 
@@ -59288,6 +59350,11 @@ kgr:unibiomap.pathway_desc a schema1:GraphProduct ;
     rdfs:label "UniBioMap Pathway Descriptions" ;
     dcterms:description "UniBioMap pathway entity descriptions." ;
     schema1:url <https://aideepmed.com/UniBioMap/database/unibiomap/pathway_desc.json> .
+
+kgr:venomkb.vextractor a schema1:Product ;
+    rdfs:label "VenomKB VExtractor Records" ;
+    dcterms:description "Venom compounds and their physiological effects extracted automatically by the VExtractor algorithm, which annotates the titles and abstracts of MEDLINE articles tagged with the MeSH term 'Venoms/therapeutic use' using the NCBO BioPortal Annotator. Frozen copy of the VenomKB v1.0 data on FigShare." ;
+    schema1:url <https://ndownloader.figshare.com/files/2398996> .
 
 kgr:who-ictrp.portal a schema1:GraphicalInterface ;
     rdfs:label "ICTRP Search Portal" ;

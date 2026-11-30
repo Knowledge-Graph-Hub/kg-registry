@@ -137,6 +137,8 @@ products:
   warnings:
   - 'File was not able to be retrieved when checked on 2026-11-24: HTTP 202 error
     when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 202 error
+    when accessing file'
 - category: ProcessProduct
   description: Scripts and notebooks for building PrimeKG, with updates in July and
     December 2023 for newer source releases and fuller OMIM coverage.

@@ -26,7 +26,7 @@ domains:
   - phenotype
 homepage_url: https://monarchinitiative.org/kg/downloads
 id: kg-monarch
-last_modified_date: '2026-11-24T20:19:35Z'
+last_modified_date: '2026-11-30T17:38:42Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
