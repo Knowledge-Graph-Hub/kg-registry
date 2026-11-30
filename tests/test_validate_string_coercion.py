@@ -57,3 +57,38 @@ Content
         assert isinstance(versions, list)
         assert all(isinstance(v, str) for v in versions)
         assert versions == ["1", "2"]
+
+
+def test_coercion_write_back_changes_only_the_coerced_line(extract_metadata_module):
+    """A coerced value is spliced in; the rest of a hand-formatted page is untouched (#874)."""
+    page = """---
+id: tmpres
+name: Temp Resource
+description: A description wrapped by hand
+  at a narrow width.
+domains:
+- biomedical
+publications:
+- id: https://doi.org/10.1000/xyz123
+  title: Example Pub
+  year: 1990
+---
+
+Content
+"""
+    with tempfile.TemporaryDirectory() as td:
+        res_dir = Path(td) / "tmpres"
+        res_dir.mkdir()
+        md_path = res_dir / "tmpres.md"
+        md_path.write_text(page)
+        args = SimpleNamespace(
+            files=[str(md_path)],
+            skip_publication_reference_validation=True,
+            no_reference_validation_cache=True,
+            reference_validation_cache=None,
+        )
+        try:
+            extract_metadata_module.validate_markdown(args)
+        except SystemExit:
+            pass
+        assert md_path.read_text() == page.replace("year: 1990", "year: '1990'")

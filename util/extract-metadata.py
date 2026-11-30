@@ -223,6 +223,11 @@ def main():
         action="store_true",
         help="Report publication reference validation errors as warnings instead of failing.",
     )
+    parser_n.add_argument(
+        "--strict-domains",
+        action="store_true",
+        help="Fail on domains that are not DomainEnum values instead of removing them.",
+    )
     parser_n = subparsers.add_parser(
         "prettify", help="prettify YAML block in registry Markdown files"
     )
@@ -323,21 +328,28 @@ def validate_markdown(args):
             continue
         obj = deepcopy(post.metadata)
         md_content = post.content
+        strict_domains = getattr(args, "strict_domains", False)
 
-        # Coerce certain scalar fields to quoted strings, normalize dates, and sanitize domains
+        # Invalid domains are dropped so one bad value can't break the build
+        # (#349), but never silently (#874). With --strict-domains they are
+        # errors instead and stay on the page for the curator to fix.
+        for domain in find_invalid_domains(obj):
+            if strict_domains:
+                errs.append(f"{fn}: domains: {domain!r} is not a DomainEnum value")
+            else:
+                warn.append(f"{fn}: removed invalid domain {domain!r} (not a DomainEnum value)")
+
+        # Coerce certain scalar fields to quoted strings, normalize dates, and sanitize domains.
+        # Validation below always sees the sanitized object.
         original_obj = deepcopy(obj)
         obj = coerce_string_like_fields(obj)
         obj = normalize_date_fields(obj)
         obj = sanitize_domains(obj)
 
-        # If modified, write back in-place using ruamel to preserve formatting and quotes
+        # If modified, splice only the changed keys back into the page (#874).
+        # A full re-dump reflows every list and description on the page.
         if obj != original_obj:
-            post.metadata = obj
-            with open(fn, "w", encoding="utf-8") as fw:
-                fw.write(dump_frontmatter_text(post, handler))
-            # Ensure trailing newline after frontmatter/content
-            with open(fn, "a", encoding="utf-8") as fa:
-                fa.write("\n")
+            write_normalized_page(fn, md_content, sanitize=not strict_domains)
 
         # If this is the root of the resource, validate against the Resource class
         # These pages will already contain child classes, so other
@@ -346,6 +358,11 @@ def validate_markdown(args):
             target_class = "Resource"
         else:
             continue
+
+        if isinstance(obj.get("domains"), list) and not obj["domains"]:
+            errs.append(
+                f"{fn}: domains: no valid domains remain; at least one DomainEnum value is required"
+            )
 
         report = get_schema_validator().validate(obj, target_class)
         if report.results:
@@ -1693,6 +1710,45 @@ def _load_allowed_domains_from_schema() -> set[str]:
         return allowed
     except Exception:
         return set()
+
+
+def find_invalid_domains(obj):
+    """Return the top-level ``domains`` entries that are not DomainEnum values.
+
+    Returns an empty list when the schema can't be read, matching
+    ``sanitize_domains``, which then filters nothing.
+    """
+    allowed = _load_allowed_domains_from_schema()
+    if not allowed or not isinstance(obj, dict) or not isinstance(obj.get("domains"), list):
+        return []
+    return [x for x in obj["domains"] if not (isinstance(x, str) and x in allowed)]
+
+
+def _to_plain(value):
+    """Convert str/dict/list subclasses (ruamel scalar strings, maps) to plain types."""
+    if isinstance(value, dict):
+        return {_to_plain(k): _to_plain(v) for k, v in value.items()}
+    if isinstance(value, list):
+        return [_to_plain(v) for v in value]
+    if isinstance(value, str):
+        return str(value)
+    return value
+
+
+def write_normalized_page(fn, md_content, sanitize=True):
+    """Write the validate normalizations back to ``fn``, touching only what changed.
+
+    The normalizations are applied to a plain PyYAML parse of the page, the
+    same parse ``write_frontmatter_minimal`` diffs against, so keys the
+    normalizations didn't change can't look changed to the writer. With
+    ``sanitize=False`` invalid domains are kept on the page.
+    """
+    metadata = frontmatter.load(fn).metadata
+    metadata = coerce_string_like_fields(metadata)
+    metadata = normalize_date_fields(metadata)
+    if sanitize:
+        metadata = sanitize_domains(metadata)
+    return write_frontmatter_minimal(fn, _to_plain(metadata), md_content)
 
 
 def sanitize_domains(obj):
