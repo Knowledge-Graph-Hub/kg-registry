@@ -74,9 +74,9 @@ products:
     graph integrating NASA satellite datasets, scientific publications, instruments,
     platforms, projects, data centers, and science keywords, derived from NASA GES
     DISC data holdings and the NASA Common Metadata Repository, with authors, institutions,
-    and citations from OpenAlex. The product URL is the graph's page in the Proto-OKN
-    registry; FRINK serves the RDF as an HDT file at https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/export/data.hdt.
-  format: http
+    and citations from OpenAlex. Distributed by the Proto-OKN FRINK platform as an HDT
+    file (release v0.0.7); the product URL always resolves to the latest release.
+  format: hdt
   id: nasa-gesdisc-kg.graph
   name: NASA-GESDISC-KG Graph
   original_source:
@@ -90,7 +90,9 @@ products:
     relation_type: prov:wasDerivedFrom
   - source: gcmd
     relation_type: prov:wasDerivedFrom
-  product_url: https://registry.okn.us/registry/kgs/nasa-gesdisc-kg/
+  latest_version: v0.0.7
+  product_file_size: 469515691
+  product_url: https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/export/data.hdt
 - category: GraphProduct
   description: Line-delimited JSON export (v2.0.0) of all nodes and relationships of the NASA Earth Observation Knowledge Graph, one object per line.
   format: json
@@ -178,7 +180,8 @@ OpenAlex, plus derived dataset co-usage edges.
 Version 2.0.0 has 1,409,253 nodes and 5,836,702 relationships, including 8,058
 datasets, 457,085 publications, 905,086 authors, and 35,435 institutions. It is
 distributed on Hugging Face as JSON, GraphML, and Cypher files (dataset DOI
-10.57967/hf/3463), and as RDF through the Proto-OKN FRINK platform.
+10.57967/hf/3463), and as RDF (an HDT file, SPARQL, and TPF) through the Proto-OKN
+FRINK platform.
 
 The Hugging Face dataset card releases the combined dataset under Apache 2.0; the
 Proto-OKN registry lists CC0 for the FRINK copy. This page follows the data

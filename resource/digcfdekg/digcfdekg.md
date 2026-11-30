@@ -98,6 +98,19 @@ products:
   original_source:
   - source: digcfdekg
     relation_type: prov:hadPrimarySource
+- id: digcfdekg.hdt
+  name: CFDE REVEAL Knowledge Graph HDT
+  description: The CFDE REVEAL Knowledge Graph as an RDF HDT file, distributed by the
+    Proto-OKN FRINK platform (release v0.0.1). The product URL always resolves to the
+    latest release.
+  category: GraphProduct
+  format: hdt
+  latest_version: v0.0.1
+  product_file_size: 1944941828
+  product_url: https://apps.okn.us/kgf/digcfdekg/latest/export/data.hdt
+  original_source:
+  - source: digcfdekg
+    relation_type: prov:hadPrimarySource
 - id: digcfdekg.tpf
   name: CFDE REVEAL Knowledge Graph TPF
   description: Triple Pattern Fragments endpoint for the CFDE REVEAL Knowledge Graph.
@@ -131,7 +144,6 @@ gene sets and MSigDB collections; these are listed as secondary sources because 
 graph's own provenance names only PIGEAN, EAGGL, and source gene-set membership.
 
 The graph data are released under CC BY 4.0, as declared in the FRINK OKN registry.
-A 1.9 GB HDT export (release v0.0.1) is also available from FRINK at
-https://apps.okn.us/kgf/digcfdekg/v/v0.0.1/export/data.hdt.
+FRINK also distributes the whole graph as a 1.9 GB HDT file (release v0.0.1).
 
 *This resource was automatically synchronized from the FRINK OKN registry.*

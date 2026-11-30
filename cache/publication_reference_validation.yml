@@ -7039,15 +7039,14 @@ entries:
     status: valid
     warnings: []
   resource/nasa-gesdisc-kg/nasa-gesdisc-kg.md#publication[0]#DOI:10.5334/dsj-2024-001:
-    checked_at: '2026-11-30T19:15:40Z'
+    checked_at: '2026-11-30T20:12:32Z'
     errors: []
-    fingerprint: 97754d71975a3e035c40b1047ab58f4090ae3b4cd18fd25fe617ce3ea5042e9c
+    fingerprint: 6ba63a7cd80be552e8f80cef1a24b661e9bc9045d860e9abdcbf55041cd2be8d
     publication_index: 0
     reference_id: DOI:10.5334/dsj-2024-001
     source_path: resource/nasa-gesdisc-kg/nasa-gesdisc-kg.md
-    status: warning
-    warnings:
-    - DOI:10.5334/dsj-2024-001 has no cached reference at references_cache/DOI_10.5334_dsj-2024-001.md
+    status: valid
+    warnings: []
   resource/nasa-osdr/nasa-osdr.md#publication[0]#DOI:10.1093/nar/gkaa887:
     checked_at: '2026-08-06T18:18:14Z'
     errors: []

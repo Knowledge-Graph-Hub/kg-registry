@@ -55,12 +55,13 @@ products:
 - category: GraphProduct
   description: The NASA Knowledge Graph Dataset (NASA-GESDISC-KG), an RDF knowledge
     graph integrating NASA satellite datasets, scientific publications, instruments,
-    platforms, projects, data centers, and science keywords, derived from NASA GES
-    DISC data holdings and the NASA Common Metadata Repository, with authors, institutions,
-    and citations from OpenAlex. The product URL is the graph's page in the Proto-OKN
-    registry; FRINK serves the RDF as an HDT file at https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/export/data.hdt.
-  format: http
+    platforms, projects, data centers, and science keywords, derived from NASA GES DISC
+    data holdings and the NASA Common Metadata Repository, with authors, institutions,
+    and citations from OpenAlex. Distributed by the Proto-OKN FRINK platform as an HDT
+    file (release v0.0.7); the product URL always resolves to the latest release.
+  format: hdt
   id: nasa-gesdisc-kg.graph
+  latest_version: v0.0.7
   name: NASA-GESDISC-KG Graph
   original_source:
   - relation_type: prov:hadPrimarySource
@@ -73,7 +74,8 @@ products:
     source: openalex
   - relation_type: prov:wasDerivedFrom
     source: gcmd
-  product_url: https://registry.okn.us/registry/kgs/nasa-gesdisc-kg/
+  product_file_size: 469515691
+  product_url: https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/export/data.hdt
 - category: GraphProduct
   description: Line-delimited JSON export (v2.0.0) of all nodes and relationships
     of the NASA Earth Observation Knowledge Graph, one object per line.

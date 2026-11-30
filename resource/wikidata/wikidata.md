@@ -340,18 +340,20 @@ products:
   product_url: https://knowwheregraph.org/
 - category: GraphProduct
   description: Mappings between Wikidata entities and external identifiers, extracted
-    and represented as RDF using standard RDF predicates. The product URL is the graph's
-    page in the Proto-OKN registry; the graph is downloadable from FRINK as an HDT file
-    (release v0.0.3, about 398 MB, built 2026-09-05) at https://apps.okn.us/kgf/identifier-mappings/latest/export/data.hdt.
-  format: http
+    and represented as RDF using standard RDF predicates. Distributed by the Proto-OKN
+    FRINK platform as an HDT file (release v0.0.3, built 2026-09-05); the product URL
+    always resolves to the latest release.
+  format: hdt
   id: identifier-mappings.graph
+  latest_version: v0.0.3
   name: ID Mappings Graph
   original_source:
   - relation_type: prov:hadPrimarySource
     source: identifier-mappings
   - relation_type: prov:wasDerivedFrom
     source: wikidata
-  product_url: https://registry.okn.us/registry/kgs/identifier-mappings/
+  product_file_size: 398422553
+  product_url: https://apps.okn.us/kgf/identifier-mappings/latest/export/data.hdt
 - category: GraphProduct
   description: RDF knowledge graph of the Experimental Natural Products Knowledge
     Graph, integrating experimental LC-MS/MS spectra and GNPS-based annotations, ISDB-LOTUS
