@@ -11485,6 +11485,24 @@ entries:
     status: warning
     warnings:
     - DOI:10.1093/bioinformatics/btad169 has no cached reference at /home/runner/work/kg-registry/kg-registry/references_cache/DOI_10.1093_bioinformatics_btad169.md
+  resource/venomkb/venomkb.md#publication[0]#DOI:10.1038/sdata.2015.65:
+    checked_at: '2026-11-30T17:19:46Z'
+    errors: []
+    fingerprint: 9a0c4c1467b808643ff07207c73953986003a207b824157786f0827a5167acce
+    publication_index: 0
+    reference_id: DOI:10.1038/sdata.2015.65
+    source_path: resource/venomkb/venomkb.md
+    status: valid
+    warnings: []
+  resource/venomkb/venomkb.md#publication[1]#DOI:10.1101/295204:
+    checked_at: '2026-11-30T17:19:47Z'
+    errors: []
+    fingerprint: df99350bd89ca3d90175d411d83bb6114c8c295955030210761ec6b1d7db312a
+    publication_index: 1
+    reference_id: DOI:10.1101/295204
+    source_path: resource/venomkb/venomkb.md
+    status: valid
+    warnings: []
   resource/vgnc/vgnc.md#publication[0]#DOI:10.1093/nar/gkaa980:
     checked_at: '2026-10-21T13:32:18Z'
     errors: []
