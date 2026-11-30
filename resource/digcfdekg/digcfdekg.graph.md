@@ -35,5 +35,9 @@ product_url: https://cfdeknowledge.org/r/cfde_reveal
 secondary_source:
 - relation_type: prov:wasInfluencedBy
   source: hubmap
+- relation_type: prov:wasInfluencedBy
+  source: archs4
+- relation_type: prov:wasInfluencedBy
+  source: msigdb
 layout: product_detail
 ---
