@@ -1,7 +1,8 @@
 ---
 category: ProgrammingInterface
 description: MarkerDB API documentation and endpoint examples for condition, chemical,
-  genetic, protein, and karyotype biomarker records.
+  genetic, protein, and karyotype biomarker records. Requests require an API key,
+  which is issued on request.
 format: http
 id: markerdb.api
 name: MarkerDB API
