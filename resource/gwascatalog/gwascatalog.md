@@ -1315,7 +1315,8 @@ products:
     source: wikipathways
 - category: ProgrammingInterface
   description: MarkerDB API documentation and endpoint examples for condition, chemical,
-    genetic, protein, and karyotype biomarker records.
+    genetic, protein, and karyotype biomarker records. Requests require an API key,
+    which is issued on request.
   format: http
   id: markerdb.api
   name: MarkerDB API
@@ -1344,6 +1345,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: markerdb
+  product_file_size: 5293627
   product_url: https://markerdb.ca/pages/download_all_sequence_variants?format=tsv
   secondary_source:
   - relation_type: prov:wasInformedBy
@@ -1352,6 +1354,10 @@ products:
     source: gwascatalog
   - relation_type: prov:wasInformedBy
     source: omim
+  - relation_type: prov:wasInformedBy
+    source: ncbigene
+  - relation_type: prov:wasInformedBy
+    source: gwas-rocs
   warnings: []
 - category: Product
   compression: zip
@@ -3318,6 +3324,45 @@ products:
   - relation_type: prov:hadPrimarySource
     source: pubtator
   product_url: https://pharos.nih.gov/graphql
+- category: Product
+  description: XML export of MarkerDB genetic biomarkers with associated conditions.
+  format: xml
+  id: markerdb.sequence_variants.xml
+  name: MarkerDB Genetic Biomarkers XML
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 14065846
+  product_url: https://markerdb.ca/pages/download_all_sequence_variants?format=xml
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: dbsnp
+  - relation_type: prov:wasInformedBy
+    source: gwascatalog
+  - relation_type: prov:wasInformedBy
+    source: omim
+  - relation_type: prov:wasInformedBy
+    source: ncbigene
+  - relation_type: prov:wasInformedBy
+    source: gwas-rocs
+- category: Product
+  description: TSV export of MarkerDB genetic biomarkers in the risk category. An
+    XML version is available with format=xml.
+  format: tsv
+  id: markerdb.risk_genetics.tsv
+  name: MarkerDB Risk Genetic Biomarkers TSV
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 1114132
+  product_url: https://markerdb.ca/pages/download_all_risk_genetics?format=tsv
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: dbsnp
+  - relation_type: prov:wasInformedBy
+    source: gwascatalog
+  - relation_type: prov:wasInformedBy
+    source: gwas-rocs
 publications:
 - authors:
   - Sollis E

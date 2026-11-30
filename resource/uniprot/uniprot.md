@@ -3430,7 +3430,8 @@ products:
     source: uniprot
 - category: ProgrammingInterface
   description: MarkerDB API documentation and endpoint examples for condition, chemical,
-    genetic, protein, and karyotype biomarker records.
+    genetic, protein, and karyotype biomarker records. Requests require an API key,
+    which is issued on request.
   format: http
   id: markerdb.api
   name: MarkerDB API
@@ -3460,6 +3461,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: markerdb
+  product_file_size: 446849
   product_url: https://markerdb.ca/pages/download_all_proteins?format=tsv
   secondary_source:
   - relation_type: prov:wasInformedBy
@@ -7185,6 +7187,34 @@ products:
     source: hgnc
   product_file_size: 853276
   product_url: https://raw.githubusercontent.com/dphansti/CORAL/master/Data/coral_dataframe.tsv
+- category: Product
+  description: XML export of MarkerDB protein biomarkers with associated conditions
+    and concentration data.
+  format: xml
+  id: markerdb.proteins.xml
+  name: MarkerDB Protein Biomarkers XML
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 363107
+  product_url: https://markerdb.ca/pages/download_all_proteins?format=xml
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: uniprot
+- category: Product
+  description: TSV export of MarkerDB protein biomarkers in the diagnostic category.
+    An XML version is available with format=xml.
+  format: tsv
+  id: markerdb.diagnostic_proteins.tsv
+  name: MarkerDB Diagnostic Protein Biomarkers TSV
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 452526
+  product_url: https://markerdb.ca/pages/download_all_diagnostic_proteins?format=tsv
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: uniprot
 publications:
 - authors:
   - Alex Bateman

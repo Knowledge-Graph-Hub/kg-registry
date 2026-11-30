@@ -112,6 +112,42 @@ products:
     source: epa-sdwis
   - relation_type: prov:wasInfluencedBy
     source: us-census
+- category: GraphicalInterface
+  description: The ECHO PFAS Analytic Tools, which aggregate PFAS data from multiple
+    EPA programs into downloadable, filterable datasets by state and program.
+  format: http
+  id: epa-echo.pfas-tools
+  name: EPA PFAS Analytic Tools
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: epa-echo
+  - relation_type: prov:hadPrimarySource
+    source: epa-ucmr
+  - relation_type: prov:hadPrimarySource
+    source: epa-sdwis
+  - relation_type: prov:hadPrimarySource
+    source: water-quality-portal
+  - relation_type: prov:hadPrimarySource
+    source: epa-tri
+  - relation_type: prov:hadPrimarySource
+    source: epa-ghg
+  - relation_type: prov:hadPrimarySource
+    source: epa-icis-npdes
+  product_url: https://echo.epa.gov/trends/pfas-tools
+- category: Product
+  compression: zip
+  description: Safe Drinking Water Act data from SDWIS, including public water systems,
+    violations, enforcement actions, and sampling.
+  format: csv
+  id: epa-echo.sdwa-download
+  name: SDWA National Data Set
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: epa-echo
+  - relation_type: prov:hadPrimarySource
+    source: epa-sdwis
+  product_file_size: 558010511
+  product_url: https://echo.epa.gov/files/echodownloads/SDWA_latest_downloads.zip
 ---
 ## Description
 

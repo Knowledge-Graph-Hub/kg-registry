@@ -1627,7 +1627,8 @@ products:
     source: wikipathways
 - category: ProgrammingInterface
   description: MarkerDB API documentation and endpoint examples for condition, chemical,
-    genetic, protein, and karyotype biomarker records.
+    genetic, protein, and karyotype biomarker records. Requests require an API key,
+    which is issued on request.
   format: http
   id: markerdb.api
   name: MarkerDB API
@@ -1657,6 +1658,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: markerdb
+  product_file_size: 1880423
   product_url: https://markerdb.ca/pages/download_all_chemicals?format=tsv
   secondary_source:
   - relation_type: prov:wasInformedBy
@@ -3502,6 +3504,54 @@ products:
   - relation_type: prov:hadPrimarySource
     source: biocarta
   product_url: https://maayanlab.cloud/Enrichr/#libraries
+- category: Product
+  description: XML export of MarkerDB chemical biomarkers with associated conditions
+    and concentration data.
+  format: xml
+  id: markerdb.chemicals.xml
+  name: MarkerDB Chemical Biomarkers XML
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 2073332
+  product_url: https://markerdb.ca/pages/download_all_chemicals?format=xml
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: hmdb
+  - relation_type: prov:wasInformedBy
+    source: pubchem
+- category: Product
+  description: TSV export of MarkerDB chemical biomarkers in the diagnostic category.
+    An XML version is available with format=xml.
+  format: tsv
+  id: markerdb.diagnostic_chemicals.tsv
+  name: MarkerDB Diagnostic Chemical Biomarkers TSV
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 1720947
+  product_url: https://markerdb.ca/pages/download_all_diagnostic_chemicals?format=tsv
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: hmdb
+  - relation_type: prov:wasInformedBy
+    source: pubchem
+- category: Product
+  description: TSV export of MarkerDB chemical biomarkers of exposure. An XML version
+    is available with format=xml.
+  format: tsv
+  id: markerdb.exposure_chemicals.tsv
+  name: MarkerDB Exposure Chemical Biomarkers TSV
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 89172
+  product_url: https://markerdb.ca/pages/download_all_exposure_chemicals?format=tsv
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: hmdb
+  - relation_type: prov:wasInformedBy
+    source: pubchem
 publications:
 - authors:
   - Wishart DS
