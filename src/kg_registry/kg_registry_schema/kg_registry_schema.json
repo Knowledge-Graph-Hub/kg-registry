@@ -1447,6 +1447,7 @@
                 "gff",
                 "graphql",
                 "hdf5",
+                "hdt",
                 "hmmer",
                 "http",
                 "java",

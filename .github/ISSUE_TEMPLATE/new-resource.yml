@@ -286,6 +286,7 @@ body:
         - dwca
         - fasta
         - graphql
+        - hdt
         - hmmer
         - http
         - json

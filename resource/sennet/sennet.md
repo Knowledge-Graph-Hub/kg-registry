@@ -322,6 +322,10 @@ products:
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: hubmap
+  - relation_type: prov:wasInfluencedBy
+    source: archs4
+  - relation_type: prov:wasInfluencedBy
+    source: msigdb
 publications:
 - authors:
   - SenNet Consortium

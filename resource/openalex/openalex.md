@@ -89,6 +89,87 @@ products:
     source: openfda
   product_file_size: 31490277
   product_url: https://onco.cc/api/v1/all.json
+- category: GraphProduct
+  description: The NASA Knowledge Graph Dataset (NASA-GESDISC-KG), an RDF knowledge
+    graph integrating NASA satellite datasets, scientific publications, instruments,
+    platforms, projects, data centers, and science keywords, derived from NASA GES DISC
+    data holdings and the NASA Common Metadata Repository, with authors, institutions,
+    and citations from OpenAlex. Distributed by the Proto-OKN FRINK platform as an HDT
+    file (release v0.0.7); the product URL always resolves to the latest release.
+  format: hdt
+  id: nasa-gesdisc-kg.graph
+  latest_version: v0.0.7
+  name: NASA-GESDISC-KG Graph
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: nasa-gesdisc-kg
+  - relation_type: prov:wasDerivedFrom
+    source: nasa-gesdisc
+  - relation_type: prov:wasDerivedFrom
+    source: nasa-cmr
+  - relation_type: prov:wasDerivedFrom
+    source: openalex
+  - relation_type: prov:wasDerivedFrom
+    source: gcmd
+  product_file_size: 469515691
+  product_url: https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/export/data.hdt
+- category: GraphProduct
+  description: Line-delimited JSON export (v2.0.0) of all nodes and relationships
+    of the NASA Earth Observation Knowledge Graph, one object per line.
+  format: json
+  id: nasa-gesdisc-kg.json
+  name: NASA EO Knowledge Graph JSON
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: nasa-gesdisc-kg
+  - relation_type: prov:wasDerivedFrom
+    source: nasa-gesdisc
+  - relation_type: prov:wasDerivedFrom
+    source: nasa-cmr
+  - relation_type: prov:wasDerivedFrom
+    source: openalex
+  - relation_type: prov:wasDerivedFrom
+    source: gcmd
+  product_file_size: 9276931157
+  product_url: https://huggingface.co/datasets/nasa-gesdisc/nasa-eo-knowledge-graph/resolve/main/graph.json
+- category: GraphProduct
+  description: GraphML export (v2.0.0) of the NASA Earth Observation Knowledge Graph,
+    for import into tools such as Gephi, Cytoscape, or Neo4j.
+  format: mixed
+  id: nasa-gesdisc-kg.graphml
+  name: NASA EO Knowledge Graph GraphML
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: nasa-gesdisc-kg
+  - relation_type: prov:wasDerivedFrom
+    source: nasa-gesdisc
+  - relation_type: prov:wasDerivedFrom
+    source: nasa-cmr
+  - relation_type: prov:wasDerivedFrom
+    source: openalex
+  - relation_type: prov:wasDerivedFrom
+    source: gcmd
+  product_file_size: 1515260120
+  product_url: https://huggingface.co/datasets/nasa-gesdisc/nasa-eo-knowledge-graph/resolve/main/graph.graphml
+- category: GraphProduct
+  description: Cypher script (v2.0.0) that recreates the NASA Earth Observation Knowledge
+    Graph in a Cypher-compatible database such as Neo4j.
+  format: neo4j
+  id: nasa-gesdisc-kg.cypher
+  name: NASA EO Knowledge Graph Cypher
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: nasa-gesdisc-kg
+  - relation_type: prov:wasDerivedFrom
+    source: nasa-gesdisc
+  - relation_type: prov:wasDerivedFrom
+    source: nasa-cmr
+  - relation_type: prov:wasDerivedFrom
+    source: openalex
+  - relation_type: prov:wasDerivedFrom
+    source: gcmd
+  product_file_size: 1385885135
+  product_url: https://huggingface.co/datasets/nasa-gesdisc/nasa-eo-knowledge-graph/resolve/main/graph.cypher
 publications:
 - authors:
   - Jason Priem

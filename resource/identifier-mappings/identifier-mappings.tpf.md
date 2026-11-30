@@ -7,6 +7,6 @@ name: ID Mappings TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: identifier-mappings
-product_url: https://apps.okn.us/ldf/identifier-mappings
+product_url: https://apps.okn.us/kgf/identifier-mappings/latest/tpf
 layout: product_detail
 ---

@@ -418,6 +418,10 @@ products:
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: hubmap
+  - relation_type: prov:wasInfluencedBy
+    source: archs4
+  - relation_type: prov:wasInfluencedBy
+    source: msigdb
 - category: Product
   description: Downloadable Enrichr gene set libraries (more than 200 libraries across
     transcription, pathways, ontologies, diseases/drugs, cell types, crowd-contributed,

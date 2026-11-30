@@ -107,6 +107,34 @@ products:
     source: naics
   - relation_type: prov:wasInfluencedBy
     source: sic
+- category: Product
+  compression: zip
+  description: One-row-per-facility summary of compliance, enforcement, and environmental
+    data across EPA programs (ECHO_EXPORTER.csv).
+  format: csv
+  id: epa-echo.exporter
+  name: ECHO Exporter
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: epa-echo
+  - relation_type: prov:hadPrimarySource
+    source: epa-frs
+  product_file_size: 448423429
+  product_url: https://echo.epa.gov/files/echodownloads/echo_exporter.zip
+- category: Product
+  compression: zip
+  description: Facility Registry Service records and program links used by ECHO to
+    tie facilities across EPA systems.
+  format: csv
+  id: epa-echo.frs-download
+  name: FRS National Data Set
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: epa-echo
+  - relation_type: prov:hadPrimarySource
+    source: epa-frs
+  product_file_size: 375711220
+  product_url: https://echo.epa.gov/files/echodownloads/frs_downloads.zip
 ---
 ## Description
 

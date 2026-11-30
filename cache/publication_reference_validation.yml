@@ -993,7 +993,7 @@ entries:
     status: valid
     warnings: []
   resource/bridge2ai/bridge2ai.md#publication[0]#PMID:39484409:
-    checked_at: '2026-11-30T17:52:03Z'
+    checked_at: '2026-11-30T19:19:36Z'
     errors: []
     fingerprint: 1b64b63fdb2f1ad9523c75d19ffed1428c4fbf585d0c50e1a3108a3af1bfa204
     publication_index: 0
@@ -1001,7 +1001,7 @@ entries:
     source_path: resource/bridge2ai/bridge2ai.md
     status: warning
     warnings:
-    - PMID:39484409 has no cached reference at /home/runner/work/kg-registry/kg-registry/references_cache/PMID_39484409.md
+    - PMID:39484409 has no cached reference at references_cache/PMID_39484409.md
   resource/bspo/bspo.md#publication[0]#PMID:25140222:
     checked_at: '2026-08-06T18:16:42Z'
     errors: []
@@ -4626,6 +4626,15 @@ entries:
     source_path: resource/gutmgene/gutmgene.md
     status: valid
     warnings: []
+  resource/gwas-rocs/gwas-rocs.md#publication[0]#DOI:10.1371/journal.pone.0220215:
+    checked_at: '2026-11-30T19:16:08Z'
+    errors: []
+    fingerprint: 0326292c2759c406ced5857705dabf192600bc51d001d9ff751af711b9ace5b5
+    publication_index: 0
+    reference_id: DOI:10.1371/journal.pone.0220215
+    source_path: resource/gwas-rocs/gwas-rocs.md
+    status: valid
+    warnings: []
   resource/gwascatalog/gwascatalog.md#publication[0]#PMID:36350656:
     checked_at: '2026-08-06T18:17:35Z'
     errors: []
@@ -4987,7 +4996,7 @@ entries:
     status: valid
     warnings: []
   resource/hubmap/hubmap.md#publication[0]#DOI:10.1038/s41592-025-02120-1:
-    checked_at: '2026-11-30T17:52:03Z'
+    checked_at: '2026-11-30T19:20:12Z'
     errors: []
     fingerprint: 2c87855a1d9096ddc1123fbfbdc5784aae2352e0ee873f0b87fc96faf79f2fee
     publication_index: 0
@@ -4995,9 +5004,9 @@ entries:
     source_path: resource/hubmap/hubmap.md
     status: warning
     warnings:
-    - DOI:10.1038/s41592-025-02120-1 has no cached reference at /home/runner/work/kg-registry/kg-registry/references_cache/DOI_10.1038_s41592-025-02120-1.md
+    - DOI:10.1038/s41592-025-02120-1 has no cached reference at references_cache/DOI_10.1038_s41592-025-02120-1.md
   resource/hubmap/hubmap.md#publication[1]#DOI:10.1038/s41592-024-02497-x:
-    checked_at: '2026-11-30T17:52:03Z'
+    checked_at: '2026-11-30T19:20:12Z'
     errors: []
     fingerprint: ed5aff45bf2c393ec930b5ebdc91e9555d25d495ccf32794879cbcb890df6233
     publication_index: 1
@@ -5005,7 +5014,7 @@ entries:
     source_path: resource/hubmap/hubmap.md
     status: warning
     warnings:
-    - DOI:10.1038/s41592-024-02497-x has no cached reference at /home/runner/work/kg-registry/kg-registry/references_cache/DOI_10.1038_s41592-024-02497-x.md
+    - DOI:10.1038/s41592-024-02497-x has no cached reference at references_cache/DOI_10.1038_s41592-024-02497-x.md
   resource/human-proteome-map/human-proteome-map.md#publication[0]#DOI:10.1038/nature13302:
     checked_at: '2026-10-04T17:31:18Z'
     errors: []
@@ -6123,9 +6132,9 @@ entries:
     status: valid
     warnings: []
   resource/markerdb/markerdb.md#publication[0]#DOI:10.1093/nar/gkae1056:
-    checked_at: '2026-06-12T20:32:32Z'
+    checked_at: '2026-11-30T19:07:17Z'
     errors: []
-    fingerprint: 819b226fe37f86cf0043d29c30a9e0b9db14b13149b6a9e18b75f8f829942b48
+    fingerprint: ccbe3b6aac08931e54b3c7ff854afa0f08c8718dbd16df6ea3ba73391ff39563
     publication_index: 0
     reference_id: DOI:10.1093/nar/gkae1056
     source_path: resource/markerdb/markerdb.md
@@ -7030,15 +7039,14 @@ entries:
     status: valid
     warnings: []
   resource/nasa-gesdisc-kg/nasa-gesdisc-kg.md#publication[0]#DOI:10.5334/dsj-2024-001:
-    checked_at: '2026-11-30T17:52:03Z'
+    checked_at: '2026-11-30T20:12:32Z'
     errors: []
-    fingerprint: 97754d71975a3e035c40b1047ab58f4090ae3b4cd18fd25fe617ce3ea5042e9c
+    fingerprint: 6ba63a7cd80be552e8f80cef1a24b661e9bc9045d860e9abdcbf55041cd2be8d
     publication_index: 0
     reference_id: DOI:10.5334/dsj-2024-001
     source_path: resource/nasa-gesdisc-kg/nasa-gesdisc-kg.md
-    status: warning
-    warnings:
-    - DOI:10.5334/dsj-2024-001 has no cached reference at /home/runner/work/kg-registry/kg-registry/references_cache/DOI_10.5334_dsj-2024-001.md
+    status: valid
+    warnings: []
   resource/nasa-osdr/nasa-osdr.md#publication[0]#DOI:10.1093/nar/gkaa887:
     checked_at: '2026-08-06T18:18:14Z'
     errors: []
@@ -10389,6 +10397,15 @@ entries:
     source_path: resource/so/so.md
     status: valid
     warnings: []
+  resource/sparc/sparc.md#publication[0]#DOI:10.3389/fphys.2021.693735:
+    checked_at: '2026-11-30T19:16:09Z'
+    errors: []
+    fingerprint: 47ca657ed1a3b36b86b2365c7b8bda01862410b0cef5aff2450857d18268aaf4
+    publication_index: 0
+    reference_id: DOI:10.3389/fphys.2021.693735
+    source_path: resource/sparc/sparc.md
+    status: valid
+    warnings: []
   resource/spd/spd.md#publication[0]#DOI:10.3390/d11100202:
     checked_at: '2026-08-06T18:19:04Z'
     errors: []
@@ -11473,6 +11490,15 @@ entries:
     publication_index: 0
     reference_id: DOI:10.1038/s41597-023-02018-0
     source_path: resource/vccf/vccf.md
+    status: valid
+    warnings: []
+  resource/vdjserver/vdjserver.md#publication[0]#DOI:10.3389/fimmu.2018.00976:
+    checked_at: '2026-11-30T19:16:10Z'
+    errors: []
+    fingerprint: 148cdb21b11ef97c7551ef104a97ea60e186b5f0256decf6797de718496592b1
+    publication_index: 0
+    reference_id: DOI:10.3389/fimmu.2018.00976
+    source_path: resource/vdjserver/vdjserver.md
     status: valid
     warnings: []
   resource/vectology/vectology.md#publication[0]#DOI:10.1093/bioinformatics/btad169:

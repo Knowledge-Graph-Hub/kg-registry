@@ -87,6 +87,47 @@ products:
     source: ssurgo
   - relation_type: prov:wasInfluencedBy
     source: cropland-data-layer
+- category: GraphicalInterface
+  description: The ECHO PFAS Analytic Tools, which aggregate PFAS data from multiple
+    EPA programs into downloadable, filterable datasets by state and program.
+  format: http
+  id: epa-echo.pfas-tools
+  name: EPA PFAS Analytic Tools
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: epa-echo
+  - relation_type: prov:hadPrimarySource
+    source: epa-ucmr
+  - relation_type: prov:hadPrimarySource
+    source: epa-sdwis
+  - relation_type: prov:hadPrimarySource
+    source: water-quality-portal
+  - relation_type: prov:hadPrimarySource
+    source: epa-tri
+  - relation_type: prov:hadPrimarySource
+    source: epa-ghg
+  - relation_type: prov:hadPrimarySource
+    source: epa-icis-npdes
+  product_url: https://echo.epa.gov/trends/pfas-tools
+- category: Product
+  compression: zip
+  description: Combined facility air emissions reported to the National Emissions
+    Inventory, the Greenhouse Gas Reporting Program, the Toxics Release Inventory,
+    and the Clean Air Markets Program.
+  format: csv
+  id: epa-echo.air-emissions-download
+  name: Combined Air Emissions Data Set
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: epa-echo
+  - relation_type: prov:hadPrimarySource
+    source: epa-nei
+  - relation_type: prov:hadPrimarySource
+    source: epa-ghg
+  - relation_type: prov:hadPrimarySource
+    source: epa-tri
+  product_file_size: 196937624
+  product_url: https://echo.epa.gov/files/echodownloads/POLL_RPT_COMBINED_EMISSIONS.zip
 ---
 ## Description
 

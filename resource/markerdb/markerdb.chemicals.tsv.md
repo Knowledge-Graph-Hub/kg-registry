@@ -8,6 +8,7 @@ name: MarkerDB Chemical Biomarkers TSV
 original_source:
 - relation_type: prov:hadPrimarySource
   source: markerdb
+product_file_size: 1880423
 product_url: https://markerdb.ca/pages/download_all_chemicals?format=tsv
 secondary_source:
 - relation_type: prov:wasInformedBy
