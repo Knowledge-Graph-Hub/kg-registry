@@ -747,13 +747,16 @@ kgr:amyco a schema1:DataSource ;
 kgr:annotator a schema1:Aggregator ;
     rdfs:label "Annotator Service" ;
     dcterms:created "2025-10-30T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "The Annotator Service is an NCATS Biomedical Data Translator service that provides detailed annotations for biomedical entities identified by CURIE. It aggregates metadata such as synonyms, descriptions, classifications, and cross-references from multiple knowledge sources (including BioThings services) to enhance entity understanding and interoperability across the Translator ecosystem." ;
+    dcterms:description "The Translator Annotator Service, developed by the BioThings team at Scripps Research for the NCATS Biomedical Data Translator, returns display-ready annotations for biomedical entities given their CURIEs. It covers genes, chemicals, diseases, phenotypes, and publications, drawing on MyGene.info, MyChem.info, MyDisease.info, the Human Phenotype Ontology, NCIt, PubMed, and Translator-specific extras such as ATC classes and Multiomics KP drug approval and clinical trial data. It can also annotate every node of a TRAPI response." ;
     dcterms:identifier "annotator" ;
-    dcterms:modified "2026-07-02T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:license <https://www.apache.org/licenses/LICENSE-2.0> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:annotator.api,
+        kgr:annotator.code,
         kgr:annotator.portal ;
     schema1:identifier "annotator" ;
     schema1:name "Annotator Service" ;
+    doap:repository <https://github.com/biothings/biothings_annotator> ;
     skos:inScheme "biomedical" ;
     adms:status "Active" ;
     foaf:homepage <https://github.com/NCATSTranslator/Translator-All/wiki/Annotator-Service> .
@@ -1000,6 +1003,7 @@ kgr:archs4 a schema1:DataSource ;
         kgr:chea-kg.libraries,
         kgr:chea.libraries,
         kgr:cmaup.download.transcriptomic-profiles,
+        kgr:digcfdekg.graph,
         kgr:drugmonizome.libraries,
         kgr:enrichr-kg.graph,
         kgr:enrichr.libraries,
@@ -1100,7 +1104,8 @@ kgr:atc a schema1:DataSource ;
     dcterms:description "The Anatomical Therapeutic Chemical (ATC) classification system groups active medicinal substances by the organ or system on which they act and by therapeutic, pharmacological, and chemical properties. The ATC/DDD methodology is maintained by the WHO Collaborating Centre for Drug Statistics Methodology and endorsed by WHO for drug utilization monitoring and research." ;
     dcterms:identifier "atc" ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:atc.classification,
+    schema1:hasPart kgr:annotator.api,
+        kgr:atc.classification,
         kgr:atc.index,
         kgr:atc.kg-bioportal,
         kgr:atc.methodology,
@@ -1367,7 +1372,8 @@ kgr:bao a schema1:Ontology ;
         kgr:bao.kg-bioportal,
         kgr:bao.website,
         kgr:biobtree.api,
-        kgr:biobtree.graph.human-subgraph ;
+        kgr:biobtree.graph.human-subgraph,
+        kgr:sldb.kgx.edges ;
     schema1:identifier "RRID:SCR_002638" ;
     schema1:name "BioAssay Ontology" ;
     doap:repository <https://github.com/BioAssayOntology/BAO> ;
@@ -2627,7 +2633,9 @@ kgr:biothings a schema1:DataSource ;
     dcterms:isReferencedBy <doi:10.1093/bioinformatics/btac017> ;
     dcterms:license <https://opensource.org/licenses/Apache-2.0> ;
     dcterms:modified "2026-09-16T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:biothings.api-specs,
+    schema1:hasPart kgr:annotator.api,
+        kgr:annotator.code,
+        kgr:biothings.api-specs,
         kgr:biothings.portal,
         kgr:biothings.sdk,
         kgr:gtrx.api,
@@ -3754,7 +3762,9 @@ kgr:cellosaurus a schema1:DataSource ;
         kgr:cellosaurus.xml,
         kgr:cellosaurus.xrefs,
         kgr:europepmc.textmined-terms,
-        kgr:rdf-portal.sparql.sib ;
+        kgr:rdf-portal.sparql.sib,
+        kgr:sldb.data,
+        kgr:sldb.kgx.edges ;
     schema1:identifier "RRID:SCR_024863" ;
     schema1:name "Cellosaurus" ;
     doap:repository <https://github.com/calipho-sib/cellosaurus> ;
@@ -6586,7 +6596,9 @@ kgr:dbsnp a schema1:DataSource ;
         kgr:litvar.api,
         kgr:litvar.web_interface,
         kgr:markerdb.api,
+        kgr:markerdb.risk_genetics.tsv,
         kgr:markerdb.sequence_variants.tsv,
+        kgr:markerdb.sequence_variants.xml,
         kgr:myvariant.api,
         kgr:pavs-kg.api,
         kgr:pavs-kg.phenopackets,
@@ -7090,10 +7102,13 @@ kgr:digcfdekg a schema1:KnowledgeGraph ;
     dcterms:created "2026-05-09T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "The CFDE REVEAL Knowledge Graph is a statistically inferred genomic evidence graph to integrate and disseminate knowledge within the Common Fund Data Ecosystem (CFDE)." ;
     dcterms:identifier "digcfdekg" ;
-    dcterms:license <https://www.gtexportal.org/home/license> ;
-    dcterms:modified "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:digcfdekg.graph,
-        kgr:digcfdekg.portal ;
+        kgr:digcfdekg.hdt,
+        kgr:digcfdekg.portal,
+        kgr:digcfdekg.sparql,
+        kgr:digcfdekg.tpf ;
     schema1:name "CFDE REVEAL Knowledge Graph" ;
     skos:inScheme "biomedical",
         "genomics",
@@ -8141,16 +8156,22 @@ kgr:earthportal a schema1:Aggregator ;
 kgr:ebrains a schema1:KnowledgeGraph ;
     rdfs:label "EBRAINS Knowledge Graph" ;
     dcterms:created "2025-05-01T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "A knowledge graph for the EBRAINS project, an infrastructure for data, tools and computing facilities for brain-related research." ;
+    dcterms:description "The EBRAINS Knowledge Graph (KG) is the metadata management system of the EBRAINS research infrastructure, originally built in the Human Brain Project. It is a multimodal JSON-LD metadata graph describing neuroscience datasets, models, software, and related contributors, specimens, and brain atlas locations, curated with the openMINDS metadata models and controlled vocabularies. It is publicly searchable through the KG Search (EBRAINS Find data) interface and programmatically accessible through the KG Core (MarmotGraph) API with EBRAINS IAM authentication." ;
     dcterms:identifier "ebrains" ;
-    dcterms:modified "2026-07-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:license <https://docs.kg.ebrains.eu/search-terms-of-use.html> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:ebrains.api.core,
+        kgr:ebrains.editor,
+        kgr:ebrains.fairgraph,
         kgr:ebrains.graph,
+        kgr:ebrains.querybuilder,
         kgr:ebrains.stats ;
     schema1:identifier "RRID:SCR_017612" ;
     schema1:name "EBRAINS Knowledge Graph" ;
-    doap:repository <https://github.com/HumanBrainProject/kg-core> ;
+    doap:repository <https://github.com/marmotgraph/marmotgraph-core> ;
     skos:inScheme "biomedical",
+        "information technology",
+        "metadata",
         "neuroscience" ;
     adms:status "Active" ;
     foaf:homepage <https://docs.kg.ebrains.eu/> .
@@ -9176,6 +9197,9 @@ kgr:ensembl a schema1:DataSource ;
         kgr:rtx-kg2.graph.edges,
         kgr:rtx-kg2.graph.nodes,
         kgr:rtx-kg2.neo4j,
+        kgr:sldb.data,
+        kgr:sldb.kgx.edges,
+        kgr:sldb.kgx.nodes,
         kgr:sniff.federation-edges,
         kgr:sniff.federation-nodes,
         kgr:spliceai.ensembl-downloads,
@@ -9369,17 +9393,30 @@ kgr:epa-aqs a schema1:DataSource ;
 kgr:epa-echo a schema1:DataSource ;
     rdfs:label "EPA Enforcement and Compliance History Online (ECHO)" ;
     dcterms:created "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "EPA Enforcement and Compliance History Online (ECHO) is a US Environmental Protection Agency web resource that provides access to compliance and enforcement information for regulated facilities, along with integrated environmental data downloads. ECHO hosts the PFAS Analytic Tools, which aggregate per- and polyfluoroalkyl substance (PFAS) information from multiple EPA programs, including drinking water sampling, clean water discharge monitoring, facility registry records, and greenhouse gas reporting, into downloadable, filterable datasets. SAWGraph obtains several of its federal PFAS datasets through the ECHO PFAS Analytic Tools download interface." ;
+    dcterms:description "EPA Enforcement and Compliance History Online (ECHO) is a US Environmental Protection Agency website that integrates compliance and enforcement records for EPA-regulated facilities, including permits, inspections, violations, enforcement actions, and penalties under the Clean Air Act, Clean Water Act, Resource Conservation and Recovery Act (RCRA), and Safe Drinking Water Act. It combines records from EPA national systems (ICIS-NPDES, ICIS-Air, ICIS FE&C, RCRAInfo, SDWIS) with contextual data from FRS, TRI, NEI, GHGRP, and others, refreshed weekly, and offers facility and case searches, dashboards, bulk data downloads, and REST web services. ECHO hosts the PFAS Analytic Tools, which aggregate per- and polyfluoroalkyl substance (PFAS) information from multiple EPA programs, including drinking water sampling, clean water discharge monitoring, facility registry records, and greenhouse gas reporting, into downloadable, filterable datasets. SAWGraph obtains several of its federal PFAS datasets through the ECHO PFAS Analytic Tools download interface." ;
     dcterms:identifier "epa-echo" ;
-    dcterms:license "US federal government public domain" ;
-    dcterms:modified "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:epa-echo.landing,
+    dcterms:license <https://www.usa.gov/government-works> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:epa-echo.air-emissions-download,
+        kgr:epa-echo.case-download,
+        kgr:epa-echo.data-downloads,
+        kgr:epa-echo.exporter,
+        kgr:epa-echo.frs-download,
+        kgr:epa-echo.icis-air-download,
+        kgr:epa-echo.landing,
+        kgr:epa-echo.loading-tool,
+        kgr:epa-echo.npdes-download,
         kgr:epa-echo.pfas-tools,
+        kgr:epa-echo.rcra-download,
+        kgr:epa-echo.sdwa-download,
+        kgr:epa-echo.web-services,
         kgr:sawgraph.graph ;
     schema1:name "EPA Enforcement and Compliance History Online (ECHO)" ;
-    skos:inScheme "chemistry and biochemistry",
+    skos:inScheme "air pollution",
+        "chemistry and biochemistry",
         "environment",
-        "public health" ;
+        "public health",
+        "water resources" ;
     adms:status "Active" ;
     foaf:homepage <https://echo.epa.gov/> .
 
@@ -9390,7 +9427,9 @@ kgr:epa-frs a schema1:DataSource ;
     dcterms:identifier "epa-frs" ;
     dcterms:license "US federal government public domain" ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:epa-frs.data,
+    schema1:hasPart kgr:epa-echo.exporter,
+        kgr:epa-echo.frs-download,
+        kgr:epa-frs.data,
         kgr:epa-frs.landing,
         kgr:fiokg.graph,
         kgr:sawgraph.graph ;
@@ -9406,7 +9445,9 @@ kgr:epa-ghg a schema1:DataSource ;
     dcterms:identifier "epa-ghg" ;
     dcterms:license "US federal government public domain" ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:epa-ghg.fgas,
+    schema1:hasPart kgr:epa-echo.air-emissions-download,
+        kgr:epa-echo.pfas-tools,
+        kgr:epa-ghg.fgas,
         kgr:epa-ghg.landing,
         kgr:sawgraph.graph ;
     schema1:name "EPA Greenhouse Gas Reporting Program (GHGRP)" ;
@@ -9416,6 +9457,74 @@ kgr:epa-ghg a schema1:DataSource ;
     adms:status "Active" ;
     foaf:homepage <https://www.epa.gov/ghgreporting> .
 
+kgr:epa-icis-air a schema1:DataSource ;
+    rdfs:label "EPA Integrated Compliance Information System for Air (ICIS-Air)" ;
+    dcterms:created "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "ICIS-Air is the US Environmental Protection Agency's national system for Clean Air Act stationary sources, such as Title V major sources, synthetic minor sources, and NESHAP Part 61 sources. It records their compliance monitoring, stack tests, Title V certifications, violations, and formal and informal enforcement actions. It replaced the Air Facility System (AFS) in October 2014." ;
+    dcterms:identifier "epa-icis-air" ;
+    dcterms:license <https://www.usa.gov/government-works> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:epa-echo.icis-air-download,
+        kgr:epa-icis-air.landing ;
+    schema1:name "EPA Integrated Compliance Information System for Air (ICIS-Air)" ;
+    skos:inScheme "air pollution",
+        "environment",
+        "public health" ;
+    adms:status "Active" ;
+    foaf:homepage <https://www.epa.gov/enviro/icis-air-overview> .
+
+kgr:epa-icis-npdes a schema1:DataSource ;
+    rdfs:label "EPA Integrated Compliance Information System for the National Pollutant Discharge Elimination System (ICIS-NPDES)" ;
+    dcterms:created "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "ICIS-NPDES is the US Environmental Protection Agency's national database for the Clean Water Act National Pollutant Discharge Elimination System (NPDES) program. It holds permit information, effluent limits, discharge monitoring report (DMR) data, inspections, violations, and enforcement actions for facilities that discharge to US surface waters. EPA's ECHO refreshes its copy weekly, and it underlies ECHO's Water Pollutant Loading Tool." ;
+    dcterms:identifier "epa-icis-npdes" ;
+    dcterms:license <https://www.usa.gov/government-works> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:epa-echo.loading-tool,
+        kgr:epa-echo.npdes-download,
+        kgr:epa-echo.pfas-tools,
+        kgr:epa-icis-npdes.landing,
+        kgr:epa-icis-npdes.npdes ;
+    schema1:name "EPA Integrated Compliance Information System for the National Pollutant Discharge Elimination System (ICIS-NPDES)" ;
+    skos:inScheme "environment",
+        "public health",
+        "water resources" ;
+    adms:status "Active" ;
+    foaf:homepage <https://www.epa.gov/enviro/pcs-icis-overview> .
+
+kgr:epa-nei a schema1:DataSource ;
+    rdfs:label "EPA National Emissions Inventory (NEI)" ;
+    dcterms:created "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "The National Emissions Inventory (NEI) is the US Environmental Protection Agency's comprehensive estimate of air emissions of criteria pollutants, criteria precursors, and hazardous air pollutants from point, nonpoint, onroad, nonroad, and event sources. It is released every three years and is built in EPA's Emissions Inventory System (EIS) from state, local, and tribal submissions supplemented by EPA data." ;
+    dcterms:identifier "epa-nei" ;
+    dcterms:license <https://www.usa.gov/government-works> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:epa-echo.air-emissions-download,
+        kgr:epa-nei.2023-data,
+        kgr:epa-nei.landing ;
+    schema1:name "EPA National Emissions Inventory (NEI)" ;
+    skos:inScheme "air pollution",
+        "environment" ;
+    adms:status "Active" ;
+    foaf:homepage <https://www.epa.gov/air-emissions-inventories/national-emissions-inventory-nei> .
+
+kgr:epa-rcrainfo a schema1:DataSource ;
+    rdfs:label "EPA Resource Conservation and Recovery Act Information System (RCRAInfo)" ;
+    dcterms:created "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "RCRAInfo is the US Environmental Protection Agency's national system for hazardous waste handlers regulated under the Resource Conservation and Recovery Act (RCRA), including generators, transporters, and treatment, storage, and disposal facilities. It covers their permits, compliance evaluations, violations, enforcement, and corrective action, and also hosts RCRA e-Manifest data." ;
+    dcterms:identifier "epa-rcrainfo" ;
+    dcterms:license <https://www.usa.gov/government-works> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:epa-echo.rcra-download,
+        kgr:epa-rcrainfo.hwip,
+        kgr:epa-rcrainfo.landing ;
+    schema1:name "EPA Resource Conservation and Recovery Act Information System (RCRAInfo)" ;
+    skos:inScheme "environment",
+        "public health",
+        "toxicology" ;
+    adms:status "Active" ;
+    foaf:homepage <https://www.epa.gov/enviro/rcrainfo-overview> .
+
 kgr:epa-sdwis a schema1:DataSource ;
     rdfs:label "EPA Safe Drinking Water Information System (SDWIS)" ;
     dcterms:created "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
@@ -9423,7 +9532,9 @@ kgr:epa-sdwis a schema1:DataSource ;
     dcterms:identifier "epa-sdwis" ;
     dcterms:license "US federal government public domain" ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:epa-sdwis.landing,
+    schema1:hasPart kgr:epa-echo.pfas-tools,
+        kgr:epa-echo.sdwa-download,
+        kgr:epa-sdwis.landing,
         kgr:epa-sdwis.reports,
         kgr:geoconnex.graph,
         kgr:sawgraph.graph ;
@@ -9458,6 +9569,27 @@ kgr:epa-srs a schema1:DataSource ;
     adms:status "Active" ;
     foaf:homepage <https://cdxapps.epa.gov/oms-substance-registry-services/about-srs> .
 
+kgr:epa-tri a schema1:DataSource ;
+    rdfs:label "EPA Toxics Release Inventory (TRI)" ;
+    dcterms:created "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "The Toxics Release Inventory (TRI) is a US Environmental Protection Agency program, established under section 313 of the Emergency Planning and Community Right-to-Know Act (EPCRA) and the Pollution Prevention Act, that tracks how covered US industrial and federal facilities release and manage listed toxic chemicals each year, including releases to air, water, and land, and recycling, energy recovery, and treatment. Annual data are available from 1987 to the present." ;
+    dcterms:identifier "epa-tri" ;
+    dcterms:license <https://www.usa.gov/government-works> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:epa-echo.air-emissions-download,
+        kgr:epa-echo.pfas-tools,
+        kgr:epa-tri.basic-data-2024,
+        kgr:epa-tri.basic-data-files,
+        kgr:epa-tri.explorer ;
+    schema1:name "EPA Toxics Release Inventory (TRI)" ;
+    skos:inScheme "chemistry and biochemistry",
+        "environment",
+        "environmental exposure",
+        "public health",
+        "toxicology" ;
+    adms:status "Active" ;
+    foaf:homepage <https://www.epa.gov/toxics-release-inventory-tri-program> .
+
 kgr:epa-ucmr a schema1:DataSource ;
     rdfs:label "EPA Unregulated Contaminant Monitoring Rule (UCMR)" ;
     dcterms:created "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
@@ -9465,7 +9597,8 @@ kgr:epa-ucmr a schema1:DataSource ;
     dcterms:identifier "epa-ucmr" ;
     dcterms:license "US federal government public domain" ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:epa-ucmr.landing,
+    schema1:hasPart kgr:epa-echo.pfas-tools,
+        kgr:epa-ucmr.landing,
         kgr:sawgraph.graph,
         kgr:spoke.graph ;
     schema1:name "EPA Unregulated Contaminant Monitoring Rule (UCMR)" ;
@@ -11019,7 +11152,11 @@ kgr:gcmd a schema1:DataSource ;
     dcterms:identifier "gcmd" ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:climatemodelskg.graph,
-        kgr:gcmd.keywords ;
+        kgr:gcmd.keywords,
+        kgr:nasa-gesdisc-kg.cypher,
+        kgr:nasa-gesdisc-kg.graph,
+        kgr:nasa-gesdisc-kg.graphml,
+        kgr:nasa-gesdisc-kg.json ;
     schema1:name "NASA Global Change Master Directory (GCMD) Keywords" ;
     skos:inScheme "environment",
         "information technology" ;
@@ -13257,6 +13394,26 @@ kgr:gutmgene a schema1:DataSource ;
     adms:status "Active" ;
     foaf:homepage <http://bio-computing.hrbmu.edu.cn/gutmgene> .
 
+kgr:gwas-rocs a schema1:DataSource ;
+    rdfs:label "GWAS-ROCS Database" ;
+    dcterms:created "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "The GWAS-ROCS Database is a freely available database of SNP-derived areas under the receiver operating characteristic curve (AUROCs) for disease risk prediction, from the Wishart Research Group at the University of Alberta. Its data come from, or are derived from, genome-wide association studies (GWAS) reported in PubMed and GWAS Central. It holds 579 simulated populations covering 219 conditions, and odds ratio, risk allele frequency, and p-value data for 2,886 unique SNPs, with simulated ROC curves, AUROCs, and SNP heritability scores for each study." ;
+    dcterms:identifier "gwas-rocs" ;
+    dcterms:isReferencedBy <doi:10.1371/journal.pone.0220215> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:gwas-rocs.roc_plots,
+        kgr:gwas-rocs.simulated_populations,
+        kgr:gwas-rocs.snps,
+        kgr:gwas-rocs.study_simulations,
+        kgr:markerdb.risk_genetics.tsv,
+        kgr:markerdb.sequence_variants.tsv,
+        kgr:markerdb.sequence_variants.xml ;
+    schema1:name "GWAS-ROCS Database" ;
+    skos:inScheme "biomedical",
+        "genomics" ;
+    adms:status "Inactive" ;
+    foaf:homepage <https://gwasrocs.ca/> .
+
 kgr:gwascatalog a schema1:DataSource ;
     rdfs:label "GWAS Catalog" ;
     dcterms:created "2025-07-20T00:00:00+00:00"^^xsd:dateTime ;
@@ -13295,7 +13452,9 @@ kgr:gwascatalog a schema1:DataSource ;
         kgr:harmonizome.kg-neo4j,
         kgr:indra.cogex.code,
         kgr:markerdb.api,
+        kgr:markerdb.risk_genetics.tsv,
         kgr:markerdb.sequence_variants.tsv,
+        kgr:markerdb.sequence_variants.xml,
         kgr:medkg.site,
         kgr:molepro.graph.edges,
         kgr:molepro.graph.nodes,
@@ -13778,6 +13937,9 @@ kgr:hmdb a schema1:Aggregator ;
         kgr:icees-kg.trapi,
         kgr:markerdb.api,
         kgr:markerdb.chemicals.tsv,
+        kgr:markerdb.chemicals.xml,
+        kgr:markerdb.diagnostic_chemicals.tsv,
+        kgr:markerdb.exposure_chemicals.tsv,
         kgr:medkg.site,
         kgr:micromap.api,
         kgr:molepro.api,
@@ -13910,7 +14072,8 @@ kgr:hp a schema1:Ontology ;
     dcterms:license <https://hpo.jax.org/app/license> ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
-    schema1:hasPart kgr:babel.compendia,
+    schema1:hasPart kgr:annotator.api,
+        kgr:babel.compendia,
         kgr:biobtree.api,
         kgr:biobtree.graph.human-subgraph,
         kgr:cancer-genome-interpreter.clinicalkg.graph,
@@ -15018,7 +15181,7 @@ kgr:identifier-mappings a schema1:KnowledgeGraph ;
     dcterms:description "Mappings using standard RDF predicates between Wikidata entities and external identifiers represented as RDF IRIs" ;
     dcterms:identifier "identifier-mappings" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:identifier-mappings.graph,
         kgr:identifier-mappings.sparql,
         kgr:identifier-mappings.tpf ;
@@ -15284,7 +15447,10 @@ kgr:imgt a schema1:DataSource ;
         <NCBITaxon:9606> ;
     schema1:hasPart kgr:genecards.web.interface,
         kgr:imgt.genedb,
-        kgr:imgt.site ;
+        kgr:imgt.site,
+        kgr:vdjserver.adc-api,
+        kgr:vdjserver.adc-async-api,
+        kgr:vdjserver.community ;
     schema1:identifier "RRID:SCR_012780" ;
     schema1:name "IMGT" ;
     skos:altLabel "IMGT®",
@@ -16544,7 +16710,7 @@ kgr:kg-monarch a schema1:KnowledgeGraph ;
     dcterms:description "The Monarch Initiative is an international consortium that leads key global standards and semantic data integration technologies. To maximize utility and impact, the Monarch platform is composed of multiple open-source, open-access components." ;
     dcterms:identifier "kg-monarch" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-11-30T17:38:42+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-11-30T20:26:22+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cpathkg.code,
         kgr:epigraphdb.graph,
         kgr:genecards.web.interface,
@@ -17563,18 +17729,27 @@ kgr:mao a schema1:Ontology ;
 kgr:markerdb a schema1:DataSource ;
     rdfs:label "MarkerDB" ;
     dcterms:created "2026-05-29T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "MarkerDB 2.0 is a freely available molecular biomarker database that consolidates clinical and selected pre-clinical biomarkers across protein, chemical, genetic, karyotype, diagnostic, prognostic, monitoring, safety, response, exposure, and risk categories." ;
+    dcterms:description "MarkerDB 2.0 is a freely available molecular biomarker database from the Wishart Lab (University of Alberta) that consolidates known clinical and selected pre-clinical biomarkers. It covers five biomarker types (condition-specific, protein, chemical, karyotype, and genetic) and six categories (diagnostic, risk, prognostic, safety, monitoring, and response). Records include associated conditions, reference concentrations, sensitivity, specificity, and ROC data, sequences, structures, and literature references." ;
     dcterms:identifier "markerdb" ;
     dcterms:isReferencedBy <doi:10.1093/nar/gkaa1067>,
         <doi:10.1093/nar/gkae1056> ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
-    dcterms:modified "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:markerdb.api,
         kgr:markerdb.chemicals.tsv,
+        kgr:markerdb.chemicals.xml,
+        kgr:markerdb.diagnostic_chemicals.tsv,
+        kgr:markerdb.diagnostic_karyotypes.tsv,
+        kgr:markerdb.diagnostic_proteins.tsv,
         kgr:markerdb.downloads,
+        kgr:markerdb.exposure_chemicals.tsv,
         kgr:markerdb.karyotypes.tsv,
+        kgr:markerdb.karyotypes.xml,
         kgr:markerdb.proteins.tsv,
+        kgr:markerdb.proteins.xml,
+        kgr:markerdb.risk_genetics.tsv,
         kgr:markerdb.sequence_variants.tsv,
+        kgr:markerdb.sequence_variants.xml,
         kgr:markerdb.web,
         kgr:pharmebinet.graphml,
         kgr:pharmebinet.json,
@@ -19627,6 +19802,7 @@ kgr:msigdb a schema1:DataSource ;
         kgr:cfde-ddkg.msigdb,
         kgr:cfde-gse.genesets,
         kgr:cfde-gse.graph,
+        kgr:digcfdekg.graph,
         kgr:drbioright.portal,
         kgr:enrichr.libraries,
         kgr:harmonizome.downloads,
@@ -19718,7 +19894,8 @@ kgr:multiomics-kp a schema1:KnowledgeGraph ;
     dcterms:identifier "multiomics-kp" ;
     dcterms:license <https://www.gtexportal.org/home/license> ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:aragorn.api.itrb,
+    schema1:hasPart kgr:annotator.api,
+        kgr:aragorn.api.itrb,
         kgr:automat.ehr-clinical-connections,
         kgr:automat.maytreatkp,
         kgr:cqs.code,
@@ -19807,7 +19984,8 @@ kgr:mychem a schema1:Aggregator ;
     dcterms:isReferencedBy <doi:10.1093/bioinformatics/btac017> ;
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0> ;
     dcterms:modified "2026-10-05T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:mychem.api,
+    schema1:hasPart kgr:annotator.api,
+        kgr:mychem.api,
         kgr:mychem.code,
         kgr:mychem.docs,
         kgr:mychem.metadata,
@@ -19833,7 +20011,8 @@ kgr:mydisease a schema1:Aggregator ;
     dcterms:license <https://ctdbase.org/about/legal.jsp> ;
     dcterms:modified "2026-10-04T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
-    schema1:hasPart kgr:mydisease.api,
+    schema1:hasPart kgr:annotator.api,
+        kgr:mydisease.api,
         kgr:mydisease.code,
         kgr:mydisease.docs,
         kgr:mydisease.metadata,
@@ -19866,7 +20045,8 @@ kgr:mygene a schema1:Aggregator ;
         <NCBITaxon:8364>,
         <NCBITaxon:9606>,
         <NCBITaxon:9823> ;
-    schema1:hasPart kgr:mygene.api,
+    schema1:hasPart kgr:annotator.api,
+        kgr:mygene.api,
         kgr:mygene.code,
         kgr:mygene.docs,
         kgr:mygene.metadata,
@@ -20044,6 +20224,28 @@ kgr:nanopublications a schema1:DataModel ;
     adms:status "Active" ;
     foaf:homepage <http://nanopub.net/> .
 
+kgr:nasa-cmr a schema1:DataSource ;
+    rdfs:label "NASA Common Metadata Repository (CMR)" ;
+    dcterms:created "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "NASA's Common Metadata Repository (CMR) is the authoritative metadata management system for NASA's Earth Observing System Data and Information System (EOSDIS). It catalogs Earth science collection (dataset), granule, variable, service, and tool metadata from NASA Distributed Active Archive Centers (DAACs) and other providers. Metadata are registered, discovered, and accessed through programmatic search and ingest APIs, and CMR underpins NASA Earthdata Search." ;
+    dcterms:identifier "nasa-cmr" ;
+    dcterms:license <https://www.earthdata.nasa.gov/engage/open-data-services-software-policies> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:nasa-cmr.docs,
+        kgr:nasa-cmr.earthdata-search,
+        kgr:nasa-cmr.search-api,
+        kgr:nasa-gesdisc-kg.cypher,
+        kgr:nasa-gesdisc-kg.graph,
+        kgr:nasa-gesdisc-kg.graphml,
+        kgr:nasa-gesdisc-kg.json ;
+    schema1:name "NASA Common Metadata Repository (CMR)" ;
+    doap:repository <https://github.com/nasa/Common-Metadata-Repository> ;
+    skos:inScheme "environment",
+        "information technology",
+        "metadata" ;
+    adms:status "Active" ;
+    foaf:homepage <https://www.earthdata.nasa.gov/about/esdis/eosdis/cmr> .
+
 kgr:nasa-gesdisc a schema1:DataSource ;
     rdfs:label "NASA GES DISC (Goddard Earth Sciences Data and Information Services Center)" ;
     dcterms:created "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
@@ -20051,7 +20253,10 @@ kgr:nasa-gesdisc a schema1:DataSource ;
     dcterms:identifier "nasa-gesdisc" ;
     dcterms:license <https://www.earthdata.nasa.gov/engage/open-data-services-software-policies> ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:nasa-gesdisc-kg.graph,
+    schema1:hasPart kgr:nasa-gesdisc-kg.cypher,
+        kgr:nasa-gesdisc-kg.graph,
+        kgr:nasa-gesdisc-kg.graphml,
+        kgr:nasa-gesdisc-kg.json,
         kgr:nasa-gesdisc.archive ;
     schema1:name "NASA GES DISC (Goddard Earth Sciences Data and Information Services Center)" ;
     skos:inScheme "environment" ;
@@ -20065,13 +20270,18 @@ kgr:nasa-gesdisc-kg a schema1:KnowledgeGraph ;
     dcterms:identifier "nasa-gesdisc-kg" ;
     dcterms:isReferencedBy <doi:10.5334/dsj-2024-001> ;
     dcterms:license <https://opensource.org/licenses/Apache-2.0> ;
-    dcterms:modified "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:nasa-gesdisc-kg.graph,
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:nasa-gesdisc-kg.cypher,
+        kgr:nasa-gesdisc-kg.graph,
+        kgr:nasa-gesdisc-kg.graphml,
+        kgr:nasa-gesdisc-kg.json,
         kgr:nasa-gesdisc-kg.sparql,
         kgr:nasa-gesdisc-kg.tpf ;
     schema1:name "NASA-GESDISC-KG" ;
     doap:repository <https://huggingface.co/datasets/nasa-gesdisc/nasa-eo-knowledge-graph> ;
-    skos:inScheme "environment" ;
+    skos:inScheme "environment",
+        "literature",
+        "scholarly communication" ;
     adms:status "Active" ;
     foaf:homepage <https://disc.gsfc.nasa.gov> .
 
@@ -20246,6 +20456,8 @@ kgr:ncbigene a schema1:DataSource ;
         kgr:kg-alzheimers.graph,
         kgr:kg-covid-19.graph,
         kgr:linked-discoveries.site,
+        kgr:markerdb.sequence_variants.tsv,
+        kgr:markerdb.sequence_variants.xml,
         kgr:microbiomekg.api,
         kgr:mirdb.predicted-targets,
         kgr:mirdb.predicted-targets-v6,
@@ -20298,6 +20510,7 @@ kgr:ncbigene a schema1:DataSource ;
         kgr:rtx-kg2.graph.nodes,
         kgr:rtx-kg2.neo4j,
         kgr:service-kp.trapi,
+        kgr:sldb.data,
         kgr:spoke-okn.graph,
         kgr:spoke.graph,
         kgr:sri-reference-kg.graph,
@@ -20494,7 +20707,8 @@ kgr:ncit a schema1:Ontology ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/16697710> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:babel.compendia,
+    schema1:hasPart kgr:annotator.api,
+        kgr:babel.compendia,
         kgr:cellmodelpassports.model_list,
         kgr:ecto.json,
         kgr:ecto.obo,
@@ -22647,6 +22861,7 @@ kgr:omim a schema1:DataSource ;
         kgr:kg-predict.gpkg,
         kgr:markerdb.api,
         kgr:markerdb.sequence_variants.tsv,
+        kgr:markerdb.sequence_variants.xml,
         kgr:medgen.csv,
         kgr:medgen.hpo-omim-mapping,
         kgr:medgen.id-mappings,
@@ -23150,7 +23365,11 @@ kgr:openalex a schema1:DataSource ;
     dcterms:isReferencedBy <doi:10.48550/arXiv.2205.01833> ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:onco.all_json,
+    schema1:hasPart kgr:nasa-gesdisc-kg.cypher,
+        kgr:nasa-gesdisc-kg.graph,
+        kgr:nasa-gesdisc-kg.graphml,
+        kgr:nasa-gesdisc-kg.json,
+        kgr:onco.all_json,
         kgr:openalex.api,
         kgr:openalex.snapshot,
         kgr:semopenalex.graph ;
@@ -23276,6 +23495,30 @@ kgr:opengwas a schema1:DataSource ;
         "precision medicine" ;
     adms:status "Active" ;
     foaf:homepage <https://opengwas.io/> .
+
+kgr:openminds a schema1:DataModel ;
+    rdfs:label "openMINDS metadata framework" ;
+    dcterms:created "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "openMINDS (open Metadata Initiative for Neuroscience Data Structures) is an open-source metadata framework for describing research products as linked data, originally developed for neuroscience within the Human Brain Project and EBRAINS and now maintained by the open Metadata Initiative. It comprises interlocked, modular schema specifications (core, controlledTerms, SANDS, ephys, chemicals, computation, publications, neuroimaging, and more), instance libraries of well-defined terms such as licenses, content types, and brain atlases, and supporting tools for Python and MATLAB. It is the metadata model of the EBRAINS Knowledge Graph." ;
+    dcterms:identifier "openminds" ;
+    dcterms:license <https://opensource.org/licenses/MIT> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:ebrains.fairgraph,
+        kgr:ebrains.graph,
+        kgr:openminds.docs,
+        kgr:openminds.instances,
+        kgr:openminds.python,
+        kgr:openminds.schemas,
+        kgr:openminds.vocab ;
+    schema1:identifier "RRID:SCR_023173" ;
+    schema1:name "openMINDS metadata framework" ;
+    doap:repository <https://github.com/openMetadataInitiative/openMINDS> ;
+    skos:altLabel "openMINDS" ;
+    skos:inScheme "information technology",
+        "metadata",
+        "neuroscience" ;
+    adms:status "Active" ;
+    foaf:homepage <https://openminds.docs.om-i.org/en/latest/> .
 
 kgr:openpredict a schema1:Aggregator ;
     rdfs:label "OpenPredict" ;
@@ -26841,6 +27084,9 @@ kgr:pubchem a schema1:DataSource ;
         kgr:linked-discoveries.site,
         kgr:markerdb.api,
         kgr:markerdb.chemicals.tsv,
+        kgr:markerdb.chemicals.xml,
+        kgr:markerdb.diagnostic_chemicals.tsv,
+        kgr:markerdb.exposure_chemicals.tsv,
         kgr:microbiomekg.api,
         kgr:micromap.api,
         kgr:molepro.api,
@@ -26907,6 +27153,7 @@ kgr:pubmed a schema1:Aggregator ;
         kgr:acukg.json,
         kgr:acukg.rdf,
         kgr:amyco.annotations,
+        kgr:annotator.api,
         kgr:atom.kg,
         kgr:atom.pipeline,
         kgr:babel.compendia,
@@ -27019,6 +27266,7 @@ kgr:pubmed a schema1:Aggregator ;
         kgr:rlims-p.portal,
         kgr:rlims-p.text-mining-service,
         kgr:service-kp.trapi,
+        kgr:sldb.data,
         kgr:spoke-okn.graph,
         kgr:spoke.graph,
         kgr:stitch.api,
@@ -28830,6 +29078,7 @@ kgr:sckan a schema1:DataSource ;
         kgr:sckan.explorer,
         kgr:sckan.query-examples,
         kgr:sckan.query_interface,
+        kgr:sparc.maps,
         kgr:ubkg.csv,
         kgr:ubkg.neo4j ;
     schema1:identifier "RRID:SCR_026088" ;
@@ -29599,20 +29848,21 @@ kgr:skos a schema1:DataModel ;
     foaf:homepage <https://www.w3.org/2004/02/skos/> .
 
 kgr:sldb a schema1:KnowledgeGraph ;
-    rdfs:label "sldb" ;
+    rdfs:label "Synthetic Lethality Data Resource (SLDB)" ;
     dcterms:created "2025-03-09T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "A graph of synthetic lethal interactions." ;
+    dcterms:description "SLDB, the Synthetic Lethality Data Resource built by SLDBGen, is a Monarch Initiative dataset of human synthetic lethal and non-synthetic-lethal gene pair interactions in cancer, manually extracted from supplementary tables of about 45 published studies. Gene symbols are normalized to NCBI Gene and Ensembl identifiers via HGNC, and each pair records perturbation types, assay, cell line (with Cellosaurus identifier), and the source PMID. A KGX transform emits Biolink nodes and edges." ;
     dcterms:identifier "sldb" ;
-    dcterms:modified "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:sldb.code,
         kgr:sldb.data,
         kgr:sldb.docs,
-        kgr:sldb.releases ;
-    schema1:name "sldb" ;
+        kgr:sldb.kgx.edges,
+        kgr:sldb.kgx.nodes ;
+    schema1:name "Synthetic Lethality Data Resource (SLDB)" ;
     doap:repository <https://github.com/monarch-initiative/SLDBGen> ;
     skos:inScheme "biomedical",
         "genomics" ;
-    adms:status "Active" ;
+    adms:status "Inactive" ;
     foaf:homepage <https://github.com/monarch-initiative/SLDBGen> .
 
 kgr:slso a schema1:Ontology ;
@@ -30005,16 +30255,22 @@ kgr:sparc a schema1:DataSource ;
     dcterms:created "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "Stimulating Peripheral Activity to Relieve Conditions (SPARC) is an NIH Common Fund program that accelerates development of therapeutic devices modulating electrical activity in nerves to improve organ function (bioelectronic medicine). The SPARC Portal (sparc.science) is a public resource that shares curated data sets, anatomical and functional maps, and predictive computational models describing the autonomic and peripheral nervous system and its connections to internal organs. Resources can be shared, cited, visualized, computed on, and used for virtual experimentation to advance bioelectronic medicine." ;
     dcterms:identifier "sparc" ;
+    dcterms:isReferencedBy <doi:10.3389/fphys.2021.693735> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:cfde-ddkg.sparc,
         kgr:digcfdekg.graph,
         kgr:sckan.data_release,
         kgr:sparc.data,
+        kgr:sparc.discover_api,
+        kgr:sparc.docs,
+        kgr:sparc.maps,
+        kgr:sparc.osparc,
         kgr:sparc.portal ;
     schema1:identifier "RRID:SCR_017041" ;
     schema1:name "Stimulating Peripheral Activity to Relieve Conditions (SPARC)" ;
+    doap:repository <https://github.com/nih-sparc> ;
     skos:altLabel "SPARC",
         "Stimulating Peripheral Activity to Relieve Conditions" ;
     skos:inScheme "anatomy and development",
@@ -30203,7 +30459,10 @@ kgr:sra a schema1:DataSource ;
         kgr:nde.graph,
         kgr:sra.docs,
         kgr:sra.portal,
-        kgr:sra.run_selector ;
+        kgr:sra.run_selector,
+        kgr:vdjserver.adc-api,
+        kgr:vdjserver.adc-async-api,
+        kgr:vdjserver.community ;
     schema1:identifier "RRID:SCR_004891" ;
     schema1:name "Sequence Read Archive" ;
     skos:altLabel "SRA",
@@ -32630,7 +32889,9 @@ kgr:uniprot a schema1:DataSource ;
         kgr:kg-microbe.graph.uniprot,
         kgr:kinace.portal,
         kgr:markerdb.api,
+        kgr:markerdb.diagnostic_proteins.tsv,
         kgr:markerdb.proteins.tsv,
+        kgr:markerdb.proteins.xml,
         kgr:medkg.site,
         kgr:microbiomekg.api,
         kgr:molepro.api,
@@ -33026,14 +33287,20 @@ kgr:vccf a schema1:Ontology ;
 kgr:vdjserver a schema1:DataSource ;
     rdfs:label "VDJServer" ;
     dcterms:created "2026-07-02T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "VDJServer is a NIAID-supported, cloud-based analysis portal and public data repository for adaptive immune receptor repertoire (AIRR) sequencing data. It provides tools for processing B-cell and T-cell receptor repertoire sequences and hosts an AIRR Data Commons-compliant repository for sharing immune repertoire datasets. VDJServer is one of the NIAID-sponsored repositories whose dataset metadata is harvested and indexed by the NIAID Data Ecosystem Discovery Portal." ;
+    dcterms:description "VDJServer is a NIAID-supported, cloud-based analysis portal and public data repository for adaptive immune receptor repertoire (AIRR) sequencing data. It provides tools for processing B-cell and T-cell receptor repertoire sequences and hosts an AIRR Data Commons-compliant repository for sharing immune repertoire datasets. It is a member repository of the AIRR Data Commons, queryable through the ADC API, and its public studies are often reprocessed from NCBI SRA reads with IMGT germline references. VDJServer is one of the NIAID-sponsored repositories whose dataset metadata is harvested and indexed by the NIAID Data Ecosystem Discovery Portal." ;
     dcterms:identifier "vdjserver" ;
-    dcterms:modified "2026-07-02T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:isReferencedBy <doi:10.3389/fimmu.2018.00976> ;
+    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:nde.graph,
+        kgr:vdjserver.adc-api,
+        kgr:vdjserver.adc-async-api,
+        kgr:vdjserver.community,
+        kgr:vdjserver.docs,
         kgr:vdjserver.portal ;
     schema1:identifier "RRID:SCR_014356" ;
     schema1:name "VDJServer" ;
+    doap:repository <https://github.com/vdjserver> ;
     skos:inScheme "biomedical",
         "genomics",
         "immunology" ;
@@ -33230,7 +33497,8 @@ kgr:water-quality-portal a schema1:DataSource ;
     dcterms:identifier "water-quality-portal" ;
     dcterms:license "US federal government public domain" ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:sawgraph.graph,
+    schema1:hasPart kgr:epa-echo.pfas-tools,
+        kgr:sawgraph.graph,
         kgr:water-quality-portal.landing,
         kgr:water-quality-portal.webservices ;
     schema1:name "Water Quality Portal (WQP)" ;
@@ -33385,8 +33653,6 @@ kgr:wikidata a schema1:KnowledgeGraph ;
         kgr:dbpedia.wikidata-kg-dump,
         kgr:freebase.wikidata-mappings,
         kgr:identifier-mappings.graph,
-        kgr:identifier-mappings.sparql,
-        kgr:identifier-mappings.tpf,
         kgr:kg-enp.graph,
         kgr:knowwheregraph.graph,
         kgr:onco.all_json,
@@ -34611,11 +34877,6 @@ kgr:amphx.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "AMPHX KGX graph (KG-Bioportal)" ;
     dcterms:description "KGX TSV transform of The Amphioxus Development and Anatomy Ontology (AMPHX), produced by KG-Bioportal from the BioPortal submission. The archive contains AMPHX_nodes.tsv and AMPHX_edges.tsv." ;
     schema1:url <https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/AMPHX.tar.gz> .
-
-kgr:annotator.api a schema1:ProgrammingInterface ;
-    rdfs:label "Translator Annotator API" ;
-    dcterms:description "Public HTTP REST API for CURIE-based biomedical entity annotation lookups (e.g. /curie/{curie}) in Translator, returning aggregated metadata as JSON." ;
-    schema1:url <https://annotator.transltr.io/openapi.json> .
 
 kgr:annotator.portal a schema1:GraphicalInterface ;
     rdfs:label "Translator Annotator API Documentation" ;
@@ -38277,10 +38538,25 @@ kgr:dideo.owl a schema1:OntologyProduct ;
     dcterms:description "Drug-drug Interaction and Drug-drug Interaction Evidence Ontology in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/dideo.owl> .
 
+kgr:digcfdekg.hdt a schema1:GraphProduct ;
+    rdfs:label "CFDE REVEAL Knowledge Graph HDT" ;
+    dcterms:description "The CFDE REVEAL Knowledge Graph as an RDF HDT file, distributed by the Proto-OKN FRINK platform (release v0.0.1). The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/digcfdekg/latest/export/data.hdt> .
+
 kgr:digcfdekg.portal a schema1:GraphicalInterface ;
     rdfs:label "CFDE REVEAL Portal" ;
     dcterms:description "CFDE Knowledge Center web application for natural-language exploration of mechanistic leads, evidence, and hypothesis-generation workflows backed by the CFDE REVEAL graph." ;
     schema1:url <https://cfdeknowledge.org/r/cfde_reveal> .
+
+kgr:digcfdekg.sparql a schema1:ProgrammingInterface ;
+    rdfs:label "CFDE REVEAL Knowledge Graph SPARQL Endpoint" ;
+    dcterms:description "SPARQL endpoint for the CFDE REVEAL Knowledge Graph, served by the Proto-OKN FRINK platform. The endpoint answers requests that carry a query parameter." ;
+    schema1:url <https://apps.okn.us/digcfdekg/sparql> .
+
+kgr:digcfdekg.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "CFDE REVEAL Knowledge Graph TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for the CFDE REVEAL Knowledge Graph." ;
+    schema1:url <https://apps.okn.us/kgf/digcfdekg/latest/tpf> .
 
 kgr:dinto.owl a schema1:OntologyProduct ;
     rdfs:label "dinto.owl" ;
@@ -38702,13 +38978,18 @@ kgr:earthportal.wiki a schema1:DocumentationProduct ;
 
 kgr:ebrains.api.core a schema1:ProgrammingInterface ;
     rdfs:label "EBRAINS KG Core API" ;
-    dcterms:description "Interface for accessing the EBRAINS KG (also known as the MarmotGraph API)" ;
+    dcterms:description "Interface for accessing the EBRAINS KG (KG Core, also known as the MarmotGraph API). Requests require an EBRAINS IAM access token, and some metadata needs additional access rights. The OpenAPI specification is at https://core.kg.ebrains.eu/v3/api-docs." ;
     schema1:url <https://core.kg.ebrains.eu/swagger-ui/index.html> .
 
-kgr:ebrains.graph a schema1:GraphProduct ;
-    rdfs:label "EBRAINS Knowledge Graph" ;
-    dcterms:description "The EBRAINS Knowledge Graph itself, a metadata graph cataloging neuroscience datasets, models, and software contributed by researchers within the EBRAINS research infrastructure, accessed through the KG search interface." ;
-    schema1:url <https://kg.ebrains.eu/> .
+kgr:ebrains.editor a schema1:GraphicalInterface ;
+    rdfs:label "EBRAINS KG Editor" ;
+    dcterms:description "Curation tool for creating and editing EBRAINS KG metadata. Requires an EBRAINS login." ;
+    schema1:url <https://editor.kg.ebrains.eu/> .
+
+kgr:ebrains.querybuilder a schema1:GraphicalInterface ;
+    rdfs:label "EBRAINS KG Query Builder" ;
+    dcterms:description "Web tool for building and running queries against the EBRAINS KG. Requires an EBRAINS login." ;
+    schema1:url <https://query.kg.ebrains.eu/> .
 
 kgr:ebrains.stats a schema1:GraphicalInterface ;
     rdfs:label "KG Statistics" ;
@@ -39279,15 +39560,25 @@ kgr:epa-aqs.landing a schema1:GraphicalInterface ;
     dcterms:description "The AQS landing page describing the Air Quality System repository and providing access to data, tools, and documentation." ;
     schema1:url <https://www.epa.gov/aqs> .
 
+kgr:epa-echo.case-download a schema1:Product ;
+    rdfs:label "ICIS FE&C Enforcement Case Data Set" ;
+    dcterms:description "Federal enforcement and compliance (FE&C) civil and criminal case data from ICIS, including case milestones, penalties, and settlements." ;
+    schema1:url <https://echo.epa.gov/files/echodownloads/case_downloads.zip> .
+
+kgr:epa-echo.data-downloads a schema1:GraphicalInterface ;
+    rdfs:label "ECHO Data Downloads" ;
+    dcterms:description "ECHO page listing national data set downloads, provided as zipped CSV files refreshed weekly." ;
+    schema1:url <https://echo.epa.gov/tools/data-downloads> .
+
 kgr:epa-echo.landing a schema1:GraphicalInterface ;
     rdfs:label "EPA ECHO landing page" ;
     dcterms:description "The ECHO landing page providing access to facility compliance and enforcement information, data downloads, and analytic tools." ;
     schema1:url <https://echo.epa.gov/> .
 
-kgr:epa-echo.pfas-tools a schema1:GraphicalInterface ;
-    rdfs:label "EPA PFAS Analytic Tools" ;
-    dcterms:description "The ECHO PFAS Analytic Tools, which aggregate PFAS data from multiple EPA programs into downloadable, filterable datasets by state and program." ;
-    schema1:url <https://echo.epa.gov/trends/pfas-tools> .
+kgr:epa-echo.web-services a schema1:ProgrammingInterface ;
+    rdfs:label "ECHO Web Services" ;
+    dcterms:description "Public GET-only REST services (XML, JSON, JSONP) behind the ECHO facility searches (all media, air, water, hazardous waste, drinking water), the Detailed Facility Report, effluent charts, enforcement case search, and the Water Pollutant Loading Tool." ;
+    schema1:url <https://echo.epa.gov/tools/web-services> .
 
 kgr:epa-frs.data a schema1:ProgrammingInterface ;
     rdfs:label "EPA FRS data downloads" ;
@@ -39308,6 +39599,41 @@ kgr:epa-ghg.landing a schema1:GraphicalInterface ;
     rdfs:label "EPA GHGRP landing page" ;
     dcterms:description "EPA landing page for the Greenhouse Gas Reporting Program, describing reported emissions data, tools, and downloads." ;
     schema1:url <https://www.epa.gov/ghgreporting> .
+
+kgr:epa-icis-air.landing a schema1:GraphicalInterface ;
+    rdfs:label "EPA ICIS-Air overview" ;
+    dcterms:description "EPA Envirofacts overview page for ICIS-Air, describing its contents and data access." ;
+    schema1:url <https://www.epa.gov/enviro/icis-air-overview> .
+
+kgr:epa-icis-npdes.landing a schema1:GraphicalInterface ;
+    rdfs:label "EPA ICIS-NPDES overview" ;
+    dcterms:description "EPA Envirofacts overview page for PCS and ICIS-NPDES, describing the data and how to search it." ;
+    schema1:url <https://www.epa.gov/enviro/pcs-icis-overview> .
+
+kgr:epa-icis-npdes.npdes a schema1:DocumentationProduct ;
+    rdfs:label "EPA NPDES program page" ;
+    dcterms:description "EPA page for the NPDES permit program, whose permits, monitoring, and enforcement records ICIS-NPDES holds." ;
+    schema1:url <https://www.epa.gov/npdes> .
+
+kgr:epa-nei.2023-data a schema1:GraphicalInterface ;
+    rdfs:label "2023 NEI data" ;
+    dcterms:description "EPA page for the 2023 National Emissions Inventory release, with documentation and data downloads." ;
+    schema1:url <https://www.epa.gov/air-emissions-inventories/2023-national-emissions-inventory-nei> .
+
+kgr:epa-nei.landing a schema1:GraphicalInterface ;
+    rdfs:label "EPA NEI landing page" ;
+    dcterms:description "EPA page describing the National Emissions Inventory and linking to each release." ;
+    schema1:url <https://www.epa.gov/air-emissions-inventories/national-emissions-inventory-nei> .
+
+kgr:epa-rcrainfo.hwip a schema1:GraphicalInterface ;
+    rdfs:label "RCRAInfo Hazardous Waste Information Platform" ;
+    dcterms:description "Public web interface for searching and reporting on RCRAInfo hazardous waste handler data." ;
+    schema1:url <https://rcrapublic.epa.gov/rcra-hwip/> .
+
+kgr:epa-rcrainfo.landing a schema1:GraphicalInterface ;
+    rdfs:label "EPA RCRAInfo overview" ;
+    dcterms:description "EPA Envirofacts overview page for RCRAInfo, describing its contents and data access." ;
+    schema1:url <https://www.epa.gov/enviro/rcrainfo-overview> .
 
 kgr:epa-sdwis.landing a schema1:GraphicalInterface ;
     rdfs:label "EPA SDWIS federal reporting landing page" ;
@@ -39338,6 +39664,21 @@ kgr:epa-srs.widget a schema1:ProgrammingInterface ;
     rdfs:label "EPA SRS Widget" ;
     dcterms:description "EPA SRS widget service for embedding a Substance Registry Services search box in external web pages using a JavaScript file served from ofmpub.epa.gov." ;
     schema1:url <https://www.epa.gov/developers/data-data-products-substance-registry-services-widget> .
+
+kgr:epa-tri.basic-data-2024 a schema1:Product ;
+    rdfs:label "TRI Basic Data File, 2024, US" ;
+    dcterms:description "CSV file of TRI Basic Data for reporting year 2024 for the whole US, with one row per facility and chemical, including facility location, FRS identifier, and quantities released and managed." ;
+    schema1:url <https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_US/csv> .
+
+kgr:epa-tri.basic-data-files a schema1:GraphicalInterface ;
+    rdfs:label "TRI Basic Data Files" ;
+    dcterms:description "EPA page offering TRI Basic Data Files for calendar years 1987 to the present, by year and by state." ;
+    schema1:url <https://www.epa.gov/toxics-release-inventory-tri-program/tri-basic-data-files-calendar-years-1987-present> .
+
+kgr:epa-tri.explorer a schema1:GraphicalInterface ;
+    rdfs:label "TRI Explorer" ;
+    dcterms:description "Envirofacts web tool for generating TRI release reports by chemical, facility, geography, and industry." ;
+    schema1:url <https://enviro.epa.gov/envirofacts/tri/explorer> .
 
 kgr:epa-ucmr.landing a schema1:GraphicalInterface ;
     rdfs:label "EPA UCMR landing page" ;
@@ -41602,6 +41943,26 @@ kgr:gutmgene.site a schema1:GraphicalInterface ;
     dcterms:description "GutMGene data and interface" ;
     schema1:url <http://bio-computing.hrbmu.edu.cn/gutmgene> .
 
+kgr:gwas-rocs.roc_plots a schema1:Product ;
+    rdfs:label "GWAS-ROCS ROC Plots" ;
+    dcterms:description "Archive of the simulated ROC curve plots for all GWAS-ROCS studies." ;
+    schema1:url <https://gwasrocs.ca/system/downloads/current/all_roc_plots.zip> .
+
+kgr:gwas-rocs.simulated_populations a schema1:Product ;
+    rdfs:label "GWAS-ROCS Simulated Populations" ;
+    dcterms:description "Archive of all simulated populations used to compute GWAS-ROCS ROC curves." ;
+    schema1:url <https://gwasrocs.ca/system/downloads/current/all_simulated_populations.zip> .
+
+kgr:gwas-rocs.snps a schema1:Product ;
+    rdfs:label "GWAS-ROCS SNPs CSV" ;
+    dcterms:description "CSV file of all SNPs in GWAS-ROCS, with odds ratios, risk allele frequencies, and p-values from the source GWAS." ;
+    schema1:url <https://gwasrocs.ca/system/downloads/current/all_snps.csv> .
+
+kgr:gwas-rocs.study_simulations a schema1:Product ;
+    rdfs:label "GWAS-ROCS Study Simulations CSV" ;
+    dcterms:description "CSV file of all GWAS-ROCS study simulations, with AUROCs and SNP heritability scores for each study and condition." ;
+    schema1:url <https://gwasrocs.ca/system/downloads/current/all_study_simulations.csv> .
+
 kgr:gwascatalog.api a schema1:ProgrammingInterface ;
     rdfs:label "GWAS Catalog REST API v2" ;
     dcterms:description "REST API providing programmatic access to GWAS Catalog studies, associations, variants, traits, and summary statistics metadata" ;
@@ -42526,6 +42887,16 @@ kgr:iconclass.portal a schema1:GraphicalInterface ;
     rdfs:label "ICONCLASS Browser" ;
     dcterms:description "Official ICONCLASS browser for searching and navigating the image-subject classification system and related resources." ;
     schema1:url <https://iconclass.org/> .
+
+kgr:identifier-mappings.sparql a schema1:ProgrammingInterface ;
+    rdfs:label "ID Mappings SPARQL" ;
+    dcterms:description "SPARQL endpoint for ID Mappings" ;
+    schema1:url <https://apps.okn.us/identifier-mappings/sparql> .
+
+kgr:identifier-mappings.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "ID Mappings TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for ID Mappings" ;
+    schema1:url <https://apps.okn.us/ldf/identifier-mappings> .
 
 kgr:identifiers-org.code a schema1:ProcessProduct ;
     rdfs:label "Identifiers.org Source Code" ;
@@ -44019,6 +44390,11 @@ kgr:mamo.owl a schema1:OntologyProduct ;
     dcterms:description "Mathematical modeling ontology in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/mamo.owl> .
 
+kgr:markerdb.diagnostic_karyotypes.tsv a schema1:Product ;
+    rdfs:label "MarkerDB Diagnostic Karyotype Biomarkers TSV" ;
+    dcterms:description "TSV export of MarkerDB karyotype biomarkers in the diagnostic category. An XML version is available with format=xml." ;
+    schema1:url <https://markerdb.ca/pages/download_all_diagnostic_karyotypes?format=tsv> .
+
 kgr:markerdb.downloads a schema1:DocumentationProduct ;
     rdfs:label "MarkerDB Downloads Page" ;
     dcterms:description "MarkerDB downloads page listing public TSV and XML exports for biomarker classes and categories." ;
@@ -44028,6 +44404,11 @@ kgr:markerdb.karyotypes.tsv a schema1:Product ;
     rdfs:label "MarkerDB Karyotype Biomarkers TSV" ;
     dcterms:description "TSV export of MarkerDB karyotype biomarkers with associated conditions." ;
     schema1:url <https://markerdb.ca/pages/download_all_karyotypes?format=tsv> .
+
+kgr:markerdb.karyotypes.xml a schema1:Product ;
+    rdfs:label "MarkerDB Karyotype Biomarkers XML" ;
+    dcterms:description "XML export of MarkerDB karyotype biomarkers with associated conditions." ;
+    schema1:url <https://markerdb.ca/pages/download_all_karyotypes?format=xml> .
 
 kgr:markerdb.web a schema1:Product ;
     rdfs:label "MarkerDB Web Portal" ;
@@ -45417,6 +45798,21 @@ kgr:nanopublications.servers a schema1:ProgrammingInterface ;
     rdfs:label "Nanopublication Server Network" ;
     dcterms:description "Decentralized server network for storing and retrieving nanopublications" ;
     schema1:url <http://nanopub.net/> .
+
+kgr:nasa-cmr.docs a schema1:DocumentationProduct ;
+    rdfs:label "CMR Search API Documentation" ;
+    dcterms:description "Documentation for the CMR Search API." ;
+    schema1:url <https://cmr.earthdata.nasa.gov/search/site/docs/search/api.html> .
+
+kgr:nasa-cmr.earthdata-search a schema1:GraphicalInterface ;
+    rdfs:label "Earthdata Search" ;
+    dcterms:description "Web interface for discovering and downloading EOSDIS data, built on CMR." ;
+    schema1:url <https://search.earthdata.nasa.gov/> .
+
+kgr:nasa-cmr.search-api a schema1:ProgrammingInterface ;
+    rdfs:label "CMR Search API" ;
+    dcterms:description "REST API for searching CMR collection, granule, variable, and service metadata, with results in JSON, UMM-JSON, ECHO10, ISO, and Atom formats." ;
+    schema1:url <https://cmr.earthdata.nasa.gov/search/> .
 
 kgr:nasa-gesdisc-kg.sparql a schema1:ProgrammingInterface ;
     rdfs:label "NASA-GESDISC-KG SPARQL" ;
@@ -47101,6 +47497,31 @@ kgr:openfema.datasets a schema1:Product ;
     rdfs:label "OpenFEMA Data Sets" ;
     dcterms:description "Catalog of OpenFEMA datasets covering federal disaster declarations, individual and public assistance, hazard mitigation, flood insurance, and related FEMA programs, available as downloadable CSV, JSON, and other file formats." ;
     schema1:url <https://www.fema.gov/about/openfema/data-sets> .
+
+kgr:openminds.docs a schema1:DocumentationProduct ;
+    rdfs:label "openMINDS Documentation" ;
+    dcterms:description "Documentation of the openMINDS schema specifications." ;
+    schema1:url <https://openminds.docs.om-i.org/en/latest/schema_specifications.html> .
+
+kgr:openminds.instances a schema1:Product ;
+    rdfs:label "openMINDS Instance Libraries" ;
+    dcterms:description "openMINDS instance libraries of controlled terms, licenses, content types, brain atlases, and similar reference metadata, as JSON-LD." ;
+    schema1:url <https://github.com/openMetadataInitiative/openMINDS_instances> .
+
+kgr:openminds.python a schema1:ProgrammingInterface ;
+    rdfs:label "openMINDS Python Package" ;
+    dcterms:description "Python package for creating and validating openMINDS metadata." ;
+    schema1:url <https://pypi.org/project/openminds/> .
+
+kgr:openminds.schemas a schema1:DataModelProduct ;
+    rdfs:label "openMINDS Schemas" ;
+    dcterms:description "Complete, versioned collection (v1.0 to v5.0 and latest) of openMINDS schemas in openMINDS syntax (*.schema.omi.json)." ;
+    schema1:url <https://github.com/openMetadataInitiative/openMINDS/tree/main/schemas> .
+
+kgr:openminds.vocab a schema1:DataModelProduct ;
+    rdfs:label "openMINDS Vocabulary (Types)" ;
+    dcterms:description "JSON listing of all openMINDS types with their definitions." ;
+    schema1:url <https://raw.githubusercontent.com/openMetadataInitiative/openMINDS/main/vocab/types.json> .
 
 kgr:openpredict.openapi a schema1:Product ;
     rdfs:label "OpenPredict OpenAPI Specification" ;
@@ -50281,11 +50702,6 @@ kgr:sldb.docs a schema1:DocumentationProduct ;
     dcterms:description "Project README and documentation for SLDB graph generation and usage." ;
     schema1:url <https://github.com/monarch-initiative/SLDBGen#readme> .
 
-kgr:sldb.releases a schema1:Product ;
-    rdfs:label "SLDB Releases" ;
-    dcterms:description "Release artifacts for SLDB graph builds." ;
-    schema1:url <https://github.com/monarch-initiative/SLDBGen/releases> .
-
 kgr:slso.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "SLSO KGX graph (KG-Bioportal)" ;
     dcterms:description "KGX TSV transform of Space Life Sciences Ontology (SLSO), produced by KG-Bioportal from the BioPortal submission. The archive contains SLSO_nodes.tsv and SLSO_edges.tsv." ;
@@ -50681,6 +51097,21 @@ kgr:sparc.data a schema1:Product ;
     rdfs:label "SPARC Data Sets" ;
     dcterms:description "Curated SPARC data sets describing the structure and function of the autonomic and peripheral nervous system and its connections to internal organs" ;
     schema1:url <https://sparc.science/data> .
+
+kgr:sparc.discover_api a schema1:ProgrammingInterface ;
+    rdfs:label "SPARC Datasets via Pennsieve Discover API" ;
+    dcterms:description "REST API returning JSON metadata for published SPARC datasets, which are hosted on the Pennsieve data platform." ;
+    schema1:url <https://api.pennsieve.io/discover/search/datasets?organization=SPARC> .
+
+kgr:sparc.docs a schema1:DocumentationProduct ;
+    rdfs:label "SPARC Documentation" ;
+    dcterms:description "Documentation for the SPARC Portal, including guides to finding, using, and submitting data, maps, and models." ;
+    schema1:url <https://docs.sparc.science/> .
+
+kgr:sparc.osparc a schema1:GraphicalInterface ;
+    rdfs:label "o²S²PARC" ;
+    dcterms:description "Online simulation platform of the SPARC Data and Resource Center for building, sharing, and running computational models, including models of peripheral nerve stimulation." ;
+    schema1:url <https://osparc.io/> .
 
 kgr:sparc.portal a schema1:GraphicalInterface ;
     rdfs:label "SPARC Portal" ;
@@ -52304,6 +52735,11 @@ kgr:vccf.explorer a schema1:GraphicalInterface ;
     dcterms:description "Interactive HRA Knowledge Graph Explorer view of the Vasculature Common Coordinate Framework (VCCF), browsing vessels, their branching connections, associated cell types, and biomarkers." ;
     schema1:url <https://purl.humanatlas.io/vccf> .
 
+kgr:vdjserver.docs a schema1:DocumentationProduct ;
+    rdfs:label "VDJServer Documentation" ;
+    dcterms:description "User and developer documentation for VDJServer, its analysis tools, and the Community Data Portal." ;
+    schema1:url <https://vdjserver.readthedocs.io/en/latest/> .
+
 kgr:vdjserver.portal a schema1:GraphicalInterface ;
     rdfs:label "VDJServer Portal" ;
     dcterms:description "Cloud-based analysis portal and AIRR-compliant repository for searching, browsing, and downloading immune repertoire sequencing datasets." ;
@@ -53230,6 +53666,11 @@ kgr:amphx.owl a schema1:OntologyProduct ;
     dcterms:description "The Amphioxus Development and Anatomy Ontology in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/amphx.owl> .
 
+kgr:annotator.code a schema1:ProcessProduct ;
+    rdfs:label "Translator Annotator Service Source Code" ;
+    dcterms:description "Source code for the Translator Annotator Service, built on the BioThings framework (Apache-2.0)." ;
+    schema1:url <https://github.com/biothings/biothings_annotator> .
+
 kgr:aop-db.sparql a schema1:ProgrammingInterface ;
     rdfs:label "AOP-DB SPARQL Endpoint" ;
     dcterms:description "Public Virtuoso SPARQL endpoint loaded with RDF of the EPA AOP-DB for querying integrated AOP, gene, chemical, disease, tissue, pathway, orthology, ontology, and gene interaction relationships. Originally deployed under the OpenRiskNet project and now hosted by the BiGCaT department at Maastricht University." ;
@@ -53891,6 +54332,16 @@ kgr:earthportal.portal a schema1:GraphicalInterface ;
     dcterms:description "Web portal for searching, browsing, and visualizing Earth and environmental science ontologies and semantic artefacts, with mappings, a recommender, and a landscape view of the catalogue." ;
     schema1:url <https://earthportal.eu/> .
 
+kgr:ebrains.fairgraph a schema1:ProgrammingInterface ;
+    rdfs:label "fairgraph" ;
+    dcterms:description "fairgraph, a high-level Python library for working with openMINDS metadata in the EBRAINS KG (Apache-2.0)." ;
+    schema1:url <https://pypi.org/project/fairgraph/> .
+
+kgr:ebrains.graph a schema1:GraphProduct ;
+    rdfs:label "EBRAINS Knowledge Graph" ;
+    dcterms:description "The EBRAINS Knowledge Graph itself, a metadata graph cataloging neuroscience datasets, models, and software contributed by researchers within the EBRAINS research infrastructure, accessed through the KG Search (EBRAINS Find data) interface." ;
+    schema1:url <https://search.kg.ebrains.eu/> .
+
 kgr:ecoportal.api a schema1:ProgrammingInterface ;
     rdfs:label "EcoPortal REST API" ;
     dcterms:description "OntoPortal REST API for EcoPortal ontologies, classes, search, mappings, metrics, annotation and downloads. Requests require an API key, available free with an EcoPortal account." ;
@@ -53950,6 +54401,41 @@ kgr:envthes.ttl a schema1:OntologyProduct ;
     rdfs:label "EnvThes Turtle" ;
     dcterms:description "Full EnvThes SKOS thesaurus in Turtle, generated from the source spreadsheet by the sheet2rdf workflow in the EnvThes GitHub repository." ;
     schema1:url <https://raw.githubusercontent.com/LTER-Europe/EnvThes/main/EnvThes.ttl> .
+
+kgr:epa-echo.exporter a schema1:Product ;
+    rdfs:label "ECHO Exporter" ;
+    dcterms:description "One-row-per-facility summary of compliance, enforcement, and environmental data across EPA programs (ECHO_EXPORTER.csv)." ;
+    schema1:url <https://echo.epa.gov/files/echodownloads/echo_exporter.zip> .
+
+kgr:epa-echo.frs-download a schema1:Product ;
+    rdfs:label "FRS National Data Set" ;
+    dcterms:description "Facility Registry Service records and program links used by ECHO to tie facilities across EPA systems." ;
+    schema1:url <https://echo.epa.gov/files/echodownloads/frs_downloads.zip> .
+
+kgr:epa-echo.icis-air-download a schema1:Product ;
+    rdfs:label "ICIS-Air National Data Set" ;
+    dcterms:description "Clean Air Act stationary source data from ICIS-Air, including facilities, compliance monitoring, stack tests, violations, and enforcement actions." ;
+    schema1:url <https://echo.epa.gov/files/echodownloads/ICIS-AIR_downloads.zip> .
+
+kgr:epa-echo.loading-tool a schema1:GraphicalInterface ;
+    rdfs:label "Water Pollutant Loading Tool" ;
+    dcterms:description "ECHO tool for calculating and comparing pollutant loadings from facilities that discharge to surface waters, based on ICIS-NPDES discharge monitoring report data." ;
+    schema1:url <https://echo.epa.gov/trends/loading-tool> .
+
+kgr:epa-echo.npdes-download a schema1:Product ;
+    rdfs:label "ICIS-NPDES National Data Set" ;
+    dcterms:description "Clean Water Act NPDES data from ICIS-NPDES, including facilities, permits, inspections, violations, and enforcement actions." ;
+    schema1:url <https://echo.epa.gov/files/echodownloads/npdes_downloads.zip> .
+
+kgr:epa-echo.rcra-download a schema1:Product ;
+    rdfs:label "RCRAInfo National Data Set" ;
+    dcterms:description "RCRA hazardous waste handler data from RCRAInfo, including facilities, evaluations, violations, and enforcement actions." ;
+    schema1:url <https://echo.epa.gov/files/echodownloads/rcra_downloads.zip> .
+
+kgr:epa-echo.sdwa-download a schema1:Product ;
+    rdfs:label "SDWA National Data Set" ;
+    dcterms:description "Safe Drinking Water Act data from SDWIS, including public water systems, violations, enforcement actions, and sampling." ;
+    schema1:url <https://echo.epa.gov/files/echodownloads/SDWA_latest_downloads.zip> .
 
 kgr:epio.owl a schema1:OntologyProduct ;
     rdfs:label "epio.owl" ;
@@ -54291,18 +54777,8 @@ kgr:ickg.graph-data a schema1:GraphProduct ;
 
 kgr:identifier-mappings.graph a schema1:GraphProduct ;
     rdfs:label "ID Mappings Graph" ;
-    dcterms:description "Mappings between Wikidata entities and external identifiers, extracted and represented as RDF using standard RDF predicates" ;
-    schema1:url <https://www.wikidata.org/> .
-
-kgr:identifier-mappings.sparql a schema1:ProgrammingInterface ;
-    rdfs:label "ID Mappings SPARQL" ;
-    dcterms:description "SPARQL endpoint for ID Mappings" ;
-    schema1:url <https://apps.okn.us/identifier-mappings/sparql> .
-
-kgr:identifier-mappings.tpf a schema1:ProgrammingInterface ;
-    rdfs:label "ID Mappings TPF" ;
-    dcterms:description "Triple Pattern Fragments endpoint for ID Mappings" ;
-    schema1:url <https://apps.okn.us/ldf/identifier-mappings> .
+    dcterms:description "Mappings between Wikidata entities and external identifiers, extracted and represented as RDF using standard RDF predicates. Distributed by the Proto-OKN FRINK platform as an HDT file (release v0.0.3, built 2026-09-05); the product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/identifier-mappings/latest/export/data.hdt> .
 
 kgr:ikraph.code a schema1:ProcessProduct ;
     rdfs:label "iKraph Code" ;
@@ -54484,10 +54960,20 @@ kgr:lsdb-archive.kegg-medicus a schema1:Product ;
     dcterms:description "LSDB Archive copy of KEGG MEDICUS, the KEGG resource for drugs, diseases and drug labels, in dated releases (2014 to 2023), licensed CC BY-SA 4.0." ;
     schema1:url <https://dbarchive.biosciencedbc.jp/data/kegg-medicus/> .
 
+kgr:markerdb.diagnostic_proteins.tsv a schema1:Product ;
+    rdfs:label "MarkerDB Diagnostic Protein Biomarkers TSV" ;
+    dcterms:description "TSV export of MarkerDB protein biomarkers in the diagnostic category. An XML version is available with format=xml." ;
+    schema1:url <https://markerdb.ca/pages/download_all_diagnostic_proteins?format=tsv> .
+
 kgr:markerdb.proteins.tsv a schema1:Product ;
     rdfs:label "MarkerDB Protein Biomarkers TSV" ;
     dcterms:description "TSV export of MarkerDB protein biomarkers with associated conditions and concentration data." ;
     schema1:url <https://markerdb.ca/pages/download_all_proteins?format=tsv> .
+
+kgr:markerdb.proteins.xml a schema1:Product ;
+    rdfs:label "MarkerDB Protein Biomarkers XML" ;
+    dcterms:description "XML export of MarkerDB protein biomarkers with associated conditions and concentration data." ;
+    schema1:url <https://markerdb.ca/pages/download_all_proteins?format=xml> .
 
 kgr:maude.data a schema1:Product ;
     rdfs:label "MAUDE Database and Downloadable Data Files" ;
@@ -54608,11 +55094,6 @@ kgr:name-resolver.translator-api a schema1:ProgrammingInterface ;
     rdfs:label "Name Resolver API (Translator production)" ;
     dcterms:description "NCATS Translator production deployment of the Name Resolver REST API (version 1.4.5 when checked), offering the same lookup, synonyms and reverse lookup endpoints for Translator tools and user interfaces." ;
     schema1:url <https://name-lookup.transltr.io/docs> .
-
-kgr:nasa-gesdisc-kg.graph a schema1:GraphProduct ;
-    rdfs:label "NASA-GESDISC-KG Graph" ;
-    dcterms:description "The NASA Knowledge Graph Dataset (NASA-GESDISC-KG), an RDF knowledge graph integrating NASA satellite datasets, scientific publications, instruments, platforms, projects, data centers, and science keywords, derived from NASA GES DISC data holdings." ;
-    schema1:url <https://frink.renci.org/nasa-gesdisc-kg> .
 
 kgr:ncbigene.gene2ensembl a schema1:MappingProduct ;
     rdfs:label "Gene to Ensembl Mapping" ;
@@ -57387,15 +57868,20 @@ kgr:sigcom-lincs.xpr-gmt a schema1:Product ;
     dcterms:description "Up and down gene sets for each L1000 CRISPR knockout signature in GMT format." ;
     schema1:url <https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/gmt/l1000_xpr.gmt> .
 
-kgr:sldb.data a schema1:Product ;
-    rdfs:label "SLDB Interaction Table" ;
-    dcterms:description "Tab-separated export of curated synthetic lethal interaction assertions, perturbations, assay context, and source PMIDs generated by the SLDB pipeline." ;
-    schema1:url <https://raw.githubusercontent.com/monarch-initiative/SLDBGen/master/SL_data.tsv> .
+kgr:sldb.kgx.nodes a schema1:GraphProduct ;
+    rdfs:label "SLDB KGX Nodes" ;
+    dcterms:description "KGX node file for the SLDB graph, listing the genes in SLDB interaction pairs as Biolink nodes with Ensembl identifiers." ;
+    schema1:url <https://raw.githubusercontent.com/monarch-initiative/SLDBGen/master/transform/sl_data_config_nodes.tsv> .
 
 kgr:snomedct.icd10cm.map a schema1:MappingProduct ;
     rdfs:label "SNOMED CT to ICD-10-CM Map" ;
     dcterms:description "The biannual release of the SNOMED CT to ICD-10-CM Map, which maps SNOMED CT concepts to ICD-10-CM codes." ;
     schema1:url <https://download.nlm.nih.gov/mlb/utsauth/ICD10CM/SNOMED_CT_to_ICD-10-CM_Resources_20250301.zip> .
+
+kgr:sparc.maps a schema1:GraphicalInterface ;
+    rdfs:label "SPARC Maps" ;
+    dcterms:description "Interactive anatomical and functional connectivity maps of autonomic innervation, including flatmaps and 3D organ scaffolds. The flatmaps display connectivity from the SPARC Knowledge base of the Autonomic Nervous System (SCKAN)." ;
+    schema1:url <https://sparc.science/apps/maps> .
 
 kgr:spliceai.ensembl-downloads a schema1:Product ;
     rdfs:label "Ensembl SpliceAI Score Downloads" ;
@@ -58125,6 +58611,21 @@ kgr:markerdb.chemicals.tsv a schema1:Product ;
     dcterms:description "TSV export of MarkerDB chemical biomarkers with associated conditions and concentration data." ;
     schema1:url <https://markerdb.ca/pages/download_all_chemicals?format=tsv> .
 
+kgr:markerdb.chemicals.xml a schema1:Product ;
+    rdfs:label "MarkerDB Chemical Biomarkers XML" ;
+    dcterms:description "XML export of MarkerDB chemical biomarkers with associated conditions and concentration data." ;
+    schema1:url <https://markerdb.ca/pages/download_all_chemicals?format=xml> .
+
+kgr:markerdb.diagnostic_chemicals.tsv a schema1:Product ;
+    rdfs:label "MarkerDB Diagnostic Chemical Biomarkers TSV" ;
+    dcterms:description "TSV export of MarkerDB chemical biomarkers in the diagnostic category. An XML version is available with format=xml." ;
+    schema1:url <https://markerdb.ca/pages/download_all_diagnostic_chemicals?format=tsv> .
+
+kgr:markerdb.exposure_chemicals.tsv a schema1:Product ;
+    rdfs:label "MarkerDB Exposure Chemical Biomarkers TSV" ;
+    dcterms:description "TSV export of MarkerDB chemical biomarkers of exposure. An XML version is available with format=xml." ;
+    schema1:url <https://markerdb.ca/pages/download_all_exposure_chemicals?format=tsv> .
+
 kgr:mcro.owl a schema1:OntologyProduct ;
     rdfs:label "mcro.owl" ;
     dcterms:description "Model Card Report Ontology in OWL format" ;
@@ -58773,6 +59274,21 @@ kgr:ubkg.api a schema1:ProgrammingInterface ;
     dcterms:description "REST API with endpoints that abstract common types of queries against a UBKG neo4j knowledge graph database. Requires UMLS API key to access." ;
     schema1:url <https://smart-api.info/ui/96e5b5c0b0efeef5b93ea98ac2794837> .
 
+kgr:vdjserver.adc-api a schema1:ProgrammingInterface ;
+    rdfs:label "VDJServer ADC API" ;
+    dcterms:description "AIRR Data Commons (ADC) API v1 for querying repertoire and rearrangement records in the VDJServer Community Data Portal. The product URL returns the service description; queries are POSTed to the repertoire and rearrangement endpoints." ;
+    schema1:url <https://vdjserver.org/airr/v1/info> .
+
+kgr:vdjserver.adc-async-api a schema1:ProgrammingInterface ;
+    rdfs:label "VDJServer ADC Async API" ;
+    dcterms:description "Asynchronous AIRR Data Commons API for large query result downloads from the VDJServer Community Data Portal." ;
+    schema1:url <https://vdjserver.org/airr/async/v1/info> .
+
+kgr:vdjserver.community a schema1:GraphicalInterface ;
+    rdfs:label "VDJServer Community Data Portal" ;
+    dcterms:description "Web interface for browsing and downloading published AIRR-seq studies curated into the VDJServer repository." ;
+    schema1:url <https://vdjserver.org/community> .
+
 kgr:venomkb.manual_venoms a schema1:Product ;
     rdfs:label "VenomKB Manually Curated Venoms" ;
     dcterms:description "Manually curated table of 275 putative and established venom therapies, each supported by a MEDLINE article indexed with the MeSH term 'Venoms/therapeutic use'. Frozen copy of the VenomKB v1.0 data on FigShare." ;
@@ -58946,6 +59462,11 @@ kgr:ekg.ttl a schema1:GraphProduct ;
     dcterms:description "Turtle serialization of the eKG epidemiological knowledge graph" ;
     schema1:url <https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/ETOHA/ETOHA-OPEN/epidemicIE-DONs.ttl> .
 
+kgr:epa-echo.air-emissions-download a schema1:Product ;
+    rdfs:label "Combined Air Emissions Data Set" ;
+    dcterms:description "Combined facility air emissions reported to the National Emissions Inventory, the Greenhouse Gas Reporting Program, the Toxics Release Inventory, and the Clean Air Markets Program." ;
+    schema1:url <https://echo.epa.gov/files/echodownloads/POLL_RPT_COMBINED_EMISSIONS.zip> .
+
 kgr:fbbi.obo a schema1:OntologyProduct ;
     rdfs:label "fbbi.obo" ;
     dcterms:description "Biological Imaging Methods Ontology in OBO format" ;
@@ -59106,10 +59627,10 @@ kgr:mangal.rmangal a schema1:ProcessProduct ;
     dcterms:description "R package for retrieving and exploring data from the Mangal ecological interactions database" ;
     schema1:url <https://docs.ropensci.org/rmangal/> .
 
-kgr:markerdb.sequence_variants.tsv a schema1:Product ;
-    rdfs:label "MarkerDB Genetic Biomarkers TSV" ;
-    dcterms:description "TSV export of MarkerDB genetic biomarkers with associated conditions." ;
-    schema1:url <https://markerdb.ca/pages/download_all_sequence_variants?format=tsv> .
+kgr:markerdb.risk_genetics.tsv a schema1:Product ;
+    rdfs:label "MarkerDB Risk Genetic Biomarkers TSV" ;
+    dcterms:description "TSV export of MarkerDB genetic biomarkers in the risk category. An XML version is available with format=xml." ;
+    schema1:url <https://markerdb.ca/pages/download_all_risk_genetics?format=tsv> .
 
 kgr:med-rt.core_spl a schema1:Product ;
     rdfs:label "Core MED-RT SPL Archive" ;
@@ -59310,6 +59831,11 @@ kgr:sep-l1000.smiles-metadata a schema1:Product ;
     rdfs:label "SEP-L1000 Compound SMILES Metadata" ;
     dcterms:description "Compound metadata for 41,774 LINCS L1000 and MLPCN small molecules with pert_id, name, PubChem CID, and SMILES." ;
     schema1:url <http://maayanlab.net/SEP-L1000/downloads/meta_SMILES.csv> .
+
+kgr:sldb.kgx.edges a schema1:GraphProduct ;
+    rdfs:label "SLDB KGX Edges" ;
+    dcterms:description "KGX edge file for the SLDB graph, with one biolink:genetically_interacts_with edge per gene pair and assay (BAO) and cell line (Cellosaurus) qualifiers." ;
+    schema1:url <https://raw.githubusercontent.com/monarch-initiative/SLDBGen/master/transform/sl_data_config_edges.tsv> .
 
 kgr:sniff.atlas-vcf a schema1:Product ;
     rdfs:label "Sniff Atlas sites VCF (v1.0.1)" ;
@@ -59671,6 +60197,26 @@ kgr:mind.valid a schema1:GraphProduct ;
     dcterms:description "Validation data for the MIND knowledge graph containing DrugCentral indications" ;
     schema1:url <https://zenodo.org/records/8117748/files/valid.txt> .
 
+kgr:nasa-gesdisc-kg.cypher a schema1:GraphProduct ;
+    rdfs:label "NASA EO Knowledge Graph Cypher" ;
+    dcterms:description "Cypher script (v2.0.0) that recreates the NASA Earth Observation Knowledge Graph in a Cypher-compatible database such as Neo4j." ;
+    schema1:url <https://huggingface.co/datasets/nasa-gesdisc/nasa-eo-knowledge-graph/resolve/main/graph.cypher> .
+
+kgr:nasa-gesdisc-kg.graph a schema1:GraphProduct ;
+    rdfs:label "NASA-GESDISC-KG Graph" ;
+    dcterms:description "The NASA Knowledge Graph Dataset (NASA-GESDISC-KG), an RDF knowledge graph integrating NASA satellite datasets, scientific publications, instruments, platforms, projects, data centers, and science keywords, derived from NASA GES DISC data holdings and the NASA Common Metadata Repository, with authors, institutions, and citations from OpenAlex. Distributed by the Proto-OKN FRINK platform as an HDT file (release v0.0.7); the product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/export/data.hdt> .
+
+kgr:nasa-gesdisc-kg.graphml a schema1:GraphProduct ;
+    rdfs:label "NASA EO Knowledge Graph GraphML" ;
+    dcterms:description "GraphML export (v2.0.0) of the NASA Earth Observation Knowledge Graph, for import into tools such as Gephi, Cytoscape, or Neo4j." ;
+    schema1:url <https://huggingface.co/datasets/nasa-gesdisc/nasa-eo-knowledge-graph/resolve/main/graph.graphml> .
+
+kgr:nasa-gesdisc-kg.json a schema1:GraphProduct ;
+    rdfs:label "NASA EO Knowledge Graph JSON" ;
+    dcterms:description "Line-delimited JSON export (v2.0.0) of all nodes and relationships of the NASA Earth Observation Knowledge Graph, one object per line." ;
+    schema1:url <https://huggingface.co/datasets/nasa-gesdisc/nasa-eo-knowledge-graph/resolve/main/graph.json> .
+
 kgr:ncrnadrug.drug-resistance-curated a schema1:Product ;
     rdfs:label "ncRNADrug Curated Drug Resistance Associations" ;
     dcterms:description "Tab-delimited table of experimentally supported ncRNAs associated with drug resistance or drug response, manually curated from the literature, with ncRNA and drug identifiers, effect, target genes, pathways, detection method and condition." ;
@@ -59885,6 +60431,16 @@ kgr:kg-enp.graph a schema1:GraphProduct ;
     dcterms:description "RDF knowledge graph of the Experimental Natural Products Knowledge Graph, integrating experimental LC-MS/MS spectra and GNPS-based annotations, ISDB-LOTUS structural annotations, taxonomic and bioactivity metadata, cross-linked to Wikidata and served from the public GraphDB/SPARQL endpoint." ;
     schema1:url <https://enpkg.commons-lab.org/graphdb> .
 
+kgr:markerdb.sequence_variants.tsv a schema1:Product ;
+    rdfs:label "MarkerDB Genetic Biomarkers TSV" ;
+    dcterms:description "TSV export of MarkerDB genetic biomarkers with associated conditions." ;
+    schema1:url <https://markerdb.ca/pages/download_all_sequence_variants?format=tsv> .
+
+kgr:markerdb.sequence_variants.xml a schema1:Product ;
+    rdfs:label "MarkerDB Genetic Biomarkers XML" ;
+    dcterms:description "XML export of MarkerDB genetic biomarkers with associated conditions." ;
+    schema1:url <https://markerdb.ca/pages/download_all_sequence_variants?format=xml> .
+
 kgr:metatraits.gtdb.family-summary a schema1:Product ;
     rdfs:label "metaTraits GTDB Family Summary" ;
     dcterms:description "Family-level harmonized trait annotations aggregated for GTDB taxonomy in compressed TSV format." ;
@@ -59991,6 +60547,11 @@ kgr:ruralkg.graph a schema1:GraphProduct ;
     dcterms:description "The Rural Resilience KG graph, a cross-domain RDF knowledge graph integrating health and justice data for rural resilience. It integrates justice/crime data from the National Incident-Based Reporting System (NIBRS), substance-use survey data from the National Survey on Drug Use and Health (NSDUH), mental health treatment providers from the National Directory of Mental Health Treatment Facilities, county rurality classifications from the USDA Rural-Urban Continuum Codes, and US administrative-area geography, served via the FRINK/Proto-OKN infrastructure." ;
     schema1:url <https://frink.renci.org/registry/kgs/rural-kg/> .
 
+kgr:sldb.data a schema1:Product ;
+    rdfs:label "SLDB Interaction Table" ;
+    dcterms:description "Tab-separated export of curated synthetic lethal interaction assertions, perturbations, assay context, and source PMIDs generated by the SLDB pipeline." ;
+    schema1:url <https://raw.githubusercontent.com/monarch-initiative/SLDBGen/master/SL_data.tsv> .
+
 kgr:sniff.federation-nodes a schema1:GraphProduct ;
     rdfs:label "Sniff KGX federation export, nodes" ;
     dcterms:description "A Biolink-conformant KGX TSV node file for the Sniff cross-species substrate, covering dog and human genes and canine and human diseases. Part of the facts-only federation bundle intended for ingest into other knowledge graphs." ;
@@ -60066,6 +60627,11 @@ kgr:drkg.graph a schema1:GraphProduct ;
     dcterms:description "DRKG graph files, including a TSV of triples, embeddings, ID mappings, and a glossary of relation types." ;
     schema1:url <https://dgl-data.s3-us-west-2.amazonaws.com/dataset/DRKG/drkg.tar.gz> .
 
+kgr:epa-echo.pfas-tools a schema1:GraphicalInterface ;
+    rdfs:label "EPA PFAS Analytic Tools" ;
+    dcterms:description "The ECHO PFAS Analytic Tools, which aggregate PFAS data from multiple EPA programs into downloadable, filterable datasets by state and program." ;
+    schema1:url <https://echo.epa.gov/trends/pfas-tools> .
+
 kgr:europepmc.textmined-terms a schema1:MappingProduct ;
     rdfs:label "Europe PMC Text-Mined Database Accession Links" ;
     dcterms:description "CSV files, one per database, linking Europe PMC articles to accessions text-mined from their full text, covering ArrayExpress, BioStudies, ChEBI, Cellosaurus, AlphaFold DB, BioProject, BioSample, BRENDA, CATH and others." ;
@@ -60122,7 +60688,7 @@ kgr:litvar.web_interface a schema1:GraphicalInterface ;
 
 kgr:markerdb.api a schema1:ProgrammingInterface ;
     rdfs:label "MarkerDB API" ;
-    dcterms:description "MarkerDB API documentation and endpoint examples for condition, chemical, genetic, protein, and karyotype biomarker records." ;
+    dcterms:description "MarkerDB API documentation and endpoint examples for condition, chemical, genetic, protein, and karyotype biomarker records. Requests require an API key, which is issued on request." ;
     schema1:url <https://markerdb.ca/markerdb_api> .
 
 kgr:med-rt.core_dts a schema1:Product ;
@@ -60637,6 +61203,11 @@ kgr:xpo.owl a schema1:OntologyProduct ;
     dcterms:description "Xenopus Phenotype Ontology in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/xpo.owl> .
 
+kgr:annotator.api a schema1:ProgrammingInterface ;
+    rdfs:label "Translator Annotator API" ;
+    dcterms:description "Public, unauthenticated HTTP REST API for CURIE-based annotation of biomedical entities (GET /curie/{curie}, batch POST /curie), annotation of all nodes in a TRAPI message (POST /trapi), and PubMed publication metadata (/publications), returning JSON. The product URL is the OpenAPI specification." ;
+    schema1:url <https://annotator.transltr.io/webapp/openapi.json> .
+
 kgr:aop-db.data a schema1:Product ;
     rdfs:label "AOP-DB Data" ;
     dcterms:description "The EPA has developed the Adverse Outcome Pathway Database (AOP-DB) to better characterize adverse outcomes of toxicological interest that are relevant to human health and the environment. Since its inception, the AOP-DB has been developed with the aim of integrating AOP molecular target information with other publicly available datasets to facilitate computational analyses of AOP information." ;
@@ -60896,11 +61467,6 @@ kgr:cqs.code a schema1:ProcessProduct ;
     dcterms:description "Source code and templates implementing Curated Query Service inference logic." ;
     schema1:url <https://github.com/TranslatorSRI/CQS> .
 
-kgr:digcfdekg.graph a schema1:GraphProduct ;
-    rdfs:label "CFDE REVEAL Knowledge Graph" ;
-    dcterms:description "Statistically inferred genomic evidence graph connecting genes, gene sets, inferred disease mechanisms, and human phenotypes. Gene sets are derived from eleven NIH Common Fund programs (GlyGen, GTEx, IDG, IMPC/KOMP2, LINCS, MoTrPAC, Bridge2AI, HuBMAP, Metabolomics Workbench, SenNet, and SPARC) and phenotype-gene set relationships are computed with PIGEAN (Priors Inferred from GEne ANnotations)." ;
-    schema1:url <https://cfdeknowledge.org/r/cfde_reveal> .
-
 kgr:metabokg.schema a schema1:DataModelProduct ;
     rdfs:label "MetaBoKG RDF Schema" ;
     dcterms:description "Turtle schema files defining MetaBoKG classes, properties, and ReDU class hierarchies used by the generated knowledge graph." ;
@@ -61016,6 +61582,11 @@ kgr:aragorn.api a schema1:ProgrammingInterface ;
     rdfs:label "ARAGORN API" ;
     dcterms:description "RENCI-hosted TRAPI endpoint (/query, /asyncquery) for the ARAGORN ARA, with Swagger documentation. Queries are answered by Strider over the knowledge providers it has registered (here including the Automat ROBOKOP KG, CAM-KP, ICEES, Ubergraph, GeLiNEA, Genetics KP, MolePro, OpenPredict and Text Mining KP co-occurrence), plus direct ROBOKOP KG lookups for inferred queries, SRI Node Normalizer identifier normalization and OmniCorp literature co-occurrence overlays for scoring." ;
     schema1:url <https://aragorn.renci.org/docs> .
+
+kgr:digcfdekg.graph a schema1:GraphProduct ;
+    rdfs:label "CFDE REVEAL Knowledge Graph" ;
+    dcterms:description "Statistically inferred genomic evidence graph connecting genes, gene sets, inferred disease mechanisms, and human phenotypes. Gene sets are derived from eleven NIH Common Fund programs (GlyGen, GTEx, IDG, IMPC/KOMP2, LINCS, MoTrPAC, Bridge2AI, HuBMAP, Metabolomics Workbench, SenNet, and SPARC) and phenotype-gene set relationships are computed with PIGEAN (Priors Inferred from GEne ANnotations)." ;
+    schema1:url <https://cfdeknowledge.org/r/cfde_reveal> .
 
 kgr:disgenet.data a schema1:GraphProduct ;
     rdfs:label "DisGeNET Data" ;

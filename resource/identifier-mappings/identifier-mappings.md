@@ -11,12 +11,8 @@ contacts:
     value: morshedm@renci.org
   - contact_type: github
     value: mahir256
-description: A subset of Wikidata consisting of mappings between Wikidata entities (mostly
-  items) and external identifiers on those entities, represented as RDF IRIs. It is
-  produced by taking the external-identifier triples from the Wikidata RDF dump and
-  converting Wikidata's custom predicates to standard predicates, mainly skos:exactMatch
-  (about 26 million mappings), plus owl:equivalentClass, owl:equivalentProperty, rdfs:subPropertyOf,
-  and skos:narrowMatch.
+description: Mappings using standard RDF predicates between Wikidata entities and
+  external identifiers represented as RDF IRIs
 creation_date: '2025-12-08T00:00:00Z'
 last_modified_date: '2026-11-30T00:00:00Z'
 domains:
@@ -32,8 +28,8 @@ products:
 - category: GraphProduct
   description: Mappings between Wikidata entities and external identifiers, extracted
     and represented as RDF using standard RDF predicates. Distributed by the Proto-OKN
-    FRINK platform as an HDT file (release v0.0.3, built 2026-09-05); the product URL
-    always resolves to the latest release.
+    FRINK platform as an HDT file (release v0.0.3, built 2026-09-05); the product
+    URL always resolves to the latest release.
   format: hdt
   id: identifier-mappings.graph
   name: ID Mappings Graph
@@ -62,7 +58,7 @@ products:
   original_source:
   - source: identifier-mappings
     relation_type: prov:hadPrimarySource
-  product_url: https://apps.okn.us/kgf/identifier-mappings/latest/tpf
+  product_url: https://apps.okn.us/ldf/identifier-mappings
 ---
 ID Mappings
 

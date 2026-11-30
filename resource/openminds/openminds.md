@@ -10,9 +10,9 @@ contacts:
     value: support@openmetadatainitiative.org
   label: open Metadata Initiative (OMI)
 creation_date: '2026-11-30T00:00:00Z'
-description: openMINDS (open Metadata Initiative for Neuroscience Data Structures) is
-  an open-source metadata framework for describing research products as linked data,
-  originally developed for neuroscience within the Human Brain Project and EBRAINS
+description: openMINDS (open Metadata Initiative for Neuroscience Data Structures)
+  is an open-source metadata framework for describing research products as linked
+  data, originally developed for neuroscience within the Human Brain Project and EBRAINS
   and now maintained by the open Metadata Initiative. It comprises interlocked, modular
   schema specifications (core, controlledTerms, SANDS, ephys, chemicals, computation,
   publications, neuroimaging, and more), instance libraries of well-defined terms
@@ -49,6 +49,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: openminds
+  product_file_size: 12942
   product_url: https://raw.githubusercontent.com/openMetadataInitiative/openMINDS/main/vocab/types.json
 - category: Product
   description: openMINDS instance libraries of controlled terms, licenses, content

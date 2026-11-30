@@ -4,13 +4,9 @@ license:
   id: https://creativecommons.org/licenses/by/4.0/
   label: CC BY 4.0
 name: CFDE REVEAL Knowledge Graph
-description: The CFDE REVEAL Knowledge Graph links genes, gene sets, latent disease-mechanism
-  factors, and human traits using data from NIH Common Fund Data Ecosystem (CFDE) programs.
-  CFDE datasets are represented as gene sets and linked to human traits with two Bayesian
-  methods, PIGEAN (Priors Inferred from GEne ANnotations), which jointly infers trait-relevant
-  genes and predictive gene sets, and EAGGL (Enrichment Analysis, Gene Grouping, and
-  LLMs), which learns latent factors that model disease mechanisms. Every edge carries
-  a probability of association.
+description: The CFDE REVEAL Knowledge Graph is a statistically inferred genomic evidence
+  graph to integrate and disseminate knowledge within the Common Fund Data Ecosystem
+  (CFDE).
 activity_status: active
 homepage_url: https://cfdeknowledge.org/
 collection:
@@ -90,8 +86,8 @@ products:
     relation_type: prov:wasInfluencedBy
 - id: digcfdekg.sparql
   name: CFDE REVEAL Knowledge Graph SPARQL Endpoint
-  description: SPARQL endpoint for the CFDE REVEAL Knowledge Graph, served by the Proto-OKN
-    FRINK platform. The endpoint answers requests that carry a query parameter.
+  description: SPARQL endpoint for the CFDE REVEAL Knowledge Graph, served by the
+    Proto-OKN FRINK platform. The endpoint answers requests that carry a query parameter.
   category: ProgrammingInterface
   format: http
   product_url: https://apps.okn.us/digcfdekg/sparql
@@ -100,9 +96,9 @@ products:
     relation_type: prov:hadPrimarySource
 - id: digcfdekg.hdt
   name: CFDE REVEAL Knowledge Graph HDT
-  description: The CFDE REVEAL Knowledge Graph as an RDF HDT file, distributed by the
-    Proto-OKN FRINK platform (release v0.0.1). The product URL always resolves to the
-    latest release.
+  description: The CFDE REVEAL Knowledge Graph as an RDF HDT file, distributed by
+    the Proto-OKN FRINK platform (release v0.0.1). The product URL always resolves
+    to the latest release.
   category: GraphProduct
   format: hdt
   latest_version: v0.0.1

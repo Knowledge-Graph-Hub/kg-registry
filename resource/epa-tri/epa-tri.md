@@ -8,8 +8,8 @@ contacts:
     value: https://www.epa.gov/toxics-release-inventory-tri-program
   label: US Environmental Protection Agency
 creation_date: '2026-11-30T00:00:00Z'
-description: The Toxics Release Inventory (TRI) is a US Environmental Protection Agency program,
-  established under section 313 of the Emergency Planning and Community Right-to-Know
+description: The Toxics Release Inventory (TRI) is a US Environmental Protection Agency
+  program, established under section 313 of the Emergency Planning and Community Right-to-Know
   Act (EPCRA) and the Pollution Prevention Act, that tracks how covered US industrial
   and federal facilities release and manage listed toxic chemicals each year, including
   releases to air, water, and land, and recycling, energy recovery, and treatment.
@@ -30,8 +30,8 @@ license:
 name: EPA Toxics Release Inventory (TRI)
 products:
 - category: GraphicalInterface
-  description: EPA page offering TRI Basic Data Files for calendar years 1987 to the present, by year
-    and by state.
+  description: EPA page offering TRI Basic Data Files for calendar years 1987 to the
+    present, by year and by state.
   format: http
   id: epa-tri.basic-data-files
   name: TRI Basic Data Files
@@ -40,9 +40,9 @@ products:
     source: epa-tri
   product_url: https://www.epa.gov/toxics-release-inventory-tri-program/tri-basic-data-files-calendar-years-1987-present
 - category: Product
-  description: CSV file of TRI Basic Data for reporting year 2024 for the whole US, with one row per
-    facility and chemical, including facility location, FRS identifier, and quantities
-    released and managed.
+  description: CSV file of TRI Basic Data for reporting year 2024 for the whole US,
+    with one row per facility and chemical, including facility location, FRS identifier,
+    and quantities released and managed.
   format: csv
   id: epa-tri.basic-data-2024
   name: TRI Basic Data File, 2024, US
@@ -50,9 +50,12 @@ products:
   - relation_type: prov:hadPrimarySource
     source: epa-tri
   product_url: https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_US/csv
+  warnings:
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 500 error
+    when accessing file'
 - category: GraphicalInterface
-  description: Envirofacts web tool for generating TRI release reports by chemical, facility,
-    geography, and industry.
+  description: Envirofacts web tool for generating TRI release reports by chemical,
+    facility, geography, and industry.
   format: http
   id: epa-tri.explorer
   name: TRI Explorer

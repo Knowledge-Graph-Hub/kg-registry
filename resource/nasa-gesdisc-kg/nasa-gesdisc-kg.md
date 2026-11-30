@@ -34,10 +34,7 @@ description: The NASA Knowledge Graph Dataset is an expansive graph-based datase
   Active Archive Centers (DAACs), which are NASA's data repositories responsible for
   archiving and distributing scientific data. In addition to NASA DAACs, the graph
   includes datasets from 184 data providers worldwide, including various government
-  agencies and academic institutions. As of v2.0.0 (June 2026) the graph also models
-  the authorship and citation network around these publications, adding about 905,000
-  authors and 35,000 institutions from OpenAlex, an expanded citation network, and
-  derived dataset co-usage and author and institution data-usage edges.
+  agencies and academic institutions.
 domains:
 - environment
 - literature
@@ -65,7 +62,7 @@ products:
   description: Triple Pattern Fragments endpoint for NASA-GESDISC-KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/tpf
+  product_url: https://apps.okn.us/ldf/nasa-gesdisc-kg
   original_source:
   - source: nasa-gesdisc-kg
     relation_type: prov:hadPrimarySource
@@ -74,8 +71,8 @@ products:
     graph integrating NASA satellite datasets, scientific publications, instruments,
     platforms, projects, data centers, and science keywords, derived from NASA GES
     DISC data holdings and the NASA Common Metadata Repository, with authors, institutions,
-    and citations from OpenAlex. Distributed by the Proto-OKN FRINK platform as an HDT
-    file (release v0.0.7); the product URL always resolves to the latest release.
+    and citations from OpenAlex. Distributed by the Proto-OKN FRINK platform as an
+    HDT file (release v0.0.7); the product URL always resolves to the latest release.
   format: hdt
   id: nasa-gesdisc-kg.graph
   name: NASA-GESDISC-KG Graph
@@ -94,7 +91,8 @@ products:
   product_file_size: 469515691
   product_url: https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/export/data.hdt
 - category: GraphProduct
-  description: Line-delimited JSON export (v2.0.0) of all nodes and relationships of the NASA Earth Observation Knowledge Graph, one object per line.
+  description: Line-delimited JSON export (v2.0.0) of all nodes and relationships
+    of the NASA Earth Observation Knowledge Graph, one object per line.
   format: json
   id: nasa-gesdisc-kg.json
   name: NASA EO Knowledge Graph JSON
@@ -112,7 +110,8 @@ products:
   product_file_size: 9276931157
   product_url: https://huggingface.co/datasets/nasa-gesdisc/nasa-eo-knowledge-graph/resolve/main/graph.json
 - category: GraphProduct
-  description: GraphML export (v2.0.0) of the NASA Earth Observation Knowledge Graph, for import into tools such as Gephi, Cytoscape, or Neo4j.
+  description: GraphML export (v2.0.0) of the NASA Earth Observation Knowledge Graph,
+    for import into tools such as Gephi, Cytoscape, or Neo4j.
   format: mixed
   id: nasa-gesdisc-kg.graphml
   name: NASA EO Knowledge Graph GraphML
@@ -130,7 +129,8 @@ products:
   product_file_size: 1515260120
   product_url: https://huggingface.co/datasets/nasa-gesdisc/nasa-eo-knowledge-graph/resolve/main/graph.graphml
 - category: GraphProduct
-  description: Cypher script (v2.0.0) that recreates the NASA Earth Observation Knowledge Graph in a Cypher-compatible database such as Neo4j.
+  description: Cypher script (v2.0.0) that recreates the NASA Earth Observation Knowledge
+    Graph in a Cypher-compatible database such as Neo4j.
   format: neo4j
   id: nasa-gesdisc-kg.cypher
   name: NASA EO Knowledge Graph Cypher

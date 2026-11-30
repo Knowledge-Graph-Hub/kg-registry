@@ -381,10 +381,8 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: chembl
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-24: HTTP 406 error
-    when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 406 error
-    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 406 error when
+    accessing file'
 - category: Product
   compression: gzip
   description: PubChem substance information in ASN.1 format

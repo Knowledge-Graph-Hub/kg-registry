@@ -5,7 +5,7 @@ acukg	KnowledgeGraph	inferred			https://www.snomed.org/snomed-ct/get-snomed	cust
 agroportal	Aggregator	no-upstream						
 alliance	Aggregator	no-upstream	https://www.alliancegenome.org/privacy-warranty-licensing	custom				
 alzkb	KnowledgeGraph	inferred			https://www.disgenet.com/Legal	custom	aop-db|disgenet	lincs-l1000|pid
-annotator	Aggregator	no-upstream						
+annotator	Aggregator	conflict	https://www.apache.org/licenses/LICENSE-2.0	permissive	https://ctdbase.org/about/legal.jsp	custom	multiomics-kp|mydisease	atc
 aop-db	Aggregator	declared	https://www.epa.gov/healthresearch/adverse-outcome-pathway-database-aop-db	custom	https://aopwiki.org/	custom	1000genomes|aop-wiki|ctd|disgenet	
 aopwiki-rdf	KnowledgeGraph	conflict	https://creativecommons.org/licenses/by-sa/4.0/	copyleft	https://aopwiki.org/	custom	aop-wiki	
 aragorn	Aggregator	conflict	https://opensource.org/license/mit/	permissive	https://www.gtexportal.org/home/license	custom	icees-kg|multiomics-kp	cohd
@@ -62,7 +62,7 @@ ctkp	KnowledgeGraph	inferred			https://opensource.org/license/mit/	permissive	tr
 culture-knowledge-graph	KnowledgeGraph	no-upstream						
 dbnsfp	Aggregator	conflict	https://www.dbnsfp.org/license	no derivatives	https://www.internationalgenome.org/IGSR_disclaimer	custom	1000genomes|kegg	refseq|topmed
 dbpedia	KnowledgeGraph	declared	https://creativecommons.org/licenses/by-sa/3.0/	copyleft	http://creativecommons.org/licenses/by-sa/4.0/	copyleft	wikipedia	
-digcfdekg	KnowledgeGraph	inferred			https://www.gtexportal.org/home/license	custom	gtex	bridge2ai|impc|lincs|mw|sennet
+digcfdekg	KnowledgeGraph	conflict	https://creativecommons.org/licenses/by/4.0/	permissive	https://www.gtexportal.org/home/license	custom	gtex	bridge2ai|impc|lincs|mw|sennet
 diseases	Aggregator	no-upstream	https://creativecommons.org/licenses/by/4.0/	permissive				
 dorothea	KnowledgeGraph	conflict	https://github.com/saezlab/dorothea/blob/master/LICENSE	copyleft	https://www.gtexportal.org/home/license	custom	gtex	tred
 drbioright	Aggregator	conflict	https://drbioright.org/	non-commercial	https://depmap.org/portal/terms/	custom	depmap|msigdb	gdc|tcga
@@ -72,7 +72,7 @@ drug-approvals-kp	KnowledgeGraph	inferred			https://hpo.jax.org/app/license	no d
 drugmechdb	KnowledgeGraph	conflict	https://creativecommons.org/publicdomain/zero/1.0/	public domain	https://hpo.jax.org/app/license	no derivatives	hp	
 drugmonizome	Aggregator	conflict	https://creativecommons.org/licenses/by-nc-sa/4.0/	non-commercial	https://www.kegg.jp/feedback/copyright.html	custom	kegg	atc|kinomescan|lincs-l1000
 earthportal	Aggregator	no-upstream						
-ebrains	KnowledgeGraph	no-upstream						
+ebrains	KnowledgeGraph	no-upstream	https://docs.kg.ebrains.eu/search-terms-of-use.html	custom				
 echemportal	Aggregator	declared	https://www.echemportal.org/echemportal/page/12	custom	https://www.ncbi.nlm.nih.gov/home/about/policies/	public domain	comptox-dashboard|pubchem	
 eco-kg	KnowledgeGraph	declared	https://creativecommons.org/licenses/by/4.0/	permissive	https://creativecommons.org/licenses/by/4.0/	permissive	eol-traitbank|expressionatlas|go|planteome|po|to	maizegdb|rapdb
 ecoportal	Aggregator	no-upstream						
@@ -123,7 +123,7 @@ hydrologykg	KnowledgeGraph	inferred			U.S. federal government public domain	publ
 ibkh	KnowledgeGraph	inferred			https://ctdbase.org/about/legal.jsp	custom	ctd|kegg	
 icees-kg	KnowledgeGraph	inferred			https://uts.nlm.nih.gov/uts/	custom	umls	
 ickg	KnowledgeGraph	inferred			https://www.ncbi.nlm.nih.gov/home/about/policies/	public domain	pubmed	
-identifier-mappings	KnowledgeGraph	inferred			https://creativecommons.org/publicdomain/zero/1.0/	public domain	wikidata	
+identifier-mappings	KnowledgeGraph	declared	https://creativecommons.org/publicdomain/zero/1.0/	public domain	https://creativecommons.org/publicdomain/zero/1.0/	public domain	wikidata	
 identifiers-org	Aggregator	no-upstream	https://creativecommons.org/licenses/by/4.0/	permissive				
 idisk	KnowledgeGraph	conflict	http://creativecommons.org/licenses/by-sa/3.0/us/	copyleft	https://www.mskcc.org/legal-disclaimer	custom	lnhpd|mskcc-about-herbs|nmcd|umls	meddra
 ikraph	KnowledgeGraph	declared	https://creativecommons.org/licenses/by/4.0/	permissive	https://www.ncbi.nlm.nih.gov/home/about/policies/	public domain	pubmed	
@@ -179,11 +179,11 @@ myvariant	Aggregator	conflict	https://www.apache.org/licenses/LICENSE-2.0	permis
 n2t	Aggregator	no-upstream						
 name-resolver	Aggregator	declared	https://opensource.org/license/mit/	permissive	https://opensource.org/licenses/MIT	permissive	babel	
 namsnetwork	KnowledgeGraph	no-upstream						
-nasa-gesdisc-kg	KnowledgeGraph	declared	https://opensource.org/licenses/Apache-2.0	permissive	https://www.earthdata.nasa.gov/engage/open-data-services-software-policies	public domain	nasa-gesdisc	
+nasa-gesdisc-kg	KnowledgeGraph	declared	https://opensource.org/licenses/Apache-2.0	permissive	https://www.earthdata.nasa.gov/engage/open-data-services-software-policies	public domain	nasa-cmr|nasa-gesdisc|openalex	gcmd
 ncatsgardkg	KnowledgeGraph	unresolved						
 ncbi-protein	Aggregator	declared	https://www.ncbi.nlm.nih.gov/home/about/policies/	custom	https://www.ncbi.nlm.nih.gov/genbank/about/	custom	genbank|pir	pdb|refseq
 ncipidkg	KnowledgeGraph	unresolved						
-nde	KnowledgeGraph	conflict	https://opensource.org/licenses/Apache-2.0	permissive	https://docs.immport.org/home/agreement/	custom	immport	vdjserver
+nde	KnowledgeGraph	conflict	https://opensource.org/licenses/Apache-2.0	permissive	https://docs.immport.org/home/agreement/	custom	immport	
 ngdc	Aggregator	no-upstream						
 nikg	KnowledgeGraph	inferred			U.S. Government Work (public domain)	public domain	us-census	
 nlm-ckn	KnowledgeGraph	conflict	https://creativecommons.org/publicdomain/zero/1.0/	public domain	https://creativecommons.org/licenses/by/4.0/	permissive	cellxgene	
