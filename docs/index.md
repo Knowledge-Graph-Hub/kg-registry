@@ -17,7 +17,7 @@ Use these guides to navigate KG-Registry as a registry, as a data model, and as 
 ## Additional Documentation
 
 - [Parquet Backend](parquet_backend.html)
-- [External Syncs](external-syncs.html)
+- [Data Sources](data-sources.html): the registries and feeds we draw metadata from, and how to credit them
 - [Reference Validation](reference-validation.html)
 - [Schema Reference](schema/)
 

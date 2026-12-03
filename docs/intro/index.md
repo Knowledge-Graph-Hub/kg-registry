@@ -57,7 +57,7 @@ For example, if a resource named `dataplace` produces a dataset named "genes", t
 
 Please [open an issue on the Registry's GitHub page](https://github.com/Knowledge-Graph-Hub/kg-registry/issues/new/choose) to request addition of new resources or updates to existing metadata.
 
-Some resource pages are also maintained through scripted syncs from external registries and release feeds. See [External Syncs](../external-syncs.html) for the current list.
+Some resource pages are also maintained through scripted syncs from external registries and release feeds. See [Data Sources](../data-sources.html) for what each one contributes, its license, and how to cite it.
 
 ## How does agent-assisted curation work?
 
