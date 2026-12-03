@@ -341,8 +341,8 @@ products:
 - category: GraphProduct
   description: Mappings between Wikidata entities and external identifiers, extracted
     and represented as RDF using standard RDF predicates. Distributed by the Proto-OKN
-    FRINK platform as an HDT file (release v0.0.3, built 2026-09-05); the product URL
-    always resolves to the latest release.
+    FRINK platform as an HDT file (release v0.0.3, built 2026-09-05); the product
+    URL always resolves to the latest release.
   format: hdt
   id: identifier-mappings.graph
   latest_version: v0.0.3
@@ -381,8 +381,10 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: chembl
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 406 error when
-    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 406 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 406 error
+    when accessing file'
 - category: Product
   compression: gzip
   description: PubChem substance information in ASN.1 format

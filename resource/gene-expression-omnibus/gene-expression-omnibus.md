@@ -1906,6 +1906,9 @@ products:
   - 'File was not able to be retrieved when checked on 2026-11-30: Error connecting
     to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
     without response''))'
+  - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+    without response''))'
 rrid: SCR_005012
 semantic_farm_prefixes:
 - geo
