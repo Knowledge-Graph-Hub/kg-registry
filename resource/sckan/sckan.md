@@ -364,6 +364,19 @@ products:
     source: sckan
   product_file_size: 198292
   product_url: https://s3.amazonaws.com/maayan-kg/dd-kg/09202024/SPARC.zip
+- category: GraphicalInterface
+  description: Interactive anatomical and functional connectivity maps of autonomic
+    innervation, including flatmaps and 3D organ scaffolds. The flatmaps display connectivity
+    from the SPARC Knowledge base of the Autonomic Nervous System (SCKAN).
+  format: http
+  id: sparc.maps
+  name: SPARC Maps
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: sparc
+  - relation_type: prov:hadPrimarySource
+    source: sckan
+  product_url: https://sparc.science/apps/maps
 publications:
 - authors:
   - Imam FT

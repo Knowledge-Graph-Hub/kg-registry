@@ -1493,6 +1493,10 @@ products:
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: hubmap
+  - relation_type: prov:wasInfluencedBy
+    source: archs4
+  - relation_type: prov:wasInfluencedBy
+    source: msigdb
 - category: GraphProduct
   description: Live TRAPI/BioThings metadata endpoint for the Multiomics BigGIM-DrugResponse
     KP, exposing the multiomics knowledge graph served by the Multiomics Provider

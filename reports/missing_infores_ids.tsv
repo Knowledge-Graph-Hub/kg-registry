@@ -270,8 +270,13 @@ epa-aqs	EPA Air Quality System (AQS)	DataSource	https://www.epa.gov/aqs	resource
 epa-echo	EPA Enforcement and Compliance History Online (ECHO)	DataSource	https://echo.epa.gov/	resource/epa-echo/epa-echo.md
 epa-frs	EPA Facility Registry Service (FRS)	DataSource	https://www.epa.gov/frs	resource/epa-frs/epa-frs.md
 epa-ghg	EPA Greenhouse Gas Reporting Program (GHGRP)	DataSource	https://www.epa.gov/ghgreporting	resource/epa-ghg/epa-ghg.md
+epa-icis-air	EPA Integrated Compliance Information System for Air (ICIS-Air)	DataSource	https://www.epa.gov/enviro/icis-air-overview	resource/epa-icis-air/epa-icis-air.md
+epa-icis-npdes	EPA Integrated Compliance Information System for the National Pollutant Discharge Elimination System (ICIS-NPDES)	DataSource	https://www.epa.gov/enviro/pcs-icis-overview	resource/epa-icis-npdes/epa-icis-npdes.md
+epa-nei	EPA National Emissions Inventory (NEI)	DataSource	https://www.epa.gov/air-emissions-inventories/national-emissions-inventory-nei	resource/epa-nei/epa-nei.md
+epa-rcrainfo	EPA Resource Conservation and Recovery Act Information System (RCRAInfo)	DataSource	https://www.epa.gov/enviro/rcrainfo-overview	resource/epa-rcrainfo/epa-rcrainfo.md
 epa-sdwis	EPA Safe Drinking Water Information System (SDWIS)	DataSource	https://www.epa.gov/ground-water-and-drinking-water/safe-drinking-water-information-system-sdwis-federal-reporting	resource/epa-sdwis/epa-sdwis.md
 epa-srs	EPA Substance Registry Services	DataSource	https://cdxapps.epa.gov/oms-substance-registry-services/about-srs	resource/epa-srs/epa-srs.md
+epa-tri	EPA Toxics Release Inventory (TRI)	DataSource	https://www.epa.gov/toxics-release-inventory-tri-program	resource/epa-tri/epa-tri.md
 epa-ucmr	EPA Unregulated Contaminant Monitoring Rule (UCMR)	DataSource	https://www.epa.gov/dwucmr	resource/epa-ucmr/epa-ucmr.md
 epd	Eukaryotic Promoter Database	DataSource	https://epd.expasy.org/epd/	resource/epd/epd.md
 epigraphdb	EpiGraphDB	KnowledgeGraph	https://epigraphdb.org/	resource/epigraphdb/epigraphdb.md
@@ -383,6 +388,7 @@ gtrd	GTRD	DataSource	https://gtrd.biouml.org/	resource/gtrd/gtrd.md
 gtrnadb	GtRNAdb	DataSource	https://gtrnadb.org/	resource/gtrnadb/gtrnadb.md
 gutmdisorder	gutMDisorder	DataSource	http://bio-annotation.cn/gutMDisorder/	resource/gutmdisorder/gutmdisorder.md
 gutmgene	GutMGene	DataSource	http://bio-computing.hrbmu.edu.cn/gutmgene	resource/gutmgene/gutmgene.md
+gwas-rocs	GWAS-ROCS Database	DataSource	https://gwasrocs.ca/	resource/gwas-rocs/gwas-rocs.md
 habronattus	Habronattus courtship	Ontology	http://www.mesquiteproject.org/ontology/Habronattus/index.html	resource/habronattus/habronattus.md
 hald	Human Aging and Longevity Database	KnowledgeGraph	https://bis.zju.edu.cn/hald	resource/hald/hald.md
 hancestro	Human Ancestry Ontology	Ontology	https://ebispot.github.io/hancestro/	resource/hancestro/hancestro.md
@@ -568,6 +574,7 @@ naaccr	North American Association of Central Cancer Registries	DataSource	https:
 naics	North American Industry Classification System (NAICS)	DataSource	https://www.census.gov/naics/	resource/naics/naics.md
 nalt	National Agricultural Library Thesaurus	DataSource	https://agclass.nal.usda.gov/	resource/nalt/nalt.md
 namsnetwork	NAMs Network	KnowledgeGraph	https://nams.network/	resource/namsnetwork/namsnetwork.md
+nasa-cmr	NASA Common Metadata Repository (CMR)	DataSource	https://www.earthdata.nasa.gov/about/esdis/eosdis/cmr	resource/nasa-cmr/nasa-cmr.md
 nasa-gesdisc	NASA GES DISC (Goddard Earth Sciences Data and Information Services Center)	DataSource	https://disc.gsfc.nasa.gov/	resource/nasa-gesdisc/nasa-gesdisc.md
 nasa-gesdisc-kg	NASA-GESDISC-KG	KnowledgeGraph	https://disc.gsfc.nasa.gov	resource/nasa-gesdisc-kg/nasa-gesdisc-kg.md
 nasa-osdr	NASA Open Science Data Repository (OSDR) / GeneLab	DataSource	https://osdr.nasa.gov/	resource/nasa-osdr/nasa-osdr.md
@@ -668,6 +675,7 @@ opendataphilly	OpenDataPhilly	DataSource	https://opendataphilly.org/	resource/op
 openfda	openFDA	Aggregator	https://open.fda.gov/	resource/openfda/openfda.md
 openfema	OpenFEMA	DataSource	https://www.fema.gov/about/openfema	resource/openfema/openfema.md
 opengwas	IEU OpenGWAS	DataSource	https://opengwas.io/	resource/opengwas/opengwas.md
+openminds	openMINDS metadata framework	DataModel	https://openminds.docs.om-i.org/en/latest/	resource/openminds/openminds.md
 openstreetmap	OpenStreetMap	DataSource	https://www.openstreetmap.org/	resource/openstreetmap/openstreetmap.md
 opera	OPERA (OPEn structure-activity/property Relationship App)	DataSource	https://github.com/NIEHS/OPERA	resource/opera/opera.md
 opl	Ontology for Parasite LifeCycle	Ontology	https://github.com/OPL-ontology/OPL	resource/opl/opl.md
@@ -839,7 +847,7 @@ simap	SIMAP	DataSource	http://mips.helmholtz-muenchen.de/simap/	resource/simap/s
 sio	Semanticscience Integrated Ontology	Ontology	https://semanticscience.org/	resource/sio/sio.md
 skm	Stress Knowledge Map	KnowledgeGraph	https://skm.nib.si/	resource/skm/skm.md
 skos	SKOS	DataModel	https://www.w3.org/2004/02/skos/	resource/skos/skos.md
-sldb	sldb	KnowledgeGraph	https://github.com/monarch-initiative/SLDBGen	resource/sldb/sldb.md
+sldb	Synthetic Lethality Data Resource (SLDB)	KnowledgeGraph	https://github.com/monarch-initiative/SLDBGen	resource/sldb/sldb.md
 slso	Space Life Sciences Ontology	Ontology	https://github.com/nasa/LSDAO	resource/slso/slso.md
 smart	SMART	DataSource	https://smart.embl.de/	resource/smart/smart.md
 sniff	Sniff	KnowledgeGraph	https://sniff.world/	resource/sniff/sniff.md

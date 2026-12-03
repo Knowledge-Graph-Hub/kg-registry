@@ -8,10 +8,13 @@ contacts:
     value: https://markerdb.ca/contact
   label: Wishart Lab, University of Alberta
 creation_date: '2026-05-29T00:00:00Z'
-description: MarkerDB 2.0 is a freely available molecular biomarker database that
-  consolidates clinical and selected pre-clinical biomarkers across protein, chemical,
-  genetic, karyotype, diagnostic, prognostic, monitoring, safety, response, exposure,
-  and risk categories.
+description: MarkerDB 2.0 is a freely available molecular biomarker database from the
+  Wishart Lab (University of Alberta) that consolidates known clinical and selected
+  pre-clinical biomarkers. It covers five biomarker types (condition-specific, protein,
+  chemical, karyotype, and genetic) and six categories (diagnostic, risk, prognostic,
+  safety, monitoring, and response). Records include associated conditions, reference
+  concentrations, sensitivity, specificity, and ROC data, sequences, structures, and
+  literature references.
 domains:
 - biomedical
 - clinical
@@ -35,7 +38,8 @@ products:
   product_url: https://markerdb.ca/
 - category: ProgrammingInterface
   description: MarkerDB API documentation and endpoint examples for condition, chemical,
-    genetic, protein, and karyotype biomarker records.
+    genetic, protein, and karyotype biomarker records. Requests require an API key,
+    which is issued on request.
   format: http
   id: markerdb.api
   name: MarkerDB API
@@ -75,6 +79,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: markerdb
+  product_file_size: 446849
   product_url: https://markerdb.ca/pages/download_all_proteins?format=tsv
   secondary_source:
   - relation_type: prov:wasInformedBy
@@ -89,6 +94,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: markerdb
+  product_file_size: 1880423
   product_url: https://markerdb.ca/pages/download_all_chemicals?format=tsv
   secondary_source:
   - relation_type: prov:wasInformedBy
@@ -104,6 +110,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: markerdb
+  product_file_size: 5293627
   product_url: https://markerdb.ca/pages/download_all_sequence_variants?format=tsv
   secondary_source:
   - relation_type: prov:wasInformedBy
@@ -112,6 +119,10 @@ products:
     source: gwascatalog
   - relation_type: prov:wasInformedBy
     source: omim
+  - relation_type: prov:wasInformedBy
+    source: ncbigene
+  - relation_type: prov:wasInformedBy
+    source: gwas-rocs
   warnings: []
 - category: Product
   description: TSV export of MarkerDB karyotype biomarkers with associated conditions.
@@ -121,8 +132,138 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: markerdb
+  product_file_size: 26033
   product_url: https://markerdb.ca/pages/download_all_karyotypes?format=tsv
   warnings: []
+- category: Product
+  description: XML export of MarkerDB protein biomarkers with associated conditions and concentration data.
+  format: xml
+  id: markerdb.proteins.xml
+  name: MarkerDB Protein Biomarkers XML
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 363107
+  product_url: https://markerdb.ca/pages/download_all_proteins?format=xml
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: uniprot
+- category: Product
+  description: XML export of MarkerDB chemical biomarkers with associated conditions and concentration data.
+  format: xml
+  id: markerdb.chemicals.xml
+  name: MarkerDB Chemical Biomarkers XML
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 2073332
+  product_url: https://markerdb.ca/pages/download_all_chemicals?format=xml
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: hmdb
+  - relation_type: prov:wasInformedBy
+    source: pubchem
+- category: Product
+  description: XML export of MarkerDB genetic biomarkers with associated conditions.
+  format: xml
+  id: markerdb.sequence_variants.xml
+  name: MarkerDB Genetic Biomarkers XML
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 14065846
+  product_url: https://markerdb.ca/pages/download_all_sequence_variants?format=xml
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: dbsnp
+  - relation_type: prov:wasInformedBy
+    source: gwascatalog
+  - relation_type: prov:wasInformedBy
+    source: omim
+  - relation_type: prov:wasInformedBy
+    source: ncbigene
+  - relation_type: prov:wasInformedBy
+    source: gwas-rocs
+- category: Product
+  description: XML export of MarkerDB karyotype biomarkers with associated conditions.
+  format: xml
+  id: markerdb.karyotypes.xml
+  name: MarkerDB Karyotype Biomarkers XML
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 94836
+  product_url: https://markerdb.ca/pages/download_all_karyotypes?format=xml
+- category: Product
+  description: TSV export of MarkerDB chemical biomarkers in the diagnostic category. An XML version is available with format=xml.
+  format: tsv
+  id: markerdb.diagnostic_chemicals.tsv
+  name: MarkerDB Diagnostic Chemical Biomarkers TSV
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 1720947
+  product_url: https://markerdb.ca/pages/download_all_diagnostic_chemicals?format=tsv
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: hmdb
+  - relation_type: prov:wasInformedBy
+    source: pubchem
+- category: Product
+  description: TSV export of MarkerDB protein biomarkers in the diagnostic category. An XML version is available with format=xml.
+  format: tsv
+  id: markerdb.diagnostic_proteins.tsv
+  name: MarkerDB Diagnostic Protein Biomarkers TSV
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 452526
+  product_url: https://markerdb.ca/pages/download_all_diagnostic_proteins?format=tsv
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: uniprot
+- category: Product
+  description: TSV export of MarkerDB karyotype biomarkers in the diagnostic category. An XML version is available with format=xml.
+  format: tsv
+  id: markerdb.diagnostic_karyotypes.tsv
+  name: MarkerDB Diagnostic Karyotype Biomarkers TSV
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 28678
+  product_url: https://markerdb.ca/pages/download_all_diagnostic_karyotypes?format=tsv
+- category: Product
+  description: TSV export of MarkerDB genetic biomarkers in the risk category. An XML version is available with format=xml.
+  format: tsv
+  id: markerdb.risk_genetics.tsv
+  name: MarkerDB Risk Genetic Biomarkers TSV
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 1114132
+  product_url: https://markerdb.ca/pages/download_all_risk_genetics?format=tsv
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: dbsnp
+  - relation_type: prov:wasInformedBy
+    source: gwascatalog
+  - relation_type: prov:wasInformedBy
+    source: gwas-rocs
+- category: Product
+  description: TSV export of MarkerDB chemical biomarkers of exposure. An XML version is available with format=xml.
+  format: tsv
+  id: markerdb.exposure_chemicals.tsv
+  name: MarkerDB Exposure Chemical Biomarkers TSV
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 89172
+  product_url: https://markerdb.ca/pages/download_all_exposure_chemicals?format=tsv
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: hmdb
+  - relation_type: prov:wasInformedBy
+    source: pubchem
 - category: GraphProduct
   compression: zip
   description: PharMeBINet V3 JSON release (Zenodo version published July 9, 2026;
@@ -711,7 +852,7 @@ publications:
   - Claudia Torres-Calzada
   - Ray Kruger
   - Amandeep Singh Hira
-  - Yamile Lopez-Hernandez
+  - Yamilé López-Hernández
   - Devanshi Pandit
   - Jiaxuan Wang
   - Kellie Yang
@@ -754,4 +895,20 @@ semantic_farm_prefixes:
 ---
 # MarkerDB
 
-MarkerDB is a data source of molecular biomarkers used in clinical and translational analysis.
+MarkerDB is a freely available database of molecular biomarkers from the Wishart Lab
+at the University of Alberta. Version 2.0 (2025) consolidates clinical and selected
+pre-clinical biomarkers of five types (condition-specific, protein, chemical,
+karyotype, and genetic) across diagnostic, risk, prognostic, safety, monitoring, and
+response categories. Records are curated mainly from peer-reviewed literature and
+test-provider websites, and link out to UniProt, HMDB, PubChem, dbSNP, NCBI Gene,
+OMIM, the GWAS Catalog, and GWAS-ROCS.
+
+## Downloads
+
+Full exports for each biomarker type, and exports for the diagnostic, risk, and
+exposure categories, are available as TSV and XML from the downloads page. All
+datasets were listed as released on 2024-09-12 when checked on 2026-11-30. The
+downloads page lists file sizes in KB, but the files are roughly 1000 times larger
+than shown.
+
+Data are licensed under CC BY-NC 4.0.

@@ -3430,7 +3430,8 @@ products:
     source: uniprot
 - category: ProgrammingInterface
   description: MarkerDB API documentation and endpoint examples for condition, chemical,
-    genetic, protein, and karyotype biomarker records.
+    genetic, protein, and karyotype biomarker records. Requests require an API key,
+    which is issued on request.
   format: http
   id: markerdb.api
   name: MarkerDB API
@@ -3460,6 +3461,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: markerdb
+  product_file_size: 446849
   product_url: https://markerdb.ca/pages/download_all_proteins?format=tsv
   secondary_source:
   - relation_type: prov:wasInformedBy
@@ -3597,14 +3599,12 @@ products:
   - relation_type: prov:wasDerivedFrom
     source: uniprot
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-24: HTTP 500 error
-    when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-06-27: HTTP 500 error
-    when accessing file. The dbSNO 3.0 download page (download.php) renders its page
-    shell but the server errors before emitting download links; the rest of the site
-    (index.php, statistics.php) is live (200).'
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 500 error
-    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 500 error when
+    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-06-27: HTTP 500 error when
+    accessing file. The dbSNO 3.0 download page (download.php) renders its page shell
+    but the server errors before emitting download links; the rest of the site (index.php,
+    statistics.php) is live (200).'
 - category: GraphicalInterface
   description: neXtProt web platform for searching and browsing curated human protein
     entries, proteomics evidence, variants, expression, interactions, localization,
@@ -4685,13 +4685,11 @@ products:
   product_url: https://kghub.io/kg-covid-19/
   warnings:
   - 'Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file
-    offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all
-    kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects
-    return HTTP 403. No replacement public download URL is available.'
-  - 'File was not able to be retrieved when checked on 2026-11-24: HTTP 404 error
-    when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
-    when accessing file'
+    offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19
+    artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP
+    403. No replacement public download URL is available.'
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error when
+    accessing file'
 - category: GraphProduct
   description: KGX nodes file for JensenLab DISEASES KG
   format: kgx-jsonl
@@ -7185,6 +7183,34 @@ products:
     source: hgnc
   product_file_size: 853276
   product_url: https://raw.githubusercontent.com/dphansti/CORAL/master/Data/coral_dataframe.tsv
+- category: Product
+  description: XML export of MarkerDB protein biomarkers with associated conditions
+    and concentration data.
+  format: xml
+  id: markerdb.proteins.xml
+  name: MarkerDB Protein Biomarkers XML
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 363107
+  product_url: https://markerdb.ca/pages/download_all_proteins?format=xml
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: uniprot
+- category: Product
+  description: TSV export of MarkerDB protein biomarkers in the diagnostic category.
+    An XML version is available with format=xml.
+  format: tsv
+  id: markerdb.diagnostic_proteins.tsv
+  name: MarkerDB Diagnostic Protein Biomarkers TSV
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 452526
+  product_url: https://markerdb.ca/pages/download_all_diagnostic_proteins?format=tsv
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: uniprot
 publications:
 - authors:
   - Alex Bateman

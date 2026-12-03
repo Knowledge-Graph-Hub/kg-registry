@@ -1,5 +1,5 @@
 ---
-activity_status: active
+activity_status: inactive
 category: KnowledgeGraph
 contacts:
 - category: Individual
@@ -7,16 +7,26 @@ contacts:
   - contact_type: github
     value: pnrobinson
   label: Peter Robinson
+- category: Organization
+  contact_details:
+  - contact_type: url
+    value: https://monarchinitiative.org/
+  label: Monarch Initiative
 creation_date: '2025-03-09T00:00:00Z'
-description: A graph of synthetic lethal interactions.
+description: SLDB, the Synthetic Lethality Data Resource built by SLDBGen, is a Monarch
+  Initiative dataset of human synthetic lethal and non-synthetic-lethal gene pair interactions
+  in cancer, manually extracted from supplementary tables of about 45 published studies.
+  Gene symbols are normalized to NCBI Gene and Ensembl identifiers via HGNC, and each
+  pair records perturbation types, assay, cell line (with Cellosaurus identifier),
+  and the source PMID. A KGX transform emits Biolink nodes and edges.
 domains:
 - biomedical
 - genomics
 homepage_url: https://github.com/monarch-initiative/SLDBGen
 id: sldb
-last_modified_date: '2026-07-01T00:00:00Z'
+last_modified_date: '2026-11-30T00:00:00Z'
 layout: resource_detail
-name: sldb
+name: Synthetic Lethality Data Resource (SLDB)
 products:
 - category: ProcessProduct
   description: Source code for building the synthetic lethal interaction graph.
@@ -45,20 +55,51 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: sldb
-  product_file_size: 36316
+  product_file_size: 399458
   product_url: https://raw.githubusercontent.com/monarch-initiative/SLDBGen/master/SL_data.tsv
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: hgnc
-- category: Product
-  description: Release artifacts for SLDB graph builds.
-  format: mixed
-  id: sldb.releases
-  name: SLDB Releases
+  - relation_type: prov:wasInfluencedBy
+    source: ncbigene
+  - relation_type: prov:wasInfluencedBy
+    source: ensembl
+  - relation_type: prov:wasInfluencedBy
+    source: cellosaurus
+  - relation_type: prov:wasInfluencedBy
+    source: pubmed
+- category: GraphProduct
+  description: KGX node file for the SLDB graph, listing the genes in SLDB interaction
+    pairs as Biolink nodes with Ensembl identifiers.
+  format: kgx
+  id: sldb.kgx.nodes
+  name: SLDB KGX Nodes
   original_source:
   - relation_type: prov:hadPrimarySource
     source: sldb
-  product_url: https://github.com/monarch-initiative/SLDBGen/releases
+  product_file_size: 303352
+  product_url: https://raw.githubusercontent.com/monarch-initiative/SLDBGen/master/transform/sl_data_config_nodes.tsv
+  secondary_source:
+  - relation_type: prov:wasInfluencedBy
+    source: ensembl
+- category: GraphProduct
+  description: KGX edge file for the SLDB graph, with one biolink:genetically_interacts_with
+    edge per gene pair and assay (BAO) and cell line (Cellosaurus) qualifiers.
+  format: kgx
+  id: sldb.kgx.edges
+  name: SLDB KGX Edges
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: sldb
+  product_file_size: 548415
+  product_url: https://raw.githubusercontent.com/monarch-initiative/SLDBGen/master/transform/sl_data_config_edges.tsv
+  secondary_source:
+  - relation_type: prov:wasInfluencedBy
+    source: ensembl
+  - relation_type: prov:wasInfluencedBy
+    source: bao
+  - relation_type: prov:wasInfluencedBy
+    source: cellosaurus
 repository: https://github.com/monarch-initiative/SLDBGen
 ---
 SLDB is a synthetic lethality knowledge graph and build workflow developed in the
@@ -70,7 +111,16 @@ for downstream graph construction.
 The upstream SLDBGen repository includes the extraction scripts, test data, and a
 tabular export of curated interactions. Records in the published table include the
 paired genes, identifier mappings, perturbation types, assay information, cell
-line context, and PMID-backed provenance from the source literature.
+line context, and PMID-backed provenance from the source literature. When checked
+on 2026-11-30, the table held 2,685 gene pairs from 137 distinct PMIDs.
+
+The repository also contains KGX node and edge files produced by its transform,
+with Ensembl gene identifiers and BAO assay and Cellosaurus cell line qualifiers.
+The data are drawn directly from the literature (one parser per study), not from
+other synthetic lethality databases such as SynLethDB.
+
+The last commit to the repository was on 2022-05-18, and it has no tagged releases,
+so the resource is no longer maintained. The repository declares no license.
 
 ## Automated Evaluation
 

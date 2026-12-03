@@ -72,6 +72,10 @@ products:
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: hubmap
+  - relation_type: prov:wasInfluencedBy
+    source: archs4
+  - relation_type: prov:wasInfluencedBy
+    source: msigdb
 - category: GraphProduct
   description: The CM4AI Talent Knowledge Graph connecting Bridge2AI and CM4AI researchers,
     projects, publications, datasets, and bio-entities.

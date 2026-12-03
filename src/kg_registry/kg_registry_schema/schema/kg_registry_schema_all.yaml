@@ -1168,6 +1168,13 @@ enums:
           and organize large amounts of data in a hierarchical structure, allowing
           for efficient access and manipulation.
         meaning: edam:3590
+      hdt:
+        text: hdt
+        description: The HDT (Header, Dictionary, Triples) format, a compact binary
+          serialization for RDF graphs that keeps the data compressed while supporting
+          fast lookup and querying. It is used for large RDF dumps, such as those
+          served by Linked Data Fragments servers.
+        meaning: https://www.w3.org/submissions/2011/SUBM-HDT-20110330/
       hmmer:
         text: hmmer
         description: The HMMER profile hidden Markov model format, a text format for

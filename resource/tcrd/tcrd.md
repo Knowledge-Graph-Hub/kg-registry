@@ -219,13 +219,11 @@ products:
     source: tcrd
   product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-24: HTTP 404 error
-    when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
-    The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error when
+    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The
+    kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending
     relocation to a new home; no live download is currently available.'
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
-    when accessing file'
 - category: GraphProduct
   description: KGX nodes for Molecular Data KP
   format: kgx
@@ -422,6 +420,10 @@ products:
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: hubmap
+  - relation_type: prov:wasInfluencedBy
+    source: archs4
+  - relation_type: prov:wasInfluencedBy
+    source: msigdb
 - category: GraphProduct
   compression: zip
   description: Data Distillery IDG subgraph (build of 2024-09-20) as CSV node and

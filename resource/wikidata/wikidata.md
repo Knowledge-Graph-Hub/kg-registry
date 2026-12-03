@@ -179,24 +179,6 @@ products:
   - relation_type: prov:hadPrimarySource
     source: wikidata
   product_url: https://www.wikidata.org/wiki/Special:EntityData
-- category: ProgrammingInterface
-  description: SPARQL endpoint for ID Mappings
-  format: http
-  id: identifier-mappings.sparql
-  name: ID Mappings SPARQL
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: identifier-mappings
-  product_url: https://apps.okn.us/identifier-mappings/sparql
-- category: ProgrammingInterface
-  description: Triple Pattern Fragments endpoint for ID Mappings
-  format: http
-  id: identifier-mappings.tpf
-  name: ID Mappings TPF
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: identifier-mappings
-  product_url: https://apps.okn.us/ldf/identifier-mappings
 - category: GraphProduct
   description: Databus collection for the latest core DBpedia release used by the
     main SPARQL endpoint and linked data interface.
@@ -358,16 +340,20 @@ products:
   product_url: https://knowwheregraph.org/
 - category: GraphProduct
   description: Mappings between Wikidata entities and external identifiers, extracted
-    and represented as RDF using standard RDF predicates
-  format: ttl
+    and represented as RDF using standard RDF predicates. Distributed by the Proto-OKN
+    FRINK platform as an HDT file (release v0.0.3, built 2026-09-05); the product URL
+    always resolves to the latest release.
+  format: hdt
   id: identifier-mappings.graph
+  latest_version: v0.0.3
   name: ID Mappings Graph
   original_source:
   - relation_type: prov:hadPrimarySource
     source: identifier-mappings
   - relation_type: prov:wasDerivedFrom
     source: wikidata
-  product_url: https://www.wikidata.org/
+  product_file_size: 398422553
+  product_url: https://apps.okn.us/kgf/identifier-mappings/latest/export/data.hdt
 - category: GraphProduct
   description: RDF knowledge graph of the Experimental Natural Products Knowledge
     Graph, integrating experimental LC-MS/MS spectra and GNPS-based annotations, ISDB-LOTUS
@@ -395,10 +381,8 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: chembl
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-24: HTTP 406 error
-    when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 406 error
-    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 406 error when
+    accessing file'
 - category: Product
   compression: gzip
   description: PubChem substance information in ASN.1 format

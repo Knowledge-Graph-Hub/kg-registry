@@ -127,9 +127,6 @@ products:
     source: npinter
   product_url: http://bigdata.ibp.ac.cn/npinter5/download/file/bindingsite_NPInterv5.txt.gz
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-24: Error connecting
-    to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
-    without response''))'
   - 'File was not able to be retrieved when checked on 2026-11-30: Error connecting
     to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
     without response''))'
@@ -148,9 +145,6 @@ products:
     source: gene-expression-omnibus
   product_url: http://bigdata.ibp.ac.cn/npinter5/download/file/dna_interactions.npinter5.txt.gz
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-24: Error connecting
-    to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
-    without response''))'
   - 'File was not able to be retrieved when checked on 2026-11-30: Error connecting
     to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
     without response''))'

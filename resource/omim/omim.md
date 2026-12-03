@@ -2153,7 +2153,8 @@ products:
     source: umls
 - category: ProgrammingInterface
   description: MarkerDB API documentation and endpoint examples for condition, chemical,
-    genetic, protein, and karyotype biomarker records.
+    genetic, protein, and karyotype biomarker records. Requests require an API key,
+    which is issued on request.
   format: http
   id: markerdb.api
   name: MarkerDB API
@@ -2182,6 +2183,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: markerdb
+  product_file_size: 5293627
   product_url: https://markerdb.ca/pages/download_all_sequence_variants?format=tsv
   secondary_source:
   - relation_type: prov:wasInformedBy
@@ -2190,6 +2192,10 @@ products:
     source: gwascatalog
   - relation_type: prov:wasInformedBy
     source: omim
+  - relation_type: prov:wasInformedBy
+    source: ncbigene
+  - relation_type: prov:wasInformedBy
+    source: gwas-rocs
   warnings: []
 - category: ProgrammingInterface
   description: TRAPI 1.4 API for predicted drug treatments, drug-disease associations,
@@ -2915,13 +2921,11 @@ products:
     source: tcrd
   product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-24: HTTP 404 error
-    when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
-    The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error when
+    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The
+    kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending
     relocation to a new home; no live download is currently available.'
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
-    when accessing file'
 - category: GraphProduct
   description: Integrated pharmacological knowledge graph (PharmDB-K) of drugs, targets,
     diseases, and associations
@@ -5213,6 +5217,27 @@ products:
     source: ena
   product_file_size: 12465900679
   product_url: ftp://ftp.proteininformationresource.org/databases/idmapping/idmapping.tb.gz
+- category: Product
+  description: XML export of MarkerDB genetic biomarkers with associated conditions.
+  format: xml
+  id: markerdb.sequence_variants.xml
+  name: MarkerDB Genetic Biomarkers XML
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: markerdb
+  product_file_size: 14065846
+  product_url: https://markerdb.ca/pages/download_all_sequence_variants?format=xml
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: dbsnp
+  - relation_type: prov:wasInformedBy
+    source: gwascatalog
+  - relation_type: prov:wasInformedBy
+    source: omim
+  - relation_type: prov:wasInformedBy
+    source: ncbigene
+  - relation_type: prov:wasInformedBy
+    source: gwas-rocs
 publications:
 - authors:
   - Joanna S Amberger

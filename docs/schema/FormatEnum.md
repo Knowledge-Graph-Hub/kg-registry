@@ -30,6 +30,7 @@ URI: [kgr:FormatEnum](https://w3id.org/bridge2ai/data-sheets-schema/FormatEnum)
 | gff | None | The General Feature Format (GFF), a standard file format for describing genes... |
 | graphql | None | The GraphQL format, a query language for APIs and a runtime for executing tho... |
 | hdf5 | edam:3590 | The Hierarchical Data Format version 5 (HDF5) format, a file format and set o... |
+| hdt | https://www.w3.org/submissions/2011/SUBM-HDT-20110330/ | The HDT (Header, Dictionary, Triples) format, a compact binary serialization ... |
 | hmmer | edam:1370 | The HMMER profile hidden Markov model format, a text format for profile HMMs ... |
 | http | None | The Hypertext Transfer Protocol (HTTP) format |
 | java | None | The Java source code format, which is a text file containing Java code |
@@ -181,6 +182,13 @@ permissible_values:
       large amounts of data in a hierarchical structure, allowing for efficient access
       and manipulation.
     meaning: edam:3590
+  hdt:
+    text: hdt
+    description: The HDT (Header, Dictionary, Triples) format, a compact binary serialization for
+      RDF graphs that keeps the data compressed while supporting fast lookup and
+      querying. It is used for large RDF dumps, such as those served by Linked
+      Data Fragments servers.
+    meaning: https://www.w3.org/submissions/2011/SUBM-HDT-20110330/
   http:
     text: http
     description: The Hypertext Transfer Protocol (HTTP) format. This is a protocol

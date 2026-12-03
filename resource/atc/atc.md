@@ -679,13 +679,11 @@ products:
     source: tcrd
   product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-24: HTTP 404 error
-    when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
-    The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error when
+    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The
+    kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending
     relocation to a new home; no live download is currently available.'
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
-    when accessing file'
 - category: GraphProduct
   compression: targz
   description: KGX TSV transform of Anatomical Therapeutic Chemical Classification
@@ -913,10 +911,41 @@ products:
     source: sep-l1000
   product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-24: HTTP 404 error
-    when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
-    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error when
+    accessing file'
+- category: ProgrammingInterface
+  connection_url: https://annotator.transltr.io
+  description: Public, unauthenticated HTTP REST API for CURIE-based annotation of
+    biomedical entities (GET /curie/{curie}, batch POST /curie), annotation of all
+    nodes in a TRAPI message (POST /trapi), and PubMed publication metadata (/publications),
+    returning JSON. The product URL is the OpenAPI specification.
+  format: http
+  id: annotator.api
+  is_public: true
+  name: Translator Annotator API
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: annotator
+  - relation_type: prov:wasDerivedFrom
+    source: mygene
+  - relation_type: prov:wasDerivedFrom
+    source: mychem
+  - relation_type: prov:wasDerivedFrom
+    source: mydisease
+  - relation_type: prov:wasDerivedFrom
+    source: hp
+  - relation_type: prov:wasDerivedFrom
+    source: ncit
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: atc
+  - relation_type: prov:wasDerivedFrom
+    source: multiomics-kp
+  product_url: https://annotator.transltr.io/webapp/openapi.json
+  secondary_source:
+  - relation_type: prov:wasInfluencedBy
+    source: biothings
 semantic_farm_prefixes:
 - atc
 synonyms:

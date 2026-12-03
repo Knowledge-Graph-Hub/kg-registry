@@ -172,6 +172,10 @@ class FormatEnum(str, Enum):
     """
     The Hierarchical Data Format version 5 (HDF5) format, a file format and set of tools for managing complex data. It is designed to store and organize large amounts of data in a hierarchical structure, allowing for efficient access and manipulation.
     """
+    hdt = "hdt"
+    """
+    The HDT (Header, Dictionary, Triples) format, a compact binary serialization for RDF graphs that keeps the data compressed while supporting fast lookup and querying. It is used for large RDF dumps, such as those served by Linked Data Fragments servers.
+    """
     hmmer = "hmmer"
     """
     The HMMER profile hidden Markov model format, a text format for profile HMMs built and searched with the HMMER package. It is used for profile libraries such as Pfam-A.hmm and usually ends in .hmm.

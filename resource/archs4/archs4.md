@@ -380,10 +380,8 @@ products:
     source: sep-l1000
   product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-24: HTTP 404 error
-    when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
-    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error when
+    accessing file'
 - category: Product
   description: Downloadable Enrichr gene set libraries (more than 200 libraries across
     transcription, pathways, ontologies, diseases/drugs, cell types, crowd-contributed,
@@ -860,6 +858,46 @@ products:
     source: tcga
   product_file_size: 159129856
   product_url: https://bidd.group/CMAUP/downloadFiles/CMAUPv2.0_download_Transcriptomic_profiling_of_74_diseases.rar
+- category: GraphProduct
+  description: Statistically inferred genomic evidence graph connecting genes, gene
+    sets, inferred disease mechanisms, and human phenotypes. Gene sets are derived
+    from eleven NIH Common Fund programs (GlyGen, GTEx, IDG, IMPC/KOMP2, LINCS, MoTrPAC,
+    Bridge2AI, HuBMAP, Metabolomics Workbench, SenNet, and SPARC) and phenotype-gene
+    set relationships are computed with PIGEAN (Priors Inferred from GEne ANnotations).
+  format: http
+  id: digcfdekg.graph
+  name: CFDE REVEAL Knowledge Graph
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: digcfdekg
+  - relation_type: prov:hadPrimarySource
+    source: glygen
+  - relation_type: prov:hadPrimarySource
+    source: gtex
+  - relation_type: prov:hadPrimarySource
+    source: tcrd
+  - relation_type: prov:hadPrimarySource
+    source: impc
+  - relation_type: prov:hadPrimarySource
+    source: lincs
+  - relation_type: prov:hadPrimarySource
+    source: motrpac
+  - relation_type: prov:hadPrimarySource
+    source: bridge2ai
+  - relation_type: prov:hadPrimarySource
+    source: mw
+  - relation_type: prov:hadPrimarySource
+    source: sennet
+  - relation_type: prov:hadPrimarySource
+    source: sparc
+  product_url: https://cfdeknowledge.org/r/cfde_reveal
+  secondary_source:
+  - relation_type: prov:wasInfluencedBy
+    source: hubmap
+  - relation_type: prov:wasInfluencedBy
+    source: archs4
+  - relation_type: prov:wasInfluencedBy
+    source: msigdb
 publications:
 - authors:
   - Lachmann A

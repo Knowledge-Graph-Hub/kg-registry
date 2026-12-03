@@ -298,8 +298,13 @@ epa-aqs,active,PASS
 epa-echo,active,PASS
 epa-frs,active,PASS
 epa-ghg,active,PASS
+epa-icis-air,active,PASS
+epa-icis-npdes,active,PASS
+epa-nei,active,PASS
+epa-rcrainfo,active,PASS
 epa-sdwis,active,PASS
 epa-srs,active,PASS
+epa-tri,active,PASS
 epa-ucmr,active,PASS
 epd,active,PASS
 epigraphdb,active,PASS
@@ -631,6 +636,7 @@ nalt,active,PASS
 name-resolver,active,PASS
 namsnetwork,active,PASS
 nanopublications,active,PASS
+nasa-cmr,active,PASS
 nasa-gesdisc,active,PASS
 nasa-gesdisc-kg,active,PASS
 nasa-osdr,active,PASS
@@ -735,6 +741,7 @@ opendataphilly,active,PASS
 openfda,active,PASS
 openfema,active,PASS
 opengwas,active,PASS
+openminds,active,PASS
 openpredict,active,PASS
 openstreetmap,active,PASS
 opentargets,active,PASS
@@ -923,7 +930,6 @@ silva,active,PASS
 sio,active,PASS
 skm,active,PASS
 skos,active,PASS
-sldb,active,PASS
 slso,active,PASS
 smart,active,PASS
 smartapi,active,PASS
@@ -1122,6 +1128,7 @@ ghr,inactive,PASS
 glida,inactive,PASS
 greenclaims,inactive,PASS
 gro,inactive,PASS
+gwas-rocs,inactive,PASS
 habronattus,inactive,PASS
 hmchip,unresponsive,PASS
 homologene,inactive,PASS
@@ -1207,6 +1214,7 @@ sep,inactive,PASS
 sibo,orphaned,PASS
 sider,inactive,PASS
 simap,inactive,PASS
+sldb,inactive,PASS
 sopharm,inactive,PASS
 spliceai,inactive,PASS
 startgeo,inactive,PASS

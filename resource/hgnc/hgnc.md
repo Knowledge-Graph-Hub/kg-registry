@@ -3932,11 +3932,19 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: sldb
-  product_file_size: 36316
+  product_file_size: 399458
   product_url: https://raw.githubusercontent.com/monarch-initiative/SLDBGen/master/SL_data.tsv
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: hgnc
+  - relation_type: prov:wasInfluencedBy
+    source: ncbigene
+  - relation_type: prov:wasInfluencedBy
+    source: ensembl
+  - relation_type: prov:wasInfluencedBy
+    source: cellosaurus
+  - relation_type: prov:wasInfluencedBy
+    source: pubmed
 - category: GraphProduct
   description: The AOP-Wiki RDF dataset in RDF/Turtle, covering AOPs, key events,
     key event relationships, biological events, stressors and chemicals converted
