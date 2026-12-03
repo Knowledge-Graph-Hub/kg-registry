@@ -1,0 +1,98 @@
+# Curated Semantic Farm prefix decisions for util/populate_semantic_farm_prefixes.py.
+#
+# include: resource id -> prefixes always written, even if the match gate
+#          would not accept them (e.g. reviewed "likely" rows from
+#          reports/semantic_farm_candidates.tsv).
+# exclude: resource id -> prefixes never written or reported (reviewed
+#          non-matches, such as an id or acronym shared with an unrelated prefix).
+#
+# A prefix need not equal the KG-Registry id: our ids are page keys, not namespaces.
+include:
+  1000genomes:
+  - igsr
+  4dn:
+  - _4dn.biosource
+  - _4dn.replicate
+  aop-wiki:
+  - aop
+  candida-genome-database:
+  - cgd
+  catalogue-of-life:
+  - col
+  ccle:
+  - ccle
+  chemont:
+  - classyfire
+  clinicaltrialsgov:
+  - clinicaltrials
+  comptox-dashboard:
+  - comptox
+  dct:
+  - dcterms
+  eu-ctr:
+  - euclinicaltrials
+  gene-expression-omnibus:
+  - geo
+  iana-mediatype:
+  - iana.mediatype
+  inxight-drugs:
+  - ncats.drug
+  mgd:
+  - mgi
+  nif_cell:
+  - nif.cell
+  nif_dysfunction:
+  - nif.dysfunction
+  nif_grossanatomy:
+  - nif.grossanatomy
+  noncode:
+  - noncodev3
+  - noncodev4.gene
+  - noncodev4.rna
+  open-tree-of-life:
+  - otol
+  ordo:
+  - orphanet.ordo
+  orphanet:
+  - orpha
+  panorama-public:
+  - panorama
+  physiome-model-repository:
+  - pmr.exposure
+  - pmr.workspace
+  plant-reactome:
+  - plant_reactome
+  proteomexchange:
+  - px
+  prov-o:
+  - prov
+  snornadatabase:
+  - snornabase
+  sty:
+  - sty
+  swisslipid:
+  - slm
+  swissmodel:
+  - swiss-model
+  unichem:
+  - unichem
+  yeastract:
+  - yeastract
+exclude:
+  cameo:
+  - cameo  # ours is Conflict and Mediation Event Observation; SF cameo is Continuous Automated Model Evaluation
+  cohd:
+  - cohd  # ours is Columbia Open Health Data; SF cohd is MIMIC III
+  dct:
+  - dc  # ours is DCMI Terms (dcterms); dc is Dublin Core Elements 1.1
+  emap:
+  - emapa  # EMAP and EMAPA are different mouse anatomy ontologies
+  europepmc:
+  - pmc  # PubMed Central identifiers, not Europe PMC itself
+  geo:
+  - geo  # ours is the Geographical Entity Ontology; SF geo is NCBI GEO
+  glygen:
+  - glytoucan  # GlyTouCan is a separate glycan repository
+  gro:
+  - gro  # ours is Cereal Plant Gross Anatomy; SF gro is the Gene Regulation Ontology
+  - gramene.growthstage  # Gramene growth stages, not gross anatomy

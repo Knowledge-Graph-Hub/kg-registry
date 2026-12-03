@@ -174,6 +174,7 @@ clean-schema:
 clean-cache:
 	rm -f cache/obo_foundry_cache.yml cache/frink_registry_cache.yaml cache/kg_bioportal_cache.yaml cache/url_status_cache.yml cache/quality_url_status_cache.yml cache/publication_reference_validation.yml cache/kgregistry-infores.sssom.tsv cache/infores_catalog.yaml
 	rm -Rf cache/scicrunch_resolver
+	rm -f cache/semantic_farm_registry.json
 	@echo "✅ Cleared cache files"
 
 ### Directories:
@@ -297,6 +298,19 @@ populate-rrids-dry-run:
 # Write only the known seed RRIDs (no SciCrunch search)
 populate-rrids-seed:
 	$(RUN) python util/populate_rrids.py --seed-only
+
+# Populate Semantic Farm (https://semantic.farm) prefixes for resources
+# (sync step; not part of the build pipeline). Downloads the registry into
+# cache/semantic_farm_registry.json, writes semantic_farm_prefixes for gated
+# matches, and lists the rest in reports/semantic_farm_candidates.tsv.
+# Curated include/exclude pairs live in util/semantic_farm_overrides.yaml.
+.PHONY: populate-semantic-farm populate-semantic-farm-dry-run
+populate-semantic-farm:
+	$(RUN) python util/populate_semantic_farm_prefixes.py --force-download
+
+# Preview what Semantic Farm prefixes would be populated (dry run)
+populate-semantic-farm-dry-run:
+	$(RUN) python util/populate_semantic_farm_prefixes.py --dry-run
 
 # Retrieve file sizes for products with URLs and update product_file_size field
 # Use parallel version by default for speed (10x faster)

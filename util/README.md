@@ -56,6 +56,7 @@ These scripts have specialized functionality:
 - `populate_repositories.py` - Repository URL population
 - `populate_infores_ids.py` - Infores ID population
 - `populate_orcid.py` - ORCID population
+- `populate_semantic_farm_prefixes.py` - Semantic Farm (Bioregistry) prefix sync; curated pairs in `semantic_farm_overrides.yaml`, review list in `reports/semantic_farm_candidates.tsv` (`make populate-semantic-farm`)
 - `create_infores_stubs.py` - Stub resource creation
 
 ## Usage
