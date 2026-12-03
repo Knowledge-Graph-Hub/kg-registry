@@ -24,7 +24,7 @@ domains:
 - organisms
 homepage_url: https://www.candidagenome.org/
 id: candida-genome-database
-last_modified_date: '2026-10-21T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Candida Genome Database (CGD)
 products:
@@ -97,6 +97,8 @@ publications:
     identifiers and visualization of high throughput sequencing data'
   year: '2017'
 rrid: SCR_002036
+semantic_farm_prefixes:
+- cgd
 taxon:
 - NCBITaxon:5476
 - NCBITaxon:5478

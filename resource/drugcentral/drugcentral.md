@@ -14,7 +14,7 @@ domains:
 homepage_url: https://drugcentral.org/
 id: drugcentral
 infores_id: drugcentral
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -3873,5 +3873,7 @@ publications:
   title: 'DrugCentral: online drug compendium'
   year: '2017'
 rrid: SCR_015663
+semantic_farm_prefixes:
+- drugcentral
 ---
 DrugCentral

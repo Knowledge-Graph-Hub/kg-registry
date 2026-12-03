@@ -21,7 +21,7 @@ domains:
 - cell biology
 homepage_url: http://www.brenda-enzymes.org
 id: bto
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -647,6 +647,8 @@ publications:
     all organisms for enzyme sources'
   year: '2011'
 repository: https://github.com/BRENDA-Enzymes/BTO
+semantic_farm_prefixes:
+- bto
 ---
 ## Description
 

@@ -33,7 +33,7 @@ domains:
 homepage_url: https://dailymed.nlm.nih.gov/dailymed/
 id: dailymed
 infores_id: dailymed
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: DailyMed
 products:
@@ -479,6 +479,8 @@ products:
     source: dailymed
   product_file_size: 14477857
   product_url: https://precision.fda.gov/uniisearch/archive/latest/UNII_Data.zip
+semantic_farm_prefixes:
+- dailymed
 taxon:
 - NCBITaxon:9606
 ---

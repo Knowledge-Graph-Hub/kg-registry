@@ -18,7 +18,7 @@ domains:
 - anatomy and development
 homepage_url: http://4dx.embl.de/platy
 id: pd_st
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Platynereis stage ontology
 products: []
@@ -32,6 +32,8 @@ publications:
   - Detlev Arendt
   journal: Frontiers in Zoology
   year: '2010'
+semantic_farm_prefixes:
+- pd_st
 taxon:
 - NCBITaxon:6358
 use_instead:

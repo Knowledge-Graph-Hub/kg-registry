@@ -18,7 +18,7 @@ domains:
 - protein domains
 homepage_url: https://prosite.expasy.org/
 id: prosite
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -336,6 +336,8 @@ publications:
   title: New and continuing developments at PROSITE
   year: '2012'
 rrid: SCR_003457
+semantic_farm_prefixes:
+- prosite
 ---
 # PROSITE
 

@@ -20,7 +20,7 @@ domains:
 - clinical
 homepage_url: https://github.com/OGMS/ogms
 id: ogms
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -468,6 +468,8 @@ publications:
   title: Biomarkers in the Ontology for General Medical Science
   year: '2015'
 repository: https://github.com/OGMS/ogms
+semantic_farm_prefixes:
+- ogms
 taxon:
 - NCBITaxon:9606
 ---

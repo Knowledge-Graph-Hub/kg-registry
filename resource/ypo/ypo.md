@@ -16,11 +16,13 @@ domains:
 - phenotype
 homepage_url: http://www.yeastgenome.org/
 id: ypo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Yeast phenotypes
 products: []
 publications: []
+semantic_farm_prefixes:
+- ypo
 taxon:
 - NCBITaxon:4932
 use_instead:

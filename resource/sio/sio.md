@@ -19,7 +19,7 @@ domains:
 - information technology
 homepage_url: https://semanticscience.org/
 id: sio
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -185,6 +185,8 @@ publications:
     knowledge discovery
   year: '2014'
 repository: https://github.com/micheldumontier/semanticscience
+semantic_farm_prefixes:
+- sio
 synonyms:
 - SIO
 ---

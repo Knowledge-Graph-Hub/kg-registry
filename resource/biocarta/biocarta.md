@@ -21,7 +21,7 @@ domains:
 - biomedical
 homepage_url: https://www.biocarta.com/
 id: biocarta
-last_modified_date: '2026-10-27T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: BioCarta
 products:
@@ -242,6 +242,8 @@ products:
   warnings:
   - Downloads redirect unauthenticated users to the GSEA/MSigDB login page; registration
     is free but required for direct file access.
+semantic_farm_prefixes:
+- biocarta.pathway
 synonyms:
 - BioCarta Pathways
 ---

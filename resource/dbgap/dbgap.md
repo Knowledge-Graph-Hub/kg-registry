@@ -26,7 +26,7 @@ domains:
 fairsharing_id: FAIRsharing.88v2k0
 homepage_url: https://www.ncbi.nlm.nih.gov/gap/
 id: dbgap
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ncbi.nlm.nih.gov/home/about/policies/
@@ -688,6 +688,8 @@ publications:
   title: 'NCBI’s Database of Genotypes and Phenotypes: dbGaP'
   year: '2014'
 rrid: SCR_002709
+semantic_farm_prefixes:
+- dbgap
 synonyms:
 - database of Genotypes and Phenotypes
 - NCBI dbGaP

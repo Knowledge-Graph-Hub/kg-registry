@@ -22,7 +22,7 @@ domains:
 - biomedical
 homepage_url: https://panoramaweb.org/public.url
 id: panorama-public
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -302,6 +302,8 @@ publications:
   year: '2018'
 repository: https://github.com/LabKey/MacCossLabModules
 rrid: SCR_017136
+semantic_farm_prefixes:
+- panorama
 synonyms:
 - PanoramaWeb Public
 ---

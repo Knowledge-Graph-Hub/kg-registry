@@ -28,7 +28,7 @@ domains:
 homepage_url: https://www.orphadata.com/ordo/
 id: ordo
 infores_id: ordo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -982,6 +982,8 @@ publications:
   preferred: true
   title: 'ORDO: An Ontology Connecting Rare Disease, Epidemiology and Genetic Data'
   year: '2014'
+semantic_farm_prefixes:
+- orphanet.ordo
 taxon:
 - NCBITaxon:9606
 ---

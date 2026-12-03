@@ -21,7 +21,7 @@ domains:
 - biomedical
 homepage_url: https://www.ncbi.nlm.nih.gov/biosample/
 id: biosample
-last_modified_date: '2026-10-27T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ncbi.nlm.nih.gov/home/about/policies/
@@ -229,6 +229,8 @@ publications:
   title: 'BioProject and BioSample databases at NCBI: facilitating capture and organization
     of metadata'
   year: '2012'
+semantic_farm_prefixes:
+- biosample
 synonyms:
 - BioSample
 ---

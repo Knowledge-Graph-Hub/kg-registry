@@ -16,7 +16,7 @@ domains:
 homepage_url: https://www.ensembl.org
 id: ensembl
 infores_id: ensembl-gene
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://www.apache.org/licenses/LICENSE-2.0
@@ -4343,6 +4343,8 @@ publications:
   year: '2025'
 repository: https://github.com/Ensembl/
 rrid: SCR_006766
+semantic_farm_prefixes:
+- ensembl
 taxon:
 - NCBITaxon:10116
 - NCBITaxon:9606

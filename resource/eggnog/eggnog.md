@@ -9,7 +9,7 @@ domains:
 - molecular evolution
 homepage_url: https://eggnogdb.org/
 id: eggnog
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: eggNOG
 products:
@@ -1060,6 +1060,8 @@ publications:
   preferred: true
   title: 'eggNOG 6.0: enabling comparative genomics across 12,535 organisms'
   year: '2023'
+semantic_farm_prefixes:
+- eggnog
 synonyms:
 - eggNOG
 - 'Evolutionary Genealogy of Genes: Non-supervised Orthologous Groups'

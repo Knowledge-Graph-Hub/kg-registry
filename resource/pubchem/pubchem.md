@@ -20,7 +20,7 @@ domains:
 homepage_url: https://pubchem.ncbi.nlm.nih.gov/
 id: pubchem
 infores_id: pubchem
-last_modified_date: '2026-07-14T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ncbi.nlm.nih.gov/home/about/policies/
@@ -4242,6 +4242,29 @@ publications:
   year: '2019'
 repository: https://github.com/ncbi/datasets
 rrid: SCR_004742
+semantic_farm_prefixes:
+- pubchem.anatomy
+- pubchem.author
+- pubchem.cell
+- pubchem.classification
+- pubchem.compound
+- pubchem.conserveddomain
+- pubchem.cooccurrence
+- pubchem.descriptor
+- pubchem.disease
+- pubchem.element
+- pubchem.endpoint
+- pubchem.grant
+- pubchem.journal
+- pubchem.measuregroup
+- pubchem.organization
+- pubchem.pathway
+- pubchem.protein
+- pubchem.reference
+- pubchem.source
+- pubchem.substance
+- pubchem.synonym
+- pubchem.vocabulary
 ---
 PubChem is a database of chemical molecules and their activities against biological assays maintained by the National Center for Biotechnology Information (NCBI), a component of the National Library of Medicine, which is part of the United States National Institutes of Health (NIH).
 

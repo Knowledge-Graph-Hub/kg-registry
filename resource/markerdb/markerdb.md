@@ -20,7 +20,7 @@ domains:
 - clinical
 homepage_url: https://markerdb.ca/
 id: markerdb
-last_modified_date: '2026-11-30T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-nc/4.0/
@@ -890,6 +890,8 @@ publications:
   title: 'MarkerDB: an online database of molecular biomarkers'
   year: '2021'
 rrid: SCR_026817
+semantic_farm_prefixes:
+- markerdb
 ---
 # MarkerDB
 

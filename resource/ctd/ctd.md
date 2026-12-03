@@ -16,7 +16,7 @@ domains:
 homepage_url: https://ctdbase.org/
 id: ctd
 infores_id: ctd
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://ctdbase.org/about/legal.jsp
@@ -5613,6 +5613,10 @@ publications:
   preferred: true
   title: 'Comparative Toxicogenomics Database''s 20th anniversary: update 2025'
   year: '2025'
+semantic_farm_prefixes:
+- ctd.chemical
+- ctd.disease
+- ctd.gene
 taxon:
 - NCBITaxon:9606
 ---

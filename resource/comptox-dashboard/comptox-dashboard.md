@@ -31,7 +31,7 @@ domains:
 - public health
 homepage_url: https://comptox.epa.gov/dashboard
 id: comptox-dashboard
-last_modified_date: '2026-10-19T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: ''
@@ -215,6 +215,8 @@ publications:
   title: 'The CompTox Chemistry Dashboard: a community data resource for environmental
     chemistry'
   year: '2017'
+semantic_farm_prefixes:
+- comptox
 synonyms:
 - CompTox Chemistry Dashboard
 ---

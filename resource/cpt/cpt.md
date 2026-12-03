@@ -21,7 +21,7 @@ domains:
 fairsharing_id: FAIRsharing.wpxab1
 homepage_url: https://www.ama-assn.org/practice-management/cpt
 id: cpt
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ama-assn.org/about/terms-use
@@ -127,6 +127,8 @@ products:
     source: cpt
   product_file_size: 977
   product_url: https://w3id.org/biopragmatics/resources/cpt/cpt.sssom.tsv
+semantic_farm_prefixes:
+- cpt
 ---
 # Current Procedural Terminology
 

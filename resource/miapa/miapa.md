@@ -19,7 +19,7 @@ domains:
 - genomics
 homepage_url: http://www.evoio.org/wiki/MIAPA
 id: miapa
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -89,6 +89,8 @@ publications:
   year: '2006'
 repository: https://github.com/evoinfo/miapa
 rrid: SCR_003777
+semantic_farm_prefixes:
+- miapa
 ---
 ## Description
 

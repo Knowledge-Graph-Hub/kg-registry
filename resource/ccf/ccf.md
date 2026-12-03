@@ -23,7 +23,7 @@ domains:
 - biomedical
 homepage_url: https://humanatlas.io/ccf-ontology
 id: ccf
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -225,6 +225,8 @@ publications:
   preferred: true
   title: Anatomical structures, cell types and biomarkers of the Human Reference Atlas
   year: '2021'
+semantic_farm_prefixes:
+- ccf
 ---
 ## Description
 

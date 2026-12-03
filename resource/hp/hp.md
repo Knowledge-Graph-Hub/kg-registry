@@ -27,7 +27,7 @@ domains:
 homepage_url: http://www.human-phenotype-ontology.org/
 id: hp
 infores_id: hpo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://hpo.jax.org/app/license
@@ -7778,6 +7778,8 @@ publications:
   year: '2019'
 repository: https://github.com/obophenotype/human-phenotype-ontology
 rrid: SCR_006016
+semantic_farm_prefixes:
+- hp
 taxon:
 - NCBITaxon:9606
 ---

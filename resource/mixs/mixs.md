@@ -24,7 +24,7 @@ domains:
 - microbiology
 homepage_url: https://w3id.org/mixs
 id: mixs
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -58,5 +58,7 @@ products:
   product_file_size: 215427
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.08.02-6/MIXS.tar.gz
 repository: https://github.com/GenomicsStandardsConsortium/mixs
+semantic_farm_prefixes:
+- mixs
 ---
 mixs

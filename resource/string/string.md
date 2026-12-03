@@ -21,7 +21,7 @@ domains:
 homepage_url: https://string-db.org/
 id: string
 infores_id: string
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -5768,6 +5768,8 @@ publications:
   title: The STRING database in 2023 - protein-protein association networks and functional
     enrichment analyses for any sequenced genome of interest
   year: '2023'
+semantic_farm_prefixes:
+- string
 version: '12.0'
 ---
 # STRING - Protein-Protein Interaction Networks

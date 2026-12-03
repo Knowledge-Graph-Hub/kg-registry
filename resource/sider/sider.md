@@ -22,7 +22,7 @@ domains:
 homepage_url: http://sideeffects.embl.de/
 id: sider
 infores_id: sider
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-nc-sa/4.0/
@@ -2790,6 +2790,9 @@ publications:
   title: A side effect resource to capture phenotypic effects of drugs
   year: '2010'
 rrid: SCR_004321
+semantic_farm_prefixes:
+- sider.drug
+- sider.effect
 warnings:
 - The last release for this resource was on October 21, 2015.
 ---

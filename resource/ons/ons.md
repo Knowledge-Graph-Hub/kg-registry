@@ -19,7 +19,7 @@ domains:
 - nutrition
 homepage_url: https://github.com/enpadasi/Ontology-for-Nutritional-Studies
 id: ons
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -115,6 +115,8 @@ publications:
     studies in nutrition'
   year: '2018'
 repository: https://github.com/enpadasi/Ontology-for-Nutritional-Studies
+semantic_farm_prefixes:
+- ons
 ---
 ## Description
 

@@ -18,7 +18,7 @@ domains:
 - systems biology
 homepage_url: https://biofactoid.org/
 id: biofactoid
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -395,6 +395,8 @@ publications:
   year: '2021'
 repository: https://github.com/PathwayCommons/factoid
 rrid: SCR_021011
+semantic_farm_prefixes:
+- biofactoid
 synonyms:
 - Factoid
 tags:

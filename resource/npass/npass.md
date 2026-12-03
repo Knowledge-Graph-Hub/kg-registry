@@ -17,7 +17,7 @@ domains:
 - natural products
 homepage_url: https://bidd.group/NPASS/
 id: npass
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: NPASS
 publications:
@@ -174,6 +174,8 @@ products:
     source: npass
   product_file_size: 833693
   product_url: https://w3id.org/biopragmatics/resources/npass/npass.sssom.tsv
+semantic_farm_prefixes:
+- npass
 ---
 # NPASS
 

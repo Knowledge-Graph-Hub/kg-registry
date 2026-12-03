@@ -16,7 +16,7 @@ domains:
 - genomics
 homepage_url: https://genome.ucsc.edu/
 id: ucsc
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://genome.ucsc.edu/license/
@@ -800,6 +800,8 @@ publications:
   title: The human genome browser at UCSC
   year: '2002'
 rrid: SCR_005780
+semantic_farm_prefixes:
+- ucsc
 ---
 # UCSC Genome Browser
 

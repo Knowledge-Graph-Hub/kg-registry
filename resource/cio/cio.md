@@ -19,7 +19,7 @@ domains:
 - information technology
 homepage_url: https://github.com/BgeeDB/confidence-information-ontology
 id: cio
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -83,6 +83,8 @@ publications:
     confidence in annotations'
   year: '2015'
 repository: https://github.com/BgeeDB/confidence-information-ontology
+semantic_farm_prefixes:
+- cio
 ---
 ## Description
 

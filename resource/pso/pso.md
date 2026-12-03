@@ -22,7 +22,7 @@ domains:
 - plants
 homepage_url: https://github.com/Planteome/plant-stress-ontology
 id: pso
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -97,6 +97,8 @@ publications:
     plant genomics and phenomics.'
   year: '2018'
 repository: https://github.com/Planteome/plant-stress-ontology
+semantic_farm_prefixes:
+- pso
 ---
 ## Description
 

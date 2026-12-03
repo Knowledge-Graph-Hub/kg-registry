@@ -22,7 +22,7 @@ domains:
 - food
 homepage_url: https://github.com/pcastellanoescuder/FoodBiomarkerOntology
 id: fobi
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -84,6 +84,8 @@ publications:
   title: 'The fobitools framework: the first steps towards food enrichment analysis'
   year: '2021'
 repository: https://github.com/pcastellanoescuder/FoodBiomarkerOntology
+semantic_farm_prefixes:
+- fobi
 ---
 ## Description
 

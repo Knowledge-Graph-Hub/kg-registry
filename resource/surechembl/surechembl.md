@@ -14,7 +14,7 @@ domains:
 - literature
 homepage_url: https://www.surechembl.org/
 id: surechembl
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -452,6 +452,8 @@ publications:
   preferred: true
   title: 'SureChEMBL: a large-scale, chemically annotated patent document database'
   year: '2016'
+semantic_farm_prefixes:
+- surechembl
 ---
 # SureChEMBL
 

@@ -28,7 +28,7 @@ domains:
 - clinical
 homepage_url: https://hpscreg.eu/
 id: hpscreg
-last_modified_date: '2026-10-19T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://hpscreg.eu/terms
@@ -94,6 +94,8 @@ publications:
   journal: Cell Proliferation
   title: 'Human pluripotent stem cell registry: Operations, role and current directions'
   year: '2022'
+semantic_farm_prefixes:
+- hpscreg
 ---
 # Human Pluripotent Stem Cell Registry (hPSCreg)
 

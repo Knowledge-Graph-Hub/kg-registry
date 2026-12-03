@@ -33,7 +33,7 @@ domains:
 homepage_url: https://www.snomed.org/
 id: snomedct
 infores_id: snomedct
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.snomed.org/snomed-ct/get-snomed
@@ -1371,6 +1371,8 @@ products:
     source: cl
   product_url: https://stars.renci.org/var/babel_outputs/latest/compendia/
 repository: https://browser.ihtsdotools.org/
+semantic_farm_prefixes:
+- snomedct
 taxon:
 - NCBITaxon:9606
 ---

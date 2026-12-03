@@ -16,7 +16,7 @@ domains:
 - chemistry and biochemistry
 homepage_url: https://obofoundry.org/ontology/lipro.html
 id: lipro
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Lipid Ontology
 products:
@@ -66,6 +66,8 @@ publications:
   title: Prototype semantic infrastructure for automated small molecule classification
     and annotation in lipidomics
   year: '2011'
+semantic_farm_prefixes:
+- lipro
 ---
 ## Description
 

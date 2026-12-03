@@ -17,7 +17,7 @@ domains:
 - neuroscience
 homepage_url: http://neuinfo.org/
 id: nif_dysfunction
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: NIF Dysfunction
 products:
@@ -54,6 +54,8 @@ products:
   product_file_size: 1077
   product_url: https://raw.githubusercontent.com/SciCrunch/NIF-Ontology/master/ttl/nif.ttl
 publications: []
+semantic_farm_prefixes:
+- nif.dysfunction
 use_instead:
 - doid
 ---

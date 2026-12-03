@@ -20,7 +20,7 @@ domains:
 - protein interactions
 homepage_url: https://mips.helmholtz-muenchen.de/corum/
 id: corum
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-nc/4.0/
@@ -1483,6 +1483,8 @@ publications:
   title: 'CORUM: the comprehensive resource of mammalian protein complexes—2009'
   year: '2010'
 repository: https://mips.helmholtz-muenchen.de/corum/download
+semantic_farm_prefixes:
+- corum
 taxon:
 - NCBITaxon:40674
 - NCBITaxon:10090

@@ -23,7 +23,7 @@ domains:
 - human populations
 homepage_url: https://ebispot.github.io/hancestro/
 id: hancestro
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -445,6 +445,8 @@ publications:
     studies, with application to the NHGRI-EBI GWAS Catalog
   year: '2018'
 repository: https://github.com/EBISPOT/hancestro
+semantic_farm_prefixes:
+- hancestro
 ---
 ## Description
 

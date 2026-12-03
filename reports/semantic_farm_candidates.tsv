@@ -1,0 +1,819 @@
+resource_id	resource_name	status	prefix	prefix_name	evidence	homepage_url	prefix_homepage	semantic_farm_url
+bila	Bilateria anatomy	deprecated	bila	Bilateria anatomy	id,homepage_host,obofoundry,name	http://4dx.embl.de/4DXpress	http://4dx.embl.de/4DXpress	https://semantic.farm/registry/bila
+bind	Biomolecular Interaction Network Database (BIND)	deprecated	bind	Biomolecular Interaction Network Databank	id,homepage_host	http://bind.ca	http://bind.ca	https://semantic.farm/registry/bind
+chembank	ChemBank	deprecated	chembank	ChemBank	id,name	http://chembank.broadinstitute.org/	http://chembank.broad.harvard.edu	https://semantic.farm/registry/chembank
+cmf	CranioMaxilloFacial ontology	deprecated	cmf	CranioMaxilloFacial ontology	id,obofoundry,name	https://code.google.com/p/craniomaxillofacial-ontology/	https://code.google.com/p/craniomaxillofacial-ontology/	https://semantic.farm/registry/cmf
+dc	Dublin Core Metadata Terms	deprecated	dc	Dublin Core Elements (1.1)	id,homepage_host	https://www.dublincore.org/	https://www.dublincore.org/specifications/dublin-core/dcmi-terms	https://semantic.farm/registry/dc
+dolce	DOLCE	deprecated	dolce	Descriptive Ontology for Linguistic and Cognitive Engineering	id,homepage_host,name	http://www.loa.istc.cnr.it/dolce/overview.html	http://www.loa.istc.cnr.it/dolce/overview.html	https://semantic.farm/registry/dolce
+fma	Foundational Model of Anatomy Ontology	deprecated	fma	Foundational Model of Anatomy	id,homepage_host,repository,obofoundry,name	http://si.washington.edu/projects/fma	http://si.washington.edu/projects/fma	https://semantic.farm/registry/fma
+kegg	KEGG	deprecated	kegg	Kyoto Encyclopedia of Genes and Genomes	id,name	https://www.genome.jp/kegg/	http://www.kegg.jp/	https://semantic.farm/registry/kegg
+ogi	Ontology for genetic interval	deprecated	ogi	Ontology for genetic interval	id,obofoundry,name	https://code.google.com/p/ontology-for-genetic-interval/	https://code.google.com/archive/p/ontology-for-genetic-interval	https://semantic.farm/registry/ogi
+pir	Protein Information Resource	deprecated	pir	Protein Information Resource	id,homepage_host,name	https://proteininformationresource.org/	https://proteininformationresource.org	https://semantic.farm/registry/pir
+pubchem	PubChem	deprecated	pubchem.nbr	PubChem neighbor	id_family,homepage_host	https://pubchem.ncbi.nlm.nih.gov/	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.nbr
+redfly	REDfly	deprecated	redfly	Regulatory Elements Database for Drosophila	id,homepage_host	https://redfly.ccr.buffalo.edu/	http://redfly.ccr.buffalo.edu	https://semantic.farm/registry/redfly
+tred	Transcriptional Regulatory Element Database	deprecated	tred	Transcriptional Regulatory Element Database	id,homepage_host,name	https://rulai.cshl.edu/TRED/	http://rulai.cshl.edu/TRED	https://semantic.farm/registry/tred
+upa	Unipathway	deprecated	upa	Unipathway	id,repository,obofoundry,name	https://github.com/geneontology/unipathway	https://github.com/geneontology/unipathway	https://semantic.farm/registry/upa
+5srrnadb	5SRNAdb	candidate	mirex	mirEX	homepage_host	http://www.combio.pl/rrna/	http://comgen.pl/mirex/?page=home	https://semantic.farm/registry/mirex
+aberowl	AberOWL	candidate	faldo	Feature Annotation Location Description Ontology	homepage_host	https://aber-owl.net/	http://biohackathon.org/resource/faldo	https://semantic.farm/registry/faldo
+achilles	Project Achilles	candidate	depmap	DepMap Cell Lines	homepage_host	https://depmap.org/portal/achilles/	https://depmap.org/portal	https://semantic.farm/registry/depmap
+afcs	Alliance for Cellular Signaling	candidate	biosystems	BioSystems	homepage_host	https://web.archive.org/web/20220315092731/http://www.signaling-gateway.org/molecule/	https://www.ncbi.nlm.nih.gov/Structure/biosystems/docs/biosystems_about.html	https://semantic.farm/registry/biosystems
+afcs	Alliance for Cellular Signaling	candidate	csp	Computer Retrieval of Information on Science Projects Thesaurus	homepage_host	https://web.archive.org/web/20220315092731/http://www.signaling-gateway.org/molecule/	https://web.archive.org/web/20091223034048/http://crisp.cit.nih.gov/Thesaurus/index.htm	https://semantic.farm/registry/csp
+afcs	Alliance for Cellular Signaling	candidate	gainesville.core	Gainesville Core Ontology	homepage_host	https://web.archive.org/web/20220315092731/http://www.signaling-gateway.org/molecule/	http://ontologies.makolab.com/gc06/gc.html	https://semantic.farm/registry/gainesville.core
+afcs	Alliance for Cellular Signaling	candidate	legacy.capcldb	Prostate Cancer Cell Line Database	homepage_host	https://web.archive.org/web/20220315092731/http://www.signaling-gateway.org/molecule/	https://web.archive.org/web/20150602153556/http://capcelllines.ca:80	https://semantic.farm/registry/legacy.capcldb
+afcs	Alliance for Cellular Signaling	candidate	rec	Recommendation Ontology	homepage_host	https://web.archive.org/web/20220315092731/http://www.signaling-gateway.org/molecule/	https://web.archive.org/web/20250105164652/https://smiy.sourceforge.net/rec/spec/recommendationontology.html	https://semantic.farm/registry/rec
+afo	Allotrope Foundation Ontology	candidate	allotrope.equipment	Allotrope equipment	homepage_host	https://www.allotrope.org/product-releases	https://www.allotrope.org	https://semantic.farm/registry/allotrope.equipment
+afo	Allotrope Foundation Ontology	candidate	allotrope.process	Allotrope process	homepage_host	https://www.allotrope.org/product-releases	https://www.allotrope.org	https://semantic.farm/registry/allotrope.process
+afo	Allotrope Foundation Ontology	candidate	allotrope.quality	Allotrope quality	homepage_host	https://www.allotrope.org/product-releases	https://www.allotrope.org	https://semantic.farm/registry/allotrope.quality
+afo	Allotrope Foundation Ontology	candidate	allotrope.result	Allotrope result	homepage_host	https://www.allotrope.org/product-releases	https://www.allotrope.org	https://semantic.farm/registry/allotrope.result
+afo	Allotrope Foundation Ontology	candidate	allotrope.role	Allotrope role	homepage_host	https://www.allotrope.org/product-releases	https://www.allotrope.org	https://semantic.farm/registry/allotrope.role
+agrovoc	AGROVOC	candidate	fao.asfis	Aquatic Sciences and Fisheries Information System	homepage_host	https://www.fao.org/agrovoc	https://www.fao.org/fishery/en/collection/asfis/en	https://semantic.farm/registry/fao.asfis
+agrovoc	AGROVOC	candidate	gsfa	General Standard for Food Additives Online Database	homepage_host	https://www.fao.org/agrovoc	http://www.fao.org/gsfaonline	https://semantic.farm/registry/gsfa
+alliance	Alliance of Genome Resources	candidate	agrkb	Alliance of Genome Resources Knowledge Base	homepage_host	https://www.alliancegenome.org/	https://www.alliancegenome.org	https://semantic.farm/registry/agrkb
+alliance	Alliance of Genome Resources	candidate	flybase	FlyBase Gene	homepage_host	https://www.alliancegenome.org/	https://bioentity.link/	https://semantic.farm/registry/flybase
+aop-wiki	AOP-Wiki	candidate	aop.events	AOPWiki (Key Event)	homepage_host	https://aopwiki.org/	https://aopwiki.org/	https://semantic.farm/registry/aop.events
+aop-wiki	AOP-Wiki	candidate	aop.relationships	AOPWiki (Key Event Relationship)	homepage_host	https://aopwiki.org/	https://aopwiki.org/	https://semantic.farm/registry/aop.relationships
+aop-wiki	AOP-Wiki	candidate	aop.stressor	AOPWiki (Stressor)	homepage_host	https://aopwiki.org/	https://aopwiki.org/	https://semantic.farm/registry/aop.stressor
+apo	Ascomycete phenotype ontology	candidate	fao	Fungal gross anatomy	homepage_host	http://www.yeastgenome.org/	https://github.com/obophenotype/fungal-anatomy-ontology/	https://semantic.farm/registry/fao
+apo	Ascomycete phenotype ontology	candidate	sgd	Saccharomyces Genome Database	homepage_host	http://www.yeastgenome.org/	https://www.yeastgenome.org/	https://semantic.farm/registry/sgd
+apo	Ascomycete phenotype ontology	candidate	sgd.pathways	Saccharomyces genome database pathways	homepage_host	http://www.yeastgenome.org/	http://pathway.yeastgenome.org/	https://semantic.farm/registry/sgd.pathways
+apo	Ascomycete phenotype ontology	candidate	ypo	Yeast Phenotype Ontology	homepage_host	http://www.yeastgenome.org/	http://www.yeastgenome.org/	https://semantic.farm/registry/ypo
+arrayexpress	ArrayExpress	candidate	arrayexpress.platform	ArrayExpress Platform	id_family	https://www.ebi.ac.uk/biostudies/arrayexpress	https://www.ebi.ac.uk/arrayexpress/	https://semantic.farm/registry/arrayexpress.platform
+ato	Amphibian taxonomy	candidate	aao	Amphibian gross anatomy	homepage_host	http://www.amphibanat.org	http://github.com/seger/aao	https://semantic.farm/registry/aao
+atom	ATOM	candidate	atom	Atom Syndication Format	id	https://doi.org/10.1109/BIBM47256.2019.8983062	https://validator.w3.org/feed/docs/rfc4287.html	https://semantic.farm/registry/atom
+bfo	Basic Formal Ontology	candidate	dideo	Drug-drug Interaction and Drug-drug Interaction Evidence Ontology	homepage_host	http://ifomis.org/bfo/	https://github.com/DIDEO/DIDEO	https://semantic.farm/registry/dideo
+bfo	Basic Formal Ontology	candidate	geogeo	Geographical Entity Ontology	homepage_host	http://ifomis.org/bfo/	https://github.com/ufbmi/geographical-entity-ontology/wiki	https://semantic.farm/registry/geogeo
+bgee	Bgee - Gene Expression Database	candidate	bgee.family	Bgee family	id_family	https://www.bgee.org/	http://bgee.unil.ch/bgee/bgee	https://semantic.farm/registry/bgee.family
+bgee	Bgee - Gene Expression Database	candidate	bgee.organ	Bgee organ	id_family	https://www.bgee.org/	http://bgee.unil.ch/bgee/bgee	https://semantic.farm/registry/bgee.organ
+bgee	Bgee - Gene Expression Database	candidate	bgee.stage	Bgee stage	id_family	https://www.bgee.org/	http://bgee.unil.ch/bgee/bgee	https://semantic.farm/registry/bgee.stage
+bgee	Bgee - Gene Expression Database	candidate	hog	Homologous Organ Groups	homepage_host	https://www.bgee.org/	https://bgee.org/bgee/bgee?page=documentation#sectionHomologyRelationships	https://semantic.farm/registry/hog
+bgee	Bgee - Gene Expression Database	candidate	hom	Homology Ontology	homepage_host	https://www.bgee.org/	https://github.com/BgeeDB/homology-ontology	https://semantic.farm/registry/hom
+bgee	Bgee - Gene Expression Database	candidate	vhog	Vertebrate Homologous Organ Group Ontology	homepage_host	https://www.bgee.org/	http://bioportal.bioontology.org/ontologies/VHOG?p=summary	https://semantic.farm/registry/vhog
+bila	Bilateria anatomy	candidate	pd_st	Platynereis stage ontology	homepage_host	http://4dx.embl.de/4DXpress	http://4dx.embl.de/platy	https://semantic.farm/registry/pd_st
+bio2rdf	Bio2RDF (Linked Biomedical RDF Network)	candidate	affy.probeset	Affymetrix Probeset	homepage_host	https://bio2rdf.org	http://bio2rdf.org	https://semantic.farm/registry/affy.probeset
+biocyc	BioCyc	candidate	ecocyc	EcoCyc	homepage_host	https://biocyc.org/	https://ecocyc.org/	https://semantic.farm/registry/ecocyc
+biocyc	BioCyc	candidate	metacyc.compound	MetaCyc Compound	homepage_host	https://biocyc.org/	https://metacyc.org	https://semantic.farm/registry/metacyc.compound
+biodivportal	BiodivPortal	candidate	gfbio.biobank		homepage_host	https://biodivportal.gfbio.org/	https://biodivportal.gfbio.org/ontologies/BIOBANK	https://semantic.farm/registry/gfbio.biobank
+biodivportal	BiodivPortal	candidate	gfbio.biol		homepage_host	https://biodivportal.gfbio.org/	https://biodivportal.gfbio.org/ontologies/BIOL	https://semantic.farm/registry/gfbio.biol
+biodivportal	BiodivPortal	candidate	gfbio.botany		homepage_host	https://biodivportal.gfbio.org/	https://biodivportal.gfbio.org/ontologies/BOTANY	https://semantic.farm/registry/gfbio.botany
+biodivportal	BiodivPortal	candidate	gfbio.iho		homepage_host	https://biodivportal.gfbio.org/	https://biodivportal.gfbio.org/ontologies/IHO	https://semantic.farm/registry/gfbio.iho
+biomarker	BiomarkerKB	candidate	biomarkerkb.biomarker	Biomarker Knowledgebase - Biomarker	homepage_host	https://biomarkerkb.org/	https://biomarkerkb.org	https://semantic.farm/registry/biomarkerkb.biomarker
+biomarker	BiomarkerKB	candidate	biomarkerkb.canonical	Biomarker Knowledgebase - Canonical Biomarker	homepage_host	https://biomarkerkb.org/	https://biomarkerkb.org	https://semantic.farm/registry/biomarkerkb.canonical
+biomarkerkg	BiomarkerKB KG	candidate	biomarkerkb.biomarker	Biomarker Knowledgebase - Biomarker	homepage_host	https://biomarkerkb.org/	https://biomarkerkb.org	https://semantic.farm/registry/biomarkerkb.biomarker
+biomarkerkg	BiomarkerKB KG	candidate	biomarkerkb.canonical	Biomarker Knowledgebase - Canonical Biomarker	homepage_host	https://biomarkerkb.org/	https://biomarkerkb.org	https://semantic.farm/registry/biomarkerkb.canonical
+biomodels	BioModels	candidate	biomodels.kisao	Kinetic Simulation Algorithm Ontology	id_family	https://www.ebi.ac.uk/biomodels/	https://github.com/SED-ML/KiSAO	https://semantic.farm/registry/biomodels.kisao
+biomodels	BioModels	candidate	biomodels.teddy	Terminology for Description of Dynamics	id_family	https://www.ebi.ac.uk/biomodels/	http://teddyontology.sourceforge.net/	https://semantic.farm/registry/biomodels.teddy
+biomodels	BioModels	candidate	biomodels.vocabulary	SBML RDF Vocabulary	id_family	https://www.ebi.ac.uk/biomodels/	http://biomodels.net/rdf/vocabulary.rdf	https://semantic.farm/registry/biomodels.vocabulary
+bioplanet	BioPlanet	candidate	ncats.bioplanet	National Center for Advancing Translation Sciences BioPlanet	homepage_host	https://tripod.nih.gov/bioplanet/	https://tripod.nih.gov/bioplanet	https://semantic.farm/registry/ncats.bioplanet
+bioportal	BioPortal	candidate	bioportal.bof	Biodiversity Ontology	id_family	https://bioportal.bioontology.org/	https://bioportal.bioontology.org/ontologies/BOF	https://semantic.farm/registry/bioportal.bof
+bioportal	BioPortal	candidate	bioportal.geospecies	GeoSpecies Ontology	id_family	https://bioportal.bioontology.org/	http://lod.geospecies.org	https://semantic.farm/registry/bioportal.geospecies
+bioportal	BioPortal	candidate	bioportal.pae	Plant Anatomy	id_family	https://bioportal.bioontology.org/	http://www.plantontology.org	https://semantic.farm/registry/bioportal.pae
+bioregistry	Bioregistry	candidate	bioregistry.collection	Bioregistry Collections	id_family	https://bioregistry.io/	https://bioregistry.io/collection	https://semantic.farm/registry/bioregistry.collection
+bioregistry	Bioregistry	candidate	bioregistry.registry	Bioregistry Metaregistry	id_family	https://bioregistry.io/	https://bioregistry.io/metaregistry	https://semantic.farm/registry/bioregistry.registry
+bioregistry	Bioregistry	candidate	bioregistry.schema	Bioregistry Schema	id_family	https://bioregistry.io/	https://bioregistry.io/schema	https://semantic.farm/registry/bioregistry.schema
+brenda	BRENDA	candidate	brenda.ligand	BRENDA Ligand	id_family	https://www.brenda-enzymes.org/	https://www.brenda-enzymes.de/ligand.php	https://semantic.farm/registry/brenda.ligand
+brenda	BRENDA	candidate	brenda.ligandgroup	BRENDA Ligand Group	id_family	https://www.brenda-enzymes.org/	https://www.brenda-enzymes.de/ligand.php	https://semantic.farm/registry/brenda.ligandgroup
+brenda	BRENDA	candidate	bto	BRENDA Tissue Ontology	homepage_host	https://www.brenda-enzymes.org/	http://www.brenda-enzymes.org	https://semantic.farm/registry/bto
+bto	BRENDA tissue / enzyme source	candidate	brenda	BRENDA Enzyme	homepage_host	http://www.brenda-enzymes.org	https://www.brenda-enzymes.org/	https://semantic.farm/registry/brenda
+bv-brc	Bacterial and Viral Bioinformatics Resource Center	candidate	brc.genome	Bacterial and Viral Bioinformatics Resource Center genome	homepage_host	https://www.bv-brc.org/	https://www.bv-brc.org	https://semantic.farm/registry/brc.genome
+cabi-isc	CABI Invasive Species Compendium	candidate	cabi	CABI Digital Library	homepage_host	https://www.cabidigitallibrary.org/product/qi	https://www.cabidigitallibrary.org	https://semantic.farm/registry/cabi
+cargo	crates.io (Cargo)	candidate	crates	Crates.io	homepage_host	https://crates.io/	https://crates.io	https://semantic.farm/registry/crates
+cell-taxonomy	Cell Taxonomy	candidate	cncb.gwh	CNCB Genome Warehouse	homepage_host	https://ngdc.cncb.ac.cn/celltaxonomy/	https://ngdc.cncb.ac.cn/gwh/browse/genome	https://semantic.farm/registry/cncb.gwh
+cell-taxonomy	Cell Taxonomy	candidate	genbase	GenBase	homepage_host	https://ngdc.cncb.ac.cn/celltaxonomy/	https://ngdc.cncb.ac.cn/genbase/?lang=en	https://semantic.farm/registry/genbase
+cell-taxonomy	Cell Taxonomy	candidate	idog	Integrated Resource for Domestic Dog	homepage_host	https://ngdc.cncb.ac.cn/celltaxonomy/	https://ngdc.cncb.ac.cn/idog	https://semantic.farm/registry/idog
+cell-taxonomy	Cell Taxonomy	candidate	lncbook	LncBook	homepage_host	https://ngdc.cncb.ac.cn/celltaxonomy/	https://ngdc.cncb.ac.cn/?lang=en	https://semantic.farm/registry/lncbook
+cellosaurus	Cellosaurus	candidate	cellosaurus.resource	Cellosaurus Registry	id_family	https://www.cellosaurus.org/	https://web.expasy.org/cellosaurus	https://semantic.farm/registry/cellosaurus.resource
+chembl	ChEMBL	candidate	chembl.assay	ChEMBL assay	id_family	https://www.ebi.ac.uk/chembl/	https://www.ebi.ac.uk/chembl/explore/assay	https://semantic.farm/registry/chembl.assay
+chembl	ChEMBL	candidate	chembl.cell		id_family	https://www.ebi.ac.uk/chembl/		https://semantic.farm/registry/chembl.cell
+chembl	ChEMBL	candidate	chembl.compound	ChEMBL Compound	id_family	https://www.ebi.ac.uk/chembl/	https://www.ebi.ac.uk/chembldb/	https://semantic.farm/registry/chembl.compound
+chembl	ChEMBL	candidate	chembl.mechanism	ChEMBL mechanism	id_family	https://www.ebi.ac.uk/chembl/	https://www.ebi.ac.uk/chembl	https://semantic.farm/registry/chembl.mechanism
+chembl	ChEMBL	candidate	chembl.target	ChEMBL target	id_family	https://www.ebi.ac.uk/chembl/	https://www.ebi.ac.uk/chembldb/	https://semantic.farm/registry/chembl.target
+chembl	ChEMBL	candidate	chembl.tissue	ChEMBL tissue	id_family	https://www.ebi.ac.uk/chembl/	https://www.ebi.ac.uk/chembl	https://semantic.farm/registry/chembl.tissue
+chemid	ChemIDplus	candidate	hsdb	Hazardous Substances Data Bank	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov/source/hsdb	https://semantic.farm/registry/hsdb
+chemid	ChemIDplus	candidate	pubchem.anatomy	PubChem anatomy	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.anatomy
+chemid	ChemIDplus	candidate	pubchem.author	PubChem author	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.author
+chemid	ChemIDplus	candidate	pubchem.cell	PubChem cell line	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.cell
+chemid	ChemIDplus	candidate	pubchem.classification	PubChem classification	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov/classification	https://semantic.farm/registry/pubchem.classification
+chemid	ChemIDplus	candidate	pubchem.compound	PubChem compound	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov/	https://semantic.farm/registry/pubchem.compound
+chemid	ChemIDplus	candidate	pubchem.conserveddomain	PubChem conserved domain	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.conserveddomain
+chemid	ChemIDplus	candidate	pubchem.cooccurrence	PubChem co-occurrence	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.cooccurrence
+chemid	ChemIDplus	candidate	pubchem.descriptor	PubChem descriptor	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.descriptor
+chemid	ChemIDplus	candidate	pubchem.disease	PubChem disease	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.disease
+chemid	ChemIDplus	candidate	pubchem.element	PubChem element	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov/periodic-table	https://semantic.farm/registry/pubchem.element
+chemid	ChemIDplus	candidate	pubchem.endpoint	PubChem endpoint	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.endpoint
+chemid	ChemIDplus	candidate	pubchem.grant	PubChem grant	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.grant
+chemid	ChemIDplus	candidate	pubchem.journal	PubChem journal	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.journal
+chemid	ChemIDplus	candidate	pubchem.measuregroup	PubChem measure group	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.measuregroup
+chemid	ChemIDplus	candidate	pubchem.nbr	PubChem neighbor	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.nbr
+chemid	ChemIDplus	candidate	pubchem.organization	PubChem organization	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.organization
+chemid	ChemIDplus	candidate	pubchem.pathway	PubChem pathway	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.pathway
+chemid	ChemIDplus	candidate	pubchem.protein	PubChem protein	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.protein
+chemid	ChemIDplus	candidate	pubchem.reference	PubChem reference	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.reference
+chemid	ChemIDplus	candidate	pubchem.source	PubChem source	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.source
+chemid	ChemIDplus	candidate	pubchem.substance	PubChem substance	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov/	https://semantic.farm/registry/pubchem.substance
+chemid	ChemIDplus	candidate	pubchem.synonym	PubChem synonym	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov	https://semantic.farm/registry/pubchem.synonym
+chemid	ChemIDplus	candidate	pubchem.vocabulary	PubChem Vocabulary	homepage_host	https://pubchem.ncbi.nlm.nih.gov/source/ChemIDplus	https://pubchem.ncbi.nlm.nih.gov/docs/rdf-uri	https://semantic.farm/registry/pubchem.vocabulary
+civic	CIViC	candidate	civic.fid	CIViC Feature	id_family	https://civicdb.org/	https://wustl.edu/	https://semantic.farm/registry/civic.fid
+clingen	ClinGen	candidate	clingen.allele	ClinGen Allele Registry	id_family	https://clinicalgenome.org/	https://reg.clinicalgenome.org	https://semantic.farm/registry/clingen.allele
+clingen	ClinGen	candidate	clingen.curation	ClinGen Curation	id_family	https://clinicalgenome.org/	https://search.clinicalgenome.org/kb/gene-validity	https://semantic.farm/registry/clingen.curation
+clinvar	ClinVar	candidate	clinvar.record	ClinVar Record	id_family	https://www.ncbi.nlm.nih.gov/clinvar/	http://www.ncbi.nlm.nih.gov/clinvar/	https://semantic.farm/registry/clinvar.record
+clinvar	ClinVar	candidate	clinvar.submission	ClinVar Submission	id_family	https://www.ncbi.nlm.nih.gov/clinvar/	http://www.ncbi.nlm.nih.gov/clinvar/	https://semantic.farm/registry/clinvar.submission
+clinvar	ClinVar	candidate	clinvar.submitter	ClinVar Submitter	id_family	https://www.ncbi.nlm.nih.gov/clinvar/	https://www.ncbi.nlm.nih.gov/clinvar/	https://semantic.farm/registry/clinvar.submitter
+cmaup	CMAUP	candidate	npass	Natural Product Activity and Species Source Database	homepage_host	https://bidd.group/CMAUP/	http://bidd.group/NPASS	https://semantic.farm/registry/npass
+cmo	Clinical measurement ontology	candidate	mmo	Measurement method ontology	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	https://semantic.farm/registry/mmo
+cmo	Clinical measurement ontology	candidate	pw	Pathway ontology	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://semantic.farm/registry/pw
+cmo	Clinical measurement ontology	candidate	rgd	Rat Genome Database	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd
+cmo	Clinical measurement ontology	candidate	rgd.qtl	Rat Genome Database qTL	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd.qtl
+cmo	Clinical measurement ontology	candidate	rgd.strain	Rat Genome Database strain	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd.strain
+cmo	Clinical measurement ontology	candidate	rs	Rat Strain Ontology	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	http://rgd.mcw.edu/rgdweb/search/strains.html	https://semantic.farm/registry/rs
+cmo	Clinical measurement ontology	candidate	xco	Experimental condition ontology	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	https://semantic.farm/registry/xco
+cog	COG	candidate	cog.category	COG Categories	id_family	https://www.ncbi.nlm.nih.gov/research/cog-project/	https://www.ncbi.nlm.nih.gov/research/cog	https://semantic.farm/registry/cog.category
+cog	COG	candidate	cog.pathway	COG Pathways	id_family	https://www.ncbi.nlm.nih.gov/research/cog-project/	https://www.ncbi.nlm.nih.gov/research/cog/pathways	https://semantic.farm/registry/cog.pathway
+cvx	Vaccine Administered Code Set (CVX)	candidate	cvx	Vaccine administered code set	id	https://www2.cdc.gov/vaccines/iis/iisstandards/vaccines.asp?rpt=cvx	https://www2a.cdc.gov/vaccines/iis/iisstandards/vaccines.asp?rpt=cvx	https://semantic.farm/registry/cvx
+db-alm	DB-ALM (EURL ECVAM DataBase service on ALternative Methods to animal experimentation)	candidate	eu89h	JRC Data Catalogue	homepage_host	https://data.jrc.ec.europa.eu/dataset/b7597ada-148d-4560-9079-ab0a5539cad3	http://data.jrc.ec.europa.eu/	https://semantic.farm/registry/eu89h
+dbpedia	DBpedia	candidate	dbo	DBPedia Ontology	homepage_host	https://www.dbpedia.org/	https://dbpedia.org/ontology	https://semantic.farm/registry/dbo
+dbvar	dbVar	candidate	dbvar.study	Database of Genomic Structural Variation - Study	id_family	https://www.ncbi.nlm.nih.gov/dbvar/	https://www.ncbi.nlm.nih.gov/dbvar	https://semantic.farm/registry/dbvar.study
+dbvar	dbVar	candidate	dbvar.variant	Database of Genomic Structural Variation - Variant	id_family	https://www.ncbi.nlm.nih.gov/dbvar/	https://www.ncbi.nlm.nih.gov/dbvar	https://semantic.farm/registry/dbvar.variant
+dc	Dublin Core Metadata Terms	candidate	bibo	The Bibliographic Ontology	homepage_host	https://www.dublincore.org/	http://purl.org/ontology/bibo	https://semantic.farm/registry/bibo
+dc	Dublin Core Metadata Terms	candidate	dcam	Dublin Core Metadata Initiative Abstract Model	homepage_host	https://www.dublincore.org/	https://www.dublincore.org/specifications/dublin-core/abstract-model/2007-06-04	https://semantic.farm/registry/dcam
+dc	Dublin Core Metadata Terms	candidate	dcmitype	DCMI Type Vocabulary	homepage_host	https://www.dublincore.org/	https://dublincore.org/specifications/dublin-core/dcmi-terms	https://semantic.farm/registry/dcmitype
+dc	Dublin Core Metadata Terms	candidate	dcterms	Dublin Core Metadata Initiative Terms	homepage_host	https://www.dublincore.org/	https://www.dublincore.org/specifications/dublin-core/dcmi-terms	https://semantic.farm/registry/dcterms
+dc	Dublin Core Metadata Terms	candidate	lrmi	Learning Resource Metadata Innovation Terms	homepage_host	https://www.dublincore.org/	https://www.dublincore.org/specifications/lrmi/lrmi_terms/2022-06-14	https://semantic.farm/registry/lrmi
+dc	Dublin Core Metadata Terms	candidate	lrmi.alignmenttype	LRMI Alignment Type Vocabulary	homepage_host	https://www.dublincore.org/	https://www.dublincore.org/specifications/lrmi/concept_schemes/alignmentType	https://semantic.farm/registry/lrmi.alignmenttype
+dc	Dublin Core Metadata Terms	candidate	lrmi.educationalaudiencerole	LRMI Educational Audience Role Vocabulary	homepage_host	https://www.dublincore.org/	https://www.dublincore.org/specifications/lrmi/concept_schemes/alignmentType	https://semantic.farm/registry/lrmi.educationalaudiencerole
+dc	Dublin Core Metadata Terms	candidate	lrmi.eduse	LRMI Educational Use Vocabulary	homepage_host	https://www.dublincore.org/	https://www.dublincore.org/specifications/lrmi/concept_schemes/educationalUse	https://semantic.farm/registry/lrmi.eduse
+dc	Dublin Core Metadata Terms	candidate	lrmi.interact	LRMI Interact Type Vocabulary	homepage_host	https://www.dublincore.org/	https://www.dublincore.org/specifications/lrmi/concept_schemes/interactivityType	https://semantic.farm/registry/lrmi.interact
+dc	Dublin Core Metadata Terms	candidate	lrmi.resourcetype	LRMI Learning Resource Type Concept Scheme	homepage_host	https://www.dublincore.org/	https://www.dublincore.org/specifications/lrmi/concept_schemes/learningResourceType	https://semantic.farm/registry/lrmi.resourcetype
+dc	Dublin Core Metadata Terms	candidate	skos.thes	SKOS Thesaurus Extension	homepage_host	https://www.dublincore.org/	https://www.dublincore.org/specifications/skos-thes/ns	https://semantic.farm/registry/skos.thes
+dcat	Data Catalog Vocabulary	candidate	ac	Activity Streams	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/activitystreams	https://semantic.farm/registry/ac
+dcat	Data Catalog Vocabulary	candidate	acl	Basic Access Control ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/wiki/WebAccessControl	https://semantic.farm/registry/acl
+dcat	Data Catalog Vocabulary	candidate	adms	Asset Description Metadata Schema Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/adms	https://semantic.farm/registry/adms
+dcat	Data Catalog Vocabulary	candidate	bnf	Backus-Naur form	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/Addressing/BNF.html	https://semantic.farm/registry/bnf
+dcat	Data Catalog Vocabulary	candidate	bookmark	Bookmark Schema	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/2002/01/bookmark	https://semantic.farm/registry/bookmark
+dcat	Data Catalog Vocabulary	candidate	cert	The Cert Ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/auth/cert#	https://semantic.farm/registry/cert
+dcat	Data Catalog Vocabulary	candidate	cnt	Representing Content in RDF	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/Pointers-in-RDF/#ref-content	https://semantic.farm/registry/cnt
+dcat	Data Catalog Vocabulary	candidate	csvw	CSV on the Web Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/csvw#	https://semantic.farm/registry/csvw
+dcat	Data Catalog Vocabulary	candidate	dpvocab	Data Privacy Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://w3c.github.io/dpv/2.0/dpv	https://semantic.farm/registry/dpvocab
+dcat	Data Catalog Vocabulary	candidate	dqv	Data Quality Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/vocab-dqv/	https://semantic.farm/registry/dqv
+dcat	Data Catalog Vocabulary	candidate	duv	Dataset Usage Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/duv	https://semantic.farm/registry/duv
+dcat	Data Catalog Vocabulary	candidate	earl	Evaluation and Report Language	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/EARL10	https://semantic.farm/registry/earl
+dcat	Data Catalog Vocabulary	candidate	exif	Exif data description vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/2003/12/exif/	https://semantic.farm/registry/exif
+dcat	Data Catalog Vocabulary	candidate	formats	File Formats	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/formats	https://semantic.farm/registry/formats
+dcat	Data Catalog Vocabulary	candidate	grddl	Gleaning Resource Descriptions from Dialects of Languages	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/grddl-primer	https://semantic.farm/registry/grddl
+dcat	Data Catalog Vocabulary	candidate	hydra	Hydra digital repository	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://hydra.hull.ac.uk/	https://semantic.farm/registry/hydra
+dcat	Data Catalog Vocabulary	candidate	i18n	Internationalization Namespace	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/ns/i18n	https://semantic.farm/registry/i18n
+dcat	Data Catalog Vocabulary	candidate	ical	iCalendar in RDF	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/2002/12/cal	https://semantic.farm/registry/ical
+dcat	Data Catalog Vocabulary	candidate	icaltzd	iCalendar with Time Zone	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.ietf.org/rfc/rfc2445.txt	https://semantic.farm/registry/icaltzd
+dcat	Data Catalog Vocabulary	candidate	ldp	Linked Data Platform Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/TR/ldp/	https://semantic.farm/registry/ldp
+dcat	Data Catalog Vocabulary	candidate	locn	ISA Programme Location Core Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/locn	https://semantic.farm/registry/locn
+dcat	Data Catalog Vocabulary	candidate	log	SWAP Logic Ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/2000/10/swap/doc/CwmBuiltins	https://semantic.farm/registry/log
+dcat	Data Catalog Vocabulary	candidate	math	Math Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/2000/10/swap/math	https://semantic.farm/registry/math
+dcat	Data Catalog Vocabulary	candidate	oa	Web Annotation Ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/oa	https://semantic.farm/registry/oa
+dcat	Data Catalog Vocabulary	candidate	odrl	Open Digital Rights Language Ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/odrl/2	https://semantic.farm/registry/odrl
+dcat	Data Catalog Vocabulary	candidate	oidc	Solid OpenID Connect vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://solidproject.org/TR/oidc	https://semantic.farm/registry/oidc
+dcat	Data Catalog Vocabulary	candidate	ontolex	Lexicon Model for Ontologies	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/2016/05/ontolex	https://semantic.farm/registry/ontolex
+dcat	Data Catalog Vocabulary	candidate	org	Core organization ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/vocab-org/	https://semantic.farm/registry/org
+dcat	Data Catalog Vocabulary	candidate	owl	Web Ontology Language	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/owl-features	https://semantic.farm/registry/owl
+dcat	Data Catalog Vocabulary	candidate	owlx	OWL XML Syntax	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/2003/NOTE-owl-xmlsyntax-20030611	https://semantic.farm/registry/owlx
+dcat	Data Catalog Vocabulary	candidate	prov	PROV Namespace	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/ns/prov	https://semantic.farm/registry/prov
+dcat	Data Catalog Vocabulary	candidate	ptr	Pointer Methods in RDF	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/Pointers-in-RDF	https://semantic.farm/registry/ptr
+dcat	Data Catalog Vocabulary	candidate	qb	The data cube vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/vocab-data-cube	https://semantic.farm/registry/qb
+dcat	Data Catalog Vocabulary	candidate	rdf	Resource Description Framework	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/1999/02/22-rdf-syntax-ns	https://semantic.farm/registry/rdf
+dcat	Data Catalog Vocabulary	candidate	rdfa	RDFa Vocabulary for Term and Prefix Assignment, and for Processor Graph Reporting	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/rdfa	https://semantic.farm/registry/rdfa
+dcat	Data Catalog Vocabulary	candidate	rdfs	RDF Schema	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/rdf-schema	https://semantic.farm/registry/rdfs
+dcat	Data Catalog Vocabulary	candidate	rov	Registered Organization Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/vocab-regorg	https://semantic.farm/registry/rov
+dcat	Data Catalog Vocabulary	candidate	rr	RDB to RDF Mapping Language Schema	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/TR/r2rml/	https://semantic.farm/registry/rr
+dcat	Data Catalog Vocabulary	candidate	sd	SPARQL 1.1 Service Description	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/TR/sparql11-service-description/	https://semantic.farm/registry/sd
+dcat	Data Catalog Vocabulary	candidate	sh	Shapes Constraint Language	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/shacl	https://semantic.farm/registry/sh
+dcat	Data Catalog Vocabulary	candidate	shex	Shape Expression Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/shex#	https://semantic.farm/registry/shex
+dcat	Data Catalog Vocabulary	candidate	shnex	SHACL Node Expression	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/shacl12-node-expr	https://semantic.farm/registry/shnex
+dcat	Data Catalog Vocabulary	candidate	shsh	SHACL in SHACL	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/ns/shacl-shacl	https://semantic.farm/registry/shsh
+dcat	Data Catalog Vocabulary	candidate	skos	Simple Knowledge Organization System	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/skos-reference	https://semantic.farm/registry/skos
+dcat	Data Catalog Vocabulary	candidate	skosxl	Simple Knowledge Organization System eXtension for Labels	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/2008/05/skos-xl#	https://semantic.farm/registry/skosxl
+dcat	Data Catalog Vocabulary	candidate	solid	Solid Terms	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://solid.github.io/vocab	https://semantic.farm/registry/solid
+dcat	Data Catalog Vocabulary	candidate	sosa	Sensor, Observation, Sample, and Actuator Ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/vocab-ssn	https://semantic.farm/registry/sosa
+dcat	Data Catalog Vocabulary	candidate	sparql	SPARQL Operation	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/ns/sparql	https://semantic.farm/registry/sparql
+dcat	Data Catalog Vocabulary	candidate	ssn	Semantic Sensor Network Ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/vocab-ssn	https://semantic.farm/registry/ssn
+dcat	Data Catalog Vocabulary	candidate	ssn.system	System capabilities, operating ranges, and survival ranges ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/vocab-ssn	https://semantic.farm/registry/ssn.system
+dcat	Data Catalog Vocabulary	candidate	stat	POSIX Statistics Operations	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/ns/posix/stat	https://semantic.farm/registry/stat
+dcat	Data Catalog Vocabulary	candidate	swrl	A Semantic Web Rule Language Combining OWL and RuleML	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/2003/11/swrl#	https://semantic.farm/registry/swrl
+dcat	Data Catalog Vocabulary	candidate	swrlb	SWRL Builtins	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/submissions/2004/SUBM-SWRL-20040521	https://semantic.farm/registry/swrlb
+dcat	Data Catalog Vocabulary	candidate	swrlx	SWRL XML Concrete Syntax	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/submissions/2004/SUBM-SWRL-20040521	https://semantic.farm/registry/swrlx
+dcat	Data Catalog Vocabulary	candidate	time	Time Ontology in OWL	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/owl-time	https://semantic.farm/registry/time
+dcat	Data Catalog Vocabulary	candidate	ui	An ontology for User Interface description, Hints and Forms	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/ns/ui	https://semantic.farm/registry/ui
+dcat	Data Catalog Vocabulary	candidate	un	An Ontology for Units of Measure	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/2007/ont/unit	https://semantic.farm/registry/un
+dcat	Data Catalog Vocabulary	candidate	vcard	Virtual Contact File	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/vcard-rdf	https://semantic.farm/registry/vcard
+dcat	Data Catalog Vocabulary	candidate	void	Vocabulary of Interlinked Datasets	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://vocab.deri.ie/void	https://semantic.farm/registry/void
+dcat	Data Catalog Vocabulary	candidate	vs	SemWeb Vocab Status ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/2003/06/sw-vocab-status/ns	https://semantic.farm/registry/vs
+dcat	Data Catalog Vocabulary	candidate	vssocore	Vehicle Signal Specification Core Ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/2022/WD-vsso-core-20220303/	https://semantic.farm/registry/vssocore
+dcat	Data Catalog Vocabulary	candidate	wdr	Protocol for Web Description Resources (POWDER) Schema	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/powder-formal	https://semantic.farm/registry/wdr
+dcat	Data Catalog Vocabulary	candidate	wdrs	Protocol for Web Description Resources (POWDER): POWDER-S Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/2007/05/powder-s	https://semantic.farm/registry/wdrs
+dcat	Data Catalog Vocabulary	candidate	wgs84	WGS84 Geo Positioning	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/2003/01/geo/wgs84_pos	https://semantic.farm/registry/wgs84
+dcat	Data Catalog Vocabulary	candidate	wot.hypermedia	Web of Things Hypermedia Controls Ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/2019/wot/hypermedia#	https://semantic.farm/registry/wot.hypermedia
+dcat	Data Catalog Vocabulary	candidate	wot.security	Web of Things Security Ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/2019/wot/security	https://semantic.farm/registry/wot.security
+dcat	Data Catalog Vocabulary	candidate	wot.tm	Web of Things Thing Model	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/2022/wot/tm	https://semantic.farm/registry/wot.tm
+dcat	Data Catalog Vocabulary	candidate	ws	Workspace Ontology	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/ns/pim/space	https://semantic.farm/registry/ws
+dcat	Data Catalog Vocabulary	candidate	wsdl	Web Services Description Language	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/wsdl	https://semantic.farm/registry/wsdl
+dcat	Data Catalog Vocabulary	candidate	xh11d	XHTML Datatypes	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/rdfa-core/#h-s_datatypes	https://semantic.farm/registry/xh11d
+dcat	Data Catalog Vocabulary	candidate	xhv	XHTML Vocabulary	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/1999/xhtml/vocab	https://semantic.farm/registry/xhv
+dcat	Data Catalog Vocabulary	candidate	xml	Extensible Markup Language	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	https://www.w3.org/TR/xml	https://semantic.farm/registry/xml
+dcat	Data Catalog Vocabulary	candidate	xsd	XML Schema Definition	homepage_host	https://www.w3.org/TR/vocab-dcat-3/	http://www.w3.org/2001/XMLSchema	https://semantic.farm/registry/xsd
+dct	Dublin Core Terms	candidate	bibo	The Bibliographic Ontology	homepage_host	https://www.dublincore.org/specifications/dublin-core/dcmi-terms/	http://purl.org/ontology/bibo	https://semantic.farm/registry/bibo
+dct	Dublin Core Terms	candidate	dcam	Dublin Core Metadata Initiative Abstract Model	homepage_host	https://www.dublincore.org/specifications/dublin-core/dcmi-terms/	https://www.dublincore.org/specifications/dublin-core/abstract-model/2007-06-04	https://semantic.farm/registry/dcam
+dct	Dublin Core Terms	candidate	dcmitype	DCMI Type Vocabulary	homepage_host	https://www.dublincore.org/specifications/dublin-core/dcmi-terms/	https://dublincore.org/specifications/dublin-core/dcmi-terms	https://semantic.farm/registry/dcmitype
+dct	Dublin Core Terms	candidate	lrmi	Learning Resource Metadata Innovation Terms	homepage_host	https://www.dublincore.org/specifications/dublin-core/dcmi-terms/	https://www.dublincore.org/specifications/lrmi/lrmi_terms/2022-06-14	https://semantic.farm/registry/lrmi
+dct	Dublin Core Terms	candidate	lrmi.alignmenttype	LRMI Alignment Type Vocabulary	homepage_host	https://www.dublincore.org/specifications/dublin-core/dcmi-terms/	https://www.dublincore.org/specifications/lrmi/concept_schemes/alignmentType	https://semantic.farm/registry/lrmi.alignmenttype
+dct	Dublin Core Terms	candidate	lrmi.educationalaudiencerole	LRMI Educational Audience Role Vocabulary	homepage_host	https://www.dublincore.org/specifications/dublin-core/dcmi-terms/	https://www.dublincore.org/specifications/lrmi/concept_schemes/alignmentType	https://semantic.farm/registry/lrmi.educationalaudiencerole
+dct	Dublin Core Terms	candidate	lrmi.eduse	LRMI Educational Use Vocabulary	homepage_host	https://www.dublincore.org/specifications/dublin-core/dcmi-terms/	https://www.dublincore.org/specifications/lrmi/concept_schemes/educationalUse	https://semantic.farm/registry/lrmi.eduse
+dct	Dublin Core Terms	candidate	lrmi.interact	LRMI Interact Type Vocabulary	homepage_host	https://www.dublincore.org/specifications/dublin-core/dcmi-terms/	https://www.dublincore.org/specifications/lrmi/concept_schemes/interactivityType	https://semantic.farm/registry/lrmi.interact
+dct	Dublin Core Terms	candidate	lrmi.resourcetype	LRMI Learning Resource Type Concept Scheme	homepage_host	https://www.dublincore.org/specifications/dublin-core/dcmi-terms/	https://www.dublincore.org/specifications/lrmi/concept_schemes/learningResourceType	https://semantic.farm/registry/lrmi.resourcetype
+dct	Dublin Core Terms	candidate	skos.thes	SKOS Thesaurus Extension	homepage_host	https://www.dublincore.org/specifications/dublin-core/dcmi-terms/	https://www.dublincore.org/specifications/skos-thes/ns	https://semantic.farm/registry/skos.thes
+ddanat	Dictyostelium discoideum anatomy	candidate	ddpheno	Dictyostelium discoideum phenotype ontology	homepage_host	http://dictybase.org/	http://dictybase.org/	https://semantic.farm/registry/ddpheno
+ddanat	Dictyostelium discoideum anatomy	candidate	dictybase	dictyBase	homepage_host	http://dictybase.org/	http://dictybase.org/	https://semantic.farm/registry/dictybase
+ddanat	Dictyostelium discoideum anatomy	candidate	dictybase.est	dictyBase Expressed Sequence Tag	homepage_host	http://dictybase.org/	http://dictybase.org/	https://semantic.farm/registry/dictybase.est
+ddanat	Dictyostelium discoideum anatomy	candidate	dictybase.gene	Dictybase Gene	homepage_host	http://dictybase.org/	http://dictybase.org/	https://semantic.farm/registry/dictybase.gene
+ddinter	DDinter	candidate	ddinter.drug	Curated Drug-Drug Interactions Database - Drug	id_family	https://github.com/NCATSTranslator/Translator-All/wiki/ddinter	http://ddinter.scbdd.com	https://semantic.farm/registry/ddinter.drug
+ddinter	DDinter	candidate	ddinter.interaction	Curated Drug-Drug Interactions Database - Interaction	id_family	https://github.com/NCATSTranslator/Translator-All/wiki/ddinter	http://ddinter.scbdd.com	https://semantic.farm/registry/ddinter.interaction
+ddpheno	Dictyostelium discoideum phenotype ontology	candidate	ddanat	Dictyostelium discoideum anatomy	homepage_host	http://dictybase.org/	http://dictybase.org/	https://semantic.farm/registry/ddanat
+ddpheno	Dictyostelium discoideum phenotype ontology	candidate	dictybase	dictyBase	homepage_host	http://dictybase.org/	http://dictybase.org/	https://semantic.farm/registry/dictybase
+ddpheno	Dictyostelium discoideum phenotype ontology	candidate	dictybase.est	dictyBase Expressed Sequence Tag	homepage_host	http://dictybase.org/	http://dictybase.org/	https://semantic.farm/registry/dictybase.est
+ddpheno	Dictyostelium discoideum phenotype ontology	candidate	dictybase.gene	Dictybase Gene	homepage_host	http://dictybase.org/	http://dictybase.org/	https://semantic.farm/registry/dictybase.gene
+dictybase	dictyBase	candidate	dictybase.est	dictyBase Expressed Sequence Tag	id_family	https://dictybase.dev/	http://dictybase.org/	https://semantic.farm/registry/dictybase.est
+dictybase	dictyBase	candidate	dictybase.gene	Dictybase Gene	id_family	https://dictybase.dev/	http://dictybase.org/	https://semantic.farm/registry/dictybase.gene
+disdriv	Disease Drivers Ontology	candidate	doid	Human Disease Ontology	homepage_host	https://disease-ontology.org/	https://disease-ontology.org	https://semantic.farm/registry/doid
+disdriv	Disease Drivers Ontology	candidate	symp	Symptom Ontology	homepage_host	https://disease-ontology.org/	https://github.com/DiseaseOntology/SymptomOntology	https://semantic.farm/registry/symp
+disdriv	Disease Drivers Ontology	candidate	trans	Pathogen Transmission Ontology	homepage_host	https://disease-ontology.org/	https://github.com/DiseaseOntology/PathogenTransmissionOntology	https://semantic.farm/registry/trans
+disprot	DisProt	candidate	idpo	Intrinsically Disordered Proteins Ontology	homepage_host	https://www.disprot.org	https://www.disprot.org/ontology	https://semantic.farm/registry/idpo
+doaf	Disease Ontology Annotation Framework	candidate	plos	PLOS Thesaurus	homepage_host	https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0049686	http://journals.plos.org	https://semantic.farm/registry/plos
+doid	Human Disease Ontology	candidate	disdriv	Disease Drivers Ontology	homepage_host	https://disease-ontology.org	https://disease-ontology.org/	https://semantic.farm/registry/disdriv
+doid	Human Disease Ontology	candidate	symp	Symptom Ontology	homepage_host	https://disease-ontology.org	https://github.com/DiseaseOntology/SymptomOntology	https://semantic.farm/registry/symp
+doid	Human Disease Ontology	candidate	trans	Pathogen Transmission Ontology	homepage_host	https://disease-ontology.org	https://github.com/DiseaseOntology/PathogenTransmissionOntology	https://semantic.farm/registry/trans
+drugbank	DrugBank	candidate	drugbank.bioentity	DrugBank Target v4	id_family	https://www.drugbank.com/	http://www.drugbank.ca/targets	https://semantic.farm/registry/drugbank.bioentity
+drugbank	DrugBank	candidate	drugbank.category	DrugBank Drug Category	id_family	https://www.drugbank.com/	https://go.drugbank.com/categories	https://semantic.farm/registry/drugbank.category
+drugbank	DrugBank	candidate	drugbank.condition	DrugBank Condition	id_family	https://www.drugbank.com/	https://go.drugbank.com	https://semantic.farm/registry/drugbank.condition
+drugbank	DrugBank	candidate	drugbank.metabolite	DrugBank Metabolite	id_family	https://www.drugbank.com/	https://go.drugbank.com	https://semantic.farm/registry/drugbank.metabolite
+drugbank	DrugBank	candidate	drugbank.reaction	DrugBank Reaction	id_family	https://www.drugbank.com/	https://go.drugbank.com	https://semantic.farm/registry/drugbank.reaction
+drugbank	DrugBank	candidate	drugbank.salt	DrugBank Salts	id_family	https://www.drugbank.com/	http://www.drugbank.ca	https://semantic.farm/registry/drugbank.salt
+efip	eFIP	candidate	pir	Protein Information Resource	homepage_host	https://proteininformationresource.org/efip/	https://proteininformationresource.org	https://semantic.farm/registry/pir
+efip	eFIP	candidate	pirsf	PIR Superfamily Classification System	homepage_host	https://proteininformationresource.org/efip/	https://pir.georgetown.edu/	https://semantic.farm/registry/pirsf
+efip	eFIP	candidate	resid	Protein covalent bond	homepage_host	https://proteininformationresource.org/efip/	https://proteininformationresource.org/resid	https://semantic.farm/registry/resid
+ega	European Genome-phenome Archive	candidate	ega.study	European Genome-phenome Archive Study	id_family	https://ega-archive.org/	https://www.ebi.ac.uk/ega/studies	https://semantic.farm/registry/ega.study
+ehda	Human developmental anatomy, timed version	candidate	ehdaa	Human developmental anatomy, abstract version	homepage_host	http://genex.hgu.mrc.ac.uk/	http://obofoundry.org/ontology/ehdaa.html	https://semantic.farm/registry/ehdaa
+ehda	Human developmental anatomy, timed version	candidate	ehdaa2	Human developmental anatomy, abstract	homepage_host	http://genex.hgu.mrc.ac.uk/	https://github.com/obophenotype/human-developmental-anatomy-ontology	https://semantic.farm/registry/ehdaa2
+ehda	Human developmental anatomy, timed version	candidate	emap	Mouse gross anatomy and development, timed	homepage_host	http://genex.hgu.mrc.ac.uk/	http://emouseatlas.org	https://semantic.farm/registry/emap
+ekg	eKG	candidate	eu89h	JRC Data Catalogue	homepage_host	https://data.jrc.ec.europa.eu/dataset/89056048-7f5d-4d7c-96ad-f99d1c0f6601	http://data.jrc.ec.europa.eu/	https://semantic.farm/registry/eu89h
+ema	European Medicines Agency	candidate	emea	European Medicines Evaluation Agency	homepage_host	https://www.ema.europa.eu/	https://www.ema.europa.eu/en/medicines	https://semantic.farm/registry/emea
+emapa	Mouse Developmental Anatomy Ontology	candidate	emaps	Mouse Developmental Anatomy Ontology with Theiler Stage	homepage_host	http://www.informatics.jax.org/expression.shtml	https://www.informatics.jax.org/vocab/gxd/anatomy	https://semantic.farm/registry/emaps
+emapa	Mouse Developmental Anatomy Ontology	candidate	ma	Mouse adult gross anatomy	homepage_host	http://www.informatics.jax.org/expression.shtml	https://github.com/obophenotype/adult-mouse-anatomy-ontology	https://semantic.farm/registry/ma
+emapa	Mouse Developmental Anatomy Ontology	candidate	mgi	Mouse Genome Informatics	homepage_host	http://www.informatics.jax.org/expression.shtml	http://www.informatics.jax.org/	https://semantic.farm/registry/mgi
+emapa	Mouse Developmental Anatomy Ontology	candidate	mp	Mammalian Phenotype Ontology	homepage_host	http://www.informatics.jax.org/expression.shtml	https://www.informatics.jax.org/vocab/mp_ontology/	https://semantic.farm/registry/mp
+emi	Earth Metabolome Initiative Ontology	candidate	emi	Earth Metabolome Ontology	id	https://www.earthmetabolome.org/earth_metabolome_ontology/	https://www.dbgi.org/earth_metabolome_ontology	https://semantic.farm/registry/emi
+ensembl	Ensembl	candidate	ensembl.bacteria	Ensembl Bacteria	id_family	https://www.ensembl.org	https://bacteria.ensembl.org/	https://semantic.farm/registry/ensembl.bacteria
+ensembl	Ensembl	candidate	ensembl.fungi	Ensembl Fungi	id_family	https://www.ensembl.org	https://fungi.ensembl.org/	https://semantic.farm/registry/ensembl.fungi
+ensembl	Ensembl	candidate	ensembl.metazoa	Ensembl Metazoa	id_family	https://www.ensembl.org	https://metazoa.ensembl.org/	https://semantic.farm/registry/ensembl.metazoa
+ensembl	Ensembl	candidate	ensembl.plant	Ensembl Plants	id_family	https://www.ensembl.org	https://plants.ensembl.org/	https://semantic.farm/registry/ensembl.plant
+ensembl	Ensembl	candidate	ensembl.protist	Ensembl Protists	id_family	https://www.ensembl.org	https://protists.ensembl.org	https://semantic.farm/registry/ensembl.protist
+ensembl	Ensembl	candidate	ensemblglossary	Ensembl Glossary	homepage_host	https://www.ensembl.org	http://ensembl.org/glossary	https://semantic.farm/registry/ensemblglossary
+ensembl	Ensembl	candidate	genetree	GeneTree	homepage_host	https://www.ensembl.org	http://www.ensembl.org/	https://semantic.farm/registry/genetree
+eo	Plant Environment Ontology	candidate	gramene.growthstage	Gramene Growth Stage Ontology	homepage_host	http://planteome.org/	http://www.gramene.org/plant_ontology/	https://semantic.farm/registry/gramene.growthstage
+eo	Plant Environment Ontology	candidate	peco	Plant Experimental Conditions Ontology	homepage_host	http://planteome.org/	http://planteome.org/	https://semantic.farm/registry/peco
+eo	Plant Environment Ontology	candidate	po	Plant Ontology	homepage_host	http://planteome.org/	http://browser.planteome.org/amigo	https://semantic.farm/registry/po
+eo	Plant Environment Ontology	candidate	pso	Plant Stress Ontology	homepage_host	http://planteome.org/	https://github.com/Planteome/plant-stress-ontology	https://semantic.farm/registry/pso
+eo	Plant Environment Ontology	candidate	to	Plant Trait Ontology	homepage_host	http://planteome.org/	http://browser.planteome.org/amigo	https://semantic.farm/registry/to
+eol-traitbank	Encyclopedia of Life (EOL) TraitBank	candidate	eol.schema	Encyclopedia of Life Schema	homepage_host	https://eol.org/traitbank	https://eol.org/terms/glossary	https://semantic.farm/registry/eol.schema
+eol-traitbank	Encyclopedia of Life (EOL) TraitBank	candidate	eolife	Encyclopedia of Life	homepage_host	https://eol.org/traitbank	https://eol.org	https://semantic.farm/registry/eolife
+eurio	EURIO Knowledge Graph	candidate	cordis.article	CORDIS article	homepage_host	https://cordis.europa.eu/datalab	https://cordis.europa.eu	https://semantic.farm/registry/cordis.article
+eurio	EURIO Knowledge Graph	candidate	cordis.basis	CORDIS Legal Basis	homepage_host	https://cordis.europa.eu/datalab	https://cordis.europa.eu	https://semantic.farm/registry/cordis.basis
+eurio	EURIO Knowledge Graph	candidate	cordis.organization	CORDIS organization	homepage_host	https://cordis.europa.eu/datalab	https://cordis.europa.eu	https://semantic.farm/registry/cordis.organization
+eurio	EURIO Knowledge Graph	candidate	cordis.project	CORDIS Project	homepage_host	https://cordis.europa.eu/datalab	https://cordis.europa.eu	https://semantic.farm/registry/cordis.project
+eurio	EURIO Knowledge Graph	candidate	cordis.topic	CORDIS topic	homepage_host	https://cordis.europa.eu/datalab	https://cordis.europa.eu	https://semantic.farm/registry/cordis.topic
+europepmc	Europe PMC	candidate	ppr	Europe PMC Preprints	homepage_host	https://europepmc.org/	https://europepmc.org/Preprints	https://semantic.farm/registry/ppr
+fairsharing	FAIRsharing	candidate	fairsharing.organization	FAIRsharing Organization	id_family	https://fairsharing.org/	https://fairsharing.org	https://semantic.farm/registry/fairsharing.organization
+fairsharing	FAIRsharing	candidate	fairsharing.user	FAIRsharing User	id_family	https://fairsharing.org/	https://fairsharing.org	https://semantic.farm/registry/fairsharing.user
+fao	Fungal gross anatomy	candidate	fao.asfis	Aquatic Sciences and Fisheries Information System	id_family	https://github.com/obophenotype/fungal-anatomy-ontology/	https://www.fao.org/fishery/en/collection/asfis/en	https://semantic.farm/registry/fao.asfis
+fbsp	Fly taxonomy	candidate	fbbi	Biological Imaging Methods Ontology	homepage_host	http://www.flybase.org/	https://github.com/foundingGIDE/fbbi	https://semantic.farm/registry/fbbi
+fbsp	Fly taxonomy	candidate	fbbt	Drosophila gross anatomy	homepage_host	http://www.flybase.org/	http://purl.obolibrary.org/obo/fbbt	https://semantic.farm/registry/fbbt
+fbsp	Fly taxonomy	candidate	fbcv	FlyBase Controlled Vocabulary	homepage_host	http://www.flybase.org/	http://purl.obolibrary.org/obo/fbcv	https://semantic.farm/registry/fbcv
+fbsp	Fly taxonomy	candidate	fbdv	Drosophila development	homepage_host	http://www.flybase.org/	http://purl.obolibrary.org/obo/fbdv	https://semantic.farm/registry/fbdv
+fbsp	Fly taxonomy	candidate	fbrf	FlyBase Reference Report	homepage_host	http://www.flybase.org/	https://flybase.org	https://semantic.farm/registry/fbrf
+fbsp	Fly taxonomy	candidate	fbtc	Flybase Cell Line	homepage_host	http://www.flybase.org/	https://flybase.org	https://semantic.farm/registry/fbtc
+fbsp	Fly taxonomy	candidate	flybase	FlyBase Gene	homepage_host	http://www.flybase.org/	https://bioentity.link/	https://semantic.farm/registry/flybase
+fda-orphan-drugs	FDA Orphan Drug Designations and Approvals	candidate	ndc	National Drug Code	homepage_host	https://www.accessdata.fda.gov/scripts/opdlisting/oopd/	http://www.accessdata.fda.gov/scripts/cder/ndc/	https://semantic.farm/registry/ndc
+flybase	FlyBase	candidate	fbbi	Biological Imaging Methods Ontology	homepage_host	https://flybase.org/	https://github.com/foundingGIDE/fbbi	https://semantic.farm/registry/fbbi
+flybase	FlyBase	candidate	fbbt	Drosophila gross anatomy	homepage_host	https://flybase.org/	http://purl.obolibrary.org/obo/fbbt	https://semantic.farm/registry/fbbt
+flybase	FlyBase	candidate	fbcv	FlyBase Controlled Vocabulary	homepage_host	https://flybase.org/	http://purl.obolibrary.org/obo/fbcv	https://semantic.farm/registry/fbcv
+flybase	FlyBase	candidate	fbdv	Drosophila development	homepage_host	https://flybase.org/	http://purl.obolibrary.org/obo/fbdv	https://semantic.farm/registry/fbdv
+flybase	FlyBase	candidate	fbrf	FlyBase Reference Report	homepage_host	https://flybase.org/	https://flybase.org	https://semantic.farm/registry/fbrf
+flybase	FlyBase	candidate	fbsp	Fly taxonomy	homepage_host	https://flybase.org/	http://www.flybase.org/	https://semantic.farm/registry/fbsp
+flybase	FlyBase	candidate	fbtc	Flybase Cell Line	homepage_host	https://flybase.org/	https://flybase.org	https://semantic.farm/registry/fbtc
+gdsc	Genomics of Drug Sensitivity in Cancer	candidate	cosmic.gene	COSMIC Gene	homepage_host	https://www.sanger.ac.uk/tool/gdsc-genomics-drug-sensitivity-cancer/	http://cancer.sanger.ac.uk/cosmic/	https://semantic.farm/registry/cosmic.gene
+gdsc	Genomics of Drug Sensitivity in Cancer	candidate	plo	Plasmodium Life Cycle	homepage_host	https://www.sanger.ac.uk/tool/gdsc-genomics-drug-sensitivity-cancer/	http://www.sanger.ac.uk/Users/mb4/PLO/	https://semantic.farm/registry/plo
+genage	GenAge Database of Ageing-Related Genes	candidate	hagr.genage	The Ageing Gene Database	homepage_host	http://genomics.senescence.info/genes/	http://genomics.senescence.info/genes/	https://semantic.farm/registry/hagr.genage
+genage	GenAge Database of Ageing-Related Genes	candidate	hagr.gendr	The Dietary Restriction Gene Database	homepage_host	http://genomics.senescence.info/genes/	http://genomics.senescence.info/diet/	https://semantic.farm/registry/hagr.gendr
+genecards	GeneCards	candidate	genecards.geneannot	GeneAnnot: Microarray Gene Annotation	id_family	https://www.genecards.org/	http://genecards.weizmann.ac.il/geneannot/	https://semantic.farm/registry/genecards.geneannot
+genecards	GeneCards	candidate	genecards.geneloc	Gene Location	id_family	https://www.genecards.org/	http://genecards.weizmann.ac.il/geneloc/	https://semantic.farm/registry/genecards.geneloc
+genecards	GeneCards	candidate	genecards.genenote	Gene Normal Tissue Expression	id_family	https://www.genecards.org/	http://genecards.weizmann.ac.il/genenote/	https://semantic.farm/registry/genecards.genenote
+genecarna	GeneCaRNA	candidate	genecards.gene	GeneCards Gene	homepage_host	https://www.genecards.org/	https://www.genecards.org	https://semantic.farm/registry/genecards.gene
+genehancer	GeneHancer	candidate	genecards.gene	GeneCards Gene	homepage_host	https://www.genecards.org/	https://www.genecards.org	https://semantic.farm/registry/genecards.gene
+ghr	Genetics Home Reference	candidate	medlineplus	MedlinePlus	homepage_host	https://medlineplus.gov/genetics/	http://www.nlm.nih.gov/medlineplus/	https://semantic.farm/registry/medlineplus
+glytoucan	GlyTouCan	candidate	glycomedb	GlycomeDB	homepage_host	https://glytoucan.org/	https://glytoucan.org/	https://semantic.farm/registry/glycomedb
+go	Gene Ontology	candidate	go.issue	Gene Ontology Issue Tracker	id_family	http://geneontology.org/	https://github.com/geneontology/go-ontology/issues	https://semantic.farm/registry/go.issue
+go	Gene Ontology	candidate	go.model	Gene Ontology Causal Activity Model	id_family	http://geneontology.org/		https://semantic.farm/registry/go.model
+go	Gene Ontology	candidate	go.resource	Gene Ontology Registry	id_family	http://geneontology.org/	https://raw.githubusercontent.com/geneontology/go-site/master/metadata/db-xrefs.yaml	https://semantic.farm/registry/go.resource
+go	Gene Ontology	candidate	go.rule	Gene Ontology Rules	id_family	http://geneontology.org/	https://github.com/geneontology/go-site/tree/master/metadata/rules	https://semantic.farm/registry/go.rule
+go	Gene Ontology	candidate	goeco	GO Evidence Code	homepage_host	http://geneontology.org/	http://geneontology.org/docs/guide-go-evidence-codes	https://semantic.farm/registry/goeco
+go	Gene Ontology	candidate	gorel	GO Relations	homepage_host	http://geneontology.org/	http://geneontology.org/docs/ontology-relations	https://semantic.farm/registry/gorel
+go-cam	Gene Ontology Causal Activity Modeling (GO-CAM)	candidate	go	Gene Ontology	homepage_host	http://geneontology.org/go-cam/docs	http://geneontology.org/	https://semantic.farm/registry/go
+go-cam	Gene Ontology Causal Activity Modeling (GO-CAM)	candidate	go.gpi	Gene Product Information Schema	homepage_host	http://geneontology.org/go-cam/docs	http://geneontology.org/docs/gene-product-information-gpi-format/#db-object-id	https://semantic.farm/registry/go.gpi
+go-cam	Gene Ontology Causal Activity Modeling (GO-CAM)	candidate	go.ref	Gene Ontology Reference	homepage_host	http://geneontology.org/go-cam/docs	http://www.geneontology.org	https://semantic.farm/registry/go.ref
+go-cam	Gene Ontology Causal Activity Modeling (GO-CAM)	candidate	goeco	GO Evidence Code	homepage_host	http://geneontology.org/go-cam/docs	http://geneontology.org/docs/guide-go-evidence-codes	https://semantic.farm/registry/goeco
+go-cam	Gene Ontology Causal Activity Modeling (GO-CAM)	candidate	gorel	GO Relations	homepage_host	http://geneontology.org/go-cam/docs	http://geneontology.org/docs/ontology-relations	https://semantic.farm/registry/gorel
+goldterms	GOLD Environmental Paths	candidate	gold	Genomes Online Database	homepage_host	https://gold.jgi.doe.gov/	https://gold.jgi.doe.gov/	https://semantic.farm/registry/gold
+google-reviews	Google Reviews	candidate	google.patent	Google Patents	homepage_host	https://www.google.com/maps	https://www.google.com/patents/	https://semantic.farm/registry/google.patent
+greengenes	Greengenes2	candidate	greengenes	GreenGenes	id	https://greengenes2.ucsd.edu/	http://greengenes.lbl.gov/	https://semantic.farm/registry/greengenes
+gro	Cereal Plant Gross Anatomy	candidate	eo	Plant Environment Ontology	homepage_host	http://www.gramene.org/plant_ontology/	http://planteome.org/	https://semantic.farm/registry/eo
+gro	Cereal Plant Gross Anatomy	candidate	gramene.gene	Gramene Gene	homepage_host	http://www.gramene.org/plant_ontology/	http://www.gramene.org/	https://semantic.farm/registry/gramene.gene
+gro	Cereal Plant Gross Anatomy	candidate	gramene.protein	Gramene protein	homepage_host	http://www.gramene.org/plant_ontology/	http://www.gramene.org/	https://semantic.farm/registry/gramene.protein
+gro	Cereal Plant Gross Anatomy	candidate	gramene.qtl	Gramene QTL	homepage_host	http://www.gramene.org/plant_ontology/	http://www.gramene.org/	https://semantic.farm/registry/gramene.qtl
+gro	Cereal Plant Gross Anatomy	candidate	gramene.reference	Gramene Reference	homepage_host	http://www.gramene.org/plant_ontology/	http://www.gramene.org	https://semantic.farm/registry/gramene.reference
+gro	Cereal Plant Gross Anatomy	candidate	gramene.taxonomy	Gramene Taxonomy	homepage_host	http://www.gramene.org/plant_ontology/	http://www.gramene.org/	https://semantic.farm/registry/gramene.taxonomy
+gro	Cereal Plant Gross Anatomy	candidate	plant_reactome	Plant Reactome	homepage_host	http://www.gramene.org/plant_ontology/	https://www.gramene.org	https://semantic.farm/registry/plant_reactome
+gro	Cereal Plant Gross Anatomy	candidate	ricecyc	Rice Metabolic Pathways	homepage_host	http://www.gramene.org/plant_ontology/	http://www.gramene.org/pathway/ricecyc.html	https://semantic.farm/registry/ricecyc
+gro	Cereal Plant Gross Anatomy	candidate	to	Plant Trait Ontology	homepage_host	http://www.gramene.org/plant_ontology/	http://browser.planteome.org/amigo	https://semantic.farm/registry/to
+gtopdb	Guide to Pharmacology	candidate	iuphar.family	IUPHAR family	homepage_host	https://www.guidetopharmacology.org	http://www.guidetopharmacology.org/	https://semantic.farm/registry/iuphar.family
+gtopdb	Guide to Pharmacology	candidate	iuphar.ligand	Guide to Pharmacology Ligand	homepage_host	https://www.guidetopharmacology.org	http://www.guidetopharmacology.org/GRAC/LigandListForward?database=all	https://semantic.farm/registry/iuphar.ligand
+gtopdb	Guide to Pharmacology	candidate	iuphar.receptor	Guide to Pharmacology Target	homepage_host	https://www.guidetopharmacology.org	http://www.guidetopharmacology.org/targets.jsp	https://semantic.farm/registry/iuphar.receptor
+gtr	Genetic Testing Registry	candidate	gtr.lab	Genetic Testing Registry Labs	id_family	https://www.ncbi.nlm.nih.gov/gtr/	https://www.ncbi.nlm.nih.gov/	https://semantic.farm/registry/gtr.lab
+gtr	Genetic Testing Registry	candidate	gtr.test	Genetic Testing Registry Tests	id_family	https://www.ncbi.nlm.nih.gov/gtr/	https://www.ncbi.nlm.nih.gov/	https://semantic.farm/registry/gtr.test
+habronattus	Habronattus courtship	candidate	loggerhead	Loggerhead nesting	homepage_host	http://www.mesquiteproject.org/ontology/Habronattus/index.html	http://www.mesquiteproject.org/ontology/Loggerhead/index.html	https://semantic.farm/registry/loggerhead
+hald	Human Aging and Longevity Database	candidate	ricenetdb.compound	RiceNetDB Compound	homepage_host	https://bis.zju.edu.cn/hald	http://bis.zju.edu.cn/ricenetdb	https://semantic.farm/registry/ricenetdb.compound
+hald	Human Aging and Longevity Database	candidate	ricenetdb.gene	RiceNetDB Gene	homepage_host	https://bis.zju.edu.cn/hald	http://bis.zju.edu.cn/ricenetdb/	https://semantic.farm/registry/ricenetdb.gene
+hald	Human Aging and Longevity Database	candidate	ricenetdb.mirna	RiceNetDB miRNA	homepage_host	https://bis.zju.edu.cn/hald	http://bis.zju.edu.cn/ricenetdb	https://semantic.farm/registry/ricenetdb.mirna
+hald	Human Aging and Longevity Database	candidate	ricenetdb.protein	RiceNetDB Protein	homepage_host	https://bis.zju.edu.cn/hald	http://bis.zju.edu.cn/ricenetdb/	https://semantic.farm/registry/ricenetdb.protein
+hald	Human Aging and Longevity Database	candidate	ricenetdb.reaction	RiceNetDB Reaction	homepage_host	https://bis.zju.edu.cn/hald	http://bis.zju.edu.cn/ricenetdb	https://semantic.farm/registry/ricenetdb.reaction
+hcop	HCOP	candidate	hgnc	HUGO Gene Nomenclature Committee	homepage_host	https://www.genenames.org/tools/hcop/	http://www.genenames.org	https://semantic.farm/registry/hgnc
+hcop	HCOP	candidate	hgnc.genefamily	HGNC gene family	homepage_host	https://www.genenames.org/tools/hcop/	http://www.genenames.org	https://semantic.farm/registry/hgnc.genefamily
+hcop	HCOP	candidate	hgnc.genegroup	HGNC Gene Group	homepage_host	https://www.genenames.org/tools/hcop/	https://www.genenames.org	https://semantic.farm/registry/hgnc.genegroup
+hcop	HCOP	candidate	hgnc.symbol	HGNC Symbol	homepage_host	https://www.genenames.org/tools/hcop/	https://www.genenames.org/	https://semantic.farm/registry/hgnc.symbol
+hipsci	Human Induced Pluripotent Stem Cells Initiative (HipSci)	candidate	hipsci		id	https://www.hipsci.org/		https://semantic.farm/registry/hipsci
+hra	Human Reference Atlas	candidate	ccf	Human Reference Atlas Common Coordinate Framework Ontology	homepage_host	https://humanatlas.io/	https://bioportal.bioontology.org/ontologies/CCF	https://semantic.farm/registry/ccf
+hravs	Human Reference Atlas Value Set (HRAVS)	candidate	ccf	Human Reference Atlas Common Coordinate Framework Ontology	homepage_host	https://humanatlas.io/	https://bioportal.bioontology.org/ontologies/CCF	https://semantic.farm/registry/ccf
+httk	httk (High-Throughput Toxicokinetics)	candidate	cran	The Comprehensive R Archive Network	homepage_host	https://CRAN.R-project.org/package=httk	https://cran.r-project.org	https://semantic.farm/registry/cran
+hubmap	HuBMAP	candidate	hubmap.collection	Human BioMolecular Atlas Program Collection	id_family	https://hubmapconsortium.org/	https://portal.hubmapconsortium.org/collections	https://semantic.farm/registry/hubmap.collection
+hubmap	HuBMAP	candidate	hubmap.dataset	Human BioMolecular Atlas Program Dataset	id_family	https://hubmapconsortium.org/	https://portal.hubmapconsortium.org/search/datasets	https://semantic.farm/registry/hubmap.dataset
+hubmap	HuBMAP	candidate	hubmap.donor	Human BioMolecular Atlas Program Donor	id_family	https://hubmapconsortium.org/	https://portal.hubmapconsortium.org/search/donors	https://semantic.farm/registry/hubmap.donor
+hubmap	HuBMAP	candidate	hubmap.sample	Human BioMolecular Atlas Program Sample	id_family	https://hubmapconsortium.org/	https://portal.hubmapconsortium.org/search/samples	https://semantic.farm/registry/hubmap.sample
+human-proteome-map	Human Proteome Map	candidate	hpm.peptide	Human Proteome Map Peptide	homepage_host	http://www.humanproteomemap.org/	http://www.humanproteomemap.org/index.php	https://semantic.farm/registry/hpm.peptide
+human-proteome-map	Human Proteome Map	candidate	hpm.protein	Human Proteome Map Protein	homepage_host	http://www.humanproteomemap.org/	http://www.humanproteomemap.org/index.php	https://semantic.farm/registry/hpm.protein
+iana-mediatype	IANA Media Types	candidate	ietf.language	Internet Engineering Task Force Language Tag	homepage_host	https://www.iana.org/assignments/media-types/	http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry	https://semantic.farm/registry/ietf.language
+iao	Information Artifact Ontology	candidate	iao.issue	Information Artifact Ontology Issue Tracker	id_family	https://github.com/information-artifact-ontology/IAO/	https://github.com/information-artifact-ontology/IAO/issues	https://semantic.farm/registry/iao.issue
+icd10	ICD-10	candidate	icd11	International Classification of Diseases, 11th Revision (Foundation Component)	homepage_host	https://icd.who.int/browse10	https://icd.who.int	https://semantic.farm/registry/icd11
+icd10	ICD-10	candidate	icd11.code	ICD 11 Codes	homepage_host	https://icd.who.int/browse10	https://icd.who.int/en	https://semantic.farm/registry/icd11.code
+icd10	ICD-10	candidate	icf	International Classification of Functioning, Disability and Health	homepage_host	https://icd.who.int/browse10	https://icd.who.int/dev11/l-icf/en	https://semantic.farm/registry/icf
+icd11	ICD-11	candidate	icd10	International Classification of Diseases, 10th Revision	homepage_host	https://icd.who.int/en	https://icd.who.int/browse10	https://semantic.farm/registry/icd10
+icd11	ICD-11	candidate	icf	International Classification of Functioning, Disability and Health	homepage_host	https://icd.who.int/en	https://icd.who.int/dev11/l-icf/en	https://semantic.farm/registry/icf
+ich-m5	ICH M5 controlled vocabularies	candidate	emea	European Medicines Evaluation Agency	homepage_host	https://www.ema.europa.eu/en/scientific-guidelines/ich-m5-data-elements-standards-drug-dictionaries	https://www.ema.europa.eu/en/medicines	https://semantic.farm/registry/emea
+idomal	Malaria Ontology	candidate	miro	Mosquito insecticide resistance	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/ontology-browser	https://semantic.farm/registry/miro
+idomal	Malaria Ontology	candidate	tads	Tick Anatomy Ontology	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/ontology-browser	https://semantic.farm/registry/tads
+idomal	Malaria Ontology	candidate	tgma	Mosquito gross anatomy ontology	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/ontology-browser	https://semantic.farm/registry/tgma
+idomal	Malaria Ontology	candidate	vectorbase	VectorBase	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/	https://semantic.farm/registry/vectorbase
+iev	Event (INOH pathway ontology)	candidate	imr	Molecule role (INOH Protein name/family name ontology)	homepage_host	http://www.inoh.org	http://www.inoh.org	https://semantic.farm/registry/imr
+imgt	IMGT	candidate	imgt.hla	IMGT HLA	id_family	https://www.imgt.org/	https://www.ebi.ac.uk/imgt/hla/allele.html	https://semantic.farm/registry/imgt.hla
+imr	Molecule role (INOH Protein name/family name ontology)	candidate	iev	Event (INOH pathway ontology)	homepage_host	http://www.inoh.org	http://www.inoh.org	https://semantic.farm/registry/iev
+inchikey	InChIKey	candidate	inchi	International Chemical Identifier	homepage_host,repository	https://www.inchi-trust.org/	https://www.inchi-trust.org	https://semantic.farm/registry/inchi
+inoh	INOH	candidate	iev	Event (INOH pathway ontology)	homepage_host	http://www.inoh.org/	http://www.inoh.org	https://semantic.farm/registry/iev
+inoh	INOH	candidate	imr	Molecule role (INOH Protein name/family name ontology)	homepage_host	http://www.inoh.org/	http://www.inoh.org	https://semantic.farm/registry/imr
+intact	IntAct	candidate	intact.molecule	IntAct Molecule	id_family	https://www.ebi.ac.uk/intact/home	https://www.ebi.ac.uk/intact/	https://semantic.farm/registry/intact.molecule
+iproclass	iProClass	candidate	pir	Protein Information Resource	homepage_host	https://proteininformationresource.org/iproclass/	https://proteininformationresource.org	https://semantic.farm/registry/pir
+iproclass	iProClass	candidate	pirsf	PIR Superfamily Classification System	homepage_host	https://proteininformationresource.org/iproclass/	https://pir.georgetown.edu/	https://semantic.farm/registry/pirsf
+iproclass	iProClass	candidate	resid	Protein covalent bond	homepage_host	https://proteininformationresource.org/iproclass/	https://proteininformationresource.org/resid	https://semantic.farm/registry/resid
+jrc-qsar-model-database	JRC QSAR Model Database	candidate	eu89h	JRC Data Catalogue	homepage_host	https://data.jrc.ec.europa.eu/dataset/e4ef8d13-d743-4524-a6eb-80e18b58cba4	http://data.jrc.ec.europa.eu/	https://semantic.farm/registry/eu89h
+kegg	KEGG	candidate	kegg.brite	KEGG BRITE	id_family	https://www.genome.jp/kegg/	https://www.genome.jp/kegg/brite.html	https://semantic.farm/registry/kegg.brite
+kegg	KEGG	candidate	kegg.compound	KEGG Compound	id_family	https://www.genome.jp/kegg/	https://www.genome.jp/kegg/ligand.html	https://semantic.farm/registry/kegg.compound
+kegg	KEGG	candidate	kegg.dgroup	KEGG Drug Group	id_family	https://www.genome.jp/kegg/	http://www.genome.jp/kegg/reaction	https://semantic.farm/registry/kegg.dgroup
+kegg	KEGG	candidate	kegg.disease	KEGG Disease	id_family	https://www.genome.jp/kegg/	http://www.genome.jp/kegg/disease/	https://semantic.farm/registry/kegg.disease
+kegg	KEGG	candidate	kegg.drug	KEGG Drug	id_family	https://www.genome.jp/kegg/	https://www.genome.jp/kegg/drug/	https://semantic.farm/registry/kegg.drug
+kegg	KEGG	candidate	kegg.environ	KEGG Environ	id_family	https://www.genome.jp/kegg/	http://www.genome.jp/kegg/drug/environ.html	https://semantic.farm/registry/kegg.environ
+kegg	KEGG	candidate	kegg.enzyme	KEGG Enzyme	id_family	https://www.genome.jp/kegg/		https://semantic.farm/registry/kegg.enzyme
+kegg	KEGG	candidate	kegg.genes	KEGG gene	id_family	https://www.genome.jp/kegg/	http://www.genome.jp/kegg/genes.html	https://semantic.farm/registry/kegg.genes
+kegg	KEGG	candidate	kegg.genome	KEGG genome	id_family	https://www.genome.jp/kegg/	http://www.genome.jp/kegg/catalog/org_list.html	https://semantic.farm/registry/kegg.genome
+kegg	KEGG	candidate	kegg.glycan	KEGG Glycan	id_family	https://www.genome.jp/kegg/	https://www.genome.jp/kegg/glycan/	https://semantic.farm/registry/kegg.glycan
+kegg	KEGG	candidate	kegg.ligand	KEGG LIGAND	id_family	https://www.genome.jp/kegg/		https://semantic.farm/registry/kegg.ligand
+kegg	KEGG	candidate	kegg.metagenome	KEGG Metagenome	id_family	https://www.genome.jp/kegg/	http://www.genome.jp/kegg/catalog/org_list3.html	https://semantic.farm/registry/kegg.metagenome
+kegg	KEGG	candidate	kegg.module	KEGG Module	id_family	https://www.genome.jp/kegg/	http://www.kegg.jp/kegg/module.html	https://semantic.farm/registry/kegg.module
+kegg	KEGG	candidate	kegg.orthology	KEGG Orthology	id_family	https://www.genome.jp/kegg/	http://www.genome.jp/kegg/ko.html	https://semantic.farm/registry/kegg.orthology
+kegg	KEGG	candidate	kegg.pathway	KEGG pathway	id_family	https://www.genome.jp/kegg/	https://www.genome.jp/kegg/pathway.html	https://semantic.farm/registry/kegg.pathway
+kegg	KEGG	candidate	kegg.rclass	KEGG Reaction Class	id_family	https://www.genome.jp/kegg/	http://www.genome.jp/kegg/reaction	https://semantic.farm/registry/kegg.rclass
+kegg	KEGG	candidate	kegg.reaction	KEGG Reaction	id_family	https://www.genome.jp/kegg/	https://www.genome.jp/kegg/reaction/	https://semantic.farm/registry/kegg.reaction
+kg-monarch	KG Monarch	candidate	mondo	Mondo Disease Ontology	homepage_host	https://monarchinitiative.org/kg/downloads	https://monarch-initiative.github.io/mondo	https://semantic.farm/registry/mondo
+kinomescan	KINOMEscan	candidate	hms.lincs.antibody	HMS Library of Integrated Network-based Cellular Signatures Antibodies	homepage_host	https://lincs.hms.harvard.edu/kinomescan/	https://lincs.hms.harvard.edu/db/antibodies	https://semantic.farm/registry/hms.lincs.antibody
+kinomescan	KINOMEscan	candidate	hms.lincs.cell	HMS LINCS Cell	homepage_host	https://lincs.hms.harvard.edu/kinomescan/	https://lincs.hms.harvard.edu/db/cell	https://semantic.farm/registry/hms.lincs.cell
+kinomescan	KINOMEscan	candidate	hms.lincs.compound	HMS LINCS Compound	homepage_host	https://lincs.hms.harvard.edu/kinomescan/	https://lincs.hms.harvard.edu/db/sm	https://semantic.farm/registry/hms.lincs.compound
+kinomescan	KINOMEscan	candidate	hms.lincs.dataset	HMS Library of Integrated Network-based Cellular Signatures Datasets	homepage_host	https://lincs.hms.harvard.edu/kinomescan/	https://lincs.hms.harvard.edu/db/datasets	https://semantic.farm/registry/hms.lincs.dataset
+kinomescan	KINOMEscan	candidate	lincs.protein	LINCS Protein	homepage_host	https://lincs.hms.harvard.edu/kinomescan/	http://lincs.hms.harvard.edu/db/proteins/	https://semantic.farm/registry/lincs.protein
+labeledin	LabeledIn	candidate	nlm.publisher	NLM Publisher Codes	homepage_host	https://ftp.ncbi.nlm.nih.gov/pub/lu/LabeledIn/	https://ftp.ncbi.nlm.nih.gov/pubmed/xmlprovidernames.txt	https://semantic.farm/registry/nlm.publisher
+lincs	LINCS	candidate	lincs.protein	LINCS Protein	id_family	https://lincsportal.ccs.miami.edu/signatures/home	http://lincs.hms.harvard.edu/db/proteins/	https://semantic.farm/registry/lincs.protein
+lincs	LINCS	candidate	lincs.skosmos	Linked Infrastructure for Networked Cultural Scholarship Vocabularies	id_family	https://lincsportal.ccs.miami.edu/signatures/home	https://vocab.lincsproject.ca	https://semantic.farm/registry/lincs.skosmos
+lncbase	DIANA-LncBase	candidate	tarbase	TarBase	homepage_host	http://www.microrna.gr/LncBase	http://diana.imis.athena-innovation.gr/DianaTools/index.php?r=tarbase/index	https://semantic.farm/registry/tarbase
+lncbook	LncBook	candidate	cncb.gwh	CNCB Genome Warehouse	homepage_host	https://ngdc.cncb.ac.cn/lncbook/home	https://ngdc.cncb.ac.cn/gwh/browse/genome	https://semantic.farm/registry/cncb.gwh
+lncbook	LncBook	candidate	genbase	GenBase	homepage_host	https://ngdc.cncb.ac.cn/lncbook/home	https://ngdc.cncb.ac.cn/genbase/?lang=en	https://semantic.farm/registry/genbase
+lncbook	LncBook	candidate	idog	Integrated Resource for Domestic Dog	homepage_host	https://ngdc.cncb.ac.cn/lncbook/home	https://ngdc.cncb.ac.cn/idog	https://semantic.farm/registry/idog
+lnhpd	Licensed Natural Health Products Database	candidate	hc.trial	Health Canada Clinical Trials Database	homepage_host	https://health-products.canada.ca/lnhpd-bdpsnh/	https://health-products.canada.ca/ctdb-bdec	https://semantic.farm/registry/hc.trial
+loggerhead	Loggerhead nesting	candidate	habronattus	Habronattus courtship	homepage_host	http://www.mesquiteproject.org/ontology/Loggerhead/index.html	http://www.mesquiteproject.org/ontology/Habronattus/index.html	https://semantic.farm/registry/habronattus
+med-rt	MED-RT	candidate	ctcae	Common Terminology Criteria for Adverse Events	homepage_host	https://evs.nci.nih.gov/ftp1/MED-RT/	https://evs.nci.nih.gov/ftp1/CTCAE/About.html	https://semantic.farm/registry/ctcae
+medgen	MedGen	candidate	medgen.cid	MedGen Concept Unique	id_family	https://www.ncbi.nlm.nih.gov/medgen/	https://www.ncbi.nlm.nih.gov/medgen	https://semantic.farm/registry/medgen.cid
+medlineplus	MedlinePlus	candidate	ghr	Genetics Home Reference	homepage_host	https://medlineplus.gov/	https://medlineplus.gov/genetics/condition	https://semantic.farm/registry/ghr
+mesh	Medical Subject Headings (MeSH)	candidate	mesh	Medical Subject Headings	id	https://www.nlm.nih.gov/mesh/meshhome.html	https://www.nlm.nih.gov/	https://semantic.farm/registry/mesh
+mesh	Medical Subject Headings (MeSH)	candidate	mesh.2012	MeSH 2012	id_family	https://www.nlm.nih.gov/mesh/meshhome.html	http://www.nlm.nih.gov/mesh/	https://semantic.farm/registry/mesh.2012
+mesh	Medical Subject Headings (MeSH)	candidate	mesh.2013	MeSH 2013	id_family	https://www.nlm.nih.gov/mesh/meshhome.html	http://www.nlm.nih.gov/mesh/	https://semantic.farm/registry/mesh.2013
+mesh	Medical Subject Headings (MeSH)	candidate	mesh.vocab	Medical Subject Headings Vocabulary	id_family	https://www.nlm.nih.gov/mesh/meshhome.html	https://hhs.github.io/meshrdf	https://semantic.farm/registry/mesh.vocab
+mgd	Mouse Genome Database	candidate	emapa	Mouse Developmental Anatomy Ontology	homepage_host	https://www.informatics.jax.org/	http://www.informatics.jax.org/expression.shtml	https://semantic.farm/registry/emapa
+mgd	Mouse Genome Database	candidate	emaps	Mouse Developmental Anatomy Ontology with Theiler Stage	homepage_host	https://www.informatics.jax.org/	https://www.informatics.jax.org/vocab/gxd/anatomy	https://semantic.farm/registry/emaps
+mgd	Mouse Genome Database	candidate	ma	Mouse adult gross anatomy	homepage_host	https://www.informatics.jax.org/	https://github.com/obophenotype/adult-mouse-anatomy-ontology	https://semantic.farm/registry/ma
+mgd	Mouse Genome Database	candidate	mp	Mammalian Phenotype Ontology	homepage_host	https://www.informatics.jax.org/	https://www.informatics.jax.org/vocab/mp_ontology/	https://semantic.farm/registry/mp
+mgi	Mouse Genome Informatics	candidate	emapa	Mouse Developmental Anatomy Ontology	homepage_host	https://www.informatics.jax.org/	http://www.informatics.jax.org/expression.shtml	https://semantic.farm/registry/emapa
+mgi	Mouse Genome Informatics	candidate	emaps	Mouse Developmental Anatomy Ontology with Theiler Stage	homepage_host	https://www.informatics.jax.org/	https://www.informatics.jax.org/vocab/gxd/anatomy	https://semantic.farm/registry/emaps
+mgi	Mouse Genome Informatics	candidate	ma	Mouse adult gross anatomy	homepage_host	https://www.informatics.jax.org/	https://github.com/obophenotype/adult-mouse-anatomy-ontology	https://semantic.farm/registry/ma
+mgi	Mouse Genome Informatics	candidate	mp	Mammalian Phenotype Ontology	homepage_host	https://www.informatics.jax.org/	https://www.informatics.jax.org/vocab/mp_ontology/	https://semantic.farm/registry/mp
+mgnify	MGnify	candidate	mgnify.analysis	MGnify Analysis	id_family	https://www.ebi.ac.uk/metagenomics	https://www.ebi.ac.uk/metagenomics	https://semantic.farm/registry/mgnify.analysis
+mgnify	MGnify	candidate	mgnify.proj	MGnify Project	id_family	https://www.ebi.ac.uk/metagenomics	https://www.ebi.ac.uk/metagenomics	https://semantic.farm/registry/mgnify.proj
+mgnify	MGnify	candidate	mgnify.samp	MGnify Sample	id_family	https://www.ebi.ac.uk/metagenomics	https://www.ebi.ac.uk/metagenomics	https://semantic.farm/registry/mgnify.samp
+mirtex	miRTex	candidate	pir	Protein Information Resource	homepage_host	https://proteininformationresource.org/mirtex/	https://proteininformationresource.org	https://semantic.farm/registry/pir
+mirtex	miRTex	candidate	pirsf	PIR Superfamily Classification System	homepage_host	https://proteininformationresource.org/mirtex/	https://pir.georgetown.edu/	https://semantic.farm/registry/pirsf
+mirtex	miRTex	candidate	resid	Protein covalent bond	homepage_host	https://proteininformationresource.org/mirtex/	https://proteininformationresource.org/resid	https://semantic.farm/registry/resid
+mlpcn-profiling	MLPCN Profiling Data	candidate	broad	Broad Fungal Genome Initiative	homepage_host	https://www.broadinstitute.org/chembio-therapeutics/mlpcnprofiling	https://www.broadinstitute.org/annotation/genome/magnaporthe_grisea/	https://semantic.farm/registry/broad
+mmo	Measurement method ontology	candidate	cmo	Clinical measurement ontology	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://semantic.farm/registry/cmo
+mmo	Measurement method ontology	candidate	pw	Pathway ontology	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://semantic.farm/registry/pw
+mmo	Measurement method ontology	candidate	rgd	Rat Genome Database	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd
+mmo	Measurement method ontology	candidate	rgd.qtl	Rat Genome Database qTL	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd.qtl
+mmo	Measurement method ontology	candidate	rgd.strain	Rat Genome Database strain	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd.strain
+mmo	Measurement method ontology	candidate	rs	Rat Strain Ontology	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	http://rgd.mcw.edu/rgdweb/search/strains.html	https://semantic.farm/registry/rs
+mmo	Measurement method ontology	candidate	xco	Experimental condition ontology	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	https://semantic.farm/registry/xco
+mod	Protein modification	candidate	mi	Molecular Interactions Controlled Vocabulary	homepage_host	http://www.psidev.info/MOD	https://github.com/HUPO-PSI/psi-mi-CV	https://semantic.farm/registry/mi
+mod	Protein modification	candidate	ms	Mass spectrometry ontology	homepage_host	http://www.psidev.info/MOD	http://www.psidev.info/groups/controlled-vocabularies	https://semantic.farm/registry/ms
+mod	Protein modification	candidate	mzspec	Universal Spectrum Identifier	homepage_host	http://www.psidev.info/MOD	http://www.psidev.info/usi	https://semantic.farm/registry/mzspec
+mod	Protein modification	candidate	peff	PSI Extended File Format	homepage_host	http://www.psidev.info/MOD	https://www.psidev.info/peff	https://semantic.farm/registry/peff
+mod	Protein modification	candidate	psipar	Protein Affinity Reagents	homepage_host	http://www.psidev.info/MOD	https://www.psidev.info/psi-par	https://semantic.farm/registry/psipar
+mod	Protein modification	candidate	sep	Sample processing and separation techniques	homepage_host	http://www.psidev.info/MOD	https://psidev.info/sepcv	https://semantic.farm/registry/sep
+mod	Protein modification	candidate	xlmod	HUPO-PSI cross-linking and derivatization reagents controlled vocabulary	homepage_host	http://www.psidev.info/MOD	http://www.psidev.info/groups/controlled-vocabularies	https://semantic.farm/registry/xlmod
+monarchinitiative	Monarch Initiative	candidate	mondo	Mondo Disease Ontology	homepage_host	https://monarchinitiative.org/	https://monarch-initiative.github.io/mondo	https://semantic.farm/registry/mondo
+mondo	Mondo Disease Ontology	candidate	mondo.issue	MONDO Issue Tracker	id_family	https://monarch-initiative.github.io/mondo	https://github.com/monarch-initiative/mondo/issues	https://semantic.farm/registry/mondo.issue
+mp	Mammalian Phenotype Ontology	candidate	emapa	Mouse Developmental Anatomy Ontology	homepage_host	https://www.informatics.jax.org/vocab/mp_ontology/	http://www.informatics.jax.org/expression.shtml	https://semantic.farm/registry/emapa
+mp	Mammalian Phenotype Ontology	candidate	emaps	Mouse Developmental Anatomy Ontology with Theiler Stage	homepage_host	https://www.informatics.jax.org/vocab/mp_ontology/	https://www.informatics.jax.org/vocab/gxd/anatomy	https://semantic.farm/registry/emaps
+mp	Mammalian Phenotype Ontology	candidate	ma	Mouse adult gross anatomy	homepage_host	https://www.informatics.jax.org/vocab/mp_ontology/	https://github.com/obophenotype/adult-mouse-anatomy-ontology	https://semantic.farm/registry/ma
+mp	Mammalian Phenotype Ontology	candidate	mgi	Mouse Genome Informatics	homepage_host	https://www.informatics.jax.org/vocab/mp_ontology/	http://www.informatics.jax.org/	https://semantic.farm/registry/mgi
+ms	Mass spectrometry ontology	candidate	mi	Molecular Interactions Controlled Vocabulary	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	https://github.com/HUPO-PSI/psi-mi-CV	https://semantic.farm/registry/mi
+ms	Mass spectrometry ontology	candidate	mod	PSI-MOD Protein Modifications Ontology	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	http://www.psidev.info/MOD	https://semantic.farm/registry/mod
+ms	Mass spectrometry ontology	candidate	mzspec	Universal Spectrum Identifier	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	http://www.psidev.info/usi	https://semantic.farm/registry/mzspec
+ms	Mass spectrometry ontology	candidate	peff	PSI Extended File Format	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	https://www.psidev.info/peff	https://semantic.farm/registry/peff
+ms	Mass spectrometry ontology	candidate	psipar	Protein Affinity Reagents	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	https://www.psidev.info/psi-par	https://semantic.farm/registry/psipar
+ms	Mass spectrometry ontology	candidate	sep	Sample processing and separation techniques	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	https://psidev.info/sepcv	https://semantic.farm/registry/sep
+ms	Mass spectrometry ontology	candidate	xlmod	HUPO-PSI cross-linking and derivatization reagents controlled vocabulary	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	http://www.psidev.info/groups/controlled-vocabularies	https://semantic.farm/registry/xlmod
+ncbi	National Center for Biotechnology Information	candidate	ncbi.assembly	Assembly	id_family	https://www.ncbi.nlm.nih.gov/	https://www.ncbi.nlm.nih.gov/	https://semantic.farm/registry/ncbi.assembly
+ncbi	National Center for Biotechnology Information	candidate	ncbi.gc	NCBI Genetic Code	id_family	https://www.ncbi.nlm.nih.gov/	https://www.ncbi.nlm.nih.gov/Taxonomy/taxonomyhome.html/index.cgi?chapter=cgencodes	https://semantic.farm/registry/ncbi.gc
+ncbi	National Center for Biotechnology Information	candidate	ncbi.genome	NCBI Genome	id_family	https://www.ncbi.nlm.nih.gov/	https://www.ncbi.nlm.nih.gov/genome	https://semantic.farm/registry/ncbi.genome
+ncbi	National Center for Biotechnology Information	candidate	ncbi.resource	NCBI Registry	id_family	https://www.ncbi.nlm.nih.gov/	https://www.ncbi.nlm.nih.gov/genbank/collab/db_xref	https://semantic.farm/registry/ncbi.resource
+ncipidkg	NCI-PID 2.0 KG	candidate	ndex	Network Data Exchange	homepage_host	https://www.ndexbio.org/index.html#/networkset/7bc65b82-2a2f-11ed-ac45-0ac135e8bacf	https://www.ndexbio.org	https://semantic.farm/registry/ndex
+ncipidkg	NCI-PID 2.0 KG	candidate	pid.pathway	NCI Pathway Interaction Database: Pathway	homepage_host	https://www.ndexbio.org/index.html#/networkset/7bc65b82-2a2f-11ed-ac45-0ac135e8bacf	https://www.ndexbio.org/index.html#/networkset/8a2d7ee9-1513-11e9-bb6a-0ac135e8bacf	https://semantic.farm/registry/pid.pathway
+ngdc	National Genomics Data Center	candidate	cncb.gwh	CNCB Genome Warehouse	homepage_host	https://ngdc.cncb.ac.cn/	https://ngdc.cncb.ac.cn/gwh/browse/genome	https://semantic.farm/registry/cncb.gwh
+ngdc	National Genomics Data Center	candidate	genbase	GenBase	homepage_host	https://ngdc.cncb.ac.cn/	https://ngdc.cncb.ac.cn/genbase/?lang=en	https://semantic.farm/registry/genbase
+ngdc	National Genomics Data Center	candidate	idog	Integrated Resource for Domestic Dog	homepage_host	https://ngdc.cncb.ac.cn/	https://ngdc.cncb.ac.cn/idog	https://semantic.farm/registry/idog
+ngdc	National Genomics Data Center	candidate	lncbook	LncBook	homepage_host	https://ngdc.cncb.ac.cn/	https://ngdc.cncb.ac.cn/?lang=en	https://semantic.farm/registry/lncbook
+nhpid	Natural Health Products Ingredients Database	candidate	hc.npn	Health Canada Natural Product Number	homepage_host	https://webprod.hc-sc.gc.ca/nhpid-bdipsn/?lang=eng	http://webprod.hc-sc.gc.ca/nhpid-bdipsn/search-rechercheReq.do?lang=eng	https://semantic.farm/registry/hc.npn
+nice	NICE (NIH Integrated Chemical Environment)	candidate	icechem	Integrated Chemical Environment - Chemical data	homepage_host	https://ice.ntp.niehs.nih.gov/	https://ice.ntp.niehs.nih.gov	https://semantic.farm/registry/icechem
+nif_cell	NIF Cell	candidate	nif.dysfunction	NIF Dysfunction	homepage_host	http://neuinfo.org/	http://neuinfo.org/	https://semantic.farm/registry/nif.dysfunction
+nif_cell	NIF Cell	candidate	nif.grossanatomy	NIF Gross Anatomy	homepage_host	http://neuinfo.org/	http://neuinfo.org/	https://semantic.farm/registry/nif.grossanatomy
+nif_dysfunction	NIF Dysfunction	candidate	nif.cell	NIF Cell	homepage_host	http://neuinfo.org/	http://neuinfo.org/	https://semantic.farm/registry/nif.cell
+nif_dysfunction	NIF Dysfunction	candidate	nif.grossanatomy	NIF Gross Anatomy	homepage_host	http://neuinfo.org/	http://neuinfo.org/	https://semantic.farm/registry/nif.grossanatomy
+nif_grossanatomy	NIF Gross Anatomy	candidate	nif.cell	NIF Cell	homepage_host	http://neuinfo.org/	http://neuinfo.org/	https://semantic.farm/registry/nif.cell
+nif_grossanatomy	NIF Gross Anatomy	candidate	nif.dysfunction	NIF Dysfunction	homepage_host	http://neuinfo.org/	http://neuinfo.org/	https://semantic.farm/registry/nif.dysfunction
+nlm	National Library of Medicine	candidate	nlm	National Library of Medicine Catalog	id	https://www.nlm.nih.gov/	https://www.ncbi.nlm.nih.gov/nlmcatalog	https://semantic.farm/registry/nlm
+nlm	National Library of Medicine	candidate	nlm.publisher	NLM Publisher Codes	id_family	https://www.nlm.nih.gov/	https://ftp.ncbi.nlm.nih.gov/pubmed/xmlprovidernames.txt	https://semantic.farm/registry/nlm.publisher
+node-omics	National Omics Data Encyclopedia	candidate	rdbsb	Registry and database of bioparts for synthetic biology	homepage_host	https://www.biosino.org/node/	https://www.biosino.org/rdbsb	https://semantic.farm/registry/rdbsb
+npo	Neuron Phenotype Ontology	candidate	npo	NanoParticle Ontology	id	https://bioportal.bioontology.org/ontologies/NPOKB	https://bioportal.bioontology.org/ontologies/NPO	https://semantic.farm/registry/npo
+oboe	OBOE: The Extensible Observation Ontology	candidate	oboe.standard	OBOE Standard	id_family	https://github.com/NCEAS/oboe	https://github.com/NCEAS/oboe	https://semantic.farm/registry/oboe.standard
+ohdsi	OHDSI	candidate	omop	Observational Medical Outcomes Partnership	homepage_host	https://www.ohdsi.org/	https://www.ohdsi.org/data-standardization/the-common-data-model	https://semantic.farm/registry/omop
+omicsdi	OmicsDI	candidate	massive	MassIVE	homepage_host	https://www.omicsdi.org/	https://www.omicsdi.org/	https://semantic.farm/registry/massive
+oreganno	ORegAnno	candidate	ucsc	UCSC Genome Browser	homepage_host	https://genome.ucsc.edu/cgi-bin/hgTrackUi?org=Human&g=oreganno	https://genome.ucsc.edu	https://semantic.farm/registry/ucsc
+oregano	OREGANO	candidate	fideo	Food Interactions with Drugs Evidence Ontology	homepage_host	https://gitub.u-bordeaux.fr/erias/oregano	https://gitub.u-bordeaux.fr/erias/fideo	https://semantic.farm/registry/fideo
+ovae	Ontology of Vaccine Adverse Events	candidate	vo	Vaccine Ontology	homepage_host	http://www.violinet.org/ovae/	https://violinet.org/vaccineontology	https://semantic.farm/registry/vo
+panther	PANTHER	candidate	panther.node	PANTHER Node	id_family	https://www.pantherdb.org/	http://pantree.org/	https://semantic.farm/registry/panther.node
+pao	Plant Anatomy Ontology	candidate	bioportal.pae	Plant Anatomy	homepage_host	http://www.plantontology.org	http://www.plantontology.org	https://semantic.farm/registry/bioportal.pae
+pao	Plant Anatomy Ontology	candidate	pgdso	Plant Growth and Development Stage	homepage_host	http://www.plantontology.org	http://www.plantontology.org	https://semantic.farm/registry/pgdso
+pao	Plant Anatomy Ontology	candidate	po	Plant Ontology	homepage_host,repository	http://www.plantontology.org	http://browser.planteome.org/amigo	https://semantic.farm/registry/po
+pathwhiz	PathWhiz	candidate	pathbank	PathBank	homepage_host	https://pathbank.org/pathwhiz	https://pathbank.org	https://semantic.farm/registry/pathbank
+patric	Pathosystems Resource Integration Center	candidate	brc.genome	Bacterial and Viral Bioinformatics Resource Center genome	homepage_host	https://www.bv-brc.org/	https://www.bv-brc.org	https://semantic.farm/registry/brc.genome
+pd_st	Platynereis stage ontology	candidate	bila	Bilateria anatomy	homepage_host	http://4dx.embl.de/platy	http://4dx.embl.de/4DXpress	https://semantic.farm/registry/bila
+peco	Plant Experimental Conditions Ontology	candidate	eo	Plant Environment Ontology	homepage_host,repository	http://planteome.org/	http://planteome.org/	https://semantic.farm/registry/eo
+peco	Plant Experimental Conditions Ontology	candidate	gramene.growthstage	Gramene Growth Stage Ontology	homepage_host	http://planteome.org/	http://www.gramene.org/plant_ontology/	https://semantic.farm/registry/gramene.growthstage
+peco	Plant Experimental Conditions Ontology	candidate	po	Plant Ontology	homepage_host	http://planteome.org/	http://browser.planteome.org/amigo	https://semantic.farm/registry/po
+peco	Plant Experimental Conditions Ontology	candidate	pso	Plant Stress Ontology	homepage_host	http://planteome.org/	https://github.com/Planteome/plant-stress-ontology	https://semantic.farm/registry/pso
+peco	Plant Experimental Conditions Ontology	candidate	to	Plant Trait Ontology	homepage_host	http://planteome.org/	http://browser.planteome.org/amigo	https://semantic.farm/registry/to
+peptideatlas	PeptideAtlas	candidate	peptideatlas.dataset	PeptideAtlas Dataset	id_family	https://peptideatlas.org/	https://db.systemsbiology.net/sbeams/cgi/PeptideAtlas/PASS_Summary	https://semantic.farm/registry/peptideatlas.dataset
+pfam	Pfam	candidate	pfam.clan	Pfam protein clan	id_family	https://www.ebi.ac.uk/interpro/entry/pfam/	https://pfam.xfam.org	https://semantic.farm/registry/pfam.clan
+pgdso	Plant Growth and Development Stage	candidate	bioportal.pae	Plant Anatomy	homepage_host	http://www.plantontology.org	http://www.plantontology.org	https://semantic.farm/registry/bioportal.pae
+pgdso	Plant Growth and Development Stage	candidate	pao	Plant Anatomy Ontology	homepage_host	http://www.plantontology.org	http://www.plantontology.org	https://semantic.farm/registry/pao
+pgdso	Plant Growth and Development Stage	candidate	po	Plant Ontology	homepage_host	http://www.plantontology.org	http://browser.planteome.org/amigo	https://semantic.farm/registry/po
+pharmgkb	PharmGKB	candidate	pharmgkb.disease	PharmGKB Disease	id_family	https://www.clinpgx.org/	http://www.pharmgkb.org/	https://semantic.farm/registry/pharmgkb.disease
+pharmgkb	PharmGKB	candidate	pharmgkb.drug	PharmGKB Drug	id_family	https://www.clinpgx.org/	http://www.pharmgkb.org/	https://semantic.farm/registry/pharmgkb.drug
+pharmgkb	PharmGKB	candidate	pharmgkb.gene	PharmGKB Gene	id_family	https://www.clinpgx.org/	http://www.pharmgkb.org/	https://semantic.farm/registry/pharmgkb.gene
+pharmgkb	PharmGKB	candidate	pharmgkb.pathways	PharmGKB pathway	id_family	https://www.clinpgx.org/	http://www.pharmgkb.org/	https://semantic.farm/registry/pharmgkb.pathways
+pharmgkb	PharmGKB	candidate	pharmgkb.variant	PharmGKB Variant	id_family	https://www.clinpgx.org/	https://www.pharmgkb.org	https://semantic.farm/registry/pharmgkb.variant
+phosphositeplus	PhosphoSitePlus	candidate	phosphosite.curation	PhosphoSite Curation	homepage_host	https://www.phosphosite.org/	https://www.phosphosite.org	https://semantic.farm/registry/phosphosite.curation
+phosphositeplus	PhosphoSitePlus	candidate	phosphosite.protein	PhosphoSite Protein	homepage_host	https://www.phosphosite.org/	http://www.phosphosite.org/homeAction.do	https://semantic.farm/registry/phosphosite.protein
+phosphositeplus	PhosphoSitePlus	candidate	phosphosite.residue	PhosphoSite Residue	homepage_host	https://www.phosphosite.org/	http://www.phosphosite.org/homeAction.do	https://semantic.farm/registry/phosphosite.residue
+phosphositeplus	PhosphoSitePlus	candidate	phosphosite.sitegroup	PhosphoSite Site Group	homepage_host	https://www.phosphosite.org/	https://www.phosphosite.org	https://semantic.farm/registry/phosphosite.sitegroup
+pir	Protein Information Resource	candidate	pirsf	PIR Superfamily Classification System	homepage_host	https://proteininformationresource.org/	https://pir.georgetown.edu/	https://semantic.farm/registry/pirsf
+pir	Protein Information Resource	candidate	resid	Protein covalent bond	homepage_host	https://proteininformationresource.org/	https://proteininformationresource.org/resid	https://semantic.farm/registry/resid
+pirsf	PIRSF	candidate	pir	Protein Information Resource	homepage_host	https://proteininformationresource.org/pirsf/	https://proteininformationresource.org	https://semantic.farm/registry/pir
+pirsf	PIRSF	candidate	resid	Protein covalent bond	homepage_host	https://proteininformationresource.org/pirsf/	https://proteininformationresource.org/resid	https://semantic.farm/registry/resid
+planteome	Planteome	candidate	eo	Plant Environment Ontology	homepage_host	https://planteome.org	http://planteome.org/	https://semantic.farm/registry/eo
+planteome	Planteome	candidate	gramene.growthstage	Gramene Growth Stage Ontology	homepage_host	https://planteome.org	http://www.gramene.org/plant_ontology/	https://semantic.farm/registry/gramene.growthstage
+planteome	Planteome	candidate	peco	Plant Experimental Conditions Ontology	homepage_host	https://planteome.org	http://planteome.org/	https://semantic.farm/registry/peco
+planteome	Planteome	candidate	po	Plant Ontology	homepage_host	https://planteome.org	http://browser.planteome.org/amigo	https://semantic.farm/registry/po
+planteome	Planteome	candidate	pso	Plant Stress Ontology	homepage_host	https://planteome.org	https://github.com/Planteome/plant-stress-ontology	https://semantic.farm/registry/pso
+planteome	Planteome	candidate	to	Plant Trait Ontology	homepage_host	https://planteome.org	http://browser.planteome.org/amigo	https://semantic.farm/registry/to
+plo	Plasmodium life cycle	candidate	cosmic.gene	COSMIC Gene	homepage_host	http://www.sanger.ac.uk/Users/mb4/PLO/	http://cancer.sanger.ac.uk/cosmic/	https://semantic.farm/registry/cosmic.gene
+po	Plant Ontology	candidate	eo	Plant Environment Ontology	homepage_host	http://browser.planteome.org/amigo	http://planteome.org/	https://semantic.farm/registry/eo
+po	Plant Ontology	candidate	peco	Plant Experimental Conditions Ontology	homepage_host	http://browser.planteome.org/amigo	http://planteome.org/	https://semantic.farm/registry/peco
+po	Plant Ontology	candidate	to	Plant Trait Ontology	homepage_host	http://browser.planteome.org/amigo	http://browser.planteome.org/amigo	https://semantic.farm/registry/to
+pride	PRIDE Archive	candidate	pride.project	PRIDE Project	id_family	https://www.ebi.ac.uk/pride/	https://www.ebi.ac.uk/pride/	https://semantic.farm/registry/pride.project
+prism	PRISM	candidate	depmap	DepMap Cell Lines	homepage_host	https://depmap.org/repurposing/	https://depmap.org/portal	https://semantic.farm/registry/depmap
+prism	PRISM	candidate	prism	Publishing Requirements for Industry Standard Metadata	id	https://depmap.org/repurposing/		https://semantic.farm/registry/prism
+propan	ProPan	candidate	cncb.gwh	CNCB Genome Warehouse	homepage_host	https://ngdc.cncb.ac.cn/propan/home	https://ngdc.cncb.ac.cn/gwh/browse/genome	https://semantic.farm/registry/cncb.gwh
+propan	ProPan	candidate	genbase	GenBase	homepage_host	https://ngdc.cncb.ac.cn/propan/home	https://ngdc.cncb.ac.cn/genbase/?lang=en	https://semantic.farm/registry/genbase
+propan	ProPan	candidate	idog	Integrated Resource for Domestic Dog	homepage_host	https://ngdc.cncb.ac.cn/propan/home	https://ngdc.cncb.ac.cn/idog	https://semantic.farm/registry/idog
+propan	ProPan	candidate	lncbook	LncBook	homepage_host	https://ngdc.cncb.ac.cn/propan/home	https://ngdc.cncb.ac.cn/?lang=en	https://semantic.farm/registry/lncbook
+prov-o	PROV-O	candidate	ac	Activity Streams	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/activitystreams	https://semantic.farm/registry/ac
+prov-o	PROV-O	candidate	acl	Basic Access Control ontology	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/wiki/WebAccessControl	https://semantic.farm/registry/acl
+prov-o	PROV-O	candidate	adms	Asset Description Metadata Schema Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/adms	https://semantic.farm/registry/adms
+prov-o	PROV-O	candidate	bnf	Backus-Naur form	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/Addressing/BNF.html	https://semantic.farm/registry/bnf
+prov-o	PROV-O	candidate	bookmark	Bookmark Schema	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/2002/01/bookmark	https://semantic.farm/registry/bookmark
+prov-o	PROV-O	candidate	cert	The Cert Ontology	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/auth/cert#	https://semantic.farm/registry/cert
+prov-o	PROV-O	candidate	cnt	Representing Content in RDF	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/Pointers-in-RDF/#ref-content	https://semantic.farm/registry/cnt
+prov-o	PROV-O	candidate	csvw	CSV on the Web Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/csvw#	https://semantic.farm/registry/csvw
+prov-o	PROV-O	candidate	dcat	Data Catalog	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/ns/dcat	https://semantic.farm/registry/dcat
+prov-o	PROV-O	candidate	dpvocab	Data Privacy Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	https://w3c.github.io/dpv/2.0/dpv	https://semantic.farm/registry/dpvocab
+prov-o	PROV-O	candidate	dqv	Data Quality Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/vocab-dqv/	https://semantic.farm/registry/dqv
+prov-o	PROV-O	candidate	duv	Dataset Usage Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/duv	https://semantic.farm/registry/duv
+prov-o	PROV-O	candidate	earl	Evaluation and Report Language	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/EARL10	https://semantic.farm/registry/earl
+prov-o	PROV-O	candidate	exif	Exif data description vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/2003/12/exif/	https://semantic.farm/registry/exif
+prov-o	PROV-O	candidate	formats	File Formats	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/formats	https://semantic.farm/registry/formats
+prov-o	PROV-O	candidate	grddl	Gleaning Resource Descriptions from Dialects of Languages	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/grddl-primer	https://semantic.farm/registry/grddl
+prov-o	PROV-O	candidate	hydra	Hydra digital repository	homepage_host	https://www.w3.org/TR/prov-o/	https://hydra.hull.ac.uk/	https://semantic.farm/registry/hydra
+prov-o	PROV-O	candidate	i18n	Internationalization Namespace	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/ns/i18n	https://semantic.farm/registry/i18n
+prov-o	PROV-O	candidate	ical	iCalendar in RDF	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/2002/12/cal	https://semantic.farm/registry/ical
+prov-o	PROV-O	candidate	icaltzd	iCalendar with Time Zone	homepage_host	https://www.w3.org/TR/prov-o/	http://www.ietf.org/rfc/rfc2445.txt	https://semantic.farm/registry/icaltzd
+prov-o	PROV-O	candidate	ldp	Linked Data Platform Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/TR/ldp/	https://semantic.farm/registry/ldp
+prov-o	PROV-O	candidate	locn	ISA Programme Location Core Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/locn	https://semantic.farm/registry/locn
+prov-o	PROV-O	candidate	log	SWAP Logic Ontology	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/2000/10/swap/doc/CwmBuiltins	https://semantic.farm/registry/log
+prov-o	PROV-O	candidate	math	Math Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/2000/10/swap/math	https://semantic.farm/registry/math
+prov-o	PROV-O	candidate	oa	Web Annotation Ontology	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/oa	https://semantic.farm/registry/oa
+prov-o	PROV-O	candidate	odrl	Open Digital Rights Language Ontology	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/odrl/2	https://semantic.farm/registry/odrl
+prov-o	PROV-O	candidate	oidc	Solid OpenID Connect vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	https://solidproject.org/TR/oidc	https://semantic.farm/registry/oidc
+prov-o	PROV-O	candidate	ontolex	Lexicon Model for Ontologies	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/2016/05/ontolex	https://semantic.farm/registry/ontolex
+prov-o	PROV-O	candidate	org	Core organization ontology	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/vocab-org/	https://semantic.farm/registry/org
+prov-o	PROV-O	candidate	owl	Web Ontology Language	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/owl-features	https://semantic.farm/registry/owl
+prov-o	PROV-O	candidate	owlx	OWL XML Syntax	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/2003/NOTE-owl-xmlsyntax-20030611	https://semantic.farm/registry/owlx
+prov-o	PROV-O	candidate	ptr	Pointer Methods in RDF	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/Pointers-in-RDF	https://semantic.farm/registry/ptr
+prov-o	PROV-O	candidate	qb	The data cube vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/vocab-data-cube	https://semantic.farm/registry/qb
+prov-o	PROV-O	candidate	rdf	Resource Description Framework	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/1999/02/22-rdf-syntax-ns	https://semantic.farm/registry/rdf
+prov-o	PROV-O	candidate	rdfa	RDFa Vocabulary for Term and Prefix Assignment, and for Processor Graph Reporting	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/rdfa	https://semantic.farm/registry/rdfa
+prov-o	PROV-O	candidate	rdfs	RDF Schema	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/rdf-schema	https://semantic.farm/registry/rdfs
+prov-o	PROV-O	candidate	rov	Registered Organization Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/vocab-regorg	https://semantic.farm/registry/rov
+prov-o	PROV-O	candidate	rr	RDB to RDF Mapping Language Schema	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/TR/r2rml/	https://semantic.farm/registry/rr
+prov-o	PROV-O	candidate	sd	SPARQL 1.1 Service Description	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/TR/sparql11-service-description/	https://semantic.farm/registry/sd
+prov-o	PROV-O	candidate	sh	Shapes Constraint Language	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/shacl	https://semantic.farm/registry/sh
+prov-o	PROV-O	candidate	shex	Shape Expression Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/shex#	https://semantic.farm/registry/shex
+prov-o	PROV-O	candidate	shnex	SHACL Node Expression	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/shacl12-node-expr	https://semantic.farm/registry/shnex
+prov-o	PROV-O	candidate	shsh	SHACL in SHACL	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/ns/shacl-shacl	https://semantic.farm/registry/shsh
+prov-o	PROV-O	candidate	skos	Simple Knowledge Organization System	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/skos-reference	https://semantic.farm/registry/skos
+prov-o	PROV-O	candidate	skosxl	Simple Knowledge Organization System eXtension for Labels	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/2008/05/skos-xl#	https://semantic.farm/registry/skosxl
+prov-o	PROV-O	candidate	solid	Solid Terms	homepage_host	https://www.w3.org/TR/prov-o/	https://solid.github.io/vocab	https://semantic.farm/registry/solid
+prov-o	PROV-O	candidate	sosa	Sensor, Observation, Sample, and Actuator Ontology	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/vocab-ssn	https://semantic.farm/registry/sosa
+prov-o	PROV-O	candidate	sparql	SPARQL Operation	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/ns/sparql	https://semantic.farm/registry/sparql
+prov-o	PROV-O	candidate	ssn	Semantic Sensor Network Ontology	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/vocab-ssn	https://semantic.farm/registry/ssn
+prov-o	PROV-O	candidate	ssn.system	System capabilities, operating ranges, and survival ranges ontology	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/vocab-ssn	https://semantic.farm/registry/ssn.system
+prov-o	PROV-O	candidate	stat	POSIX Statistics Operations	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/ns/posix/stat	https://semantic.farm/registry/stat
+prov-o	PROV-O	candidate	swrl	A Semantic Web Rule Language Combining OWL and RuleML	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/2003/11/swrl#	https://semantic.farm/registry/swrl
+prov-o	PROV-O	candidate	swrlb	SWRL Builtins	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/submissions/2004/SUBM-SWRL-20040521	https://semantic.farm/registry/swrlb
+prov-o	PROV-O	candidate	swrlx	SWRL XML Concrete Syntax	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/submissions/2004/SUBM-SWRL-20040521	https://semantic.farm/registry/swrlx
+prov-o	PROV-O	candidate	time	Time Ontology in OWL	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/owl-time	https://semantic.farm/registry/time
+prov-o	PROV-O	candidate	ui	An ontology for User Interface description, Hints and Forms	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/ns/ui	https://semantic.farm/registry/ui
+prov-o	PROV-O	candidate	un	An Ontology for Units of Measure	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/2007/ont/unit	https://semantic.farm/registry/un
+prov-o	PROV-O	candidate	vcard	Virtual Contact File	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/vcard-rdf	https://semantic.farm/registry/vcard
+prov-o	PROV-O	candidate	void	Vocabulary of Interlinked Datasets	homepage_host	https://www.w3.org/TR/prov-o/	http://vocab.deri.ie/void	https://semantic.farm/registry/void
+prov-o	PROV-O	candidate	vs	SemWeb Vocab Status ontology	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/2003/06/sw-vocab-status/ns	https://semantic.farm/registry/vs
+prov-o	PROV-O	candidate	vssocore	Vehicle Signal Specification Core Ontology	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/2022/WD-vsso-core-20220303/	https://semantic.farm/registry/vssocore
+prov-o	PROV-O	candidate	wdr	Protocol for Web Description Resources (POWDER) Schema	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/powder-formal	https://semantic.farm/registry/wdr
+prov-o	PROV-O	candidate	wdrs	Protocol for Web Description Resources (POWDER): POWDER-S Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/2007/05/powder-s	https://semantic.farm/registry/wdrs
+prov-o	PROV-O	candidate	wgs84	WGS84 Geo Positioning	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/2003/01/geo/wgs84_pos	https://semantic.farm/registry/wgs84
+prov-o	PROV-O	candidate	wot.hypermedia	Web of Things Hypermedia Controls Ontology	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/2019/wot/hypermedia#	https://semantic.farm/registry/wot.hypermedia
+prov-o	PROV-O	candidate	wot.security	Web of Things Security Ontology	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/2019/wot/security	https://semantic.farm/registry/wot.security
+prov-o	PROV-O	candidate	wot.tm	Web of Things Thing Model	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/2022/wot/tm	https://semantic.farm/registry/wot.tm
+prov-o	PROV-O	candidate	ws	Workspace Ontology	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/ns/pim/space	https://semantic.farm/registry/ws
+prov-o	PROV-O	candidate	wsdl	Web Services Description Language	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/wsdl	https://semantic.farm/registry/wsdl
+prov-o	PROV-O	candidate	xh11d	XHTML Datatypes	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/rdfa-core/#h-s_datatypes	https://semantic.farm/registry/xh11d
+prov-o	PROV-O	candidate	xhv	XHTML Vocabulary	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/1999/xhtml/vocab	https://semantic.farm/registry/xhv
+prov-o	PROV-O	candidate	xml	Extensible Markup Language	homepage_host	https://www.w3.org/TR/prov-o/	https://www.w3.org/TR/xml	https://semantic.farm/registry/xml
+prov-o	PROV-O	candidate	xsd	XML Schema Definition	homepage_host	https://www.w3.org/TR/prov-o/	http://www.w3.org/2001/XMLSchema	https://semantic.farm/registry/xsd
+pubchem	PubChem	candidate	hsdb	Hazardous Substances Data Bank	homepage_host	https://pubchem.ncbi.nlm.nih.gov/	https://pubchem.ncbi.nlm.nih.gov/source/hsdb	https://semantic.farm/registry/hsdb
+pubchem	PubChem	candidate	pubchem.bioassay	PubChem bioassay	id_family	https://pubchem.ncbi.nlm.nih.gov/	https://www.ncbi.nlm.nih.gov/sites/entrez?db=pcassay	https://semantic.farm/registry/pubchem.bioassay
+pubmed	PubMed and MEDLINE	candidate	pubmed.health		id_family	https://pubmed.ncbi.nlm.nih.gov/		https://semantic.farm/registry/pubmed.health
+pw	Pathway ontology	candidate	cmo	Clinical measurement ontology	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://semantic.farm/registry/cmo
+pw	Pathway ontology	candidate	mmo	Measurement method ontology	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	https://semantic.farm/registry/mmo
+pw	Pathway ontology	candidate	rgd	Rat Genome Database	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd
+pw	Pathway ontology	candidate	rgd.qtl	Rat Genome Database qTL	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd.qtl
+pw	Pathway ontology	candidate	rgd.strain	Rat Genome Database strain	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd.strain
+pw	Pathway ontology	candidate	rs	Rat Strain Ontology	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	http://rgd.mcw.edu/rgdweb/search/strains.html	https://semantic.farm/registry/rs
+pw	Pathway ontology	candidate	xco	Experimental condition ontology	homepage_host	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	https://semantic.farm/registry/xco
+pypi	Python Package Index (PyPI)	candidate	pypi	PyPI	id	https://pypi.org/	https://www.python.org/psf/	https://semantic.farm/registry/pypi
+reconx	ReconX	candidate	vmh.gene	Virtual Metabolic Human gene	homepage_host	https://www.vmh.life/	https://www.vmh.life/	https://semantic.farm/registry/vmh.gene
+reconx	ReconX	candidate	vmh.metabolite	Virtual Metabolic Human metabolite	homepage_host	https://www.vmh.life/	https://www.vmh.life/	https://semantic.farm/registry/vmh.metabolite
+reconx	ReconX	candidate	vmh.reaction	Virtual Metabolic Human reaction	homepage_host	https://www.vmh.life/	https://www.vmh.life/	https://semantic.farm/registry/vmh.reaction
+rgd	Rat Genome Database	candidate	cmo	Clinical measurement ontology	homepage_host	https://rgd.mcw.edu/	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://semantic.farm/registry/cmo
+rgd	Rat Genome Database	candidate	mmo	Measurement method ontology	homepage_host	https://rgd.mcw.edu/	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	https://semantic.farm/registry/mmo
+rgd	Rat Genome Database	candidate	pw	Pathway ontology	homepage_host	https://rgd.mcw.edu/	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://semantic.farm/registry/pw
+rgd	Rat Genome Database	candidate	rs	Rat Strain Ontology	homepage_host	https://rgd.mcw.edu/	http://rgd.mcw.edu/rgdweb/search/strains.html	https://semantic.farm/registry/rs
+rgd	Rat Genome Database	candidate	xco	Experimental condition ontology	homepage_host	https://rgd.mcw.edu/	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	https://semantic.farm/registry/xco
+rs	Rat Strain Ontology	candidate	cmo	Clinical measurement ontology	homepage_host	http://rgd.mcw.edu/rgdweb/search/strains.html	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://semantic.farm/registry/cmo
+rs	Rat Strain Ontology	candidate	mmo	Measurement method ontology	homepage_host	http://rgd.mcw.edu/rgdweb/search/strains.html	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	https://semantic.farm/registry/mmo
+rs	Rat Strain Ontology	candidate	pw	Pathway ontology	homepage_host	http://rgd.mcw.edu/rgdweb/search/strains.html	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://semantic.farm/registry/pw
+rs	Rat Strain Ontology	candidate	rgd	Rat Genome Database	homepage_host	http://rgd.mcw.edu/rgdweb/search/strains.html	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd
+rs	Rat Strain Ontology	candidate	rgd.qtl	Rat Genome Database qTL	homepage_host	http://rgd.mcw.edu/rgdweb/search/strains.html	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd.qtl
+rs	Rat Strain Ontology	candidate	rgd.strain	Rat Genome Database strain	homepage_host	http://rgd.mcw.edu/rgdweb/search/strains.html	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd.strain
+rs	Rat Strain Ontology	candidate	xco	Experimental condition ontology	homepage_host	http://rgd.mcw.edu/rgdweb/search/strains.html	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	https://semantic.farm/registry/xco
+scibite	SciBite	candidate	fyler	Fyler	homepage_host	https://www.elsevier.com/products/scibite	https://www.elsevier.com/books/nadas-pediatric-cardiology/9781416023906	https://semantic.farm/registry/fyler
+scop	SCOP	candidate	scop.sccs	SCOP(e) concise classification string	id_family	https://scop.mrc-lmb.cam.ac.uk/	https://scop.berkeley.edu	https://semantic.farm/registry/scop.sccs
+scop	SCOP	candidate	scop.sid	Structural Classification of Protein - Stable Domain Identifier	id_family	https://scop.mrc-lmb.cam.ac.uk/	https://scop.berkeley.edu	https://semantic.farm/registry/scop.sid
+semmeddb	Semantic MEDLINE Database (SemMedDB)	candidate	clinvar.variation	ClinVar Variation	homepage_host	https://lhncbc.nlm.nih.gov/temp/SemRep_SemMedDB_SKR/SemMedDB_download.html	http://www.ncbi.nlm.nih.gov/clinvar/	https://semantic.farm/registry/clinvar.variation
+semmeddb	Semantic MEDLINE Database (SemMedDB)	candidate	dbsnp	dbSNP	homepage_host	https://lhncbc.nlm.nih.gov/temp/SemRep_SemMedDB_SKR/SemMedDB_download.html	https://www.ncbi.nlm.nih.gov/snp/	https://semantic.farm/registry/dbsnp
+semmeddb	Semantic MEDLINE Database (SemMedDB)	candidate	hp	Human Phenotype Ontology	homepage_host	https://lhncbc.nlm.nih.gov/temp/SemRep_SemMedDB_SKR/SemMedDB_download.html	http://www.human-phenotype-ontology.org/	https://semantic.farm/registry/hp
+semmeddb	Semantic MEDLINE Database (SemMedDB)	candidate	ncbigene	NCBI Gene	homepage_host	https://lhncbc.nlm.nih.gov/temp/SemRep_SemMedDB_SKR/SemMedDB_download.html	https://www.ncbi.nlm.nih.gov/gene	https://semantic.farm/registry/ncbigene
+semmeddb	Semantic MEDLINE Database (SemMedDB)	candidate	sty	UMLS Semantic Types Ontology	homepage_host	https://lhncbc.nlm.nih.gov/temp/SemRep_SemMedDB_SKR/SemMedDB_download.html	https://lhncbc.nlm.nih.gov/semanticnetwork	https://semantic.farm/registry/sty
+semrep	SemRep	candidate	clinvar.variation	ClinVar Variation	homepage_host	https://lhncbc.nlm.nih.gov/ii/tools/SemRep_SemMedDB_SKR.html	http://www.ncbi.nlm.nih.gov/clinvar/	https://semantic.farm/registry/clinvar.variation
+semrep	SemRep	candidate	dbsnp	dbSNP	homepage_host	https://lhncbc.nlm.nih.gov/ii/tools/SemRep_SemMedDB_SKR.html	https://www.ncbi.nlm.nih.gov/snp/	https://semantic.farm/registry/dbsnp
+semrep	SemRep	candidate	hp	Human Phenotype Ontology	homepage_host	https://lhncbc.nlm.nih.gov/ii/tools/SemRep_SemMedDB_SKR.html	http://www.human-phenotype-ontology.org/	https://semantic.farm/registry/hp
+semrep	SemRep	candidate	ncbigene	NCBI Gene	homepage_host	https://lhncbc.nlm.nih.gov/ii/tools/SemRep_SemMedDB_SKR.html	https://www.ncbi.nlm.nih.gov/gene	https://semantic.farm/registry/ncbigene
+semrep	SemRep	candidate	sty	UMLS Semantic Types Ontology	homepage_host	https://lhncbc.nlm.nih.gov/ii/tools/SemRep_SemMedDB_SKR.html	https://lhncbc.nlm.nih.gov/semanticnetwork	https://semantic.farm/registry/sty
+sep	Sample processing and separation techniques	candidate	mi	Molecular Interactions Controlled Vocabulary	homepage_host	http://psidev.info/index.php?q=node/312	https://github.com/HUPO-PSI/psi-mi-CV	https://semantic.farm/registry/mi
+sep	Sample processing and separation techniques	candidate	mod	PSI-MOD Protein Modifications Ontology	homepage_host	http://psidev.info/index.php?q=node/312	http://www.psidev.info/MOD	https://semantic.farm/registry/mod
+sep	Sample processing and separation techniques	candidate	ms	Mass spectrometry ontology	homepage_host	http://psidev.info/index.php?q=node/312	http://www.psidev.info/groups/controlled-vocabularies	https://semantic.farm/registry/ms
+sep	Sample processing and separation techniques	candidate	mzspec	Universal Spectrum Identifier	homepage_host	http://psidev.info/index.php?q=node/312	http://www.psidev.info/usi	https://semantic.farm/registry/mzspec
+sep	Sample processing and separation techniques	candidate	peff	PSI Extended File Format	homepage_host	http://psidev.info/index.php?q=node/312	https://www.psidev.info/peff	https://semantic.farm/registry/peff
+sep	Sample processing and separation techniques	candidate	psipar	Protein Affinity Reagents	homepage_host	http://psidev.info/index.php?q=node/312	https://www.psidev.info/psi-par	https://semantic.farm/registry/psipar
+sep	Sample processing and separation techniques	candidate	xlmod	HUPO-PSI cross-linking and derivatization reagents controlled vocabulary	homepage_host	http://psidev.info/index.php?q=node/312	http://www.psidev.info/groups/controlled-vocabularies	https://semantic.farm/registry/xlmod
+sgd	Saccharomyces Genome Database	candidate	apo	Ascomycete phenotype ontology	homepage_host	https://www.yeastgenome.org/	http://www.yeastgenome.org/	https://semantic.farm/registry/apo
+sgd	Saccharomyces Genome Database	candidate	fao	Fungal gross anatomy	homepage_host	https://www.yeastgenome.org/	https://github.com/obophenotype/fungal-anatomy-ontology/	https://semantic.farm/registry/fao
+sgd	Saccharomyces Genome Database	candidate	ypo	Yeast Phenotype Ontology	homepage_host	https://www.yeastgenome.org/	http://www.yeastgenome.org/	https://semantic.farm/registry/ypo
+simap	SIMAP	candidate	corum	Comprehensive Resource of Mammalian protein complexes	homepage_host	http://mips.helmholtz-muenchen.de/simap/	https://mips.helmholtz-muenchen.de/corum	https://semantic.farm/registry/corum
+skos	SKOS	candidate	ac	Activity Streams	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/activitystreams	https://semantic.farm/registry/ac
+skos	SKOS	candidate	acl	Basic Access Control ontology	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/wiki/WebAccessControl	https://semantic.farm/registry/acl
+skos	SKOS	candidate	adms	Asset Description Metadata Schema Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/adms	https://semantic.farm/registry/adms
+skos	SKOS	candidate	bnf	Backus-Naur form	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/Addressing/BNF.html	https://semantic.farm/registry/bnf
+skos	SKOS	candidate	bookmark	Bookmark Schema	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/2002/01/bookmark	https://semantic.farm/registry/bookmark
+skos	SKOS	candidate	cert	The Cert Ontology	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/auth/cert#	https://semantic.farm/registry/cert
+skos	SKOS	candidate	cnt	Representing Content in RDF	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/Pointers-in-RDF/#ref-content	https://semantic.farm/registry/cnt
+skos	SKOS	candidate	csvw	CSV on the Web Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/csvw#	https://semantic.farm/registry/csvw
+skos	SKOS	candidate	dcat	Data Catalog	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/ns/dcat	https://semantic.farm/registry/dcat
+skos	SKOS	candidate	dpvocab	Data Privacy Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	https://w3c.github.io/dpv/2.0/dpv	https://semantic.farm/registry/dpvocab
+skos	SKOS	candidate	dqv	Data Quality Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/vocab-dqv/	https://semantic.farm/registry/dqv
+skos	SKOS	candidate	duv	Dataset Usage Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/duv	https://semantic.farm/registry/duv
+skos	SKOS	candidate	earl	Evaluation and Report Language	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/EARL10	https://semantic.farm/registry/earl
+skos	SKOS	candidate	exif	Exif data description vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/2003/12/exif/	https://semantic.farm/registry/exif
+skos	SKOS	candidate	formats	File Formats	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/formats	https://semantic.farm/registry/formats
+skos	SKOS	candidate	grddl	Gleaning Resource Descriptions from Dialects of Languages	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/grddl-primer	https://semantic.farm/registry/grddl
+skos	SKOS	candidate	hydra	Hydra digital repository	homepage_host	https://www.w3.org/2004/02/skos/	https://hydra.hull.ac.uk/	https://semantic.farm/registry/hydra
+skos	SKOS	candidate	i18n	Internationalization Namespace	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/ns/i18n	https://semantic.farm/registry/i18n
+skos	SKOS	candidate	ical	iCalendar in RDF	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/2002/12/cal	https://semantic.farm/registry/ical
+skos	SKOS	candidate	icaltzd	iCalendar with Time Zone	homepage_host	https://www.w3.org/2004/02/skos/	http://www.ietf.org/rfc/rfc2445.txt	https://semantic.farm/registry/icaltzd
+skos	SKOS	candidate	ldp	Linked Data Platform Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/TR/ldp/	https://semantic.farm/registry/ldp
+skos	SKOS	candidate	locn	ISA Programme Location Core Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/locn	https://semantic.farm/registry/locn
+skos	SKOS	candidate	log	SWAP Logic Ontology	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/2000/10/swap/doc/CwmBuiltins	https://semantic.farm/registry/log
+skos	SKOS	candidate	math	Math Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/2000/10/swap/math	https://semantic.farm/registry/math
+skos	SKOS	candidate	oa	Web Annotation Ontology	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/oa	https://semantic.farm/registry/oa
+skos	SKOS	candidate	odrl	Open Digital Rights Language Ontology	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/odrl/2	https://semantic.farm/registry/odrl
+skos	SKOS	candidate	oidc	Solid OpenID Connect vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	https://solidproject.org/TR/oidc	https://semantic.farm/registry/oidc
+skos	SKOS	candidate	ontolex	Lexicon Model for Ontologies	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/2016/05/ontolex	https://semantic.farm/registry/ontolex
+skos	SKOS	candidate	org	Core organization ontology	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/vocab-org/	https://semantic.farm/registry/org
+skos	SKOS	candidate	owl	Web Ontology Language	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/owl-features	https://semantic.farm/registry/owl
+skos	SKOS	candidate	owlx	OWL XML Syntax	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/2003/NOTE-owl-xmlsyntax-20030611	https://semantic.farm/registry/owlx
+skos	SKOS	candidate	prov	PROV Namespace	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/ns/prov	https://semantic.farm/registry/prov
+skos	SKOS	candidate	ptr	Pointer Methods in RDF	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/Pointers-in-RDF	https://semantic.farm/registry/ptr
+skos	SKOS	candidate	qb	The data cube vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/vocab-data-cube	https://semantic.farm/registry/qb
+skos	SKOS	candidate	rdf	Resource Description Framework	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/1999/02/22-rdf-syntax-ns	https://semantic.farm/registry/rdf
+skos	SKOS	candidate	rdfa	RDFa Vocabulary for Term and Prefix Assignment, and for Processor Graph Reporting	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/rdfa	https://semantic.farm/registry/rdfa
+skos	SKOS	candidate	rdfs	RDF Schema	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/rdf-schema	https://semantic.farm/registry/rdfs
+skos	SKOS	candidate	rov	Registered Organization Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/vocab-regorg	https://semantic.farm/registry/rov
+skos	SKOS	candidate	rr	RDB to RDF Mapping Language Schema	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/TR/r2rml/	https://semantic.farm/registry/rr
+skos	SKOS	candidate	sd	SPARQL 1.1 Service Description	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/TR/sparql11-service-description/	https://semantic.farm/registry/sd
+skos	SKOS	candidate	sh	Shapes Constraint Language	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/shacl	https://semantic.farm/registry/sh
+skos	SKOS	candidate	shex	Shape Expression Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/shex#	https://semantic.farm/registry/shex
+skos	SKOS	candidate	shnex	SHACL Node Expression	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/shacl12-node-expr	https://semantic.farm/registry/shnex
+skos	SKOS	candidate	shsh	SHACL in SHACL	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/ns/shacl-shacl	https://semantic.farm/registry/shsh
+skos	SKOS	candidate	skos.thes	SKOS Thesaurus Extension	id_family	https://www.w3.org/2004/02/skos/	https://www.dublincore.org/specifications/skos-thes/ns	https://semantic.farm/registry/skos.thes
+skos	SKOS	candidate	skosxl	Simple Knowledge Organization System eXtension for Labels	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/2008/05/skos-xl#	https://semantic.farm/registry/skosxl
+skos	SKOS	candidate	solid	Solid Terms	homepage_host	https://www.w3.org/2004/02/skos/	https://solid.github.io/vocab	https://semantic.farm/registry/solid
+skos	SKOS	candidate	sosa	Sensor, Observation, Sample, and Actuator Ontology	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/vocab-ssn	https://semantic.farm/registry/sosa
+skos	SKOS	candidate	sparql	SPARQL Operation	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/ns/sparql	https://semantic.farm/registry/sparql
+skos	SKOS	candidate	ssn	Semantic Sensor Network Ontology	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/vocab-ssn	https://semantic.farm/registry/ssn
+skos	SKOS	candidate	ssn.system	System capabilities, operating ranges, and survival ranges ontology	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/vocab-ssn	https://semantic.farm/registry/ssn.system
+skos	SKOS	candidate	stat	POSIX Statistics Operations	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/ns/posix/stat	https://semantic.farm/registry/stat
+skos	SKOS	candidate	swrl	A Semantic Web Rule Language Combining OWL and RuleML	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/2003/11/swrl#	https://semantic.farm/registry/swrl
+skos	SKOS	candidate	swrlb	SWRL Builtins	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/submissions/2004/SUBM-SWRL-20040521	https://semantic.farm/registry/swrlb
+skos	SKOS	candidate	swrlx	SWRL XML Concrete Syntax	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/submissions/2004/SUBM-SWRL-20040521	https://semantic.farm/registry/swrlx
+skos	SKOS	candidate	time	Time Ontology in OWL	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/owl-time	https://semantic.farm/registry/time
+skos	SKOS	candidate	ui	An ontology for User Interface description, Hints and Forms	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/ns/ui	https://semantic.farm/registry/ui
+skos	SKOS	candidate	un	An Ontology for Units of Measure	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/2007/ont/unit	https://semantic.farm/registry/un
+skos	SKOS	candidate	vcard	Virtual Contact File	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/vcard-rdf	https://semantic.farm/registry/vcard
+skos	SKOS	candidate	void	Vocabulary of Interlinked Datasets	homepage_host	https://www.w3.org/2004/02/skos/	http://vocab.deri.ie/void	https://semantic.farm/registry/void
+skos	SKOS	candidate	vs	SemWeb Vocab Status ontology	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/2003/06/sw-vocab-status/ns	https://semantic.farm/registry/vs
+skos	SKOS	candidate	vssocore	Vehicle Signal Specification Core Ontology	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/2022/WD-vsso-core-20220303/	https://semantic.farm/registry/vssocore
+skos	SKOS	candidate	wdr	Protocol for Web Description Resources (POWDER) Schema	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/powder-formal	https://semantic.farm/registry/wdr
+skos	SKOS	candidate	wdrs	Protocol for Web Description Resources (POWDER): POWDER-S Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/2007/05/powder-s	https://semantic.farm/registry/wdrs
+skos	SKOS	candidate	wgs84	WGS84 Geo Positioning	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/2003/01/geo/wgs84_pos	https://semantic.farm/registry/wgs84
+skos	SKOS	candidate	wot.hypermedia	Web of Things Hypermedia Controls Ontology	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/2019/wot/hypermedia#	https://semantic.farm/registry/wot.hypermedia
+skos	SKOS	candidate	wot.security	Web of Things Security Ontology	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/2019/wot/security	https://semantic.farm/registry/wot.security
+skos	SKOS	candidate	wot.tm	Web of Things Thing Model	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/2022/wot/tm	https://semantic.farm/registry/wot.tm
+skos	SKOS	candidate	ws	Workspace Ontology	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/ns/pim/space	https://semantic.farm/registry/ws
+skos	SKOS	candidate	wsdl	Web Services Description Language	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/wsdl	https://semantic.farm/registry/wsdl
+skos	SKOS	candidate	xh11d	XHTML Datatypes	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/rdfa-core/#h-s_datatypes	https://semantic.farm/registry/xh11d
+skos	SKOS	candidate	xhv	XHTML Vocabulary	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/1999/xhtml/vocab	https://semantic.farm/registry/xhv
+skos	SKOS	candidate	xml	Extensible Markup Language	homepage_host	https://www.w3.org/2004/02/skos/	https://www.w3.org/TR/xml	https://semantic.farm/registry/xml
+skos	SKOS	candidate	xsd	XML Schema Definition	homepage_host	https://www.w3.org/2004/02/skos/	http://www.w3.org/2001/XMLSchema	https://semantic.farm/registry/xsd
+sri-reference-kg	SRI-Reference KG	candidate	mondo	Mondo Disease Ontology	homepage_host	https://monarchinitiative.org/kg/about	https://monarch-initiative.github.io/mondo	https://semantic.farm/registry/mondo
+tads	Tick Anatomy Ontology	candidate	idomal	Malaria Ontology	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/ontology-browser	https://semantic.farm/registry/idomal
+tads	Tick Anatomy Ontology	candidate	miro	Mosquito insecticide resistance	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/ontology-browser	https://semantic.farm/registry/miro
+tads	Tick Anatomy Ontology	candidate	tgma	Mosquito gross anatomy ontology	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/ontology-browser	https://semantic.farm/registry/tgma
+tads	Tick Anatomy Ontology	candidate	vectorbase	VectorBase	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/	https://semantic.farm/registry/vectorbase
+tair	The Arabidopsis Information Resource	candidate	araport	Arabidopsis Information Portal	homepage_host	https://www.arabidopsis.org/	https://www.araport.org	https://semantic.farm/registry/araport
+tao	Teleost Anatomy Ontology	candidate	pspub	Phenoscape Publication	homepage_host	http://wiki.phenoscape.org/wiki/Teleost_Anatomy_Ontology	https://wiki.phenoscape.org/wiki/Curation_workflow	https://semantic.farm/registry/pspub
+tao	Teleost Anatomy Ontology	candidate	vsao	Vertebrate Skeletal Anatomy Ontology	homepage_host	http://wiki.phenoscape.org/wiki/Teleost_Anatomy_Ontology	https://www.nescent.org/phenoscape/Main_Page	https://semantic.farm/registry/vsao
+tgma	Mosquito gross anatomy ontology	candidate	idomal	Malaria Ontology	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/ontology-browser	https://semantic.farm/registry/idomal
+tgma	Mosquito gross anatomy ontology	candidate	miro	Mosquito insecticide resistance	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/ontology-browser	https://semantic.farm/registry/miro
+tgma	Mosquito gross anatomy ontology	candidate	tads	Tick Anatomy Ontology	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/ontology-browser	https://semantic.farm/registry/tads
+tgma	Mosquito gross anatomy ontology	candidate	vectorbase	VectorBase	homepage_host	https://www.vectorbase.org/ontology-browser	https://www.vectorbase.org/	https://semantic.farm/registry/vectorbase
+therasabdab	Therapeutic Structural Antibody Database (Thera-SAbDab)	candidate	sabdab	Structural Antibody Database	homepage_host	https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/therasabdab	https://sabdab.opig.stats.ox.ac.uk/sabdab	https://semantic.farm/registry/sabdab
+tmrnawebsite	The tmRNA Website	candidate	rnacentral	RNACentral	homepage_host	https://rnacentral.org/expert-database/tmrna-website	https://rnacentral.org/	https://semantic.farm/registry/rnacentral
+to	Plant Trait Ontology	candidate	eo	Plant Environment Ontology	homepage_host	http://browser.planteome.org/amigo	http://planteome.org/	https://semantic.farm/registry/eo
+to	Plant Trait Ontology	candidate	peco	Plant Experimental Conditions Ontology	homepage_host	http://browser.planteome.org/amigo	http://planteome.org/	https://semantic.farm/registry/peco
+to	Plant Trait Ontology	candidate	po	Plant Ontology	homepage_host	http://browser.planteome.org/amigo	http://browser.planteome.org/amigo	https://semantic.farm/registry/po
+tred	Transcriptional Regulatory Element Database	candidate	scpd	Saccharomyces cerevisiae promoter database	homepage_host	https://rulai.cshl.edu/TRED/	http://rulai.cshl.edu/SCPD/	https://semantic.farm/registry/scpd
+ttd	Therapeutic Target Database	candidate	ttd.drug	TTD Drug	id_family	https://idrblab.org/ttd/	https://db.idrblab.net/ttd	https://semantic.farm/registry/ttd.drug
+ttd	Therapeutic Target Database	candidate	ttd.target	TTD Target	id_family	https://idrblab.org/ttd/	https://db.idrblab.net/ttd	https://semantic.farm/registry/ttd.target
+uberon	Uberon multi-species anatomy ontology	candidate	nif.std	NIF Standard Ontology	homepage_host	http://uberon.org	https://github.com/SciCrunch/NIF-Ontology	https://semantic.farm/registry/nif.std
+uberon	Uberon multi-species anatomy ontology	candidate	uberon.issue	UBERON Issue Tracker	id_family	http://uberon.org	https://github.com/obophenotype/uberon/issues	https://semantic.farm/registry/uberon.issue
+ucnebase	UCNEbase	candidate	snp2tfbs	SNP to Transcription Factor Binding Sites	homepage_host	https://ccg.epfl.ch/UCNEbase/	https://ccg.epfl.ch/snp2tfbs/	https://semantic.farm/registry/snp2tfbs
+ukbiobank	UK Biobank	candidate	ukbiobank.category	UK BioBank Category	id_family	https://www.ukbiobank.ac.uk/	https://biobank.ndph.ox.ac.uk	https://semantic.farm/registry/ukbiobank.category
+ukbiobank	UK Biobank	candidate	ukbiobank.field	UK BioBank Data Field	id_family	https://www.ukbiobank.ac.uk/	https://biobank.ndph.ox.ac.uk	https://semantic.farm/registry/ukbiobank.field
+umls	Unified Medical Language System	candidate	umls.aui	Unified Medical Language System Atomic Unique Identifier	id_family	https://www.nlm.nih.gov/research/umls/index.html	https://www.nlm.nih.gov/research/umls	https://semantic.farm/registry/umls.aui
+uniprot	uniprot	candidate	uniprot.arba	Association-Rule-Based Annotator	id_family	https://www.uniprot.org/	https://www.uniprot.org/arba	https://semantic.farm/registry/uniprot.arba
+uniprot	uniprot	candidate	uniprot.chain	UniProt Chain	id_family	https://www.uniprot.org/	https://www.uniprot.org	https://semantic.farm/registry/uniprot.chain
+uniprot	uniprot	candidate	uniprot.core	Uniprot Core Ontology	id_family	https://www.uniprot.org/	https://bioportal.bioontology.org/ontologies/UNIPROT	https://semantic.farm/registry/uniprot.core
+uniprot	uniprot	candidate	uniprot.disease	UniProt Diseases	id_family	https://www.uniprot.org/	https://www.uniprot.org/diseases	https://semantic.farm/registry/uniprot.disease
+uniprot	uniprot	candidate	uniprot.isoform	UniProt Isoform	id_family	https://www.uniprot.org/	http://www.uniprot.org/	https://semantic.farm/registry/uniprot.isoform
+uniprot	uniprot	candidate	uniprot.journal	UniProt journal	id_family	https://www.uniprot.org/		https://semantic.farm/registry/uniprot.journal
+uniprot	uniprot	candidate	uniprot.keyword	UniProt Keywords	id_family	https://www.uniprot.org/	http://www.uniprot.org/keywords/	https://semantic.farm/registry/uniprot.keyword
+uniprot	uniprot	candidate	uniprot.location	UniProt Subcellular Locations	id_family	https://www.uniprot.org/	https://www.uniprot.org/locations	https://semantic.farm/registry/uniprot.location
+uniprot	uniprot	candidate	uniprot.proteome	UniProt Proteomes	id_family	https://www.uniprot.org/	https://www.uniprot.org/proteomes	https://semantic.farm/registry/uniprot.proteome
+uniprot	uniprot	candidate	uniprot.ptm	UniProt Post-Translational Modification	id_family	https://www.uniprot.org/	https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/ptmlist	https://semantic.farm/registry/uniprot.ptm
+uniprot	uniprot	candidate	uniprot.resource	UniProt Resource	id_family	https://www.uniprot.org/	https://www.uniprot.org/database	https://semantic.farm/registry/uniprot.resource
+uniprot	uniprot	candidate	uniprot.tissue	Tissue List	id_family	https://www.uniprot.org/	https://www.uniprot.org/docs/tisslist.txt	https://semantic.farm/registry/uniprot.tissue
+uniprot	uniprot	candidate	uniprot.var	UniProt Variants	id_family	https://www.uniprot.org/	https://web.expasy.org/variant_pages	https://semantic.farm/registry/uniprot.var
+vbo	Vertebrate Breed Ontology	candidate	vbo.issue	Vertebrate Breed Ontology Issue Tracker	id_family	https://github.com/monarch-initiative/vertebrate-breed-ontology	https://github.com/monarch-initiative/vertebrate-breed-ontology/issues	https://semantic.farm/registry/vbo.issue
+vccf	Vasculature Common Coordinate Framework	candidate	ccf	Human Reference Atlas Common Coordinate Framework Ontology	homepage_host	https://purl.humanatlas.io/vccf	https://bioportal.bioontology.org/ontologies/CCF	https://semantic.farm/registry/ccf
+vo	Vaccine Ontology	candidate	ovae	Ontology of Vaccine Adverse Events	homepage_host	https://violinet.org/vaccineontology	http://www.violinet.org/ovae/	https://semantic.farm/registry/ovae
+vsao	Vertebrate Skeletal Anatomy Ontology-	candidate	tao	Teleost Anatomy Ontology	homepage_host	https://www.nescent.org/phenoscape/Main_Page	http://wiki.phenoscape.org/wiki/Teleost_Anatomy_Ontology	https://semantic.farm/registry/tao
+vsao	Vertebrate Skeletal Anatomy Ontology-	candidate	tto	Teleost taxonomy ontology	homepage_host	https://www.nescent.org/phenoscape/Main_Page	https://github.com/phenoscape/teleost-taxonomy-ontology	https://semantic.farm/registry/tto
+who	World Health Organization	candidate	who.mortality.country	WHO Mortality Country Code	id_family	https://www.who.int/	https://www.who.int/data/data-collection-tools/who-mortality-database	https://semantic.farm/registry/who.mortality.country
+who	World Health Organization	candidate	who.va	World Health Organization Verbal Autopsy Code	id_family	https://www.who.int/	https://www.who.int/publications/m/item/verbal-autopsy-standards-the-2016-who-verbal-autopsy-instrument	https://semantic.farm/registry/who.va
+wikidata	Wikidata	candidate	wikidata.entity	Wikidata Entity	id_family	https://www.wikidata.org/	https://www.wikidata.org	https://semantic.farm/registry/wikidata.entity
+wikidata	Wikidata	candidate	wikidata.property	Wikidata Property	id_family	https://www.wikidata.org/	https://www.wikidata.org	https://semantic.farm/registry/wikidata.property
+wikipathways	WikiPathways	candidate	wikipathways.type	WikiPathways Types	id_family	https://www.wikipathways.org/	https://vocabularies.wikipathways.org/wpTypes	https://semantic.farm/registry/wikipathways.type
+wormbase	WormBase	candidate	wb.rnai	WormBase RNAi	homepage_host	https://wormbase.org/	https://www.wormbase.org/	https://semantic.farm/registry/wb.rnai
+wormbase	WormBase	candidate	wbbt	C. elegans Gross Anatomy Ontology	homepage_host	https://wormbase.org/	https://github.com/obophenotype/c-elegans-gross-anatomy-ontology	https://semantic.farm/registry/wbbt
+wormbase	WormBase	candidate	wbls	C. elegans development ontology	homepage_host	https://wormbase.org/	https://github.com/obophenotype/c-elegans-development-ontology	https://semantic.farm/registry/wbls
+wormbase	WormBase	candidate	wbphenotype	C. elegans phenotype	homepage_host	https://wormbase.org/	https://github.com/obophenotype/c-elegans-phenotype-ontology	https://semantic.farm/registry/wbphenotype
+wormbase	WormBase	candidate	wormpep	Wormpep	homepage_host	https://wormbase.org/	https://www.wormbase.org/db/seq/protein	https://semantic.farm/registry/wormpep
+xao	Xenopus Anatomy Ontology	candidate	xenbase	Xenbase	homepage_host	http://www.xenbase.org/anatomy/xao.do?method=display	https://www.xenbase.org/	https://semantic.farm/registry/xenbase
+xco	Experimental condition ontology	candidate	cmo	Clinical measurement ontology	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://semantic.farm/registry/cmo
+xco	Experimental condition ontology	candidate	mmo	Measurement method ontology	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000	https://semantic.farm/registry/mmo
+xco	Experimental condition ontology	candidate	pw	Pathway ontology	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	http://rgd.mcw.edu/rgdweb/ontology/search.html	https://semantic.farm/registry/pw
+xco	Experimental condition ontology	candidate	rgd	Rat Genome Database	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd
+xco	Experimental condition ontology	candidate	rgd.qtl	Rat Genome Database qTL	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd.qtl
+xco	Experimental condition ontology	candidate	rgd.strain	Rat Genome Database strain	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	http://rgd.mcw.edu/	https://semantic.farm/registry/rgd.strain
+xco	Experimental condition ontology	candidate	rs	Rat Strain Ontology	homepage_host	https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000	http://rgd.mcw.edu/rgdweb/search/strains.html	https://semantic.farm/registry/rs
+xenbase	Xenbase	candidate	xao	Xenopus Anatomy Ontology	homepage_host,repository	https://xenbase.org/xenbase/	http://www.xenbase.org/anatomy/xao.do?method=display	https://semantic.farm/registry/xao
+xlmod	HUPO-PSI cross-linking and derivatization reagents controlled vocabulary	candidate	mi	Molecular Interactions Controlled Vocabulary	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	https://github.com/HUPO-PSI/psi-mi-CV	https://semantic.farm/registry/mi
+xlmod	HUPO-PSI cross-linking and derivatization reagents controlled vocabulary	candidate	mod	PSI-MOD Protein Modifications Ontology	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	http://www.psidev.info/MOD	https://semantic.farm/registry/mod
+xlmod	HUPO-PSI cross-linking and derivatization reagents controlled vocabulary	candidate	ms	Mass spectrometry ontology	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	http://www.psidev.info/groups/controlled-vocabularies	https://semantic.farm/registry/ms
+xlmod	HUPO-PSI cross-linking and derivatization reagents controlled vocabulary	candidate	mzspec	Universal Spectrum Identifier	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	http://www.psidev.info/usi	https://semantic.farm/registry/mzspec
+xlmod	HUPO-PSI cross-linking and derivatization reagents controlled vocabulary	candidate	peff	PSI Extended File Format	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	https://www.psidev.info/peff	https://semantic.farm/registry/peff
+xlmod	HUPO-PSI cross-linking and derivatization reagents controlled vocabulary	candidate	psipar	Protein Affinity Reagents	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	https://www.psidev.info/psi-par	https://semantic.farm/registry/psipar
+xlmod	HUPO-PSI cross-linking and derivatization reagents controlled vocabulary	candidate	sep	Sample processing and separation techniques	homepage_host	http://www.psidev.info/groups/controlled-vocabularies	https://psidev.info/sepcv	https://semantic.farm/registry/sep
+ypo	Yeast phenotypes	candidate	apo	Ascomycete phenotype ontology	homepage_host	http://www.yeastgenome.org/	http://www.yeastgenome.org/	https://semantic.farm/registry/apo
+ypo	Yeast phenotypes	candidate	fao	Fungal gross anatomy	homepage_host	http://www.yeastgenome.org/	https://github.com/obophenotype/fungal-anatomy-ontology/	https://semantic.farm/registry/fao
+ypo	Yeast phenotypes	candidate	sgd	Saccharomyces Genome Database	homepage_host	http://www.yeastgenome.org/	https://www.yeastgenome.org/	https://semantic.farm/registry/sgd
+ypo	Yeast phenotypes	candidate	sgd.pathways	Saccharomyces genome database pathways	homepage_host	http://www.yeastgenome.org/	http://pathway.yeastgenome.org/	https://semantic.farm/registry/sgd.pathways
+zfa	Zebrafish anatomy and development ontology	candidate	zfs	Zebrafish developmental stages ontology	homepage_host,repository	https://wiki.zfin.org/display/general/Anatomy+Atlases+and+Resources	https://wiki.zfin.org/display/general/Anatomy+Atlases+and+Resources	https://semantic.farm/registry/zfs
+zfin	ZFIN	candidate	zfa	Zebrafish anatomy and development ontology	homepage_host	https://zfin.org/	https://wiki.zfin.org/display/general/Anatomy+Atlases+and+Resources	https://semantic.farm/registry/zfa
+zfs	Zebrafish developmental stages ontology	candidate	zfa	Zebrafish anatomy and development ontology	homepage_host,repository	https://wiki.zfin.org/display/general/Anatomy+Atlases+and+Resources	https://wiki.zfin.org/display/general/Anatomy+Atlases+and+Resources	https://semantic.farm/registry/zfa

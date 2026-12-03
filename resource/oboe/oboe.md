@@ -30,7 +30,7 @@ domains:
 - information technology
 homepage_url: https://github.com/NCEAS/oboe
 id: oboe
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -177,6 +177,8 @@ publications:
   title: An ontology for describing and synthesizing ecological observation data
   year: '2007'
 repository: https://github.com/NCEAS/oboe
+semantic_farm_prefixes:
+- oboe
 synonyms:
 - OBOE
 - Extensible Observation Ontology

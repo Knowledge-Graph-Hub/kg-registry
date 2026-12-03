@@ -24,7 +24,7 @@ domains:
 homepage_url: https://bioportal.bioontology.org/
 id: bioportal
 infores_id: bioportal
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.bioontology.org/terms/
@@ -683,6 +683,8 @@ publications:
   year: '2009'
 repository: https://github.com/ncbo
 rrid: SCR_002713
+semantic_farm_prefixes:
+- bioportal
 warnings:
 - Some ontologies have distinct licenses; review individual ontology license metadata
   before reuse.

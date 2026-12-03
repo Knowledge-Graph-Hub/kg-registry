@@ -17,7 +17,7 @@ domains:
 - anatomy and development
 homepage_url: http://wiki.phenoscape.org/wiki/Teleost_Anatomy_Ontology
 id: tao
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -68,6 +68,8 @@ publications:
     age'
   year: '2010'
 rrid: SCR_001610
+semantic_farm_prefixes:
+- tao
 taxon:
 - NCBITaxon:32443
 use_instead:

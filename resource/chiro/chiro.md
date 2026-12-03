@@ -23,7 +23,7 @@ domains:
 - chemistry and biochemistry
 homepage_url: https://github.com/obophenotype/chiro
 id: chiro
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -107,6 +107,8 @@ publications:
   title: Extension of Roles in the ChEBI Ontology
   year: '2020'
 repository: https://github.com/obophenotype/chiro
+semantic_farm_prefixes:
+- chiro
 ---
 ## Description
 

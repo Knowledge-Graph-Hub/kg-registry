@@ -36,7 +36,7 @@ funding:
 - Swiss Institute of Bioinformatics
 homepage_url: https://pax-db.org/
 id: paxdb
-last_modified_date: '2026-11-22T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -645,6 +645,9 @@ publications:
     of Life
   year: '2012'
 rrid: SCR_018910
+semantic_farm_prefixes:
+- paxdb.organism
+- paxdb.protein
 synonyms:
 - PaxDB
 - Protein Abundance Database

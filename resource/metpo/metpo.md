@@ -19,7 +19,7 @@ domains:
 - systems biology
 homepage_url: https://github.com/berkeleybop/metpo
 id: metpo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -258,6 +258,8 @@ products:
   product_file_size: 35814
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/METPO.tar.gz
 repository: https://github.com/berkeleybop/metpo
+semantic_farm_prefixes:
+- metpo
 synonyms:
 - METPO
 - Microbial Ecophysiological Trait and Phenotype Ontology

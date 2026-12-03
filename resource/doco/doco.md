@@ -15,7 +15,7 @@ domains:
   - scholarly communication
 homepage_url: https://github.com/SPAROntologies/doco
 id: "doco"
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: "http://creativecommons.org/licenses/by/4.0/"
@@ -66,6 +66,8 @@ products:
     product_file_size: 8176
     product_url: https://raw.githubusercontent.com/pensoft/OpenBiodiv/refs/heads/master/ontology/openbiodiv-ontology-latest.ttl
 repository: https://github.com/SPAROntologies/doco
+semantic_farm_prefixes:
+- doco
 ---
 
 # Document Components Ontology (DOCO)

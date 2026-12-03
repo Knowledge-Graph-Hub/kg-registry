@@ -19,7 +19,7 @@ domains:
 - anatomy and development
 homepage_url: https://github.com/obophenotype/planaria-ontology
 id: plana
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -125,6 +125,8 @@ publications:
     experimental platforms'
   year: '2021'
 repository: https://github.com/obophenotype/planaria-ontology
+semantic_farm_prefixes:
+- plana
 ---
 ## Description
 

@@ -14,9 +14,12 @@ domains:
   - software
 homepage_url: https://spdx.org/licenses/
 id: "spdx"
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: SPDX License List
+semantic_farm_prefixes:
+- spdx
+- spdx.term
 synonyms:
   - SPDX
   - System Package Data Exchange

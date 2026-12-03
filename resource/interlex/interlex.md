@@ -33,7 +33,7 @@ domains:
 fairsharing_id: FAIRsharing.67sssf
 homepage_url: https://interlex.org/
 id: interlex
-last_modified_date: '2026-10-27T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: InterLex
 products:
@@ -87,6 +87,8 @@ publications:
   title: 'NeuroLex.org: an online framework for neuroscience knowledge'
   year: '2013'
 rrid: SCR_016178
+semantic_farm_prefixes:
+- interlex
 synonyms:
 - NeuroLex
 - ILX

@@ -20,7 +20,7 @@ domains:
 homepage_url: http://dictybase.org/
 id: ddpheno
 infores_id: ddpheno
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -412,6 +412,8 @@ publications:
   title: dictyBase and the Dicty Stock Center (version 2.0) - a progress report
   year: '2019'
 repository: https://github.com/obophenotype/dicty-phenotype-ontology
+semantic_farm_prefixes:
+- ddpheno
 taxon:
 - NCBITaxon:44689
 ---

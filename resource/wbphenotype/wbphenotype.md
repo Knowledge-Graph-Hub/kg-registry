@@ -19,7 +19,7 @@ domains:
 homepage_url: https://github.com/obophenotype/c-elegans-phenotype-ontology
 id: wbphenotype
 infores_id: wbphenotype
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -407,6 +407,8 @@ publications:
     C. elegans community.'
   year: '2011'
 repository: https://github.com/obophenotype/c-elegans-phenotype-ontology
+semantic_farm_prefixes:
+- wbphenotype
 taxon:
 - NCBITaxon:6237
 ---

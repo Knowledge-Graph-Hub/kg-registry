@@ -9,7 +9,7 @@ domains:
 - protein structure
 homepage_url: https://swissmodel.expasy.org/
 id: swissmodel
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: SWISS-MODEL
 products:
@@ -758,6 +758,8 @@ publications:
   title: 'SWISS-MODEL: homology modelling of protein structures and complexes'
   year: '2018'
 rrid: SCR_018123
+semantic_farm_prefixes:
+- swiss-model
 synonyms:
 - SWISS-MODEL
 - SWISSMODEL

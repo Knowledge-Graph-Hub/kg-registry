@@ -21,7 +21,7 @@ domains:
 fairsharing_id: FAIRsharing.3xwMon
 homepage_url: https://pathbank.org/
 id: pathbank
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://opendatacommons.org/licenses/odbl/1-0/
@@ -673,6 +673,8 @@ publications:
   journal: Nucleic Acids Research
   title: 'PathBank: A Comprehensive Pathway Database for Model Organisms'
   year: '2020'
+semantic_farm_prefixes:
+- pathbank
 synonyms:
 - PathBank 2.0
 ---

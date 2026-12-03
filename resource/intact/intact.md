@@ -22,7 +22,7 @@ domains:
 homepage_url: https://www.ebi.ac.uk/intact/home
 id: intact
 infores_id: intact
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -3976,6 +3976,8 @@ publications:
   year: '2012'
 repository: https://github.com/intact-portal
 rrid: SCR_006944
+semantic_farm_prefixes:
+- intact
 synonyms:
 - IntAct Molecular Interaction Database
 - IMEx IntAct

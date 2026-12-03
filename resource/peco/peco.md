@@ -22,7 +22,7 @@ domains:
 - general
 homepage_url: http://planteome.org/
 id: peco
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -217,6 +217,8 @@ publications:
     plant genomics and phenomics.'
   year: '2018'
 repository: https://github.com/Planteome/plant-experimental-conditions-ontology
+semantic_farm_prefixes:
+- peco
 ---
 ## Description
 

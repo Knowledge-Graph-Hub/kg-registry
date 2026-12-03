@@ -21,7 +21,7 @@ domains:
 homepage_url: http://www.sequenceontology.org/
 id: so
 infores_id: so
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -911,6 +911,8 @@ publications:
   year: '2011'
 repository: https://github.com/The-Sequence-Ontology/SO-Ontologies
 rrid: SCR_004374
+semantic_farm_prefixes:
+- so
 ---
 ## Description
 

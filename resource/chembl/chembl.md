@@ -19,7 +19,7 @@ domains:
 homepage_url: https://www.ebi.ac.uk/chembl/
 id: chembl
 infores_id: chembl
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-sa/3.0/
@@ -3683,6 +3683,8 @@ publications:
   year: '2024'
 repository: https://github.com/chembl
 rrid: SCR_014042
+semantic_farm_prefixes:
+- chembl
 taxon:
 - NCBITaxon:9606
 - NCBITaxon:10090

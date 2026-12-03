@@ -19,7 +19,7 @@ domains:
 homepage_url: https://github.com/obophenotype/developmental-stage-ontologies/wiki/HsapDv
 id: hsapdv
 infores_id: hsapdv
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -804,6 +804,8 @@ products:
   repository: https://github.com/monarch-initiative/phenio
 publications: []
 repository: https://github.com/obophenotype/developmental-stage-ontologies
+semantic_farm_prefixes:
+- hsapdv
 ---
 ## Description
 

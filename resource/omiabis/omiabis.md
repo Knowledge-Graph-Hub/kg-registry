@@ -17,7 +17,7 @@ domains:
 - biomedical
 homepage_url: https://github.com/OMIABIS/omiabis-dev
 id: omiabis
-last_modified_date: '2026-10-09T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -91,6 +91,8 @@ publications:
   title: 'A Minimum Data Set for Sharing Biobank Samples, Information, and Data: MIABIS'
   year: '2012'
 repository: https://github.com/OMIABIS/omiabis-dev
+semantic_farm_prefixes:
+- omiabis
 ---
 ## Description
 

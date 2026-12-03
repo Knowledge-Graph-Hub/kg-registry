@@ -7,7 +7,7 @@ domains:
   - humanities and cultural heritage
 homepage_url: https://iconclass.org/
 id: iconclass
-last_modified_date: '2026-10-09T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -144,6 +144,8 @@ publications:
     title: 'Iconclass: an iconographic classification system'
     year: '1983'
 repository: https://github.com/iconclass/data
+semantic_farm_prefixes:
+- iconclass
 ---
 
 # ICONCLASS

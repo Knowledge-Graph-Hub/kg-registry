@@ -12,7 +12,7 @@ domains:
 - cancer
 homepage_url: https://sites.broadinstitute.org/ccle/
 id: ccle
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -1106,6 +1106,8 @@ publications:
     drug sensitivity
   year: '2012'
 rrid: SCR_013836
+semantic_farm_prefixes:
+- ccle
 taxon:
 - NCBITaxon:9606
 ---

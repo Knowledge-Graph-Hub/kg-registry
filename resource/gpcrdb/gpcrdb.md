@@ -26,7 +26,7 @@ domains:
 fairsharing_id: FAIRsharing.e4n3an
 homepage_url: https://gpcrdb.org/
 id: gpcrdb
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -189,6 +189,8 @@ publications:
   year: '2018'
 repository: https://github.com/protwis/protwis
 rrid: SCR_007419
+semantic_farm_prefixes:
+- gpcrdb
 synonyms:
 - GPCR database
 - GPCRDB

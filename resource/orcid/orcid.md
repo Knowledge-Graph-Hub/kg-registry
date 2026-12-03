@@ -12,7 +12,7 @@ domains:
 - scholarly communication
 homepage_url: https://orcid.org/
 id: orcid
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -83,6 +83,8 @@ publications:
   year: '2012'
 repository: https://github.com/ORCID
 rrid: SCR_008700
+semantic_farm_prefixes:
+- orcid
 ---
 ORCID is a free, unique, persistent identifier (PID) for individuals
 to use as they engage in research, scholarship, and innovation

@@ -17,7 +17,7 @@ domains:
 - information technology
 homepage_url: https://open.med.harvard.edu/wiki/display/eaglei/Ontology
 id: ero
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/2.0/
@@ -52,6 +52,8 @@ products:
   product_file_size: 251982
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/ERO.tar.gz
 publications: []
+semantic_farm_prefixes:
+- ero
 ---
 ## Description
 

@@ -38,7 +38,7 @@ funding:
 - Hebrew University of Jerusalem
 homepage_url: https://bitterdb.agri.huji.ac.il/dbbitter.php
 id: bitterdb
-last_modified_date: '2026-11-22T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -500,6 +500,9 @@ publications:
   title: 'BitterDB: a database of bitter compounds'
   year: '2012'
 rrid: SCR_006977
+semantic_farm_prefixes:
+- bitterdb.cpd
+- bitterdb.rec
 taxon:
 - NCBITaxon:9606
 - NCBITaxon:10090

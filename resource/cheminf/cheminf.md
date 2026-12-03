@@ -20,7 +20,7 @@ domains:
 - cheminformatics
 homepage_url: https://github.com/semanticchemistry/semanticchemistry
 id: cheminf
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -123,6 +123,8 @@ publications:
     data on the biological semantic web'
   year: '2011'
 repository: https://github.com/semanticchemistry/semanticchemistry
+semantic_farm_prefixes:
+- cheminf
 ---
 ## Description
 

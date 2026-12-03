@@ -16,7 +16,7 @@ domains:
 - biodiversity
 homepage_url: http://www.animaldiversity.org
 id: adw
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Animal natural history and life history
 products:
@@ -53,6 +53,8 @@ products:
   product_file_size: 9599
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.08/ADW.tar.gz
 publications: []
+semantic_farm_prefixes:
+- adw
 ---
 ## Description
 

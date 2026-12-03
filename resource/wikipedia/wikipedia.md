@@ -18,7 +18,7 @@ domains:
 - general
 homepage_url: https://www.wikipedia.org/
 id: wikipedia
-last_modified_date: '2026-11-24T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by-sa/4.0/
@@ -699,6 +699,8 @@ products:
   product_file_size: 5340
   product_url: https://databus.dbpedia.org/dbpedia/dbpedia-wikipedia-kg-dump
 rrid: SCR_004897
+semantic_farm_prefixes:
+- wikipedia.en
 synonyms:
 - English Wikipedia
 ---

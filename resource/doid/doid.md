@@ -19,7 +19,7 @@ domains:
 - biomedical
 homepage_url: https://disease-ontology.org
 id: doid
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -3786,6 +3786,8 @@ publications:
   title: The Human Disease Ontology 2022 update
   year: '2022'
 repository: https://github.com/DiseaseOntology/HumanDiseaseOntology
+semantic_farm_prefixes:
+- doid
 taxon:
 - NCBITaxon:9606
 ---

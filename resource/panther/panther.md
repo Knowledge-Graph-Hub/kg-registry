@@ -21,7 +21,7 @@ domains:
 homepage_url: https://www.pantherdb.org/
 id: panther
 infores_id: panther
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: PANTHER
 products:
@@ -3443,5 +3443,9 @@ publications:
   year: '2022'
 repository: https://data.pantherdb.org/ftp/
 rrid: SCR_004869
+semantic_farm_prefixes:
+- panther.family
+- panther.pathway
+- panther.pthcmp
 ---
 PANTHER

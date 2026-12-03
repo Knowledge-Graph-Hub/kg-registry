@@ -20,7 +20,7 @@ domains:
 - general
 homepage_url: http://omnisearch.soc.southalabama.edu/w/index.php/Ontology
 id: ncro
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -83,6 +83,8 @@ publications:
     of non-coding RNA biology'
   year: '2016'
 repository: https://github.com/OmniSearch/ncro
+semantic_farm_prefixes:
+- ncro
 ---
 ## Description
 

@@ -24,7 +24,7 @@ domains:
 - organisms
 homepage_url: https://ecoportal.lifewatch.eu/
 id: ecoportal
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: EcoPortal
 products:
@@ -206,6 +206,8 @@ publications:
     approaches and semantic artefacts'
   year: '2024'
 repository: https://github.com/lifewatch-eric
+semantic_farm_prefixes:
+- ecoportal
 warnings:
 - No overall license is stated for EcoPortal content; individual semantic artefacts
   carry their own licenses, so review each one's license metadata before reuse.

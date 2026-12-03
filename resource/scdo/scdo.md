@@ -19,7 +19,7 @@ domains:
 - biomedical
 homepage_url: https://scdontology.h3abionet.org/
 id: scdo
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.gnu.org/licenses/gpl-3.0.en.html
@@ -252,6 +252,8 @@ publications:
     representation.'
   year: '2019'
 repository: https://github.com/scdodev/scdo-ontology
+semantic_farm_prefixes:
+- scdo
 ---
 ## Description
 

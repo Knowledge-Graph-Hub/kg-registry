@@ -26,7 +26,7 @@ domains:
 homepage_url: https://depmap.org/portal/
 id: depmap
 infores_id: depmap
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://depmap.org/portal/terms/
@@ -1681,6 +1681,8 @@ publications:
   year: '2017'
 repository: https://github.com/broadinstitute/depmap_omics
 rrid: SCR_017655
+semantic_farm_prefixes:
+- depmap
 taxon:
 - NCBITaxon:9606
 ---

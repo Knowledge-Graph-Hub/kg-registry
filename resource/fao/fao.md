@@ -18,7 +18,7 @@ domains:
 - anatomy and development
 homepage_url: https://github.com/obophenotype/fungal-anatomy-ontology/
 id: fao
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -63,6 +63,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/FAO.tar.gz
 publications: []
 repository: https://github.com/obophenotype/fungal-anatomy-ontology
+semantic_farm_prefixes:
+- fao
 taxon:
 - NCBITaxon:4751
 ---

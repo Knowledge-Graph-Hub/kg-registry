@@ -36,7 +36,7 @@ domains:
 homepage_url: https://www.catalogueoflife.org/
 id: catalogue-of-life
 infores_id: catalogue-of-life
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -235,6 +235,8 @@ publications:
     the Americas
   year: '2017'
 repository: https://github.com/CatalogueOfLife
+semantic_farm_prefixes:
+- col
 synonyms:
 - Catalogue of Life
 - CoL

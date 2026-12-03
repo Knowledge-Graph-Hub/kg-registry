@@ -17,7 +17,7 @@ domains:
 homepage_url: https://www.uniprot.org/help/uniref
 id: uniref
 infores_id: uniref
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -192,6 +192,8 @@ publications:
     title: 'UniRef: comprehensive and non-redundant UniProt reference clusters'
     year: '2007'
 rrid: SCR_010646
+semantic_farm_prefixes:
+- uniref
 synonyms:
   - UniRef
   - UniRef100

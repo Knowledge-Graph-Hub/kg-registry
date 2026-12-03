@@ -16,7 +16,7 @@ domains:
 - anatomy and development
 homepage_url: http://github.com/seger/aao
 id: aao
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Amphibian gross anatomy
 products:
@@ -40,6 +40,8 @@ products:
   - 'File was not able to be retrieved when checked on 2026-11-30: Timeout connecting
     to URL'
 publications: []
+semantic_farm_prefixes:
+- aao
 taxon:
 - NCBITaxon:8292
 use_instead:

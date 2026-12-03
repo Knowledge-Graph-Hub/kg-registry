@@ -16,7 +16,7 @@ domains:
 - geographic information systems
 homepage_url: https://www.geonames.org/
 id: geonames
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -442,6 +442,10 @@ products:
   - relation_type: prov:hadPrimarySource
     source: wikipathways
   product_url: https://spoke.ucsf.edu/data-tools
+semantic_farm_prefixes:
+- geonames
+- geonames.feature
+- geonames.ontology
 ---
 # GeoNames
 

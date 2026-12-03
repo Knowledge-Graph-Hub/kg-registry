@@ -17,7 +17,7 @@ domains:
 - protein domains
 homepage_url: https://proteininformationresource.org/pirsf/
 id: pirsf
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: PIRSF
 products:
@@ -386,6 +386,8 @@ publications:
   preferred: true
   title: 'PIRSF: family classification system at the Protein Information Resource'
   year: '2004'
+semantic_farm_prefixes:
+- pirsf
 ---
 # PIRSF
 

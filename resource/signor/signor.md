@@ -27,7 +27,7 @@ domains:
 homepage_url: https://signor.uniroma2.it/
 id: signor
 infores_id: signor
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -1122,6 +1122,9 @@ publications:
   title: 'SIGNOR 3.0, the SIGnaling network open resource 3.0: 2022 update'
   year: '2023'
 rrid: SCR_018485
+semantic_farm_prefixes:
+- signor
+- signor.relation
 taxon:
 - NCBITaxon:9606
 ---

@@ -24,7 +24,7 @@ domains:
 homepage_url: https://www.ebi.ac.uk/GOA/
 id: goa
 infores_id: goa
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ebi.ac.uk/about/terms-of-use
@@ -1171,6 +1171,8 @@ products:
     source: wikipathways
   product_url: https://sugi.bio/biobtree/api/
 rrid: SCR_007691
+semantic_farm_prefixes:
+- goa
 ---
 ## Overview
 

@@ -1459,7 +1459,9 @@ slots:
   id:
     name: id
     description: The identifier of an entity. This is used to identify it within the
-      registry.
+      registry. It is a KG-Registry page key, not a CURIE prefix or namespace for
+      the entity's own identifiers, and need not match prefixes used by other registries
+      (see semantic_farm_prefixes).
     from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
     slot_uri: dcterms:identifier
     identifier: true
@@ -1567,7 +1569,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -1926,6 +1930,19 @@ classes:
         - Product
         range: string
         pattern: ^[A-Za-z]+_[A-Za-z0-9_.-]+$
+      semantic_farm_prefixes:
+        name: semantic_farm_prefixes
+        description: Prefixes registered for the resource in the Semantic Farm registry
+          (https://semantic.farm/registry/), which currently shares its prefixes with
+          the Bioregistry. A resource may have several, e.g. one per identifier space.
+          Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').
+        from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
+        owner: Resource
+        domain_of:
+        - Resource
+        range: string
+        multivalued: true
+        pattern: ^[a-z0-9_][a-z0-9_.-]*$
       taxon:
         name: taxon
         description: The taxon or taxa that the resource is relevant to. This is preferably
@@ -1950,7 +1967,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -2299,6 +2318,19 @@ classes:
         - Product
         range: string
         pattern: ^[A-Za-z]+_[A-Za-z0-9_.-]+$
+      semantic_farm_prefixes:
+        name: semantic_farm_prefixes
+        description: Prefixes registered for the resource in the Semantic Farm registry
+          (https://semantic.farm/registry/), which currently shares its prefixes with
+          the Bioregistry. A resource may have several, e.g. one per identifier space.
+          Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').
+        from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
+        owner: KnowledgeGraph
+        domain_of:
+        - Resource
+        range: string
+        multivalued: true
+        pattern: ^[a-z0-9_][a-z0-9_.-]*$
       taxon:
         name: taxon
         description: The taxon or taxa that the resource is relevant to. This is preferably
@@ -2323,7 +2355,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -2623,6 +2657,19 @@ classes:
         - Product
         range: string
         pattern: ^[A-Za-z]+_[A-Za-z0-9_.-]+$
+      semantic_farm_prefixes:
+        name: semantic_farm_prefixes
+        description: Prefixes registered for the resource in the Semantic Farm registry
+          (https://semantic.farm/registry/), which currently shares its prefixes with
+          the Bioregistry. A resource may have several, e.g. one per identifier space.
+          Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').
+        from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
+        owner: DataSource
+        domain_of:
+        - Resource
+        range: string
+        multivalued: true
+        pattern: ^[a-z0-9_][a-z0-9_.-]*$
       taxon:
         name: taxon
         description: The taxon or taxa that the resource is relevant to. This is preferably
@@ -2647,7 +2694,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -2950,6 +2999,19 @@ classes:
         - Product
         range: string
         pattern: ^[A-Za-z]+_[A-Za-z0-9_.-]+$
+      semantic_farm_prefixes:
+        name: semantic_farm_prefixes
+        description: Prefixes registered for the resource in the Semantic Farm registry
+          (https://semantic.farm/registry/), which currently shares its prefixes with
+          the Bioregistry. A resource may have several, e.g. one per identifier space.
+          Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').
+        from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
+        owner: DataModel
+        domain_of:
+        - Resource
+        range: string
+        multivalued: true
+        pattern: ^[a-z0-9_][a-z0-9_.-]*$
       taxon:
         name: taxon
         description: The taxon or taxa that the resource is relevant to. This is preferably
@@ -2974,7 +3036,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -3277,6 +3341,19 @@ classes:
         - Product
         range: string
         pattern: ^[A-Za-z]+_[A-Za-z0-9_.-]+$
+      semantic_farm_prefixes:
+        name: semantic_farm_prefixes
+        description: Prefixes registered for the resource in the Semantic Farm registry
+          (https://semantic.farm/registry/), which currently shares its prefixes with
+          the Bioregistry. A resource may have several, e.g. one per identifier space.
+          Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').
+        from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
+        owner: Ontology
+        domain_of:
+        - Resource
+        range: string
+        multivalued: true
+        pattern: ^[a-z0-9_][a-z0-9_.-]*$
       taxon:
         name: taxon
         description: The taxon or taxa that the resource is relevant to. This is preferably
@@ -3301,7 +3378,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -3603,6 +3682,19 @@ classes:
         - Product
         range: string
         pattern: ^[A-Za-z]+_[A-Za-z0-9_.-]+$
+      semantic_farm_prefixes:
+        name: semantic_farm_prefixes
+        description: Prefixes registered for the resource in the Semantic Farm registry
+          (https://semantic.farm/registry/), which currently shares its prefixes with
+          the Bioregistry. A resource may have several, e.g. one per identifier space.
+          Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').
+        from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
+        owner: Aggregator
+        domain_of:
+        - Resource
+        range: string
+        multivalued: true
+        pattern: ^[a-z0-9_][a-z0-9_.-]*$
       taxon:
         name: taxon
         description: The taxon or taxa that the resource is relevant to. This is preferably
@@ -3627,7 +3719,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -3932,7 +4026,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -4268,7 +4364,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -4570,7 +4668,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -4873,7 +4973,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -5176,7 +5278,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -5478,7 +5582,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -5781,7 +5887,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -6109,7 +6217,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -6412,7 +6522,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -6678,7 +6790,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -6765,7 +6879,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -6925,7 +7041,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -7062,7 +7180,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true
@@ -7210,7 +7330,9 @@ classes:
       id:
         name: id
         description: The identifier of an entity. This is used to identify it within
-          the registry.
+          the registry. It is a KG-Registry page key, not a CURIE prefix or namespace
+          for the entity's own identifiers, and need not match prefixes used by other
+          registries (see semantic_farm_prefixes).
         from_schema: https://w3id.org/knowledge-graph-hub/kg_registry_schema
         slot_uri: dcterms:identifier
         identifier: true

@@ -27,7 +27,7 @@ domains:
 - metadata
 homepage_url: https://n2t.net/
 id: n2t
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: N2T
 products:
@@ -211,6 +211,8 @@ publications:
   title: Uniform resolution of compact identifiers for biomedical data
   year: '2018'
 repository: https://github.com/CDLUC3/N2T
+semantic_farm_prefixes:
+- n2t
 synonyms:
 - Name-to-Thing
 - N2T.net

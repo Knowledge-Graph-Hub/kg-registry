@@ -20,7 +20,7 @@ domains:
 homepage_url: https://www.ebi.ac.uk/interpro/entry/pfam/
 id: pfam
 infores_id: pfam
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -1874,6 +1874,8 @@ publications:
   title: The Pfam protein families database in 2019
   year: '2019'
 repository: ''
+semantic_farm_prefixes:
+- pfam
 version: '37.0'
 ---
 Pfam is a large collection of protein families, each represented by multiple sequence alignments and profile hidden Markov models (HMMs). Proteins are generally composed of one or more functional regions, commonly termed domains. The presence of different domains in varying combinations in different proteins gives rise to the diverse repertoire of proteins found in nature. Identifying the domains present in a protein can provide insights into its function.

@@ -15,7 +15,7 @@ domains:
 - anatomy and development
 homepage_url: http://genex.hgu.mrc.ac.uk/
 id: ehda
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Human developmental anatomy, timed version
 products:
@@ -49,6 +49,8 @@ publications:
   preferred: true
   title: An ontology of human developmental anatomy
   year: '2003'
+semantic_farm_prefixes:
+- ehda
 taxon:
 - NCBITaxon:9606
 use_instead:

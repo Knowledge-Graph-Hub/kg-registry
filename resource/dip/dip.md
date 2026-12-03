@@ -45,7 +45,7 @@ domains:
 homepage_url: https://dip.doe-mbi.ucla.edu/
 id: dip
 infores_id: dip
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://dip.doe-mbi.ucla.edu/dip/Download.cgi
@@ -1339,6 +1339,8 @@ publications:
   title: 'Protein interaction data curation: The International Molecular Exchange
     (IMEx) consortium'
   year: '2012'
+semantic_farm_prefixes:
+- dip
 synonyms:
 - DIP
 - Database of Interacting Proteins

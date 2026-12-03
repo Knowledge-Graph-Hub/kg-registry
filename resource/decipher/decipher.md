@@ -26,7 +26,7 @@ domains:
 - genetic variation
 homepage_url: https://www.deciphergenomics.org/
 id: decipher
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.deciphergenomics.org/files/pdfs/DECIPHER_Terms_of_Use.pdf
@@ -222,6 +222,8 @@ publications:
   title: 'DECIPHER: Database of Chromosomal Imbalance and Phenotype in Humans Using
     Ensembl Resources'
   year: '2009'
+semantic_farm_prefixes:
+- decipher
 ---
 # DECIPHER
 

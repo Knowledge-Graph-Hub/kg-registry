@@ -22,7 +22,7 @@ domains:
 - metadata
 homepage_url: https://obofoundry.org/
 id: obofoundry
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -306,6 +306,8 @@ publications:
   year: '2007'
 repository: https://github.com/OBOFoundry/OBOFoundry.github.io
 rrid: SCR_007083
+semantic_farm_prefixes:
+- obofoundry
 synonyms:
 - OBO
 - Open Biological and Biomedical Ontology Foundry

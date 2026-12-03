@@ -19,7 +19,7 @@ domains:
 - anatomy and development
 homepage_url: https://github.com/obophenotype/adult-mouse-anatomy-ontology
 id: ma
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -266,6 +266,8 @@ publications:
     data'
   year: '2005'
 repository: https://github.com/obophenotype/adult-mouse-anatomy-ontology
+semantic_farm_prefixes:
+- ma
 taxon:
 - NCBITaxon:10088
 ---

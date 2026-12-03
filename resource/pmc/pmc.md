@@ -24,7 +24,7 @@ domains:
 homepage_url: https://pmc.ncbi.nlm.nih.gov/
 id: pmc
 infores_id: pubmed-central
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: PubMed Central
 products:
@@ -1582,6 +1582,8 @@ products:
     source: pubmed
   - relation_type: prov:wasDerivedFrom
     source: pmc
+semantic_farm_prefixes:
+- pmc
 synonyms:
 - PMC
 - PubMed Central

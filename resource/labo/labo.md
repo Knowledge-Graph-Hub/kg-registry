@@ -21,7 +21,7 @@ domains:
 - clinical
 homepage_url: https://github.com/OpenLHS/LABO
 id: labo
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -78,6 +78,8 @@ publications:
   title: 'LABO: An Ontology for Laboratory Test Prescription and Reporting'
   year: '2019'
 repository: https://github.com/OpenLHS/LABO
+semantic_farm_prefixes:
+- labo
 taxon:
 - NCBITaxon:9606
 ---

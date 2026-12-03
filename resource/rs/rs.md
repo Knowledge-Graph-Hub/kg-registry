@@ -18,7 +18,7 @@ domains:
 - organisms
 homepage_url: http://rgd.mcw.edu/rgdweb/search/strains.html
 id: rs
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -75,6 +75,8 @@ publications:
     access to strain data at RGD.'
   year: '2013'
 repository: https://github.com/rat-genome-database/RS-Rat-Strain-Ontology
+semantic_farm_prefixes:
+- rs
 taxon:
 - NCBITaxon:10114
 ---

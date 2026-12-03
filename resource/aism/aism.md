@@ -22,7 +22,7 @@ domains:
 - insects
 homepage_url: https://github.com/insect-morphology/aism
 id: aism
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -237,6 +237,8 @@ publications:
     Applications in Biodiversity Research and Informatics'
   year: '2023'
 repository: https://github.com/insect-morphology/aism
+semantic_farm_prefixes:
+- aism
 ---
 ## Description
 

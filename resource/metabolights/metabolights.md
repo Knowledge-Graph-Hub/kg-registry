@@ -23,7 +23,7 @@ domains:
 - biological systems
 homepage_url: https://www.ebi.ac.uk/metabolights/
 id: metabolights
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ebi.ac.uk/about/terms-of-use
@@ -298,6 +298,8 @@ publications:
     and associated meta-data
   year: '2013'
 rrid: SCR_014663
+semantic_farm_prefixes:
+- metabolights
 synonyms:
 - MTBLS
 ---

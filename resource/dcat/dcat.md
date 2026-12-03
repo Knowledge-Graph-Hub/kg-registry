@@ -16,7 +16,7 @@ domains:
 - metadata
 homepage_url: https://www.w3.org/TR/vocab-dcat-3/
 id: dcat
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Data Catalog Vocabulary
 products:
@@ -155,6 +155,8 @@ publications:
   preferred: true
   title: Data Catalog Vocabulary (DCAT) - Version 3
   year: '2024'
+semantic_farm_prefixes:
+- dcat
 synonyms:
 - DCAT
 ---

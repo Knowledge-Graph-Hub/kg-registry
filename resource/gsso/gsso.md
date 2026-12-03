@@ -22,7 +22,7 @@ domains:
 - organisms
 homepage_url: https://gsso.research.cchmc.org/
 id: gsso
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://www.apache.org/licenses/LICENSE-2.0
@@ -255,6 +255,8 @@ publications:
     and workflow'
   year: '2020'
 repository: https://github.com/Superraptor/GSSO
+semantic_farm_prefixes:
+- gsso
 ---
 ## Description
 

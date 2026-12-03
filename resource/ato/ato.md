@@ -17,7 +17,7 @@ domains:
 - taxonomy
 homepage_url: http://www.amphibanat.org
 id: ato
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Amphibian taxonomy
 products:
@@ -49,6 +49,8 @@ products:
   product_file_size: 280421
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/ATO.tar.gz
 publications: []
+semantic_farm_prefixes:
+- ato
 taxon:
 - NCBITaxon:8292
 ---

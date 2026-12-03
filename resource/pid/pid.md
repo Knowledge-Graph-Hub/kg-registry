@@ -48,7 +48,7 @@ domains:
 - signal transduction
 homepage_url: http://pid.nci.nih.gov/
 id: pid
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Pathway Interaction Database
 products:
@@ -1669,6 +1669,8 @@ publications:
   title: 'PID: the Pathway Interaction Database'
   year: '2009'
 repository: https://github.com/NCIP/pathway-interaction-database
+semantic_farm_prefixes:
+- pid.pathway
 synonyms:
 - PID
 - Pathway Interaction Database

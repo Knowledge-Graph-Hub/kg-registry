@@ -16,7 +16,7 @@ domains:
 - pharmacology
 homepage_url: http://www.t3db.ca/
 id: t3db
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://www.t3db.ca/downloads
@@ -106,6 +106,8 @@ publications:
   preferred: true
   title: 'T3DB: the toxic exposome database'
   year: '2015'
+semantic_farm_prefixes:
+- t3db
 ---
 # Toxin and Toxin Target Database (T3DB)
 

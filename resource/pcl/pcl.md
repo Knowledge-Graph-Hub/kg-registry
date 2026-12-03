@@ -29,7 +29,7 @@ domains:
 - single-cell analysis
 homepage_url: https://github.com/obophenotype/provisional_cell_ontology
 id: pcl
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -491,6 +491,8 @@ publications:
     cell phenotyping.
   year: '2017'
 repository: https://github.com/obophenotype/provisional_cell_ontology
+semantic_farm_prefixes:
+- pcl
 ---
 # Provisional Cell Ontology
 

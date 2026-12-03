@@ -21,7 +21,7 @@ domains:
 - biomedical
 homepage_url: https://github.com/mcwdsi/OMRSE/wiki/OMRSE-Overview
 id: omrse
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -91,6 +91,8 @@ publications:
   title: 'The ontology of medically related social entities: recent developments'
   year: '2016'
 repository: https://github.com/mcwdsi/OMRSE
+semantic_farm_prefixes:
+- omrse
 taxon:
 - NCBITaxon:9606
 ---

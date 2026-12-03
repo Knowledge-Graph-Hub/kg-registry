@@ -25,7 +25,7 @@ domains:
 homepage_url: https://www.ncbi.nlm.nih.gov/medgen/
 id: medgen
 infores_id: medgen
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ncbi.nlm.nih.gov/home/about/policies/
@@ -1482,6 +1482,8 @@ publications:
     Component'
   year: '2020'
 rrid: SCR_000111
+semantic_farm_prefixes:
+- medgen
 taxon:
 - NCBITaxon:9606
 ---

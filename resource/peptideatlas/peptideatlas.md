@@ -24,7 +24,7 @@ domains:
 - biomedical
 homepage_url: https://peptideatlas.org/
 id: peptideatlas
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: PeptideAtlas
 products:
@@ -407,6 +407,8 @@ publications:
     Proteome'
   year: '2016'
 rrid: SCR_006783
+semantic_farm_prefixes:
+- peptideatlas.peptide
 synonyms:
 - PA
 - PASSEL

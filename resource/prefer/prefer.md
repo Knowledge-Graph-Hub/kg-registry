@@ -25,7 +25,7 @@ domains:
 - general
 homepage_url: https://github.com/Multiomics-Analytics-Group/prefer_ontology
 id: prefer
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -115,6 +115,8 @@ publications:
 - id: https://arxiv.org/abs/2602.16755
   title: 'PREFER: An Ontology for the PREcision FERmentation Community'
 repository: https://github.com/Multiomics-Analytics-Group/prefer_ontology/
+semantic_farm_prefixes:
+- prefer
 ---
 ## Description
 

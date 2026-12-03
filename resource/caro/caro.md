@@ -19,7 +19,7 @@ domains:
 - anatomy and development
 homepage_url: https://github.com/obophenotype/caro/
 id: caro
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -330,6 +330,8 @@ products:
   product_url: http://purl.obolibrary.org/obo/pco.owl
 publications: []
 repository: https://github.com/obophenotype/caro
+semantic_farm_prefixes:
+- caro
 ---
 ## Description
 

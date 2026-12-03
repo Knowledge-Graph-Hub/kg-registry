@@ -19,7 +19,7 @@ domains:
 - anatomy and development
 homepage_url: https://github.com/BgeeDB/homology-ontology
 id: hom
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -63,6 +63,8 @@ publications:
   title: An ontology to clarify homology-related concepts
   year: '2010'
 repository: https://github.com/BgeeDB/homology-ontology
+semantic_farm_prefixes:
+- hom
 ---
 ## Description
 

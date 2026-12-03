@@ -17,7 +17,7 @@ domains:
 - clinical coding
 homepage_url: https://icd.who.int/en
 id: icd11
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: ICD-11
 products:
@@ -591,6 +591,9 @@ publications:
   title: 'ICD-11: an international classification of diseases for the twenty-first
     century'
   year: '2021'
+semantic_farm_prefixes:
+- icd11
+- icd11.code
 ---
 # ICD-11
 

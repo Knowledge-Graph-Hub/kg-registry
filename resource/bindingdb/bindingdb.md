@@ -30,7 +30,7 @@ fairsharing_id: FAIRsharing.3b36hk
 homepage_url: https://www.bindingdb.org/rwd/bind/index.jsp
 id: bindingdb
 infores_id: bindingdb
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.bindingdb.org/rwd/bind/info.jsp
@@ -2562,6 +2562,8 @@ publications:
     data'
   year: '2025'
 rrid: SCR_000390
+semantic_farm_prefixes:
+- bindingdb
 ---
 # BindingDB
 

@@ -17,7 +17,7 @@ domains:
 homepage_url: https://www.yeastgenome.org/
 id: sgd
 infores_id: sgd
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -2153,6 +2153,9 @@ publications:
   preferred: true
   title: 'Saccharomyces Genome Database: the genomics resource of budding yeast'
   year: '2012'
+semantic_farm_prefixes:
+- sgd
+- sgd.pathways
 taxon:
 - NCBITaxon:4932
 ---

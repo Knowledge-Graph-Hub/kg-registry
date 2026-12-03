@@ -28,7 +28,7 @@ domains:
 - general
 homepage_url: https://github.com/foundingGIDE/fbbi
 id: fbbi
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -106,6 +106,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/FBbi.tar.gz
 publications: []
 repository: https://github.com/foundingGIDE/fbbi
+semantic_farm_prefixes:
+- fbbi
 ---
 ## Description
 

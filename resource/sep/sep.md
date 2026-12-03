@@ -18,7 +18,7 @@ domains:
 - general
 homepage_url: http://psidev.info/index.php?q=node/312
 id: sep
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Sample processing and separation techniques
 products:
@@ -33,6 +33,8 @@ products:
   product_url: http://purl.obolibrary.org/obo/sep.owl
   warnings: []
 publications: []
+semantic_farm_prefixes:
+- sep
 ---
 ## Description
 

@@ -19,7 +19,7 @@ domains:
 - general
 homepage_url: http://mged.sourceforge.net/ontologies/MGEDontology.php
 id: mo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Microarray experimental conditions
 products:
@@ -82,6 +82,8 @@ publications:
     experiments'
   year: '2006'
 repository: https://sourceforge.net/projects/mged/
+semantic_farm_prefixes:
+- mo
 use_instead:
 - obi
 ---

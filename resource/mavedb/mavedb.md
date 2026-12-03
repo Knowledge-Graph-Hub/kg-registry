@@ -25,7 +25,7 @@ domains:
 - precision medicine
 homepage_url: https://www.mavedb.org/
 id: mavedb
-last_modified_date: '2026-11-12T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://api.mavedb.org/api/v1/licenses/
@@ -279,6 +279,8 @@ publications:
     assays of variant effect'
   year: '2019'
 repository: https://github.com/VariantEffect/mavedb-api
+semantic_farm_prefixes:
+- mavedb
 ---
 # MaveDB
 

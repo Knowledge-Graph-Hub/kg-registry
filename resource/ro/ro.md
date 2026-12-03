@@ -20,7 +20,7 @@ domains:
 homepage_url: https://oborel.github.io/
 id: ro
 infores_id: ro
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -3005,6 +3005,8 @@ publications:
   title: Relations in biomedical ontologies
   year: '2005'
 repository: https://github.com/oborel/obo-relations
+semantic_farm_prefixes:
+- ro
 ---
 ## Description
 

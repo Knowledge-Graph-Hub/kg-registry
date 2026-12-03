@@ -29,7 +29,7 @@ domains:
 homepage_url: https://medlineplus.gov/
 id: medlineplus
 infores_id: medlineplus
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: MedlinePlus
 products:
@@ -534,6 +534,8 @@ products:
   - relation_type: prov:hadPrimarySource
     source: umls
   product_url: https://ftp.ncbi.nlm.nih.gov/pub/medgen/csv/
+semantic_farm_prefixes:
+- medlineplus
 taxon:
 - NCBITaxon:9606
 ---

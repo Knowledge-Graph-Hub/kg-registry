@@ -20,7 +20,7 @@ domains:
 - proteomics
 homepage_url: http://www.psidev.info/groups/controlled-vocabularies
 id: xlmod
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/3.0/
@@ -76,6 +76,8 @@ publications:
   title: 'XLMOD: Cross-linking and chromatography derivatization reagents ontology'
   year: '2020'
 repository: https://github.com/HUPO-PSI/xlmod-CV
+semantic_farm_prefixes:
+- xlmod
 ---
 ## Description
 

@@ -19,7 +19,7 @@ domains:
 - biological systems
 homepage_url: https://bitbucket.org/hegroup/ogg
 id: ogg
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -49,6 +49,8 @@ publications:
     Organisms'
   year: '2014'
 repository: https://bitbucket.org/hegroup/ogg
+semantic_farm_prefixes:
+- ogg
 ---
 ## Description
 

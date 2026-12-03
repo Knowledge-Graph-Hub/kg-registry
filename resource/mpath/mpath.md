@@ -21,7 +21,7 @@ domains:
 homepage_url: http://www.pathbase.net
 id: mpath
 infores_id: mpath
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -581,6 +581,8 @@ products:
   repository: https://github.com/monarch-initiative/phenio
 publications: []
 repository: https://github.com/PaulNSchofield/mpath
+semantic_farm_prefixes:
+- mpath
 taxon:
 - NCBITaxon:10088
 ---

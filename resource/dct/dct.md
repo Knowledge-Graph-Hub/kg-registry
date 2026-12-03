@@ -11,7 +11,7 @@ domains:
 - metadata
 homepage_url: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
 id: dct
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -282,6 +282,8 @@ products:
     source: dct
   product_file_size: 6920
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/DCT.tar.gz
+semantic_farm_prefixes:
+- dcterms
 synonyms:
 - DCT
 - DCMI Terms

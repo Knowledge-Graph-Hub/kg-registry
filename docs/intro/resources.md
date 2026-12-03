@@ -6,6 +6,7 @@ layout: intro_doc
 
 All Resources have the following attributes:
 
+- `id`: KG-Registry identifier (required). It names the Resource's page within KG-Registry and nothing more: it is not a CURIE prefix or namespace for the Resource's own identifiers, and it need not match prefixes used elsewhere. Those are recorded in `semantic_farm_prefixes`.
 - `name`: Human-readable name (required)
 - `description`: Detailed description
 - `homepage_url`: Primary resource URL
@@ -19,6 +20,7 @@ All Resources have the following attributes:
 - `use_instead`: KG-Registry Resource ID(s) that replace this resource (see _Pointing to a Replacement Resource_ below)
 - `tags`: Categorization tags
 - `funding`: Funding source information
+- `semantic_farm_prefixes`: Prefixes registered for the Resource in [Semantic Farm](https://semantic.farm/registry/) (and, currently, the Bioregistry). Filled in by the [Semantic Farm sync](../semantic-farm-sync.html)
 
 ## Specialized Resource Types
 

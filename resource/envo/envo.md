@@ -19,7 +19,7 @@ domains:
 - environment
 homepage_url: http://environmentontology.org/
 id: envo
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -1311,6 +1311,8 @@ publications:
     semantic density, and interoperation'
   year: '2016'
 repository: https://github.com/EnvironmentOntology/envo
+semantic_farm_prefixes:
+- envo
 ---
 ## Description
 

@@ -179,6 +179,10 @@ def add_resource_to_graph(graph, resource):
     if resource.get("rrid"):
         add_string_property(graph, uri, SCHEMA.identifier, f"RRID:{resource.get('rrid')}")
 
+    # Semantic Farm prefixes (link to each prefix's registry page)
+    for prefix in resource.get("semantic_farm_prefixes") or []:
+        add_uri_property(graph, uri, RDFS.seeAlso, f"https://semantic.farm/registry/{prefix}")
+
     # Contacts (nested objects)
     for contact in resource.get("contacts", []):
         if isinstance(contact, dict):

@@ -21,7 +21,7 @@ domains:
 - ecology
 homepage_url: https://github.com/PopulationAndCommunityOntology/pco
 id: pco
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -322,6 +322,8 @@ publications:
     to the Biological Collections Ontology and Related Ontologies'
   year: '2014'
 repository: https://github.com/PopulationAndCommunityOntology/pco
+semantic_farm_prefixes:
+- pco
 ---
 ## Description
 

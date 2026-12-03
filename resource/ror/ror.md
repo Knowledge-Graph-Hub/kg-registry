@@ -10,7 +10,7 @@ domains:
 - general
 homepage_url: https://ror.org/
 id: "ror"
-last_modified_date: '2026-11-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: "https://creativecommons.org/publicdomain/zero/1.0/"
@@ -26,6 +26,8 @@ contacts:
         value: ror-community
 repository: https://github.com/ror-community
 rrid: SCR_021891
+semantic_farm_prefixes:
+- ror
 synonyms:
   - ROR
 publications:

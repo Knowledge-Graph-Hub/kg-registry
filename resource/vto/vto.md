@@ -19,7 +19,7 @@ domains:
 - taxonomy
 homepage_url: https://github.com/phenoscape/vertebrate-taxonomy-ontology
 id: vto
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -68,6 +68,8 @@ publications:
   title: 'The vertebrate taxonomy ontology: a framework for reasoning across model
     organism and species phenotypes'
   year: '2013'
+semantic_farm_prefixes:
+- vto
 ---
 ## Description
 

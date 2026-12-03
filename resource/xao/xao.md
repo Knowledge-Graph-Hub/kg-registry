@@ -20,7 +20,7 @@ domains:
 homepage_url: http://www.xenbase.org/anatomy/xao.do?method=display
 id: xao
 infores_id: xao
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -479,6 +479,8 @@ publications:
   year: '2013'
 repository: https://github.com/xenopus-anatomy/xao
 rrid: SCR_004337
+semantic_farm_prefixes:
+- xao
 taxon:
 - NCBITaxon:8353
 ---

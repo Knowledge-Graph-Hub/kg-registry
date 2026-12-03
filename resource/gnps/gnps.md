@@ -19,7 +19,7 @@ domains:
 - metabolomics
 homepage_url: https://gnps.ucsd.edu/ProteoSAFe/static/gnps-splash.jsp
 id: gnps
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Global Natural Products Social Molecular Networking
 products:
@@ -318,6 +318,8 @@ publications:
   year: '2016'
 repository: https://github.com/CCMS-UCSD/GNPSDocumentation
 rrid: SCR_019012
+semantic_farm_prefixes:
+- gnps.task
 synonyms:
 - GNPS
 - Global Natural Products Social Molecular Networking

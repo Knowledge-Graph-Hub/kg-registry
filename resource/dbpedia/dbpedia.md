@@ -16,7 +16,7 @@ domains:
 - general
 homepage_url: https://www.dbpedia.org/
 id: dbpedia
-last_modified_date: '2026-10-09T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-sa/3.0/
@@ -176,6 +176,9 @@ publications:
   year: '2009'
 repository: https://github.com/dbpedia/extraction-framework
 rrid: SCR_003661
+semantic_farm_prefixes:
+- dbpedia.property
+- dbpedia.resource
 synonyms:
 - DBpedia
 ---

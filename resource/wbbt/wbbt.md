@@ -22,7 +22,7 @@ domains:
 homepage_url: https://github.com/obophenotype/c-elegans-gross-anatomy-ontology
 id: wbbt
 infores_id: wbbt
-last_modified_date: '2026-11-24T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -430,6 +430,8 @@ publications:
   year: '2003'
 repository: https://github.com/obophenotype/c-elegans-gross-anatomy-ontology
 rrid: SCR_006835
+semantic_farm_prefixes:
+- wbbt
 synonyms:
 - WBbt
 taxon:

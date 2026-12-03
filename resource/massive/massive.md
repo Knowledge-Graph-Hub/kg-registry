@@ -17,7 +17,7 @@ domains:
 - proteomics
 homepage_url: https://massive.ucsd.edu/ProteoSAFe/static/massive.jsp
 id: massive
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: MassIVE
 products:
@@ -494,6 +494,8 @@ publications:
     Products Social Molecular Networking
   year: '2016'
 rrid: SCR_013665
+semantic_farm_prefixes:
+- massive
 synonyms:
 - Mass Spectrometry Interactive Virtual Environment
 - MassIVE

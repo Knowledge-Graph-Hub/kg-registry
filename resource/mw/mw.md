@@ -24,7 +24,7 @@ domains:
 - metabolomics
 homepage_url: https://www.metabolomicsworkbench.org/
 id: mw
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Metabolomics Workbench
 products:
@@ -474,6 +474,12 @@ publications:
     tools'
   year: '2016'
 rrid: SCR_013794
+semantic_farm_prefixes:
+- mw.mgp
+- mw.project
+- mw.refmet
+- mw.structure
+- mw.study
 synonyms:
 - MW
 - NMDR

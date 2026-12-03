@@ -26,7 +26,7 @@ domains:
 - biological systems
 homepage_url: https://edamontology.org/
 id: edam
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-sa/4.0/
@@ -338,6 +338,12 @@ publications:
   year: '2013'
 repository: https://github.com/edamontology/edamontology
 rrid: SCR_006620
+semantic_farm_prefixes:
+- edam
+- edam.data
+- edam.format
+- edam.operation
+- edam.topic
 ---
 EDAM provides a simple, four-branch structure (Topic, Operation, Data, Format) to organise
 concepts prevalent in computational biology and bioinformatics, enabling consistent

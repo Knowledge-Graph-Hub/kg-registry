@@ -19,7 +19,7 @@ domains:
 homepage_url: https://www.informatics.jax.org/vocab/mp_ontology/
 id: mp
 infores_id: mp
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -1882,6 +1882,8 @@ publications:
   year: '2015'
 repository: https://github.com/mgijax/mammalian-phenotype-ontology
 rrid: SCR_004855
+semantic_farm_prefixes:
+- mp
 taxon:
 - NCBITaxon:40674
 ---

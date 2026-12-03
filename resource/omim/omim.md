@@ -19,7 +19,7 @@ domains:
 homepage_url: https://www.omim.org/
 id: omim
 infores_id: omim
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.omim.org/help/agreement
@@ -5263,6 +5263,9 @@ publications:
     of human genes and genetic disorders'
   year: '2015'
 rrid: SCR_006437
+semantic_farm_prefixes:
+- omim
+- omim.ps
 taxon:
 - NCBITaxon:9606
 warnings:

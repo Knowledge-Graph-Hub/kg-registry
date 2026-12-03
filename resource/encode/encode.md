@@ -19,7 +19,7 @@ domains:
 - epigenomics
 homepage_url: https://www.encodeproject.org/
 id: encode
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -1314,6 +1314,8 @@ publications:
   year: '2012'
 repository: https://github.com/ENCODE-DCC/encoded
 rrid: SCR_006793
+semantic_farm_prefixes:
+- encode
 taxon:
 - NCBITaxon:9606
 - NCBITaxon:10090

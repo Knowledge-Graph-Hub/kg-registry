@@ -12,7 +12,7 @@ domains:
 - chemistry and biochemistry
 homepage_url: http://www.ebi.ac.uk/chebi
 id: fix
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Physico-chemical methods and properties
 products:
@@ -55,6 +55,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/FIX.tar.gz
 publications: []
 rrid: SCR_010407
+semantic_farm_prefixes:
+- fix
 ---
 ## Description
 

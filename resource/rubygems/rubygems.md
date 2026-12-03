@@ -15,7 +15,7 @@ domains:
 - software
 homepage_url: https://rubygems.org/
 id: rubygems
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: RubyGems.org
 products:
@@ -54,6 +54,8 @@ products:
   - relation_type: prov:hadPrimarySource
     source: osv
   product_url: https://purdue-hcss.github.io/nsf-software-supply-chain_security/
+semantic_farm_prefixes:
+- rubygems
 ---
 ## RubyGems.org
 

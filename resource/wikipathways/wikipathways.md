@@ -36,7 +36,7 @@ fairsharing_id: FAIRsharing.1x53qk
 homepage_url: https://www.wikipathways.org/
 id: wikipathways
 infores_id: wikipathways
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/share-your-work/public-domain/cc0/
@@ -4069,6 +4069,9 @@ publications:
   year: '2021'
 repository: https://github.com/wikipathways/wikipathways-database
 rrid: SCR_002134
+semantic_farm_prefixes:
+- wikipathways
+- wikipathways.vocab
 taxon:
 - NCBITaxon:9606
 - NCBITaxon:10090

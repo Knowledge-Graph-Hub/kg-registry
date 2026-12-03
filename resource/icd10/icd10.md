@@ -45,7 +45,7 @@ domains:
 homepage_url: https://icd.who.int/browse10
 id: icd10
 infores_id: icd10
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: ICD-10
 products:
@@ -839,6 +839,8 @@ publications:
     century
   year: '2021'
 repository: https://github.com/ICD-Codes
+semantic_farm_prefixes:
+- icd10
 synonyms:
 - ICD-10
 - ICD10

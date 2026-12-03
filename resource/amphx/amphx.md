@@ -19,7 +19,7 @@ domains:
 - anatomy and development
 homepage_url: https://github.com/EBISPOT/amphx_ontology
 id: amphx
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -83,6 +83,8 @@ publications:
   title: The Ontology of the Amphioxus Anatomy and Life Cycle (AMPHX)
   year: '2021'
 repository: https://github.com/EBISPOT/amphx_ontology
+semantic_farm_prefixes:
+- amphx
 ---
 ## Description
 

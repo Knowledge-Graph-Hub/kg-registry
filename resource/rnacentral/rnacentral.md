@@ -19,7 +19,7 @@ domains:
 homepage_url: https://rnacentral.org/
 id: rnacentral
 infores_id: rnacentral
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -1429,6 +1429,8 @@ products:
   - genecards.org returns HTTP 403 to automated clients, so this URL was not confirmed
     by an automated check on 2026-11-24.
 rrid: SCR_023115
+semantic_farm_prefixes:
+- rnacentral
 ---
 # RNAcentral
 

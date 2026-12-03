@@ -20,7 +20,7 @@ domains:
 homepage_url: https://github.com/obophenotype/upheno
 id: upheno
 infores_id: upheno
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -562,6 +562,8 @@ publications:
   title: 'Phenotype Ontologies Traversing All The Organisms (POTATO) workshop: 2nd
     edition'
 repository: https://github.com/obophenotype/upheno
+semantic_farm_prefixes:
+- upheno
 ---
 ## Description
 

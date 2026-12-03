@@ -20,7 +20,7 @@ domains:
 homepage_url: https://github.com/obophenotype/biological-spatial-ontology
 id: bspo
 infores_id: bspo
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -851,6 +851,8 @@ publications:
     in the Biological Spatial Ontology.'
   year: '2014'
 repository: https://github.com/obophenotype/biological-spatial-ontology
+semantic_farm_prefixes:
+- bspo
 ---
 ## Description
 

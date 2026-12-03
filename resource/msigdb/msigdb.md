@@ -25,7 +25,7 @@ domains:
 homepage_url: https://www.gsea-msigdb.org/gsea/msigdb/
 id: msigdb
 infores_id: msigdb
-last_modified_date: '2026-10-27T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.gsea-msigdb.org/gsea/license_terms_list.jsp
@@ -2125,6 +2125,8 @@ publications:
   title: The Molecular Signatures Database Hallmark Gene Set Collection
   year: '2015'
 rrid: SCR_016863
+semantic_farm_prefixes:
+- msigdb
 synonyms:
 - MSigDB
 taxon:

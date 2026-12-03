@@ -21,7 +21,7 @@ domains:
 - clinical
 homepage_url: https://github.com/Exercise-Medicine-Ontology/EXMO
 id: exmo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -76,6 +76,8 @@ publications:
   title: Core reference ontology for individualized exercise prescription
   year: '2024'
 repository: https://github.com/Exercise-Medicine-Ontology/EXMO
+semantic_farm_prefixes:
+- exmo
 ---
 ## Description
 

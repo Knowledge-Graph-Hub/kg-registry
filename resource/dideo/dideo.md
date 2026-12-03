@@ -21,7 +21,7 @@ domains:
 - drug interactions
 homepage_url: https://github.com/DIDEO/DIDEO
 id: dideo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -177,6 +177,8 @@ publications:
     drug interaction domain of discourse
   year: '2018'
 repository: https://github.com/DIDEO/DIDEO
+semantic_farm_prefixes:
+- dideo
 ---
 ## Description
 

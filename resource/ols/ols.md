@@ -24,7 +24,7 @@ domains:
 homepage_url: https://www.ebi.ac.uk/ols4/
 id: ols
 infores_id: ols
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.apache.org/licenses/LICENSE-2.0
@@ -413,6 +413,8 @@ publications:
   year: '2025'
 repository: https://github.com/EBISPOT/ols4
 rrid: SCR_006596
+semantic_farm_prefixes:
+- ols
 synonyms:
 - OLS
 - OLS4

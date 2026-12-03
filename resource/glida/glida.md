@@ -24,7 +24,7 @@ domains:
 - cheminformatics
 homepage_url: http://pharminfo.pharm.kyoto-u.ac.jp/services/glida/
 id: glida
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: GLIDA
 products:
@@ -226,6 +226,9 @@ publications:
     and tools update'
   year: '2007'
 rrid: SCR_007690
+semantic_farm_prefixes:
+- glida.gpcr
+- glida.ligand
 synonyms:
 - GPCR-LIgand DAtabase
 - GPCR-Ligand Database

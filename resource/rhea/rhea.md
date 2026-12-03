@@ -13,7 +13,7 @@ domains:
 homepage_url: https://www.rhea-db.org/
 id: rhea
 infores_id: rhea
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -1024,6 +1024,8 @@ publications:
   title: Rhea, the reaction knowledgebase in 2022
   year: '2022'
 rrid: SCR_004713
+semantic_farm_prefixes:
+- rhea
 ---
 Rhea is an expert-curated knowledgebase of chemical and transport reactions of biological interest. Enzyme-catalyzed and spontaneously occurring reactions are curated from peer-reviewed literature and represented in a computationally tractable manner by using the ChEBI (Chemical Entities of Biological Interest) ontology to describe reaction participants.
 

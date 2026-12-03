@@ -20,7 +20,7 @@ domains:
 - pharmacovigilance
 homepage_url: https://github.com/OAE-ontology/OAE/
 id: oae
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -175,6 +175,8 @@ publications:
   title: The Ontology of Adverse Events in 2025
   year: '2026'
 repository: https://github.com/OAE-ontology/OAE
+semantic_farm_prefixes:
+- oae
 ---
 ## Description
 

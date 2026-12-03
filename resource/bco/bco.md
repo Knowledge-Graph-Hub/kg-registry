@@ -21,7 +21,7 @@ domains:
 - biodiversity
 homepage_url: https://github.com/BiodiversityOntologies/bco
 id: bco
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -141,6 +141,8 @@ publications:
     to the Biological Collections Ontology and Related Ontologies'
   year: '2014'
 repository: https://github.com/BiodiversityOntologies/bco
+semantic_farm_prefixes:
+- bco
 ---
 ## Description
 

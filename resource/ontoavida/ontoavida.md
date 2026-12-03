@@ -22,7 +22,7 @@ domains:
 - information technology
 homepage_url: https://gitlab.com/fortunalab/ontoavida
 id: ontoavida
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -96,6 +96,8 @@ publications:
   title: Ontology for the Avida digital evolution platform
   year: '2023'
 repository: https://gitlab.com/fortunalab/ontoavida
+semantic_farm_prefixes:
+- ontoavida
 ---
 ## Description
 

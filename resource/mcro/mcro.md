@@ -22,7 +22,7 @@ domains:
 - machine learning
 homepage_url: https://github.com/UTHealth-Ontology/MCRO
 id: mcro
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -76,6 +76,8 @@ publications:
   title: Toward a standard formal semantic representation of the model card report
   year: '2022'
 repository: https://github.com/UTHealth-Ontology/MCRO
+semantic_farm_prefixes:
+- mcro
 ---
 ## Description
 

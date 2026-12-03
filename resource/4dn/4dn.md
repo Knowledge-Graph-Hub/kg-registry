@@ -26,7 +26,7 @@ domains:
 - epigenomics
 homepage_url: https://data.4dnucleome.org/
 id: 4dn
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://data.4dnucleome.org/help/user-guide/faq#downloading-and-using-data-from-the-4dn-data-portal
@@ -426,6 +426,9 @@ publications:
     nucleomics data
   year: '2022'
 rrid: SCR_016925
+semantic_farm_prefixes:
+- _4dn.biosource
+- _4dn.replicate
 taxon:
 - NCBITaxon:9606
 ---

@@ -24,7 +24,7 @@ domains:
 homepage_url: https://www.ncbi.nlm.nih.gov/clinvar/
 id: clinvar
 infores_id: clinvar
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ncbi.nlm.nih.gov/home/about/policies/
@@ -4915,6 +4915,8 @@ publications:
   title: ClinVar - improving access to variant interpretations and supporting evidence
   year: '2018'
 rrid: SCR_006169
+semantic_farm_prefixes:
+- clinvar.variation
 taxon:
 - NCBITaxon:9606
 ---

@@ -16,7 +16,7 @@ domains:
 - information technology
 homepage_url: https://www.allotrope.org/product-releases
 id: afo
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -146,6 +146,8 @@ products:
     source: afo
   product_file_size: 315639
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/AFO.tar.gz
+semantic_farm_prefixes:
+- afo
 synonyms:
 - AFO
 warnings:

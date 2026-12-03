@@ -25,7 +25,7 @@ domains:
 - environment
 homepage_url: https://github.com/DataONEorg/sem-prov-ontologies
 id: ecso
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: The Ecosystem Ontology
 products:
@@ -97,6 +97,8 @@ products:
   product_file_size: 93763
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/ECSO.tar.gz
 repository: https://github.com/DataONEorg/sem-prov-ontologies
+semantic_farm_prefixes:
+- ecso
 ---
 # The Ecosystem Ontology (ECSO)
 

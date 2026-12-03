@@ -27,7 +27,7 @@ domains:
 - clinical coding
 homepage_url: https://atcddd.fhi.no/atc_ddd_index/
 id: atc
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Anatomical Therapeutic Chemical Classification System
 products:
@@ -946,6 +946,8 @@ products:
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: biothings
+semantic_farm_prefixes:
+- atc
 synonyms:
 - ATC
 - ATC/DDD

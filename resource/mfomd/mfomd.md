@@ -21,7 +21,7 @@ domains:
 - mental disorders
 homepage_url: https://github.com/jannahastings/mental-functioning-ontology
 id: mfomd
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -66,6 +66,8 @@ publications:
   title: Foundations for a realist ontology of mental disease
   year: '2010'
 repository: https://github.com/jannahastings/mental-functioning-ontology
+semantic_farm_prefixes:
+- mfomd
 ---
 ## Description
 

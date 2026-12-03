@@ -31,7 +31,7 @@ domains:
 - information technology
 homepage_url: https://aber-owl.net/
 id: aberowl
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   display_note: 'No license is declared for this resource. This is the most restrictive
@@ -279,6 +279,8 @@ publications:
   journal: Journal of Biomedical Semantics
   title: Using AberOWL for fast and scalable reasoning over BioPortal ontologies
   year: '2016'
+semantic_farm_prefixes:
+- aberowl
 synonyms:
 - Aber-OWL
 - Aber-OWL 2

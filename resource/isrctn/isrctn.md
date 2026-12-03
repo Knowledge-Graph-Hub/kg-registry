@@ -26,7 +26,7 @@ domains:
 - public health
 homepage_url: https://www.isrctn.com/
 id: isrctn
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.isrctn.com/page/terms
@@ -194,6 +194,8 @@ publications:
   title: 'The ISRCTN Register: achievements and challenges 8 years on'
   year: '2011'
 rrid: SCR_006087
+semantic_farm_prefixes:
+- isrctn
 synonyms:
 - ISRCTN
 - International Standard Randomised Controlled Trial Number

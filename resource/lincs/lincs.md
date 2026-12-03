@@ -26,7 +26,7 @@ domains:
 homepage_url: https://lincsportal.ccs.miami.edu/signatures/home
 id: lincs
 infores_id: lincs
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: LINCS
 products:
@@ -1066,6 +1066,10 @@ publications:
   title: Connecting omics signatures and revealing biological mechanisms with iLINCS
   year: '2022'
 rrid: SCR_003937
+semantic_farm_prefixes:
+- lincs.cell
+- lincs.data
+- lincs.smallmolecule
 taxon:
 - NCBITaxon:9606
 ---

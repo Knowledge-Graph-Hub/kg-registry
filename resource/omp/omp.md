@@ -19,7 +19,7 @@ domains:
 - microbiology
 homepage_url: http://microbialphenotypes.org
 id: omp
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -156,6 +156,8 @@ publications:
   title: An ontology for microbial phenotypes
   year: '2014'
 repository: https://github.com/microbialphenotypes/OMP-ontology
+semantic_farm_prefixes:
+- omp
 ---
 ## Description
 

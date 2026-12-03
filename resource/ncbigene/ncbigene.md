@@ -23,7 +23,7 @@ domains:
 homepage_url: https://www.ncbi.nlm.nih.gov/gene/
 id: ncbigene
 infores_id: ncbi-gene
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -5731,4 +5731,6 @@ publications:
   title: 'Entrez Gene: gene-centered information at NCBI'
   year: '2011'
 repository: https://ftp.ncbi.nlm.nih.gov/gene/
+semantic_farm_prefixes:
+- ncbigene
 ---

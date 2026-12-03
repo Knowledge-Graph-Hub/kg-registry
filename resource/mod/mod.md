@@ -21,7 +21,7 @@ domains:
 - post-translational modification
 homepage_url: http://www.psidev.info/MOD
 id: mod
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -232,6 +232,8 @@ publications:
   year: '2008'
 repository: https://github.com/HUPO-PSI/psi-mod-CV
 rrid: SCR_004198
+semantic_farm_prefixes:
+- mod
 ---
 ## Description
 

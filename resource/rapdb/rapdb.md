@@ -26,7 +26,7 @@ domains:
 - plants
 homepage_url: https://rapdb.dna.affrc.go.jp/
 id: rapdb
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Rice Annotation Project Database
 products:
@@ -109,6 +109,9 @@ publications:
     database for rice genomics'
   year: '2013'
 rrid: SCR_015062
+semantic_farm_prefixes:
+- rapdb.locus
+- rapdb.transcript
 ---
 # Rice Annotation Project Database
 

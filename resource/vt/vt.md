@@ -18,7 +18,7 @@ domains:
 - phenotype
 homepage_url: https://github.com/AnimalGenome/vertebrate-trait-ontology
 id: vt
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -215,6 +215,8 @@ publications:
     of trait data across species'
   year: '2013'
 repository: https://github.com/AnimalGenome/vertebrate-trait-ontology
+semantic_farm_prefixes:
+- vt
 ---
 ## Description
 

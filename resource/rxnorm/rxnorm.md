@@ -38,7 +38,7 @@ domains:
 homepage_url: https://www.nlm.nih.gov/research/umls/rxnorm/
 id: rxnorm
 infores_id: rxnorm
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: RxNorm
 products:
@@ -916,6 +916,8 @@ publications:
   title: 'Normalized names for clinical drugs: RxNorm at 6 years.'
   year: '2011'
 rrid: SCR_006645
+semantic_farm_prefixes:
+- rxnorm
 taxon:
 - NCBITaxon:9606
 ---

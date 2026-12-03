@@ -23,7 +23,7 @@ domains:
 homepage_url: https://www.nlm.nih.gov/research/umls/index.html
 id: umls
 infores_id: umls
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://uts.nlm.nih.gov/uts/
@@ -2516,6 +2516,8 @@ publications:
   title: 'The Unified Medical Language System (UMLS): integrating biomedical terminology.'
   year: '2004'
 rrid: SCR_006363
+semantic_farm_prefixes:
+- umls
 synonyms:
 - UMLS
 taxon:

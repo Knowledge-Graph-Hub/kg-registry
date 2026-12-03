@@ -11,7 +11,7 @@ domains:
 - chemistry and biochemistry
 homepage_url: http://purl.obolibrary.org/obo/rex.owl
 id: rex
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Physico-chemical process
 products:
@@ -41,6 +41,8 @@ products:
   product_file_size: 25385
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/REX.tar.gz
 publications: []
+semantic_farm_prefixes:
+- rex
 ---
 ## Description
 

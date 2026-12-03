@@ -21,7 +21,7 @@ domains:
 - biomedical
 homepage_url: https://www.ncbi.nlm.nih.gov/gtr/
 id: gtr
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ncbi.nlm.nih.gov/home/about/policies/
@@ -297,6 +297,8 @@ publications:
     tests to enable access to comprehensive information and improve transparency'
   year: '2012'
 rrid: SCR_005565
+semantic_farm_prefixes:
+- gtr.condition
 synonyms:
 - GTR
 - NIH Genetic Testing Registry

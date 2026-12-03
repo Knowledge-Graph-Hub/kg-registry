@@ -16,7 +16,7 @@ domains:
 - chemistry and biochemistry
 homepage_url: http://lsdis.cs.uga.edu/projects/glycomics/propreo/
 id: propreo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Proteomics data and process provenance
 products:
@@ -47,6 +47,8 @@ products:
   product_file_size: 15309
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.08/PROPREO.tar.gz
 publications: []
+semantic_farm_prefixes:
+- propreo
 ---
 ## Description
 
