@@ -21,7 +21,7 @@ domains:
 - metadata
 homepage_url: https://github.com/information-artifact-ontology/ontology-metadata
 id: omo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -660,6 +660,8 @@ products:
   product_url: http://purl.obolibrary.org/obo/uberon/composite-vertebrate.owl
 publications: []
 repository: https://github.com/information-artifact-ontology/ontology-metadata
+semantic_farm_prefixes:
+- omo
 ---
 ## Description
 

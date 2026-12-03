@@ -19,7 +19,7 @@ domains:
 - environment
 homepage_url: https://github.com/Radiobiology-Informatics-Consortium/RBO
 id: rbo
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -107,6 +107,8 @@ products:
   product_url: http://purl.obolibrary.org/obo/rbo/rbo-base.json
 publications: []
 repository: https://github.com/Radiobiology-Informatics-Consortium/RBO
+semantic_farm_prefixes:
+- rbo
 ---
 ## Description
 

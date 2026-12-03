@@ -21,7 +21,7 @@ domains:
 - chemistry and biochemistry
 homepage_url: http://omit.cis.usouthal.edu/
 id: omit
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/3.0/
@@ -356,6 +356,8 @@ products:
   product_url: http://purl.obolibrary.org/obo/mco.obo
 publications: []
 repository: https://github.com/OmniSearch/omit
+semantic_farm_prefixes:
+- omit
 ---
 ## Description
 

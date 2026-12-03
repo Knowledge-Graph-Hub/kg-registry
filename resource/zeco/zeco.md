@@ -19,7 +19,7 @@ domains:
 - environment
 homepage_url: https://github.com/ybradford/zebrafish-experimental-conditions-ontology
 id: zeco
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -151,6 +151,8 @@ products:
   product_url: http://purl.obolibrary.org/obo/mco.obo
 publications: []
 repository: https://github.com/ybradford/zebrafish-experimental-conditions-ontology
+semantic_farm_prefixes:
+- zeco
 taxon:
 - NCBITaxon:7954
 ---

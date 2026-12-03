@@ -27,7 +27,7 @@ domains:
 homepage_url: https://drugs.ncats.io
 id: inxight-drugs
 infores_id: inxight-drugs
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://drugs.ncats.io/
@@ -460,6 +460,8 @@ publications:
   title: 'NCATS Inxight Drugs: a comprehensive and curated portal for translational
     research'
   year: '2022'
+semantic_farm_prefixes:
+- ncats.drug
 ---
 # Inxight: Drugs
 

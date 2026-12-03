@@ -20,7 +20,7 @@ domains:
 fairsharing_id: FAIRsharing.fe4816
 homepage_url: https://credit.niso.org/
 id: credit
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -125,6 +125,8 @@ publications:
   preferred: true
   title: 'Beyond authorship: attribution, contribution, collaboration, and credit'
   year: '2015'
+semantic_farm_prefixes:
+- credit
 ---
 # Credit
 

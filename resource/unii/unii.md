@@ -22,7 +22,7 @@ domains:
 homepage_url: https://precision.fda.gov/uniisearch
 id: unii
 infores_id: unii
-last_modified_date: '2026-11-22T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: FDA Global Substance Registration System (UNII)
 products:
@@ -472,6 +472,8 @@ publications:
   title: FDA’s Global Substance Registration System (GSRS) Unique Ingredient Identifiers
     (UNIIs) uniquely define substances in FDA-regulated products - 06/08/2023 | FDA
 repository: https://github.com/ncats/gsrs3-main-deployment
+semantic_farm_prefixes:
+- unii
 taxon:
 - NCBITaxon:9606
 ---

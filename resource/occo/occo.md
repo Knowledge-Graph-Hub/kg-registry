@@ -24,7 +24,7 @@ domains:
 - information technology
 homepage_url: https://github.com/Occupation-Ontology/OccO
 id: occo
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -70,6 +70,8 @@ publications:
   title: Toward an Occupation Ontology, OccO
   year: '2022'
 repository: https://github.com/Occupation-Ontology/OccO
+semantic_farm_prefixes:
+- occo
 ---
 ## Description
 

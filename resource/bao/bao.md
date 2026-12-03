@@ -16,7 +16,7 @@ domains:
 - high-throughput screening
 homepage_url: http://bioassayontology.org/
 id: bao
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -488,6 +488,8 @@ publications:
   year: '2014'
 repository: https://github.com/BioAssayOntology/BAO
 rrid: SCR_002638
+semantic_farm_prefixes:
+- bao
 ---
 # BioAssay Ontology
 

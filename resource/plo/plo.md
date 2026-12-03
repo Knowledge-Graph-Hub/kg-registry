@@ -15,7 +15,7 @@ domains:
 - anatomy and development
 homepage_url: http://www.sanger.ac.uk/Users/mb4/PLO/
 id: plo
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Plasmodium life cycle
 products:
@@ -31,6 +31,8 @@ products:
   product_url: http://purl.obolibrary.org/obo/plo.owl
   warnings: []
 publications: []
+semantic_farm_prefixes:
+- plo
 ---
 ## Description
 

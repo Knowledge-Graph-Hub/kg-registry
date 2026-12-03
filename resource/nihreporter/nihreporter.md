@@ -21,7 +21,7 @@ domains:
 - clinical
 homepage_url: https://reporter.nih.gov/
 id: nihreporter
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.usa.gov/government-works
@@ -391,6 +391,8 @@ products:
     source: nihreporter
   product_url: https://www.era.nih.gov/about-era/services-for-agency-staff/reporting-analytics
 rrid: SCR_006874
+semantic_farm_prefixes:
+- nihreporter.project
 taxon:
 - NCBITaxon:9606
 ---

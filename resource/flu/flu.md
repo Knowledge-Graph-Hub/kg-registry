@@ -16,7 +16,7 @@ domains:
 - infectious disease
 homepage_url: http://purl.obolibrary.org/obo/flu/
 id: flu
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Influenza Ontology
 products:
@@ -47,6 +47,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.08/FLU.tar.gz
 publications: []
 rrid: SCR_003346
+semantic_farm_prefixes:
+- flu
 ---
 ## Description
 

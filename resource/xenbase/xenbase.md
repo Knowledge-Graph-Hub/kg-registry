@@ -17,7 +17,7 @@ domains:
 homepage_url: https://xenbase.org/xenbase/
 id: xenbase
 infores_id: xenbase
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://xenbase.org/xenbase/
@@ -1913,6 +1913,8 @@ publications:
   year: '2023'
 repository: https://github.com/xenopus-anatomy
 rrid: SCR_003280
+semantic_farm_prefixes:
+- xenbase
 taxon:
 - NCBITaxon:8355
 ---

@@ -19,7 +19,7 @@ domains:
 - domestic animals
 homepage_url: https://omia.org/
 id: omia
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Online Mendelian Inheritance in Animals (OMIA)
 products:
@@ -138,6 +138,9 @@ products:
     source: mondo
   - relation_type: prov:wasDerivedFrom
     source: omia
+semantic_farm_prefixes:
+- omia
+- omia.variant
 synonyms:
 - OMIA
 ---

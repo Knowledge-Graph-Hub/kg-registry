@@ -20,7 +20,7 @@ domains:
 homepage_url: https://cancer.sanger.ac.uk/cosmic
 id: cosmic
 infores_id: cosmic
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://cancer.sanger.ac.uk/cosmic/license
@@ -1115,6 +1115,9 @@ publications:
   preferred: true
   title: 'COSMIC: the Catalogue Of Somatic Mutations In Cancer'
   year: '2019'
+semantic_farm_prefixes:
+- cosmic.cell
+- cosmic.gene
 taxon:
 - NCBITaxon:9606
 warnings:

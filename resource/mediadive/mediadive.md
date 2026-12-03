@@ -21,7 +21,7 @@ domains:
 - systems biology
 homepage_url: https://mediadive.dsmz.de/
 id: mediadive
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -330,6 +330,10 @@ publications:
   preferred: true
   title: 'MediaDive: the expert-curated cultivation media database'
   year: '2023'
+semantic_farm_prefixes:
+- mediadive.ingredient
+- mediadive.medium
+- mediadive.solution
 synonyms:
 - MediaDive
 - Media Diversity

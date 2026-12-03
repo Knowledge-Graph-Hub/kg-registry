@@ -22,7 +22,7 @@ domains:
 - general
 homepage_url: http://www.psidev.info/groups/controlled-vocabularies
 id: ms
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/3.0/
@@ -383,6 +383,8 @@ publications:
   title: The HUPO proteomics standards initiative- mass spectrometry controlled vocabulary.
   year: '2013'
 repository: https://github.com/HUPO-PSI/psi-ms-CV
+semantic_farm_prefixes:
+- ms
 ---
 ## Description
 

@@ -16,7 +16,7 @@ domains:
   - glycomics
 homepage_url: https://glyconavi.org/
 id: glyconavi
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: GlycoNAVI
 products:
@@ -59,6 +59,8 @@ products:
         source: glyconnect
       - relation_type: prov:wasInformedBy
         source: glyconavi
+semantic_farm_prefixes:
+- glyconavi
 synonyms:
   - Glyco-Database Information Search
 ---

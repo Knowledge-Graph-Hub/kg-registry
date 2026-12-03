@@ -20,7 +20,7 @@ domains:
 - geographic information systems
 homepage_url: http://environmentontology.github.io/gaz/
 id: gaz
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -392,6 +392,8 @@ products:
   product_url: http://purl.obolibrary.org/obo/scdo.obo
 publications: []
 repository: https://github.com/EnvironmentOntology/gaz
+semantic_farm_prefixes:
+- gaz
 ---
 ## Description
 

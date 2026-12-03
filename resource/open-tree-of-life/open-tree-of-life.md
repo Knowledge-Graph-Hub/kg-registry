@@ -22,7 +22,7 @@ domains:
 homepage_url: https://tree.opentreeoflife.org/
 id: open-tree-of-life
 infores_id: open-tree-of-life
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -186,6 +186,8 @@ publications:
   title: 'rotl: an R package to interact with the Open Tree of Life data'
   year: '2016'
 repository: https://github.com/opentreeoflife
+semantic_farm_prefixes:
+- otol
 taxon:
 - NCBITaxon:1
 ---

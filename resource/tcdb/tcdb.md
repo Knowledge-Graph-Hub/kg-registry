@@ -9,7 +9,7 @@ domains:
 - proteomics
 homepage_url: https://www.tcdb.org/
 id: tcdb
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Transporter Classification Database (TCDB)
 products:
@@ -477,6 +477,8 @@ publications:
   title: 'The Transporter Classification Database (TCDB): 2021 update'
   year: '2021'
 rrid: SCR_004490
+semantic_farm_prefixes:
+- tcdb
 synonyms:
 - TCDB
 - Transporter Classification Database

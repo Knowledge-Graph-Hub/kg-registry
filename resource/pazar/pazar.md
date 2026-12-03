@@ -29,7 +29,7 @@ domains:
 - gene regulation
 homepage_url: http://www.pazar.info/
 id: pazar
-last_modified_date: '2026-11-12T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: PAZAR
 products:
@@ -164,6 +164,8 @@ publications:
   title: The PAZAR database of gene regulatory information coupled to the ORCA toolkit
     for the study of regulatory sequences
   year: '2009'
+semantic_farm_prefixes:
+- pazar
 synonyms:
 - PAZAR database
 warnings:

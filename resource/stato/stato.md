@@ -25,7 +25,7 @@ domains:
 - information technology
 homepage_url: http://stato-ontology.org/
 id: stato
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -321,6 +321,8 @@ publications:
   title: Semantic concept schema of the linear mixed model of experimental observations
   year: '2020'
 repository: https://github.com/ISA-tools/stato
+semantic_farm_prefixes:
+- stato
 ---
 ## Description
 

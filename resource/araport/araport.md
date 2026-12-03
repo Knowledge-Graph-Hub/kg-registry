@@ -28,7 +28,7 @@ domains:
 - plants
 homepage_url: https://www.araport.org/
 id: araport
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Araport (Arabidopsis Information Portal)
 products:
@@ -437,6 +437,8 @@ publications:
   title: 'Araport11: a complete reannotation of the Arabidopsis thaliana reference
     genome'
   year: '2017'
+semantic_farm_prefixes:
+- araport
 ---
 # Araport (Arabidopsis Information Portal)
 

@@ -18,7 +18,7 @@ domains:
 - plants
 homepage_url: http://www.maizemap.org/
 id: zea
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Maize gross anatomy
 products:
@@ -39,6 +39,8 @@ products:
   product_file_size: 23487
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/ZEA.tar.gz
 publications: []
+semantic_farm_prefixes:
+- zea
 taxon:
 - NCBITaxon:4575
 ---

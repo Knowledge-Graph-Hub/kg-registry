@@ -34,7 +34,7 @@ domains:
 homepage_url: https://www.sanger.ac.uk/tool/gdsc-genomics-drug-sensitivity-cancer/
 id: gdsc
 infores_id: gdsc
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.sanger.ac.uk/tool/gdsc-genomics-drug-sensitivity-cancer/
@@ -953,6 +953,8 @@ publications:
     cells
   year: '2012'
 repository: https://github.com/CancerRxGene
+semantic_farm_prefixes:
+- gdsc
 taxon:
 - NCBITaxon:9606
 ---

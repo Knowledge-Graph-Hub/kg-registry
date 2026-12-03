@@ -17,7 +17,7 @@ domains:
 - cell biology
 homepage_url: http://ccdb.ucsd.edu/CCDBWebSite/sao.html
 id: sao
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Subcellular anatomy ontology
 products:
@@ -50,6 +50,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/SAO.tar.gz
 publications: []
 rrid: SCR_003486
+semantic_farm_prefixes:
+- sao
 taxon:
 - NCBITaxon:9606
 use_instead:

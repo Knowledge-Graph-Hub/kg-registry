@@ -17,7 +17,7 @@ domains:
 - infectious disease
 homepage_url: https://www.vectorbase.org/ontology-browser
 id: idomal
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -207,6 +207,8 @@ products:
 publications: []
 repository: https://github.com/VEuPathDB-ontology/IDOMAL
 rrid: SCR_003369
+semantic_farm_prefixes:
+- idomal
 ---
 ## Description
 

@@ -19,7 +19,7 @@ domains:
 homepage_url: https://medlineplus.gov/genetics/
 id: ghr
 infores_id: ghr
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Genetics Home Reference
 products:
@@ -254,6 +254,8 @@ products:
   - relation_type: prov:hadPrimarySource
     source: wikipathways
   product_url: https://spoke.ucsf.edu/data-tools
+semantic_farm_prefixes:
+- ghr
 synonyms:
 - GHR
 ---

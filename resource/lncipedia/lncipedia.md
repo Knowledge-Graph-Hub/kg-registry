@@ -17,7 +17,7 @@ domains:
 - non-coding RNA
 homepage_url: https://lncipedia.org/
 id: lncipedia
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: ''
@@ -721,6 +721,8 @@ publications:
   title: 'LNCipedia: a database for annotated human lncRNA transcript sequences and
     structures.'
   year: '2013'
+semantic_farm_prefixes:
+- lncipedia
 taxon:
 - NCBITaxon:9606
 warnings:

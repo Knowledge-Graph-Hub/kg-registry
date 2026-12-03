@@ -40,7 +40,7 @@ domains:
 - organisms
 homepage_url: https://yeastract-plus.org/
 id: yeastract
-last_modified_date: '2026-10-19T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://yeastract-plus.org/termsusage.php
@@ -623,6 +623,8 @@ publications:
   title: 'The YEASTRACT database: a tool for the analysis of transcription regulatory
     associations in Saccharomyces cerevisiae'
   year: '2006'
+semantic_farm_prefixes:
+- yeastract
 taxon:
 - NCBITaxon:4932
 - NCBITaxon:5478

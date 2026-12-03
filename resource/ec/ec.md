@@ -17,7 +17,7 @@ domains:
 - enzymes
 homepage_url: https://www.enzyme-database.org/
 id: ec
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -436,6 +436,8 @@ products:
   - relation_type: prov:hadPrimarySource
     source: wikipathways
   product_url: https://spoke.ucsf.edu/data-tools
+semantic_farm_prefixes:
+- ec
 synonyms:
 - EC
 - EC Numbers

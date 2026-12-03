@@ -14,7 +14,7 @@ domains:
 - scholarly communication
 homepage_url: https://sparontologies.github.io/fabio/current/fabio.html
 id: fabio
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: FABIO
 products:
@@ -99,5 +99,7 @@ publications:
   title: 'FaBiO and CiTO: ontologies for describing bibliographic resources and citations'
   year: '2012'
 repository: https://github.com/SPAROntologies/fabio
+semantic_farm_prefixes:
+- fabio
 ---
 FABIO

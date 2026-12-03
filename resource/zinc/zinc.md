@@ -7,7 +7,7 @@ description: Stub Resource page for zinc. This page was automatically generated 
 domains:
 - stub
 id: zinc
-last_modified_date: '2026-11-22T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Zinc
 products:
@@ -22,6 +22,8 @@ products:
   - relation_type: prov:hadPrimarySource
     source: zinc
   product_url: https://bitterdb.agri.huji.ac.il/downloads/2024/?file=compzinclinksA_2024.csv
+semantic_farm_prefixes:
+- zinc
 warnings:
 - This is an automatically generated stub page. Please replace with accurate information
   about this resource.

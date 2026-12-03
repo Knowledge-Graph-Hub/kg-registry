@@ -25,7 +25,7 @@ domains:
 homepage_url: https://thebiogrid.org/
 id: biogrid
 infores_id: biogrid
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://opensource.org/licenses/MIT
@@ -4616,6 +4616,9 @@ publications:
   title: 'BioGRID: a general repository for interaction datasets'
   year: '2006'
 rrid: SCR_007393
+semantic_farm_prefixes:
+- biogrid
+- biogrid.interaction
 taxon:
 - NCBITaxon:9606
 - NCBITaxon:4932

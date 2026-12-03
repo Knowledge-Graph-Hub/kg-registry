@@ -18,7 +18,7 @@ domains:
 - post-translational modification
 homepage_url: http://www.ebi.ac.uk/RESID/
 id: resid
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Protein covalent bond
 products:
@@ -34,6 +34,8 @@ products:
   product_url: http://purl.obolibrary.org/obo/resid.owl
   warnings: []
 publications: []
+semantic_farm_prefixes:
+- resid
 ---
 ## Description
 

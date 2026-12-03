@@ -10,7 +10,7 @@ domains:
 - protein domains
 homepage_url: https://smart.embl.de/
 id: smart
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: SMART
 products:
@@ -1025,6 +1025,8 @@ publications:
   preferred: true
   title: 'SMART: recent updates, new developments and status in 2020'
   year: '2021'
+semantic_farm_prefixes:
+- smart
 synonyms:
 - SMART
 - Simple Modular Architecture Research Tool

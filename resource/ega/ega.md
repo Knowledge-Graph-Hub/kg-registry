@@ -26,7 +26,7 @@ domains:
 fairsharing_id: FAIRsharing.mya1ff
 homepage_url: https://ega-archive.org/
 id: ega
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ebi.ac.uk/about/terms-of-use
@@ -265,6 +265,9 @@ publications:
   title: The European Genome-phenome Archive in 2021
   year: '2022'
 repository: https://github.com/EGA-archive
+semantic_farm_prefixes:
+- ega
+- ega.dataset
 synonyms:
 - EGA
 - European Genome-Phenome Archive

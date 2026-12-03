@@ -28,7 +28,7 @@ domains:
 - molecular evolution
 homepage_url: https://omabrowser.org/
 id: oma
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -503,6 +503,10 @@ publications:
   year: '2021'
 repository: https://github.com/DessimozLab/pyomabrowser
 rrid: SCR_011978
+semantic_farm_prefixes:
+- oma.grp
+- oma.hog
+- oma.protein
 ---
 OMA (Orthologous MAtrix) is a comprehensive database of orthologous gene relationships across multiple species. It provides a systematic and efficient approach to identifying orthologs among complete genomes, which are genes in different species that evolved from a common ancestor through speciation.
 

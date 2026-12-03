@@ -16,7 +16,7 @@ domains:
 - anatomy and development
 homepage_url: https://www.nescent.org/phenoscape/Main_Page
 id: vsao
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Vertebrate Skeletal Anatomy Ontology-
 products:
@@ -47,6 +47,8 @@ products:
   product_file_size: 20343
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/VSAO.tar.gz
 publications: []
+semantic_farm_prefixes:
+- vsao
 taxon:
 - NCBITaxon:7742
 use_instead:

@@ -21,7 +21,7 @@ domains:
 - immunology
 homepage_url: https://immport.niaid.nih.gov/home
 id: immport
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://docs.immport.org/home/agreement/
@@ -139,6 +139,8 @@ publications:
     and clinical research
   year: '2018'
 repository: https://github.com/ImmPortDB
+semantic_farm_prefixes:
+- immport
 taxon:
 - NCBITaxon:9606
 ---

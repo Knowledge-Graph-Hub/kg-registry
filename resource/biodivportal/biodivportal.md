@@ -33,7 +33,7 @@ domains:
 - metadata
 homepage_url: https://biodivportal.gfbio.org/
 id: biodivportal
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: BiodivPortal
 products:
@@ -104,6 +104,8 @@ publications:
     National Research Data Infrastructure'
   year: '2024'
 repository: https://github.com/ontoportal
+semantic_farm_prefixes:
+- biodivportal
 warnings:
 - Individual semantic artefacts have distinct licenses; review each artefact's license
   metadata before reuse.

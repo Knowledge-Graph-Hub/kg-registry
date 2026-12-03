@@ -21,7 +21,7 @@ domains:
 - taxonomy
 homepage_url: http://www.flybase.org/
 id: fbsp
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Fly taxonomy
 products:
@@ -50,6 +50,8 @@ products:
   product_file_size: 93065
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/FB-SP.tar.gz
 publications: []
+semantic_farm_prefixes:
+- fbsp
 taxon:
 - NCBITaxon:7227
 ---

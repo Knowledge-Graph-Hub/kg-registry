@@ -33,7 +33,7 @@ domains:
 homepage_url: https://pubmed.ncbi.nlm.nih.gov/
 id: pubmed
 infores_id: pubmed
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ncbi.nlm.nih.gov/home/about/policies/
@@ -3967,6 +3967,8 @@ publications:
   year: '2018'
 repository: https://www.ncbi.nlm.nih.gov/
 rrid: SCR_004846
+semantic_farm_prefixes:
+- pubmed
 synonyms:
 - PubMed
 - MEDLINE

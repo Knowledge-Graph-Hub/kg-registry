@@ -19,7 +19,7 @@ domains:
 - taxonomy
 homepage_url: https://github.com/phenoscape/teleost-taxonomy-ontology
 id: tto
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -79,6 +79,8 @@ publications:
   title: The Teleost Taxonomy Ontology
   year: '2010'
 repository: https://github.com/phenoscape/teleost-taxonomy-ontology
+semantic_farm_prefixes:
+- tto
 taxon:
 - NCBITaxon:32443
 ---

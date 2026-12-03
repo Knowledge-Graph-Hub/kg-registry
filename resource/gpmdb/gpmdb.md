@@ -21,7 +21,7 @@ domains:
 - proteomics
 homepage_url: https://www.thegpm.org/
 id: gpmdb
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Global Proteome Machine Database
 products:
@@ -216,6 +216,8 @@ publications:
   title: 'TANDEM: matching proteins with tandem mass spectra'
   year: '2004'
 rrid: SCR_006617
+semantic_farm_prefixes:
+- gpmdb
 synonyms:
 - GPMDB
 - The Global Proteome Machine

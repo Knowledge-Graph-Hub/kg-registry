@@ -21,7 +21,7 @@ domains:
 - plants
 homepage_url: https://github.com/PlantPhenoOntology/PPO
 id: ppo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -70,6 +70,8 @@ publications:
     Integration of Plant Phenology Data'
   year: '2018'
 repository: https://github.com/PlantPhenoOntology/PPO
+semantic_farm_prefixes:
+- ppo
 taxon:
 - NCBITaxon:33090
 ---

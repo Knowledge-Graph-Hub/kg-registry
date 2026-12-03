@@ -14,7 +14,7 @@ domains:
 - biomedical
 homepage_url: https://www.nlm.nih.gov/research/umls/knowledge_sources/semantic_network/index.html
 id: sty
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://lhncbc.nlm.nih.gov/semanticnetwork/
@@ -183,6 +183,8 @@ publications:
   preferred: true
   title: An upper-level ontology for the biomedical domain
   year: '2003'
+semantic_farm_prefixes:
+- sty
 synonyms:
 - STY
 - UMLS semantic types

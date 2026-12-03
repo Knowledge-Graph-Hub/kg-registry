@@ -18,7 +18,7 @@ domains:
 - non-coding RNA
 homepage_url: http://www.noncode.org/
 id: noncode
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-nc/4.0/
@@ -850,6 +850,10 @@ publications:
   title: 'NONCODEV6: an updated database dedicated to long non-coding RNA annotation
     in both animals and plants'
   year: '2021'
+semantic_farm_prefixes:
+- noncodev3
+- noncodev4.gene
+- noncodev4.rna
 synonyms:
 - NONCODEV6
 - NONCODE v6.0

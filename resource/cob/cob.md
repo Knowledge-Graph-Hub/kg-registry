@@ -20,7 +20,7 @@ domains:
 - general
 homepage_url: https://obofoundry.org/COB/
 id: cob
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -275,6 +275,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/COB.tar.gz
 publications: []
 repository: https://github.com/OBOFoundry/COB
+semantic_farm_prefixes:
+- cob
 ---
 ## Description
 

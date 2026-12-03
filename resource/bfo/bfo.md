@@ -19,7 +19,7 @@ domains:
 homepage_url: http://ifomis.org/bfo/
 id: bfo
 infores_id: bfo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -1588,6 +1588,8 @@ products:
 publications: []
 repository: https://github.com/BFO-ontology/BFO
 rrid: SCR_004818
+semantic_farm_prefixes:
+- bfo
 ---
 ## Description
 

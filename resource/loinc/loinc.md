@@ -22,7 +22,7 @@ domains:
 homepage_url: https://loinc.org/
 id: loinc
 infores_id: loinc
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://loinc.org/license/
@@ -529,6 +529,8 @@ publications:
   title: 'LOINC, a Universal Standard for Identifying Laboratory Observations: A 5-Year
     Update'
   year: '2003'
+semantic_farm_prefixes:
+- loinc
 taxon:
 - NCBITaxon:9606
 warnings:

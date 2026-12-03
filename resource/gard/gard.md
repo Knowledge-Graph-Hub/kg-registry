@@ -15,7 +15,7 @@ domains:
 - rare disease
 homepage_url: https://rarediseases.info.nih.gov/
 id: gard
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Genetic and Rare Diseases Information Center
 products:
@@ -443,6 +443,8 @@ products:
     source: gard
   product_file_size: 333132
   product_url: https://w3id.org/biopragmatics/resources/gard/gard.json
+semantic_farm_prefixes:
+- gard
 ---
 # Genetic and Rare Diseases Information Center
 

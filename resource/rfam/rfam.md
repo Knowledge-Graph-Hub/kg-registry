@@ -23,7 +23,7 @@ domains:
 - non-coding RNA
 homepage_url: https://rfam.org/
 id: rfam
-last_modified_date: '2026-11-12T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -821,6 +821,8 @@ publications:
   preferred: false
   title: 'Rfam 14: expanded coverage of metagenomic, viral and microRNA families'
   year: '2021'
+semantic_farm_prefixes:
+- rfam
 ---
 # Rfam
 

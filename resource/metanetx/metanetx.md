@@ -20,7 +20,7 @@ domains:
 - metabolism
 homepage_url: https://www.metanetx.org/
 id: metanetx
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -138,6 +138,10 @@ publications:
   title: Reconciliation of metabolites and biochemical reactions for metabolic networks
   year: '2014'
 rrid: SCR_015882
+semantic_farm_prefixes:
+- metanetx.chemical
+- metanetx.compartment
+- metanetx.reaction
 ---
 MetaNetX is a comprehensive platform for accessing, analyzing, and manipulating genome-scale metabolic networks (GSMs) and biochemical pathways. Its primary focus is providing a unified namespace for metabolites and biochemical reactions in the context of metabolic models.
 

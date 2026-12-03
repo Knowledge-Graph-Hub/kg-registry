@@ -18,7 +18,7 @@ domains:
 - anatomy and development
 homepage_url: https://github.com/obophenotype/porifera-ontology
 id: poro
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -138,6 +138,8 @@ publications:
   year: '2014'
 repository: https://github.com/obophenotype/porifera-ontology
 rrid: SCR_000134
+semantic_farm_prefixes:
+- poro
 taxon:
 - NCBITaxon:6040
 ---

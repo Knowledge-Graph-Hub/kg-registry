@@ -15,7 +15,7 @@ domains:
 - anatomy and development
 homepage_url: https://obofoundry.org/ontology/ehdaa
 id: ehdaa
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Human developmental anatomy, abstract version
 products:
@@ -56,6 +56,8 @@ products:
   product_file_size: 94657
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/EHDAA.tar.gz
 publications: []
+semantic_farm_prefixes:
+- ehdaa
 taxon:
 - NCBITaxon:9606
 use_instead:

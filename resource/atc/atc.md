@@ -27,7 +27,7 @@ domains:
 - clinical coding
 homepage_url: https://atcddd.fhi.no/atc_ddd_index/
 id: atc
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Anatomical Therapeutic Chemical Classification System
 products:
@@ -917,6 +917,8 @@ products:
     when accessing file'
   - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
     when accessing file'
+semantic_farm_prefixes:
+- atc
 synonyms:
 - ATC
 - ATC/DDD

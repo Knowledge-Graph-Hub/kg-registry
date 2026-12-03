@@ -21,7 +21,7 @@ domains:
 homepage_url: https://www.ebi.ac.uk/efo/
 id: efo
 infores_id: efo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.apache.org/licenses/LICENSE-2.0
@@ -2168,6 +2168,8 @@ publications:
   title: Modeling Sample Variables with an Experimental Factor Ontology
   year: '2010'
 repository: https://github.com/EBISPOT/efo
+semantic_farm_prefixes:
+- efo
 ---
 # Experimental Factor Ontology
 

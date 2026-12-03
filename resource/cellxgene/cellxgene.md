@@ -21,7 +21,7 @@ domains:
 - gene expression profiling
 homepage_url: https://cellxgene.cziscience.com/
 id: cellxgene
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -505,6 +505,9 @@ publications:
   year: '2025'
 repository: https://github.com/chanzuckerberg/single-cell-data-portal
 rrid: SCR_024894
+semantic_farm_prefixes:
+- cellxgene.collection
+- cellxgene.dataset
 ---
 # CZ CELLxGENE
 

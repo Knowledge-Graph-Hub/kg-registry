@@ -27,7 +27,7 @@ domains:
 homepage_url: https://www.wikidata.org/
 id: wikidata
 infores_id: wikidata
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -822,6 +822,8 @@ products:
   product_url: https://api.ror.org/v2/organizations
   repository: https://github.com/ror-community/ror-api
 repository: https://www.mediawiki.org/wiki/Wikibase
+semantic_farm_prefixes:
+- wikidata
 synonyms:
 - Wikidata
 - Wikidata Knowledge Base

@@ -17,7 +17,7 @@ domains:
 - proteomics
 homepage_url: https://www.proteomicsdb.org/
 id: proteomicsdb
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: ProteomicsDB
 products:
@@ -461,6 +461,9 @@ publications:
   title: ProteomicsDB
   year: '2018'
 rrid: SCR_015562
+semantic_farm_prefixes:
+- proteomicsdb.peptide
+- proteomicsdb.protein
 ---
 # ProteomicsDB
 

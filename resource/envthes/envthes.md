@@ -23,7 +23,7 @@ domains:
 fairsharing_id: FAIRsharing.dS2o69
 homepage_url: https://vocabs.lter-europe.net/EnvThes/en/
 id: envthes
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -104,6 +104,8 @@ publications:
     and experiments
   year: '2013'
 repository: https://github.com/LTER-Europe/EnvThes
+semantic_farm_prefixes:
+- envthes
 synonyms:
 - Environmental Thesaurus
 - eLTER Environmental Thesaurus

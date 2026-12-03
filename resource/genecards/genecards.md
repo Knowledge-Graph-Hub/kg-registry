@@ -30,7 +30,7 @@ domains:
 - pathways
 homepage_url: https://www.genecards.org/
 id: genecards
-last_modified_date: '2026-11-24T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.lifemapsc.com/genecards-suite-terms-of-use/
@@ -1042,6 +1042,8 @@ publications:
   title: 'GeneCards: integrating information about genes, proteins and diseases'
   year: '1997'
 rrid: SCR_002773
+semantic_farm_prefixes:
+- genecards.gene
 synonyms:
 - GeneCards Suite
 - 'GeneCards: The Human Gene Database'

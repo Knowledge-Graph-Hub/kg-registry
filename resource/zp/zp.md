@@ -20,7 +20,7 @@ domains:
 homepage_url: https://github.com/obophenotype/zebrafish-phenotype-ontology
 id: zp
 infores_id: zp
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -434,6 +434,8 @@ publications:
     with gene annotations for biomedical research
   year: '2013'
 repository: https://github.com/obophenotype/zebrafish-phenotype-ontology
+semantic_farm_prefixes:
+- zp
 ---
 ## Description
 

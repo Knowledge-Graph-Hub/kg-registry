@@ -22,7 +22,7 @@ domains:
 - metadata
 homepage_url: https://fairsharing.org/
 id: fairsharing
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-sa/4.0/
@@ -206,6 +206,8 @@ publications:
   title: FAIRsharing as a community approach to standards, repositories and policies
   year: '2019'
 rrid: SCR_004177
+semantic_farm_prefixes:
+- fairsharing
 synonyms:
 - BioSharing
 ---

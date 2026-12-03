@@ -23,7 +23,7 @@ domains:
 homepage_url: https://www.ncbi.nlm.nih.gov/homologene
 id: homologene
 infores_id: homologene
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ncbi.nlm.nih.gov/home/about/policies/
@@ -1100,6 +1100,8 @@ products:
     source: pubtator
   product_url: https://pharos.nih.gov/graphql
 rrid: SCR_002924
+semantic_farm_prefixes:
+- homologene
 taxon:
 - NCBITaxon:2759
 warnings:

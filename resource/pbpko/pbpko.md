@@ -21,7 +21,7 @@ domains:
 - pharmacology
 homepage_url: https://github.com/InSilicoVida-Research-Lab/pbpko
 id: pbpko
-last_modified_date: '2026-10-19T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -69,6 +69,8 @@ publications:
     for harmonization and automation of modeling framework (PBPKO)
   year: '2024'
 repository: https://github.com/InSilicoVida-Research-Lab/pbpko
+semantic_farm_prefixes:
+- pbpko
 ---
 ## Description
 

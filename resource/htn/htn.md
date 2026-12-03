@@ -20,7 +20,7 @@ domains:
 - cardiovascular disease
 homepage_url: https://github.com/aellenhicks/htn_owl
 id: htn
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -54,6 +54,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/HTN.tar.gz
 publications: []
 repository: https://github.com/aellenhicks/htn_owl
+semantic_farm_prefixes:
+- htn
 ---
 ## Description
 

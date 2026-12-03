@@ -22,7 +22,7 @@ domains:
 - environmental exposure
 homepage_url: https://disease-ontology.org/
 id: disdriv
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -58,6 +58,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/DISDRIV.tar.gz
 publications: []
 repository: https://github.com/DiseaseOntology/DiseaseDriversOntology
+semantic_farm_prefixes:
+- disdriv
 taxon:
 - NCBITaxon:9606
 ---

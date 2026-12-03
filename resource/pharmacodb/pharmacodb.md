@@ -45,7 +45,7 @@ domains:
 - pharmacogenomics
 homepage_url: https://pharmacodb.ca/
 id: pharmacodb
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.gnu.org/licenses/gpl-3.0.en.html
@@ -229,6 +229,10 @@ publications:
   title: 'PharmacoGx: an R package for analysis of large pharmacogenomic datasets'
   year: '2016'
 repository: https://github.com/bhklab/PharmacoDB
+semantic_farm_prefixes:
+- pharmacodb.cell
+- pharmacodb.dataset
+- pharmacodb.tissue
 synonyms:
 - PharmacoDB
 - BHKLAB PharmacoDB

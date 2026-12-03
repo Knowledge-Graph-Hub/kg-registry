@@ -25,7 +25,7 @@ domains:
 - protein structure
 homepage_url: https://sabdab.opig.stats.ox.ac.uk/
 id: sabdab
-last_modified_date: '2026-11-12T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -335,6 +335,8 @@ publications:
     nanobody structure tracker'
   year: '2022'
 rrid: SCR_022096
+semantic_farm_prefixes:
+- sabdab
 ---
 # Structural Antibody Database (SAbDab)
 

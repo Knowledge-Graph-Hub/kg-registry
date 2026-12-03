@@ -23,7 +23,7 @@ funding:
 homepage_url: https://www.ebi.ac.uk/complexportal/
 id: complexportal
 infores_id: complex-portal
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -913,6 +913,8 @@ publications:
   journal: Nucleic Acids Research
   title: The complex portal–an encyclopaedia of macromolecular complexes
   year: '2015'
+semantic_farm_prefixes:
+- complexportal
 taxon:
 - NCBITaxon:562
 - NCBITaxon:3702

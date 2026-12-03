@@ -21,7 +21,7 @@ domains:
 homepage_url: https://www.bgee.org/
 id: bgee
 infores_id: bgee
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -2927,6 +2927,8 @@ publications:
   year: '2021'
 repository: https://github.com/BgeeDB/bgee_apps
 rrid: SCR_002028
+semantic_farm_prefixes:
+- bgee.gene
 taxon:
 - NCBITaxon:9606
 - NCBITaxon:10090

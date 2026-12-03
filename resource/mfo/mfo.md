@@ -19,7 +19,7 @@ domains:
 - anatomy and development
 homepage_url: https://obofoundry.org/ontology/mfo.html
 id: mfo
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Medaka fish anatomy and development
 products:
@@ -48,6 +48,8 @@ products:
   product_file_size: 177766
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/MFO.tar.gz
 publications: []
+semantic_farm_prefixes:
+- mfo
 taxon:
 - NCBITaxon:8089
 use_instead:

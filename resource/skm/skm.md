@@ -432,11 +432,13 @@ publications:
     title: 'Stress Knowledge Map: A knowledge graph resource for systems biology analysis of plant stress responses'
     year: '2024'
 repository: https://github.com/NIB-SI/skm-tools
+semantic_farm_prefixes:
+- skm
 taxon:
   - NCBITaxon:33090
 version: '1.0'
 creation_date: '2025-06-17T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 ---
 
 # Stress Knowledge Map

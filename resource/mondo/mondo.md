@@ -20,7 +20,7 @@ domains:
 homepage_url: https://monarch-initiative.github.io/mondo
 id: mondo
 infores_id: mondo
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -4624,6 +4624,8 @@ publications:
 - id: https://www.medrxiv.org/content/10.1101/2022.04.13.22273750
   title: 'Mondo: Unifying diseases for the world, by the world'
 repository: https://github.com/monarch-initiative/mondo
+semantic_farm_prefixes:
+- mondo
 taxon:
 - NCBITaxon:33208
 ---

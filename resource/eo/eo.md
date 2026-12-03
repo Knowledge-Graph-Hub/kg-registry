@@ -22,7 +22,7 @@ domains:
 - plants
 homepage_url: http://planteome.org/
 id: eo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -103,6 +103,8 @@ publications:
   title: Ontologies as integrative tools for plant science.
   year: '2012'
 repository: https://github.com/Planteome/plant-environment-ontology
+semantic_farm_prefixes:
+- eo
 use_instead:
 - peco
 ---

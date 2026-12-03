@@ -26,7 +26,7 @@ domains:
 fairsharing_id: FAIRsharing.shm2f2
 homepage_url: https://radlex.org/
 id: radlex
-last_modified_date: '2026-10-27T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.rsna.org/uploadedFiles/RSNA/Content/Informatics/RadLex_License_Agreement_and_Terms_of_Use_V2_Final.pdf
@@ -136,6 +136,8 @@ publications:
     Radiology'
   year: '2009'
 rrid: SCR_010418
+semantic_farm_prefixes:
+- radlex
 version: '4.3'
 ---
 # RadLex

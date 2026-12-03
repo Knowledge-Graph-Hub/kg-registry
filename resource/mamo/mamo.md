@@ -13,7 +13,7 @@ domains:
 - systems biology
 homepage_url: http://sourceforge.net/p/mamo-ontology/wiki/Home/
 id: mamo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://opensource.org/licenses/Artistic-2.0
@@ -48,6 +48,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/MAMO.tar.gz
 publications: []
 repository: http://sourceforge.net/p/mamo-ontology
+semantic_farm_prefixes:
+- mamo
 ---
 ## Description
 

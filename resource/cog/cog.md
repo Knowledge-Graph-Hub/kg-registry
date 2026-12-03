@@ -12,7 +12,7 @@ domains:
 - molecular evolution
 homepage_url: https://www.ncbi.nlm.nih.gov/research/cog-project/
 id: cog
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.usa.gov/government-works
@@ -760,6 +760,8 @@ publications:
     widespread pathogens'
   year: '2021'
 rrid: SCR_007139
+semantic_farm_prefixes:
+- cog.cluster
 synonyms:
 - COG
 - Clusters of Orthologous Groups

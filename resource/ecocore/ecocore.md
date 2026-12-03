@@ -21,7 +21,7 @@ domains:
 - ecology
 homepage_url: https://github.com/EcologicalSemantics/ecocore
 id: ecocore
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -107,6 +107,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/ECOCORE.tar.gz
 publications: []
 repository: https://github.com/EcologicalSemantics/ecocore
+semantic_farm_prefixes:
+- ecocore
 ---
 ## Description
 

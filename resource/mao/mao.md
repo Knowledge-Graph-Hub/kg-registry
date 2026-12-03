@@ -9,7 +9,7 @@ collection:
 layout: resource_detail
 category: Ontology
 creation_date: '2025-09-29T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 domains:
 - genomics
 - chemistry and biochemistry
@@ -35,6 +35,8 @@ publications:
   preferred: true
   title: 'MAO: a Multiple Alignment Ontology for nucleic acid and protein sequences'
   year: '2005'
+semantic_farm_prefixes:
+- mao
 ---
 ## Description
 

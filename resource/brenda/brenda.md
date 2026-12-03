@@ -17,7 +17,7 @@ domains:
 - enzymes
 homepage_url: https://www.brenda-enzymes.org/
 id: brenda
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -595,6 +595,8 @@ publications:
   title: 'BRENDA, the ELIXIR core data resource in 2021: new developments and updates'
   year: '2021'
 rrid: SCR_002997
+semantic_farm_prefixes:
+- brenda
 taxon:
 - NCBITaxon:131567
 ---

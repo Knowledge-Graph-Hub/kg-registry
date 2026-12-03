@@ -19,7 +19,7 @@ domains:
 - cardiovascular disease
 homepage_url: https://github.com/OpenLHS/CVDO
 id: cvdo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -55,6 +55,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/CVDO.tar.gz
 publications: []
 repository: https://github.com/OpenLHS/CVDO
+semantic_farm_prefixes:
+- cvdo
 ---
 ## Description
 

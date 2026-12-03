@@ -20,7 +20,7 @@ domains:
 - chemistry and biochemistry
 homepage_url: https://github.com/IEDB/MRO
 id: mro
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/3.0/
@@ -74,6 +74,8 @@ publications:
   title: An ontology for major histocompatibility restriction
   year: '2016'
 repository: https://github.com/IEDB/MRO
+semantic_farm_prefixes:
+- mro
 ---
 ## Description
 

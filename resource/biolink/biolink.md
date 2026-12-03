@@ -16,7 +16,7 @@ domains:
 - general
 homepage_url: https://biolink.github.io/biolink-model/
 id: biolink
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -659,5 +659,8 @@ publications:
     and translational science'''
   year: '2022'
 repository: https://github.com/biolink/biolink-model/
+semantic_farm_prefixes:
+- biolink
+- biolink.resource
 ---
 Entity and association taxonomy and datamodel for life-sciences data.

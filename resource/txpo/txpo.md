@@ -20,7 +20,7 @@ domains:
 - toxicology
 homepage_url: https://toxpilot.nibiohn.go.jp/
 id: txpo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/3.0/
@@ -64,6 +64,8 @@ publications:
     and toxic course representation framework for early drug risk management
   year: '2020'
 repository: https://github.com/txpo-ontology/TXPO
+semantic_farm_prefixes:
+- txpo
 ---
 ## Description
 

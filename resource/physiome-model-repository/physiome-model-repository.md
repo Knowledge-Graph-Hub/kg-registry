@@ -24,7 +24,7 @@ domains:
 - biological systems
 homepage_url: https://models.physiomeproject.org/
 id: physiome-model-repository
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/3.0/
@@ -265,6 +265,9 @@ publications:
   title: Model annotation and discovery with the Physiome Model Repository
   year: '2019'
 rrid: SCR_017374
+semantic_farm_prefixes:
+- pmr.exposure
+- pmr.workspace
 synonyms:
 - PMR
 - PMR2

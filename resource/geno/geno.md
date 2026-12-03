@@ -21,7 +21,7 @@ domains:
 - biological systems
 homepage_url: https://github.com/monarch-initiative/GENO-ontology/
 id: geno
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -268,6 +268,8 @@ products:
   product_url: https://raw.githubusercontent.com/bio-ontology-research-group/pavs-knowledge-graph/master/data/PAVS_phenopackets.json
 publications: []
 repository: https://github.com/monarch-initiative/GENO-ontology
+semantic_farm_prefixes:
+- geno
 ---
 ## Description
 

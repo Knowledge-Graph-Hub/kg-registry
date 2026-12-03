@@ -19,7 +19,7 @@ domains:
 - immunology
 homepage_url: http://www.dukeontologygroup.org/Projects.html
 id: dc_cl
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Dendritic cell
 products:
@@ -43,6 +43,8 @@ products:
   - 'File was not able to be retrieved when checked on 2026-11-30: Timeout connecting
     to URL'
 publications: []
+semantic_farm_prefixes:
+- dc_cl
 taxon:
 - all
 use_instead:

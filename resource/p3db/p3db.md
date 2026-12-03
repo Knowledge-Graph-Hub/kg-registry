@@ -19,7 +19,7 @@ domains:
   - plants
 homepage_url: https://www.p3db.org/
 id: p3db
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: P3DB
 products:
@@ -107,6 +107,9 @@ publications:
       - Jay J. Thelen
     journal: Frontiers in Plant Science
     year: '2012'
+semantic_farm_prefixes:
+- p3db.protein
+- p3db.site
 taxon:
   - NCBITaxon:33090
 synonyms:

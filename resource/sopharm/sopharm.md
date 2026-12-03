@@ -17,7 +17,7 @@ domains:
 - pharmacogenomics
 homepage_url: http://www.loria.fr/~coulet/sopharm2.0_description.php
 id: sopharm
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Suggested Ontology for Pharmacogenomics
 products:
@@ -59,6 +59,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/SOPHARM.tar.gz
 publications: []
 rrid: SCR_003497
+semantic_farm_prefixes:
+- sopharm
 taxon:
 - NCBITaxon:9606
 ---

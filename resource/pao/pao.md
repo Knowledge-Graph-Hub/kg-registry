@@ -20,7 +20,7 @@ domains:
 - plants
 homepage_url: http://www.plantontology.org
 id: pao
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -88,6 +88,8 @@ publications:
   title: The Plant Ontology as a Tool for Comparative Plant Anatomy and Genomic Analyses
   year: '2013'
 repository: https://github.com/Planteome/plant-ontology
+semantic_farm_prefixes:
+- pao
 taxon:
 - NCBITaxon:33090
 ---

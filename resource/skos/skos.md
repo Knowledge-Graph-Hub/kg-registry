@@ -11,7 +11,7 @@ domains:
 - metadata
 homepage_url: https://www.w3.org/2004/02/skos/
 id: skos
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.w3.org/Consortium/Legal/2015/copyright-software-and-document
@@ -379,6 +379,8 @@ publications:
   title: SKOS Simple Knowledge Organization System Reference
   year: '2009'
 repository: https://github.com/w3c/skos
+semantic_farm_prefixes:
+- skos
 version: SKOS Reference (August 18, 2009)
 ---
 # SKOS (Simple Knowledge Organization System)

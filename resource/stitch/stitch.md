@@ -28,7 +28,7 @@ domains:
 homepage_url: http://stitch-db.org/
 id: stitch
 infores_id: stitch
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://stitch-db.org/download/STITCHacademiclicense.pdf
@@ -1363,6 +1363,8 @@ publications:
   journal: Nucleic Acids Research
   title: 'STITCH: interaction networks of chemicals and proteins'
   year: '2007'
+semantic_farm_prefixes:
+- stitch
 taxon:
 - NCBITaxon:1
 warnings:

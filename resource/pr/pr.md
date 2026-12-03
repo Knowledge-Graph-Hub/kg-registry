@@ -20,7 +20,7 @@ domains:
 homepage_url: http://proconsortium.org
 id: pr
 infores_id: pr
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -1878,6 +1878,8 @@ publications:
   year: '2017'
 repository: https://github.com/PROconsortium/PRoteinOntology
 rrid: SCR_004964
+semantic_farm_prefixes:
+- pr
 ---
 ## Description
 

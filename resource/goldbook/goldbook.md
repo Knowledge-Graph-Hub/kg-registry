@@ -27,7 +27,7 @@ domains:
 - chemistry and biochemistry
 homepage_url: https://goldbook.iupac.org/
 id: goldbook
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-sa/4.0/
@@ -183,6 +183,8 @@ publications:
   preferred: true
   title: The IUPAC Compendium of Chemical Terminology
   year: '2025'
+semantic_farm_prefixes:
+- goldbook
 synonyms:
 - Gold Book
 - IUPAC Compendium of Chemical Terminology

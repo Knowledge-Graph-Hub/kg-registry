@@ -13,7 +13,7 @@ domains:
 - epidemiology
 homepage_url: https://code.google.com/p/epidemiology-ontology/
 id: epo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Epidemiology Ontology
 products:
@@ -34,6 +34,8 @@ products:
   - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
     when accessing file'
 publications: []
+semantic_farm_prefixes:
+- epo
 ---
 ## Description
 

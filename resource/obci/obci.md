@@ -31,7 +31,7 @@ domains:
 - precision medicine
 homepage_url: https://github.com/clinical-biomarkers/OBCI
 id: obci
-last_modified_date: '2026-11-22T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -112,6 +112,8 @@ products:
   product_file_size: 355306
   product_url: https://s3.amazonaws.com/maayan-kg/biomarker-kg/Role.edges.zip
 repository: https://github.com/clinical-biomarkers/OBCI
+semantic_farm_prefixes:
+- obci
 synonyms:
 - OBCI
 taxon:

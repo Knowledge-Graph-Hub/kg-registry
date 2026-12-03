@@ -15,7 +15,7 @@ domains:
 - anatomy and development
 homepage_url: https://www.vectorbase.org/ontology-browser
 id: tads
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -61,6 +61,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/TADS.tar.gz
 publications: []
 repository: https://github.com/VEuPathDB-ontology/TADS
+semantic_farm_prefixes:
+- tads
 taxon:
 - NCBITaxon:6939
 ---

@@ -17,7 +17,7 @@ domains:
 - neuroscience
 homepage_url: http://neuinfo.org/
 id: nif_grossanatomy
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: NIF Gross Anatomy
 products:
@@ -55,6 +55,8 @@ products:
   product_file_size: 1077
   product_url: https://raw.githubusercontent.com/SciCrunch/NIF-Ontology/master/ttl/nif.ttl
 publications: []
+semantic_farm_prefixes:
+- nif.grossanatomy
 use_instead:
 - uberon
 ---

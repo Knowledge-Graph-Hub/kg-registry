@@ -18,7 +18,7 @@ domains:
 homepage_url: https://www.pombase.org/
 id: pombase
 infores_id: pombase
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -2341,6 +2341,8 @@ publications:
   year: '2024'
 repository: https://www.pombase.org/datasets
 rrid: SCR_006586
+semantic_farm_prefixes:
+- pombase
 taxon:
 - NCBITaxon:4896
 - NCBITaxon:4932

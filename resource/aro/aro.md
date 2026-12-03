@@ -20,7 +20,7 @@ domains:
 - biological systems
 homepage_url: https://github.com/arpcard/aro
 id: aro
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -240,6 +240,8 @@ publications:
     resistance database.'
   year: '2020'
 repository: https://github.com/arpcard/aro
+semantic_farm_prefixes:
+- aro
 ---
 ## Description
 

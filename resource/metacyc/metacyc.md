@@ -21,7 +21,7 @@ domains:
 homepage_url: https://metacyc.org/
 id: metacyc
 infores_id: metacyc
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://metacyc.org/download.shtml
@@ -481,6 +481,10 @@ publications:
   title: The MetaCyc database of metabolic pathways and enzymes - a 2019 update
   year: '2020'
 rrid: SCR_007778
+semantic_farm_prefixes:
+- metacyc.compound
+- metacyc.pathway
+- metacyc.reaction
 ---
 # MetaCyc
 

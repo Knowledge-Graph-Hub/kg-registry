@@ -18,7 +18,7 @@ domains:
 - molecular evolution
 homepage_url: http://www.treefam.org/
 id: treefam
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: TreeFam
 products:
@@ -542,6 +542,8 @@ publications:
   preferred: true
   title: 'TreeFam v9: a new website, more species and orthology-on-the-fly'
   year: '2014'
+semantic_farm_prefixes:
+- treefam
 ---
 # TreeFam
 

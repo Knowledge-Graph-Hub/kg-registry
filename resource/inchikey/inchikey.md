@@ -11,7 +11,7 @@ domains:
 - cheminformatics
 homepage_url: https://www.inchi-trust.org/
 id: inchikey
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://github.com/IUPAC-InChI/InChI/blob/main/LICENSE
@@ -539,6 +539,8 @@ publications:
   title: InChI, the IUPAC International Chemical Identifier
   year: '2015'
 repository: https://github.com/IUPAC-InChI/InChI
+semantic_farm_prefixes:
+- inchikey
 synonyms:
 - InChI key
 - IUPAC InChIKey

@@ -24,7 +24,7 @@ domains:
 homepage_url: https://civicdb.org/
 id: civic
 infores_id: civic
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -1314,6 +1314,16 @@ publications:
   title: Standard operating procedure for curation and clinical interpretation of
     variants in cancer
   year: '2019'
+semantic_farm_prefixes:
+- civic.aid
+- civic.did
+- civic.eid
+- civic.gid
+- civic.mpid
+- civic.sid
+- civic.tid
+- civic.vgid
+- civic.vid
 taxon:
 - NCBITaxon:9606
 ---

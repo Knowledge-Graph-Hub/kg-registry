@@ -27,7 +27,7 @@ domains:
 - information technology
 homepage_url: https://agroportal.eu/
 id: agroportal
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: AgroPortal
 products:
@@ -213,6 +213,8 @@ publications:
   title: 'AgroPortal: A vocabulary and ontology repository for agronomy'
   year: '2018'
 repository: https://github.com/ontoportal
+semantic_farm_prefixes:
+- agroportal
 warnings:
 - No license or terms of use for the portal content were found; individual ontologies
   carry their own licenses, so review each ontology's license metadata before reuse.

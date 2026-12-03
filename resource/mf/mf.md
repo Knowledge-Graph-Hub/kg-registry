@@ -20,7 +20,7 @@ domains:
 - neuroscience
 homepage_url: https://github.com/jannahastings/mental-functioning-ontology
 id: mf
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -67,6 +67,8 @@ publications:
   title: 'Representing mental functioning: Ontologies for mental health and disease'
   year: '2012'
 repository: https://github.com/jannahastings/mental-functioning-ontology
+semantic_farm_prefixes:
+- mf
 ---
 ## Description
 

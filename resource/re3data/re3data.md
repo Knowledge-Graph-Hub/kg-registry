@@ -24,7 +24,7 @@ domains:
 - literature
 homepage_url: https://www.re3data.org/
 id: re3data
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -226,6 +226,8 @@ publications:
   journal: Scientific Data
   title: re3data – Indexing the Global Research Data Repository Landscape Since 2012
   year: '2023'
+semantic_farm_prefixes:
+- re3data
 synonyms:
 - re3data.org
 - Registry of Research Data Repositories

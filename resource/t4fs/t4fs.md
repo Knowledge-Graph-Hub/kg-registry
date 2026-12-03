@@ -20,7 +20,7 @@ domains:
 - information technology
 homepage_url: https://github.com/terms4fairskills/FAIRterminology
 id: t4fs
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -85,6 +85,8 @@ publications:
     terms4FAIRskills: Technical report'
   year: '2021'
 repository: https://github.com/terms4fairskills/FAIRterminology
+semantic_farm_prefixes:
+- t4fs
 ---
 ## Description
 

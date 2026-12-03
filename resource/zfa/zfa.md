@@ -20,7 +20,7 @@ domains:
 homepage_url: https://wiki.zfin.org/display/general/Anatomy+Atlases+and+Resources
 id: zfa
 infores_id: zfa
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -650,6 +650,8 @@ publications:
   year: '2014'
 repository: https://github.com/cerivs/zebrafish-anatomical-ontology
 rrid: SCR_005887
+semantic_farm_prefixes:
+- zfa
 taxon:
 - NCBITaxon:7954
 ---

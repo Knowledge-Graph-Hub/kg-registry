@@ -11,7 +11,7 @@ domains:
 - non-coding RNA
 homepage_url: https://mirtarbase.cuhk.edu.cn/~miRTarBase/miRTarBase_2025/php/index.php
 id: mirtarbase
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: miRTarBase
 products:
@@ -1220,6 +1220,8 @@ publications:
   title: 'miRTarBase update 2022: an informative resource for experimentally validated
     miRNA-target interactions'
   year: '2022'
+semantic_farm_prefixes:
+- mirtarbase
 ---
 # miRTarBase
 

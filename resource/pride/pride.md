@@ -22,7 +22,7 @@ domains:
 fairsharing_id: FAIRsharing.e1byny
 homepage_url: https://www.ebi.ac.uk/pride/
 id: pride
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ebi.ac.uk/about/terms-of-use
@@ -337,6 +337,8 @@ publications:
   year: '2022'
 repository: https://github.com/PRIDE-Archive
 rrid: SCR_003411
+semantic_farm_prefixes:
+- pride
 synonyms:
 - PRIDE
 - PRoteomics IDEntifications Database

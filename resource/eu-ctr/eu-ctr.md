@@ -29,7 +29,7 @@ domains:
 - pharmacology
 homepage_url: https://www.clinicaltrialsregister.eu/
 id: eu-ctr
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.clinicaltrialsregister.eu/disclaimer.html
@@ -211,6 +211,8 @@ products:
   - relation_type: prov:hadPrimarySource
     source: yoda
   product_url: https://newmdr.ecrin.org/swagger/index.html
+semantic_farm_prefixes:
+- euclinicaltrials
 synonyms:
 - EU CTR
 - EU Clinical Trials Register

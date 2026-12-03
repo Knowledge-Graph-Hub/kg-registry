@@ -20,7 +20,7 @@ domains:
 homepage_url: http://uberon.org
 id: uberon
 infores_id: uberon
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -6034,6 +6034,8 @@ publications:
   year: '2014'
 repository: https://github.com/obophenotype/uberon
 rrid: SCR_010668
+semantic_farm_prefixes:
+- uberon
 taxon:
 - NCBITaxon:33208
 ---

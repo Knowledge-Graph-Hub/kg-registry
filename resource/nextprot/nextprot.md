@@ -16,7 +16,7 @@ domains:
 - genomics
 homepage_url: https://www.nextprot.org/
 id: nextprot
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: neXtProt
 products:
@@ -412,6 +412,9 @@ publications:
   title: 'The neXtProt knowledgebase on human proteins: 2017 update'
   year: '2017'
 rrid: SCR_008911
+semantic_farm_prefixes:
+- nextprot
+- nextprot.family
 taxon:
 - NCBITaxon:9606
 ---

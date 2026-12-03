@@ -20,7 +20,7 @@ domains:
 - anatomy and development
 homepage_url: http://research.amnh.org/atol/files/
 id: spd
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/3.0/
@@ -64,6 +64,8 @@ publications:
     Data
   year: '2019'
 repository: https://github.com/obophenotype/spider-ontology
+semantic_farm_prefixes:
+- spd
 taxon:
 - NCBITaxon:6893
 ---

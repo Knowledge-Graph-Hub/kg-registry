@@ -25,7 +25,7 @@ domains:
 - plants
 homepage_url: https://adeans.github.io/gallont/
 id: gallont
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -102,6 +102,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/GALLONT.tar.gz
 publications: []
 repository: https://github.com/adeans/gallont
+semantic_farm_prefixes:
+- gallont
 ---
 ## Description
 

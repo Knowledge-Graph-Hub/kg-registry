@@ -24,7 +24,7 @@ domains:
 - neurodegenerative disease
 homepage_url: https://github.com/Fraunhofer-SCAI-Applied-Semantics/ADO
 id: ado
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -76,6 +76,8 @@ publications:
     disease'
   year: '2014'
 repository: https://github.com/Fraunhofer-SCAI-Applied-Semantics/ADO
+semantic_farm_prefixes:
+- ado
 ---
 ## Description
 

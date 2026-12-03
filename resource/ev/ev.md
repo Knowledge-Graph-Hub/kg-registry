@@ -15,7 +15,7 @@ domains:
 - anatomy and development
 homepage_url: https://obofoundry.org/ontology/ev
 id: ev
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: eVOC (Expressed Sequence Annotation for Humans)
 products:
@@ -54,6 +54,8 @@ products:
   - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
     when accessing file'
 publications: []
+semantic_farm_prefixes:
+- ev
 ---
 ## Description
 

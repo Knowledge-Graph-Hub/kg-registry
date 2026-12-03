@@ -19,7 +19,7 @@ domains:
 - taxonomy
 homepage_url: https://gtdb.ecogenomic.org/
 id: gtdb
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-sa/4.0/
@@ -255,6 +255,8 @@ publications:
   title: 'GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically
     consistent, rank normalized and complete genome-based taxonomy'
   year: '2022'
+semantic_farm_prefixes:
+- gtdb
 ---
 # Genome Taxonomy Database
 

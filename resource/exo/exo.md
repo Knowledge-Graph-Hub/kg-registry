@@ -21,7 +21,7 @@ domains:
 - environmental exposure
 homepage_url: https://github.com/CTDbase/exposure-ontology
 id: exo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -346,6 +346,8 @@ publications:
   title: 'Providing the missing link: the exposure science ontology ExO'
   year: '2012'
 repository: https://github.com/CTDbase/exposure-ontology
+semantic_farm_prefixes:
+- exo
 ---
 ## Description
 

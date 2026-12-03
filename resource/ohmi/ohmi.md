@@ -24,7 +24,7 @@ domains:
 - microbiome
 homepage_url: https://github.com/ohmi-ontology/ohmi
 id: ohmi
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -79,6 +79,8 @@ publications:
   title: 'OHMI: the ontology of host-microbiome interactions'
   year: '2019'
 repository: https://github.com/ohmi-ontology/ohmi
+semantic_farm_prefixes:
+- ohmi
 ---
 ## Description
 

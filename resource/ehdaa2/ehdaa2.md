@@ -17,7 +17,7 @@ domains:
 homepage_url: https://github.com/obophenotype/human-developmental-anatomy-ontology
 id: ehdaa2
 infores_id: ehdaa2
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -83,6 +83,8 @@ publications:
     the first 7 weeks (Carnegie stages 1-20).
   year: '2012'
 repository: https://github.com/obophenotype/human-developmental-anatomy-ontology
+semantic_farm_prefixes:
+- ehdaa2
 taxon:
 - NCBITaxon:9606
 ---

@@ -20,7 +20,7 @@ domains:
 homepage_url: http://dictybase.org/
 id: ddanat
 infores_id: dda
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -412,6 +412,8 @@ publications:
   title: An anatomy ontology to represent biological knowledge in Dictyostelium discoideum
   year: '2008'
 repository: https://github.com/dictyBase/migration-data
+semantic_farm_prefixes:
+- ddanat
 taxon:
 - NCBITaxon:44689
 ---

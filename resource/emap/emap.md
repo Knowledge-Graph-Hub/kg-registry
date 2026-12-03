@@ -19,7 +19,7 @@ domains:
 - anatomy and development
 homepage_url: http://emouseatlas.org
 id: emap
-last_modified_date: '2026-09-08T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Mouse gross anatomy and development, timed
 products:
@@ -50,6 +50,8 @@ products:
   product_file_size: 899044
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/EMAP.tar.gz
 publications: []
+semantic_farm_prefixes:
+- emap
 taxon:
 - NCBITaxon:10088
 use_instead:

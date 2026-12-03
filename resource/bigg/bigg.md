@@ -16,7 +16,7 @@ domains:
 homepage_url: http://bigg.ucsd.edu/
 id: bigg
 infores_id: bigg-models
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://bigg.ucsd.edu/license#license
@@ -720,5 +720,10 @@ publications:
   year: '2016'
 repository: https://github.com/SBRG/bigg_models
 rrid: SCR_005809
+semantic_farm_prefixes:
+- bigg.compartment
+- bigg.metabolite
+- bigg.model
+- bigg.reaction
 ---
 BiGG Models is a knowledgebase of genome-scale metabolic network reconstructions.

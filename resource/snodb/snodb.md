@@ -21,7 +21,7 @@ domains:
 - non-coding RNA
 homepage_url: https://bioinfo-scottgroup.med.usherbrooke.ca/snoDB/
 id: snodb
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: snoDB
 products:
@@ -918,6 +918,8 @@ publications:
   title: 'snoDB: an interactive database of human snoRNA sequences, abundance and
     interactions'
   year: '2020'
+semantic_farm_prefixes:
+- snodb
 taxon:
 - NCBITaxon:9606
 ---

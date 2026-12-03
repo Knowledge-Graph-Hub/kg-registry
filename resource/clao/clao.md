@@ -19,7 +19,7 @@ domains:
 - anatomy and development
 homepage_url: https://github.com/luis-gonzalez-m/Collembola
 id: clao
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -69,6 +69,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/CLAO.tar.gz
 publications: []
 repository: https://github.com/luis-gonzalez-m/Collembola
+semantic_farm_prefixes:
+- clao
 ---
 ## Description
 

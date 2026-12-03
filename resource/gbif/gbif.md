@@ -24,7 +24,7 @@ domains:
 homepage_url: https://www.gbif.org/
 id: gbif
 infores_id: gbif
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -293,6 +293,8 @@ publications:
   year: '2014'
 repository: https://github.com/gbif
 rrid: SCR_005904
+semantic_farm_prefixes:
+- gbif
 taxon:
 - NCBITaxon:1
 ---

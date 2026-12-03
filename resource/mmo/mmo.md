@@ -20,7 +20,7 @@ domains:
 - clinical
 homepage_url: https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000
 id: mmo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -100,6 +100,8 @@ publications:
     ontologies: expansion, improvements and new applications.'
   year: '2013'
 repository: https://github.com/rat-genome-database/MMO-Measurement-Method-Ontology
+semantic_farm_prefixes:
+- mmo
 ---
 ## Description
 

@@ -17,7 +17,7 @@ domains:
 - protein structure
 homepage_url: https://scop.mrc-lmb.cam.ac.uk/
 id: scop
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: SCOP
 products:
@@ -310,6 +310,8 @@ publications:
     and superfamily domains of known protein structures'
   year: '2020'
 rrid: SCR_007039
+semantic_farm_prefixes:
+- scop
 ---
 # SCOP
 

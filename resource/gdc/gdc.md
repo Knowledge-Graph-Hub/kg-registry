@@ -11,10 +11,12 @@ domains:
   - cancer
 id: gdc
 infores_id: gdc
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: National Cancer Institute Genomic Data Commons Data Portal
 homepage_url: https://portal.gdc.cancer.gov
+semantic_farm_prefixes:
+- gdc
 synonyms:
   - GDC
   - Genomic Data Commons

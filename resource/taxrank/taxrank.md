@@ -20,7 +20,7 @@ domains:
 - taxonomy
 homepage_url: https://github.com/phenoscape/taxrank
 id: taxrank
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -85,6 +85,8 @@ publications:
     organism and species phenotypes'
   year: '2013'
 repository: https://github.com/phenoscape/taxrank
+semantic_farm_prefixes:
+- taxrank
 ---
 ## Description
 

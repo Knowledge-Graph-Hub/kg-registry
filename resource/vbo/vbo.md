@@ -20,7 +20,7 @@ domains:
 - domestic animals
 homepage_url: https://github.com/monarch-initiative/vertebrate-breed-ontology
 id: vbo
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -133,6 +133,8 @@ publications:
   title: 'The Vertebrate Breed Ontology: Toward Effective Breed Data Standardization'
   year: '2025'
 repository: https://github.com/monarch-initiative/vertebrate-breed-ontology
+semantic_farm_prefixes:
+- vbo
 ---
 ## Description
 

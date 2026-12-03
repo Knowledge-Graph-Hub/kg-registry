@@ -20,7 +20,7 @@ domains:
 - information technology
 homepage_url: https://www.proteomexchange.org/
 id: proteomexchange
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   display_note: 'No license is declared for this resource. This is the most restrictive
@@ -411,6 +411,8 @@ publications:
     proteomics public data deposition'
   year: '2017'
 rrid: SCR_004055
+semantic_farm_prefixes:
+- px
 synonyms:
 - PX
 - ProteomeCentral

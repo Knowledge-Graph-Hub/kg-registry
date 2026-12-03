@@ -31,7 +31,7 @@ domains:
 - general
 homepage_url: https://mapping-commons.github.io/semantic-mapping-vocabulary/
 id: semapv
-last_modified_date: '2026-10-09T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -287,6 +287,8 @@ publications:
     and outlook'
   year: '2022'
 repository: https://github.com/mapping-commons/semantic-mapping-vocabulary
+semantic_farm_prefixes:
+- semapv
 synonyms:
 - SEMAPV
 ---

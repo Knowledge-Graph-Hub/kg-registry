@@ -21,7 +21,7 @@ domains:
 homepage_url: http://purl.obolibrary.org/obo/fbdv
 id: fbdv
 infores_id: fbdv
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -605,6 +605,8 @@ products:
   repository: https://github.com/monarch-initiative/phenio
 publications: []
 repository: https://github.com/FlyBase/drosophila-developmental-ontology
+semantic_farm_prefixes:
+- fbdv
 taxon:
 - NCBITaxon:7227
 ---

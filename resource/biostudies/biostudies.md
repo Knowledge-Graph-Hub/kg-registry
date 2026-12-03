@@ -24,7 +24,7 @@ domains:
 - literature
 homepage_url: https://www.ebi.ac.uk/biostudies/
 id: biostudies
-last_modified_date: '2026-10-03T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ebi.ac.uk/about/terms-of-use
@@ -311,6 +311,8 @@ publications:
   title: The BioStudies database
   year: '2015'
 repository: https://github.com/EBIBioStudies
+semantic_farm_prefixes:
+- biostudies
 ---
 # BioStudies
 

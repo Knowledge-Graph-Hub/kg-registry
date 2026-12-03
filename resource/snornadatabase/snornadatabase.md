@@ -8,7 +8,7 @@ domains:
   - non-coding RNA
 homepage_url: https://www-snorna.biotoul.fr/
 id: snornadatabase
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: snoRNABase
 products:
@@ -456,6 +456,8 @@ publications:
     title: snoRNA-LBME-db, a comprehensive database of human H/ACA and C/D box snoRNAs
     year: '2006'
 rrid: SCR_007939
+semantic_farm_prefixes:
+- snornabase
 synonyms:
   - snoRNA-LBME-db
   - snoRNA database

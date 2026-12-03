@@ -25,7 +25,7 @@ domains:
 homepage_url: http://geneontology.org/
 id: go
 infores_id: go
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -10357,6 +10357,10 @@ publications:
   year: '2021'
 repository: https://github.com/geneontology/go-ontology
 rrid: SCR_002811
+semantic_farm_prefixes:
+- go
+- go.gpi
+- go.ref
 synonyms:
 - GO
 taxon:

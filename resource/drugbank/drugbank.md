@@ -23,7 +23,7 @@ domains:
 homepage_url: https://www.drugbank.com/
 id: drugbank
 infores_id: drugbank
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://go.drugbank.com/legal/terms_of_use
@@ -4802,6 +4802,8 @@ publications:
   title: DrugBank 5.0 - A major update to the DrugBank database for 2018
   year: '2018'
 repository: https://go.drugbank.com/releases/latest
+semantic_farm_prefixes:
+- drugbank
 tags:
 - core
 - biopragmatics

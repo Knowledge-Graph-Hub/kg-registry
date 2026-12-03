@@ -20,7 +20,7 @@ domains:
 - general
 homepage_url: https://github.com/monarch-initiative/SEPIO-ontology
 id: sepio
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/3.0/
@@ -65,6 +65,8 @@ publications:
   title: 'SEPIO: A Semantic Model for the Integration and Analysis of Scientific Evidence'
   year: '2016'
 repository: https://github.com/monarch-initiative/SEPIO-ontology
+semantic_farm_prefixes:
+- sepio
 ---
 ## Description
 

@@ -19,7 +19,7 @@ domains:
 - metabolism
 homepage_url: https://biocyc.org/
 id: biocyc
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://biocyc.org/download.shtml
@@ -1602,6 +1602,8 @@ publications:
   title: The BioCyc collection of microbial genomes and metabolic pathways
   year: '2019'
 rrid: SCR_002298
+semantic_farm_prefixes:
+- biocyc
 taxon:
 - NCBITaxon:2759
 ---

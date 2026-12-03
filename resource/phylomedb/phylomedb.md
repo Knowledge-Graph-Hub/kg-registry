@@ -19,7 +19,7 @@ domains:
 - genomics
 homepage_url: https://phylomedb.org/
 id: phylomedb
-last_modified_date: '2026-10-21T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-nc/4.0/
@@ -284,6 +284,8 @@ publications:
     phylogenies'
   year: '2022'
 rrid: SCR_007850
+semantic_farm_prefixes:
+- phylomedb
 ---
 
 # PhylomeDB

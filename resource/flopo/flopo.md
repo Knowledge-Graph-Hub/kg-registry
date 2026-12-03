@@ -20,7 +20,7 @@ domains:
 - plants
 homepage_url: https://github.com/flora-phenotype-ontology/flopoontology
 id: flopo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -128,6 +128,8 @@ publications:
     traits and phenotypes of vascular plants'
   year: '2016'
 repository: https://github.com/flora-phenotype-ontology/flopoontology
+semantic_farm_prefixes:
+- flopo
 taxon:
 - NCBITaxon:33090
 ---

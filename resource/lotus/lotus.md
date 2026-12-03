@@ -20,7 +20,7 @@ domains:
 - natural products
 homepage_url: https://lotus.naturalproducts.net/
 id: lotus
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/legalcode
@@ -108,6 +108,8 @@ publications:
   preferred: true
   title: The LOTUS initiative for open knowledge management in natural products research
   year: '2022'
+semantic_farm_prefixes:
+- lotus
 synonyms:
 - LOTUS
 - LNPN

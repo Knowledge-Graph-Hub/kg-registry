@@ -25,7 +25,7 @@ domains:
 - adverse outcome pathways
 homepage_url: https://aopwiki.org/
 id: aop-wiki
-last_modified_date: '2026-10-19T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://aopwiki.org/
@@ -382,6 +382,8 @@ products:
   - relation_type: prov:hadPrimarySource
     source: pubmed
   product_url: https://camera.od.nih.gov/explore
+semantic_farm_prefixes:
+- aop
 taxon:
 - NCBITaxon:9606
 version: '2.8'

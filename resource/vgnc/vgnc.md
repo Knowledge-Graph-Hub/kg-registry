@@ -20,7 +20,7 @@ domains:
 - organisms
 homepage_url: https://vertebrate.genenames.org/
 id: vgnc
-last_modified_date: '2026-10-21T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -295,6 +295,8 @@ publications:
   title: 'Genenames.org: the HGNC and VGNC resources in 2021'
   year: '2021'
 rrid: SCR_017514
+semantic_farm_prefixes:
+- vgnc
 taxon:
 - NCBITaxon:9598
 - NCBITaxon:9544

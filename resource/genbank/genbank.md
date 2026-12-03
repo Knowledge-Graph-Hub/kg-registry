@@ -20,7 +20,7 @@ domains:
 - biomedical
 homepage_url: https://www.ncbi.nlm.nih.gov/genbank/
 id: genbank
-last_modified_date: '2026-10-27T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ncbi.nlm.nih.gov/genbank/about/
@@ -270,6 +270,8 @@ publications:
   preferred: true
   title: GenBank 2025 update
   year: '2025'
+semantic_farm_prefixes:
+- genbank
 synonyms:
 - NCBI GenBank
 - Nucleotide

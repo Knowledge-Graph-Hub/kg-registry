@@ -21,7 +21,7 @@ domains:
 - molecular evolution
 homepage_url: https://github.com/evoinfo/cdao
 id: cdao
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -68,6 +68,8 @@ publications:
   title: Initial Implementation of a Comparative Data Analysis Ontology
   year: '2009'
 repository: https://github.com/evoinfo/cdao
+semantic_farm_prefixes:
+- cdao
 ---
 ## Description
 

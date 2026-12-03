@@ -19,7 +19,7 @@ domains:
 - protein domains
 homepage_url: http://sfld.rbvi.ucsf.edu/
 id: sfld
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Structure-Function Linkage Database
 products:
@@ -325,6 +325,8 @@ publications:
   preferred: true
   title: The Structure-Function Linkage Database
   year: '2014'
+semantic_farm_prefixes:
+- sfld
 ---
 # Structure-Function Linkage Database
 

@@ -29,7 +29,7 @@ domains:
 homepage_url: https://smpdb.ca/
 id: smpdb
 infores_id: smpdb
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Small Molecule Pathway Database
 products:
@@ -1407,6 +1407,8 @@ publications:
   title: 'SMPDB 2.0: Big Improvements to the Small Molecule Pathway Database'
   year: '2014'
 rrid: SCR_004844
+semantic_farm_prefixes:
+- smpdb
 synonyms:
 - SMPDB
 taxon:

@@ -20,7 +20,7 @@ domains:
 - chemistry and biochemistry
 homepage_url: http://www.ebi.ac.uk/sbo/
 id: sbo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://opensource.org/licenses/Artistic-2.0
@@ -484,6 +484,8 @@ publications:
   title: Controlled vocabularies and semantics in systems biology
   year: '2011'
 repository: https://github.com/EBI-BioModels/SBO
+semantic_farm_prefixes:
+- sbo
 ---
 ## Description
 

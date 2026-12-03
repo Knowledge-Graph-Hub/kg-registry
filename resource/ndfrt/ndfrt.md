@@ -13,7 +13,7 @@ domains:
 homepage_url: https://www.nlm.nih.gov/research/umls/rxnorm/sourcereleasedocs/vandf.html
 id: ndfrt
 infores_id: ndfrt
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Veterans Health Administration National Drug File
 products:
@@ -686,6 +686,8 @@ products:
     source: ndfrt
   product_file_size: 337669
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/VANDF.tar.gz
+semantic_farm_prefixes:
+- ndfrt
 synonyms:
 - VANDF
 - NDF-RT

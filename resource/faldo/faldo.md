@@ -17,7 +17,7 @@ domains:
 - information technology
 homepage_url: http://biohackathon.org/resource/faldo
 id: faldo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -318,6 +318,8 @@ products:
   - relation_type: prov:used
     source: faldo
 repository: https://github.com/OBioFoundry/FALDO
+semantic_farm_prefixes:
+- faldo
 synonyms:
 - Feature Annotation Location Description Ontology
 ---

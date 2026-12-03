@@ -18,7 +18,7 @@ domains:
 - metadata
 homepage_url: https://www.iana.org/assignments/media-types/
 id: iana-mediatype
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -240,6 +240,8 @@ publications:
   preferred: true
   title: Media Type Specifications and Registration Procedures
   year: '2013'
+semantic_farm_prefixes:
+- iana.mediatype
 synonyms:
 - MIME types
 - IANA media type registry

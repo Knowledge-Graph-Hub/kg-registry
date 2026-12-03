@@ -20,7 +20,7 @@ domains:
 homepage_url: http://www.informatics.jax.org/expression.shtml
 id: emapa
 infores_id: emapa
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -561,6 +561,8 @@ publications:
     Expression Database for Mouse Development (GXD)'
 repository: https://github.com/obophenotype/developmental-mouse-anatomy-ontology
 rrid: SCR_021808
+semantic_farm_prefixes:
+- emapa
 taxon:
 - NCBITaxon:10088
 ---

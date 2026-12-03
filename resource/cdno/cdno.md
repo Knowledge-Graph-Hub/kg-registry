@@ -21,7 +21,7 @@ domains:
 - food
 homepage_url: https://cdno.info/
 id: cdno
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/3.0/
@@ -111,6 +111,8 @@ publications:
   title: Establishing a Common Nutritional Vocabulary - From Food Production to Diet
   year: '2022'
 repository: https://github.com/CompositionalDietaryNutritionOntology/cdno
+semantic_farm_prefixes:
+- cdno
 ---
 ## Description
 

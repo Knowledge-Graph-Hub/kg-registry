@@ -21,7 +21,7 @@ domains:
 homepage_url: http://purl.obolibrary.org/obo/fbbt
 id: fbbt
 infores_id: fbbt
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -667,6 +667,8 @@ publications:
   title: 'FlyBase: anatomical data, images and queries'
   year: '2006'
 repository: https://github.com/FlyBase/drosophila-anatomy-developmental-ontology
+semantic_farm_prefixes:
+- fbbt
 taxon:
 - NCBITaxon:7227
 ---

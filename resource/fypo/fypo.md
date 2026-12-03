@@ -19,7 +19,7 @@ domains:
 homepage_url: https://github.com/pombase/fypo
 id: fypo
 infores_id: fypo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -396,6 +396,8 @@ publications:
   title: 'FYPO: The Fission Yeast Phenotype Ontology.'
   year: '2013'
 repository: https://github.com/pombase/fypo
+semantic_farm_prefixes:
+- fypo
 taxon:
 - NCBITaxon:4896
 ---

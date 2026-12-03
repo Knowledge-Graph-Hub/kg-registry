@@ -24,7 +24,7 @@ domains:
 fairsharing_id: FAIRsharing.paz6mh
 homepage_url: https://www.ebi.ac.uk/biomodels/
 id: biomodels
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -282,6 +282,8 @@ publications:
   title: BioModels—15 years of sharing computational models in life science
   year: '2019'
 rrid: SCR_001993
+semantic_farm_prefixes:
+- biomodels.db
 synonyms:
 - BioModels Database
 - BioModels Repository

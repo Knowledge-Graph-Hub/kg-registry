@@ -24,7 +24,7 @@ domains:
 - plants
 homepage_url: https://www.maizegdb.org
 id: maizegdb
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: MaizeGDB
 products:
@@ -118,6 +118,8 @@ publications:
   title: 'MaizeGDB 2018: the maize multi-genome genetics and genomics database'
   year: '2019'
 rrid: SCR_006600
+semantic_farm_prefixes:
+- maizegdb.locus
 ---
 ## Description
 

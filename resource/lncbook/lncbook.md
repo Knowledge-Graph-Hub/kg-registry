@@ -14,7 +14,7 @@ domains:
 - non-coding RNA
 homepage_url: https://ngdc.cncb.ac.cn/lncbook/home
 id: lncbook
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: LncBook
 products:
@@ -823,6 +823,8 @@ publications:
   journal: Nucleic Acids Research
   title: 'LncBook: a curated knowledgebase of human long non-coding RNAs'
   year: '2019'
+semantic_farm_prefixes:
+- lncbook
 taxon:
 - NCBITaxon:9606
 ---

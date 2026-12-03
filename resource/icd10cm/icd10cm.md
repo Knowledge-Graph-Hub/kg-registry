@@ -23,7 +23,7 @@ domains:
 homepage_url: https://icd10cmtool.cdc.gov/
 id: icd10cm
 infores_id: icd10cm
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.cdc.gov/other/agencymaterials.html
@@ -279,6 +279,8 @@ products:
   warnings:
   - The knowledge graph content is proprietary and is not available as a public bulk
     download. Access requires a commercial agreement with IMO Health.
+semantic_farm_prefixes:
+- icd10cm
 synonyms:
 - ICD-10-CM
 - ICD10 Clinical Modification

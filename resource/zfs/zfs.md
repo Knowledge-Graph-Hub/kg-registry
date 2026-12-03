@@ -19,7 +19,7 @@ domains:
 homepage_url: https://wiki.zfin.org/display/general/Anatomy+Atlases+and+Resources
 id: zfs
 infores_id: zfs
-last_modified_date: '2026-08-06T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -401,6 +401,8 @@ products:
   repository: https://github.com/monarch-initiative/phenio
 publications: []
 repository: https://github.com/cerivs/zebrafish-anatomical-ontology
+semantic_farm_prefixes:
+- zfs
 taxon:
 - NCBITaxon:7954
 ---

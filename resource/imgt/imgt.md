@@ -27,7 +27,7 @@ funding:
 - Grand Equipement National de Calcul Intensif (GENCI)
 homepage_url: https://www.imgt.org/
 id: imgt
-last_modified_date: '2026-11-22T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -401,6 +401,9 @@ publications:
   title: IMGT, the international ImMunoGeneTics information system 25 years on
   year: '2015'
 rrid: SCR_012780
+semantic_farm_prefixes:
+- imgt.ligm
+- imgt.primerdb
 synonyms:
 - IMGT®
 - international ImMunoGeneTics information system

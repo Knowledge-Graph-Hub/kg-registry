@@ -26,7 +26,7 @@ domains:
 homepage_url: https://www.pathwaycommons.org/
 id: pathwaycommons
 infores_id: pathway-commons
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/3.0/
@@ -1977,6 +1977,8 @@ publications:
     pathways'
   year: '2006'
 repository: https://github.com/PathwayCommons
+semantic_farm_prefixes:
+- pathwaycommons
 synonyms:
 - Pathway Commons
 - PathwayCommons

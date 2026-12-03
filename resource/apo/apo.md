@@ -19,7 +19,7 @@ domains:
 - microbiology
 homepage_url: http://www.yeastgenome.org/
 id: apo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -81,6 +81,8 @@ publications:
   title: New mutant phenotype data curation system in the Saccharomyces Genome Database
   year: '2009'
 repository: https://github.com/obophenotype/ascomycete-phenotype-ontology
+semantic_farm_prefixes:
+- apo
 taxon:
 - NCBITaxon:4890
 ---

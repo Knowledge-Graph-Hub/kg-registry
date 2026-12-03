@@ -18,7 +18,7 @@ domains:
 - insects
 homepage_url: http://purl.obolibrary.org/obo/miro.owl
 id: miro
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 name: Mosquito insecticide resistance
 products:
@@ -60,6 +60,8 @@ products:
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/MIRO.tar.gz
 publications: []
 repository: https://github.com/VEuPathDB-ontology/MIRO
+semantic_farm_prefixes:
+- miro
 taxon:
 - NCBITaxon:44484
 ---

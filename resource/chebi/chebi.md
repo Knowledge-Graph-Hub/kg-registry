@@ -26,7 +26,7 @@ domains:
 homepage_url: http://www.ebi.ac.uk/chebi
 id: chebi
 infores_id: chebi
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -6939,6 +6939,8 @@ publications:
   year: '2016'
 repository: https://github.com/ebi-chebi/ChEBI
 rrid: SCR_002088
+semantic_farm_prefixes:
+- chebi
 ---
 ## Description
 

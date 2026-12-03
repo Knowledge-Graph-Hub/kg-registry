@@ -19,7 +19,7 @@ domains:
 - chemistry and biochemistry
 homepage_url: https://github.com/proco-ontology/PROCO
 id: proco
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -80,6 +80,8 @@ publications:
   title: Collaborative Development of a Process Chemistry Domain Ontology, PROCO
   year: '2022'
 repository: https://github.com/proco-ontology/PROCO
+semantic_farm_prefixes:
+- proco
 ---
 ## Description
 

@@ -24,7 +24,7 @@ domains:
 - human populations
 homepage_url: https://www.internationalgenome.org/
 id: 1000genomes
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.internationalgenome.org/IGSR_disclaimer
@@ -302,6 +302,8 @@ publications:
   title: The International Genome Sample Resource (IGSR) collection of open human
     genomic variation resources
   year: '2020'
+semantic_farm_prefixes:
+- igsr
 taxon:
 - NCBITaxon:9606
 ---

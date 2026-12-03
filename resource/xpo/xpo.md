@@ -20,7 +20,7 @@ domains:
 homepage_url: https://github.com/obophenotype/xenopus-phenotype-ontology
 id: xpo
 infores_id: xpo
-last_modified_date: '2026-10-10T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -461,6 +461,8 @@ publications:
     human health and development.'
   year: '2022'
 repository: https://github.com/obophenotype/xenopus-phenotype-ontology
+semantic_farm_prefixes:
+- xpo
 taxon:
 - NCBITaxon:8353
 ---

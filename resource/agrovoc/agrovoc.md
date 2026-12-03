@@ -27,7 +27,7 @@ domains:
 fairsharing_id: FAIRsharing.anpj91
 homepage_url: https://www.fao.org/agrovoc
 id: agrovoc
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-03T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -151,6 +151,8 @@ publications:
   preferred: true
   title: The AGROVOC Linked Dataset
   year: '2013'
+semantic_farm_prefixes:
+- agrovoc
 synonyms:
 - AGROVOC Multilingual Thesaurus
 - FAO AGROVOC
