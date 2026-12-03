@@ -1028,7 +1028,7 @@ class NamedThing(ConfiguredBaseModel):
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'class_uri': 'schema:Thing',
          'from_schema': 'https://w3id.org/knowledge-graph-hub/kg_registry_schema'})
 
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1085,9 +1085,10 @@ class Resource(NamedThing):
     fairsharing_id: Optional[str] = Field(default=None, description="""The FAIRsharing ID of the resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     infores_id: Optional[str] = Field(default=None, description="""The Infores ID of the resource. Do not include the 'infores' prefix.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     rrid: Optional[str] = Field(default=None, description="""The SciCrunch Research Resource Identifier (RRID) of the resource. Do not include the 'RRID:' prefix (e.g. use 'SCR_005065').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
+    semantic_farm_prefixes: Optional[list[str]] = Field(default=None, description="""Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     taxon: Optional[list[str]] = Field(default=None, description="""The taxon or taxa that the resource is relevant to. This is preferably an NCBI Taxonomy identifier, in CURIE format.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     synonyms: Optional[list[str]] = Field(default=None, description="""A list of synonyms for the resource. These may include acronyms, abbreviations, or other alternate names for the resource. They are not necessarily unique across resources.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1105,6 +1106,19 @@ class Resource(NamedThing):
                     raise ValueError(err_msg)
         elif isinstance(v, str) and not pattern.match(v):
             err_msg = f"Invalid rrid format: {v}"
+            raise ValueError(err_msg)
+        return v
+
+    @field_validator('semantic_farm_prefixes')
+    def pattern_semantic_farm_prefixes(cls, v):
+        pattern=re.compile(r"^[a-z0-9_][a-z0-9_.-]*$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid semantic_farm_prefixes format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid semantic_farm_prefixes format: {v}"
             raise ValueError(err_msg)
         return v
 
@@ -1142,9 +1156,10 @@ class KnowledgeGraph(Resource):
     fairsharing_id: Optional[str] = Field(default=None, description="""The FAIRsharing ID of the resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     infores_id: Optional[str] = Field(default=None, description="""The Infores ID of the resource. Do not include the 'infores' prefix.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     rrid: Optional[str] = Field(default=None, description="""The SciCrunch Research Resource Identifier (RRID) of the resource. Do not include the 'RRID:' prefix (e.g. use 'SCR_005065').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
+    semantic_farm_prefixes: Optional[list[str]] = Field(default=None, description="""Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     taxon: Optional[list[str]] = Field(default=None, description="""The taxon or taxa that the resource is relevant to. This is preferably an NCBI Taxonomy identifier, in CURIE format.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     synonyms: Optional[list[str]] = Field(default=None, description="""A list of synonyms for the resource. These may include acronyms, abbreviations, or other alternate names for the resource. They are not necessarily unique across resources.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1162,6 +1177,19 @@ class KnowledgeGraph(Resource):
                     raise ValueError(err_msg)
         elif isinstance(v, str) and not pattern.match(v):
             err_msg = f"Invalid rrid format: {v}"
+            raise ValueError(err_msg)
+        return v
+
+    @field_validator('semantic_farm_prefixes')
+    def pattern_semantic_farm_prefixes(cls, v):
+        pattern=re.compile(r"^[a-z0-9_][a-z0-9_.-]*$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid semantic_farm_prefixes format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid semantic_farm_prefixes format: {v}"
             raise ValueError(err_msg)
         return v
 
@@ -1193,9 +1221,10 @@ class DataSource(Resource):
     fairsharing_id: Optional[str] = Field(default=None, description="""The FAIRsharing ID of the resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     infores_id: Optional[str] = Field(default=None, description="""The Infores ID of the resource. Do not include the 'infores' prefix.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     rrid: Optional[str] = Field(default=None, description="""The SciCrunch Research Resource Identifier (RRID) of the resource. Do not include the 'RRID:' prefix (e.g. use 'SCR_005065').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
+    semantic_farm_prefixes: Optional[list[str]] = Field(default=None, description="""Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     taxon: Optional[list[str]] = Field(default=None, description="""The taxon or taxa that the resource is relevant to. This is preferably an NCBI Taxonomy identifier, in CURIE format.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     synonyms: Optional[list[str]] = Field(default=None, description="""A list of synonyms for the resource. These may include acronyms, abbreviations, or other alternate names for the resource. They are not necessarily unique across resources.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1213,6 +1242,19 @@ class DataSource(Resource):
                     raise ValueError(err_msg)
         elif isinstance(v, str) and not pattern.match(v):
             err_msg = f"Invalid rrid format: {v}"
+            raise ValueError(err_msg)
+        return v
+
+    @field_validator('semantic_farm_prefixes')
+    def pattern_semantic_farm_prefixes(cls, v):
+        pattern=re.compile(r"^[a-z0-9_][a-z0-9_.-]*$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid semantic_farm_prefixes format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid semantic_farm_prefixes format: {v}"
             raise ValueError(err_msg)
         return v
 
@@ -1244,9 +1286,10 @@ class DataModel(Resource):
     fairsharing_id: Optional[str] = Field(default=None, description="""The FAIRsharing ID of the resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     infores_id: Optional[str] = Field(default=None, description="""The Infores ID of the resource. Do not include the 'infores' prefix.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     rrid: Optional[str] = Field(default=None, description="""The SciCrunch Research Resource Identifier (RRID) of the resource. Do not include the 'RRID:' prefix (e.g. use 'SCR_005065').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
+    semantic_farm_prefixes: Optional[list[str]] = Field(default=None, description="""Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     taxon: Optional[list[str]] = Field(default=None, description="""The taxon or taxa that the resource is relevant to. This is preferably an NCBI Taxonomy identifier, in CURIE format.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     synonyms: Optional[list[str]] = Field(default=None, description="""A list of synonyms for the resource. These may include acronyms, abbreviations, or other alternate names for the resource. They are not necessarily unique across resources.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1264,6 +1307,19 @@ class DataModel(Resource):
                     raise ValueError(err_msg)
         elif isinstance(v, str) and not pattern.match(v):
             err_msg = f"Invalid rrid format: {v}"
+            raise ValueError(err_msg)
+        return v
+
+    @field_validator('semantic_farm_prefixes')
+    def pattern_semantic_farm_prefixes(cls, v):
+        pattern=re.compile(r"^[a-z0-9_][a-z0-9_.-]*$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid semantic_farm_prefixes format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid semantic_farm_prefixes format: {v}"
             raise ValueError(err_msg)
         return v
 
@@ -1295,9 +1351,10 @@ class Ontology(Resource):
     fairsharing_id: Optional[str] = Field(default=None, description="""The FAIRsharing ID of the resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     infores_id: Optional[str] = Field(default=None, description="""The Infores ID of the resource. Do not include the 'infores' prefix.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     rrid: Optional[str] = Field(default=None, description="""The SciCrunch Research Resource Identifier (RRID) of the resource. Do not include the 'RRID:' prefix (e.g. use 'SCR_005065').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
+    semantic_farm_prefixes: Optional[list[str]] = Field(default=None, description="""Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     taxon: Optional[list[str]] = Field(default=None, description="""The taxon or taxa that the resource is relevant to. This is preferably an NCBI Taxonomy identifier, in CURIE format.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     synonyms: Optional[list[str]] = Field(default=None, description="""A list of synonyms for the resource. These may include acronyms, abbreviations, or other alternate names for the resource. They are not necessarily unique across resources.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1315,6 +1372,19 @@ class Ontology(Resource):
                     raise ValueError(err_msg)
         elif isinstance(v, str) and not pattern.match(v):
             err_msg = f"Invalid rrid format: {v}"
+            raise ValueError(err_msg)
+        return v
+
+    @field_validator('semantic_farm_prefixes')
+    def pattern_semantic_farm_prefixes(cls, v):
+        pattern=re.compile(r"^[a-z0-9_][a-z0-9_.-]*$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid semantic_farm_prefixes format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid semantic_farm_prefixes format: {v}"
             raise ValueError(err_msg)
         return v
 
@@ -1346,9 +1416,10 @@ class Aggregator(Resource):
     fairsharing_id: Optional[str] = Field(default=None, description="""The FAIRsharing ID of the resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     infores_id: Optional[str] = Field(default=None, description="""The Infores ID of the resource. Do not include the 'infores' prefix.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
     rrid: Optional[str] = Field(default=None, description="""The SciCrunch Research Resource Identifier (RRID) of the resource. Do not include the 'RRID:' prefix (e.g. use 'SCR_005065').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Product']} })
+    semantic_farm_prefixes: Optional[list[str]] = Field(default=None, description="""Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     taxon: Optional[list[str]] = Field(default=None, description="""The taxon or taxa that the resource is relevant to. This is preferably an NCBI Taxonomy identifier, in CURIE format.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
     synonyms: Optional[list[str]] = Field(default=None, description="""A list of synonyms for the resource. These may include acronyms, abbreviations, or other alternate names for the resource. They are not necessarily unique across resources.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1366,6 +1437,19 @@ class Aggregator(Resource):
                     raise ValueError(err_msg)
         elif isinstance(v, str) and not pattern.match(v):
             err_msg = f"Invalid rrid format: {v}"
+            raise ValueError(err_msg)
+        return v
+
+    @field_validator('semantic_farm_prefixes')
+    def pattern_semantic_farm_prefixes(cls, v):
+        pattern=re.compile(r"^[a-z0-9_][a-z0-9_.-]*$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid semantic_farm_prefixes format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid semantic_farm_prefixes format: {v}"
             raise ValueError(err_msg)
         return v
 
@@ -1398,7 +1482,7 @@ class Product(NamedThing):
     versions: Optional[list[str]] = Field(default=None, description="""A list of names of versions of the product.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product'],
          'exact_mappings': ['schema:version', 'dcterms:hasVersion']} })
     latest_version: Optional[str] = Field(default=None, description="""The latest version of the product, or the most recent version curated in the registry. If the product is available at a permanent link, this may be something like \"latest\".""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1452,7 +1536,7 @@ class GraphProduct(Product):
     versions: Optional[list[str]] = Field(default=None, description="""A list of names of versions of the product.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product'],
          'exact_mappings': ['schema:version', 'dcterms:hasVersion']} })
     latest_version: Optional[str] = Field(default=None, description="""The latest version of the product, or the most recent version curated in the registry. If the product is available at a permanent link, this may be something like \"latest\".""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1502,7 +1586,7 @@ class DataModelProduct(Product):
     versions: Optional[list[str]] = Field(default=None, description="""A list of names of versions of the product.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product'],
          'exact_mappings': ['schema:version', 'dcterms:hasVersion']} })
     latest_version: Optional[str] = Field(default=None, description="""The latest version of the product, or the most recent version curated in the registry. If the product is available at a permanent link, this may be something like \"latest\".""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1552,7 +1636,7 @@ class OntologyProduct(Product):
     versions: Optional[list[str]] = Field(default=None, description="""A list of names of versions of the product.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product'],
          'exact_mappings': ['schema:version', 'dcterms:hasVersion']} })
     latest_version: Optional[str] = Field(default=None, description="""The latest version of the product, or the most recent version curated in the registry. If the product is available at a permanent link, this may be something like \"latest\".""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1602,7 +1686,7 @@ class MappingProduct(Product):
     versions: Optional[list[str]] = Field(default=None, description="""A list of names of versions of the product.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product'],
          'exact_mappings': ['schema:version', 'dcterms:hasVersion']} })
     latest_version: Optional[str] = Field(default=None, description="""The latest version of the product, or the most recent version curated in the registry. If the product is available at a permanent link, this may be something like \"latest\".""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1652,7 +1736,7 @@ class ProcessProduct(Product):
     versions: Optional[list[str]] = Field(default=None, description="""A list of names of versions of the product.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product'],
          'exact_mappings': ['schema:version', 'dcterms:hasVersion']} })
     latest_version: Optional[str] = Field(default=None, description="""The latest version of the product, or the most recent version curated in the registry. If the product is available at a permanent link, this may be something like \"latest\".""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1702,7 +1786,7 @@ class GraphicalInterface(Product):
     versions: Optional[list[str]] = Field(default=None, description="""A list of names of versions of the product.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product'],
          'exact_mappings': ['schema:version', 'dcterms:hasVersion']} })
     latest_version: Optional[str] = Field(default=None, description="""The latest version of the product, or the most recent version curated in the registry. If the product is available at a permanent link, this may be something like \"latest\".""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1755,7 +1839,7 @@ class ProgrammingInterface(Product):
     versions: Optional[list[str]] = Field(default=None, description="""A list of names of versions of the product.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product'],
          'exact_mappings': ['schema:version', 'dcterms:hasVersion']} })
     latest_version: Optional[str] = Field(default=None, description="""The latest version of the product, or the most recent version curated in the registry. If the product is available at a permanent link, this may be something like \"latest\".""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1805,7 +1889,7 @@ class DocumentationProduct(Product):
     versions: Optional[list[str]] = Field(default=None, description="""A list of names of versions of the product.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product'],
          'exact_mappings': ['schema:version', 'dcterms:hasVersion']} })
     latest_version: Optional[str] = Field(default=None, description="""The latest version of the product, or the most recent version curated in the registry. If the product is available at a permanent link, this may be something like \"latest\".""", json_schema_extra = { "linkml_meta": {'domain_of': ['Product']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1885,7 +1969,7 @@ class Organization(Contact):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://w3id.org/knowledge-graph-hub/kg_registry_schema'})
 
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     layout: Optional[str] = Field(default=None, description="""The layout of the entity. This is used to determine how to display the entity in the web interface. For resources, this is generally 'resource_detail'. For products, this is generally 'product_detail'. If a value for this slot is not specified, pages won't contain anything from their header metadata.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization']} })
     creation_date: Optional[datetime ] = Field(default=None, description="""The date the entry was created. This is used to determine the age of the entity. It should be in ISO 8601 format, e.g., 2024-02-12T00:00:00Z.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization']} })
     last_modified_date: Optional[datetime ] = Field(default=None, description="""The date the entry was last modified. It should be in ISO 8601 format, e.g., 2024-02-12T00:00:00Z.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization']} })
@@ -1913,7 +1997,7 @@ class FundingSource(NamedThing):
                        'FundingSource',
                        'License',
                        'Usage']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1939,7 +2023,7 @@ class License(NamedThing):
     inferred_from: Optional[list[str]] = Field(default=None, description="""For an inferred license, the identifiers of the sources (resources or products) whose licenses sit at the chosen restrictiveness tier. Any one of them is enough to impose this license.""", json_schema_extra = { "linkml_meta": {'domain_of': ['License']} })
     unresolved_sources: Optional[list[str]] = Field(default=None, description="""For an inferred license, the identifiers of sources for which no license could be found, either directly or through their own sources. The inferred license does not account for these.""", json_schema_extra = { "linkml_meta": {'domain_of': ['License']} })
     display_note: Optional[str] = Field(default=None, description="""For an inferred license, a sentence explaining where the license came from, for display beside it. The build composes this from the other inferred fields so that every view of the registry shows the same wording; a curator does not write it, and anything written here is overwritten.""", json_schema_extra = { "linkml_meta": {'domain_of': ['License']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1960,7 +2044,7 @@ class Publication(NamedThing):
     journal: Optional[str] = Field(default=None, description="""The journal the publication was published in.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Publication']} })
     year: Optional[str] = Field(default=None, description="""The year the publication was published.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Publication']} })
     doi: Optional[str] = Field(default=None, description="""The DOI of the publication. This does not need to include a prefix of any kind, as it will be formatted as a URL.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Publication']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
@@ -1985,7 +2069,7 @@ class Usage(NamedThing):
     users: Optional[list[Contact]] = Field(default=None, description="""The user implementing or working with the resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Usage']} })
     publications: Optional[list[Publication]] = Field(default=None, description="""Publications associated with the usage.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Resource', 'Usage']} })
     type: Optional[UsageEnum] = Field(default=None, description="""The type of usage.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Usage']} })
-    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
+    id: str = Field(default=..., description="""The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing', 'Organization'], 'slot_uri': 'dcterms:identifier'} })
     category: Optional[str] = Field(default=None, description="""The category of the entity. This should be identical to its class name.""", json_schema_extra = { "linkml_meta": {'domain': 'NamedThing', 'domain_of': ['NamedThing', 'Contact'], 'is_a': 'type'} })
     warnings: Optional[list[str]] = Field(default=None, description="""A list of warnings about an item to be displayed in the interface. These should primarily warn users about unavailable resources, broken links, and other obstacles to using a resource.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })
     collection: Optional[list[CollectionEnum]] = Field(default=None, description="""A collection of entries in the registry. This is used to group related entries together. This is multivalued to allow for multiple collections.""", json_schema_extra = { "linkml_meta": {'domain_of': ['NamedThing']} })

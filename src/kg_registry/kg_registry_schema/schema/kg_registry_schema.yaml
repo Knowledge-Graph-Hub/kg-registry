@@ -197,6 +197,17 @@ classes:
           Do not include the 'RRID:' prefix (e.g. use 'SCR_005065').
         range: string
         pattern: "^[A-Za-z]+_[A-Za-z0-9_.-]+$"
+      semantic_farm_prefixes:
+        description: >-
+          Prefixes registered for the resource in the Semantic Farm
+          registry (https://semantic.farm/registry/), which currently
+          shares its prefixes with the Bioregistry.
+          A resource may have several, e.g. one per identifier space.
+          Use the registry key exactly, without a trailing colon
+          (e.g. 'ctd.gene').
+        range: string
+        multivalued: true
+        pattern: "^[a-z0-9_][a-z0-9_.-]*$"
       taxon:
         description: >-
           The taxon or taxa that the resource is relevant to.
@@ -756,6 +767,9 @@ slots:
     description: >-
       The identifier of an entity.
       This is used to identify it within the registry.
+      It is a KG-Registry page key, not a CURIE prefix or namespace
+      for the entity's own identifiers, and need not match prefixes
+      used by other registries (see semantic_farm_prefixes).
     required: true
     range: string
     identifier: true

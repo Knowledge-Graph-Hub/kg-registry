@@ -104,7 +104,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -180,6 +180,17 @@
                     "pattern": "^[A-Za-z]+_[A-Za-z0-9_.-]+$",
                     "type": [
                         "string",
+                        "null"
+                    ]
+                },
+                "semantic_farm_prefixes": {
+                    "description": "Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').",
+                    "items": {
+                        "pattern": "^[a-z0-9_][a-z0-9_.-]*$",
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
                         "null"
                     ]
                 },
@@ -452,7 +463,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -528,6 +539,17 @@
                     "pattern": "^[A-Za-z]+_[A-Za-z0-9_.-]+$",
                     "type": [
                         "string",
+                        "null"
+                    ]
+                },
+                "semantic_farm_prefixes": {
+                    "description": "Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').",
+                    "items": {
+                        "pattern": "^[a-z0-9_][a-z0-9_.-]*$",
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
                         "null"
                     ]
                 },
@@ -694,7 +716,7 @@
                     "description": "The format or serialization of the product. Generally corresponds to the file extension."
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -930,7 +952,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -1006,6 +1028,17 @@
                     "pattern": "^[A-Za-z]+_[A-Za-z0-9_.-]+$",
                     "type": [
                         "string",
+                        "null"
+                    ]
+                },
+                "semantic_farm_prefixes": {
+                    "description": "Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').",
+                    "items": {
+                        "pattern": "^[a-z0-9_][a-z0-9_.-]*$",
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
                         "null"
                     ]
                 },
@@ -1172,7 +1205,7 @@
                     "description": "The format or serialization of the product. Generally corresponds to the file extension."
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -1531,7 +1564,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "label": {
@@ -1666,7 +1699,7 @@
                     "description": "The format or serialization of the product. Generally corresponds to the file extension."
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -1923,7 +1956,7 @@
                     "description": "The format or serialization of the product. Generally corresponds to the file extension."
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -2237,7 +2270,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -2313,6 +2346,17 @@
                     "pattern": "^[A-Za-z]+_[A-Za-z0-9_.-]+$",
                     "type": [
                         "string",
+                        "null"
+                    ]
+                },
+                "semantic_farm_prefixes": {
+                    "description": "Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').",
+                    "items": {
+                        "pattern": "^[a-z0-9_][a-z0-9_.-]*$",
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
                         "null"
                     ]
                 },
@@ -2430,7 +2474,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "inferred_from": {
@@ -2615,7 +2659,7 @@
                     "description": "The format or serialization of the product. Generally corresponds to the file extension."
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -2789,7 +2833,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "last_modified_date": {
@@ -2916,7 +2960,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -2992,6 +3036,17 @@
                     "pattern": "^[A-Za-z]+_[A-Za-z0-9_.-]+$",
                     "type": [
                         "string",
+                        "null"
+                    ]
+                },
+                "semantic_farm_prefixes": {
+                    "description": "Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').",
+                    "items": {
+                        "pattern": "^[a-z0-9_][a-z0-9_.-]*$",
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
                         "null"
                     ]
                 },
@@ -3158,7 +3213,7 @@
                     "description": "The format or serialization of the product. Generally corresponds to the file extension."
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -3353,7 +3408,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "label": {
@@ -3478,7 +3533,7 @@
                     "description": "The format or serialization of the product. Generally corresponds to the file extension."
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -3708,7 +3763,7 @@
                     "description": "The format or serialization of the product. Generally corresponds to the file extension."
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -3945,7 +4000,7 @@
                     "description": "The format or serialization of the product. Generally corresponds to the file extension."
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -4162,7 +4217,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "journal": {
@@ -4335,7 +4390,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "infores_id": {
@@ -4411,6 +4466,17 @@
                     "pattern": "^[A-Za-z]+_[A-Za-z0-9_.-]+$",
                     "type": [
                         "string",
+                        "null"
+                    ]
+                },
+                "semantic_farm_prefixes": {
+                    "description": "Prefixes registered for the resource in the Semantic Farm registry (https://semantic.farm/registry/), which currently shares its prefixes with the Bioregistry. A resource may have several, e.g. one per identifier space. Use the registry key exactly, without a trailing colon (e.g. 'ctd.gene').",
+                    "items": {
+                        "pattern": "^[a-z0-9_][a-z0-9_.-]*$",
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
                         "null"
                     ]
                 },
@@ -4594,7 +4660,7 @@
                     ]
                 },
                 "id": {
-                    "description": "The identifier of an entity. This is used to identify it within the registry.",
+                    "description": "The identifier of an entity. This is used to identify it within the registry. It is a KG-Registry page key, not a CURIE prefix or namespace for the entity's own identifiers, and need not match prefixes used by other registries (see semantic_farm_prefixes).",
                     "type": "string"
                 },
                 "label": {
