@@ -38,12 +38,12 @@ products:
     MGED Ontology OWL.
   - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
     when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-10-21: Timeout connecting
+  - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
     to URL'
   - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
     when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
-    to URL'
+  - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    when accessing file'
 - category: GraphProduct
   compression: targz
   description: KGX TSV transform of Microarray and Gene Expression Data Ontology (MO),

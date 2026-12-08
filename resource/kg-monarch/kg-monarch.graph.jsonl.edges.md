@@ -2,7 +2,7 @@
 category: GraphProduct
 compression: targz
 description: KGX JSON-Lines Distribution of KG-Monarch (Edges)
-edge_count: 16958940
+edge_count: 17306704
 format: kgx-jsonl
 id: kg-monarch.graph.jsonl.edges
 name: KGX JSON-L Distribution of KG-Monarch Edges
@@ -27,7 +27,7 @@ node_categories:
 - biolink:PhenotypicFeature
 - biolink:Protein
 - biolink:SequenceVariant
-node_count: 2006605
+node_count: 2013749
 original_source:
 - relation_type: prov:hadPrimarySource
   source: alliance
@@ -82,6 +82,7 @@ predicates:
 - biolink:causes
 - biolink:coexists_with
 - biolink:colocalizes_with
+- biolink:condition_associated_with_gene
 - biolink:contraindicated_in
 - biolink:contributes_to
 - biolink:correlated_with

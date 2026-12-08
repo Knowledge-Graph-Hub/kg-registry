@@ -180,9 +180,9 @@ products:
     source: aop-wiki
   product_url: https://github.com/biobricks-ai/aopwikirdf-kg
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
-    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
     when accessing file'
 - category: ProgrammingInterface
   connection_url: https://aopwiki.rdf.bigcat-bioinformatics.org/sparql

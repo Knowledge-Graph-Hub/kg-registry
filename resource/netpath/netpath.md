@@ -40,9 +40,9 @@ products:
     source: netpath
   product_url: http://www.netpath.org/
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 503 error
-    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 503 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 503 error
     when accessing file'
 - category: Product
   compression: gzip

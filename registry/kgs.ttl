@@ -308,8 +308,9 @@ kgr:aelous a schema1:DataSource ;
     dcterms:created "2026-05-29T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "AELOUS provides adverse event report data processed from spontaneous reporting systems for large-scale pharmacovigilance analysis." ;
     dcterms:identifier "aelous" ;
+    dcterms:isReferencedBy <PMID:27193236> ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:aelous.dataset,
         kgr:pharmebinet.graphml,
         kgr:pharmebinet.json,
@@ -633,7 +634,7 @@ kgr:alphafold a schema1:DataSource ;
     dcterms:isReferencedBy <doi:10.1038/s41586-021-03819-2>,
         <doi:10.1093/nar/gkab1061> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:alphafold.api,
         kgr:alphafold.docs,
         kgr:alphafold.downloads,
@@ -662,7 +663,7 @@ kgr:alphamissense a schema1:DataSource ;
     dcterms:identifier "alphamissense" ;
     dcterms:isReferencedBy <doi:10.1126/science.adg7492> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:alphamissense.docs,
         kgr:alphamissense.predictions,
@@ -748,7 +749,7 @@ kgr:amyco a schema1:DataSource ;
     dcterms:description "The Amyloidoses Collection (AmyCo) database contains manually curated data from biomedical literature on amyloidoses and other diseases related to amyloid deposition. It classifies 75 diseases and provides disease-gene associations. The resource is no longer independently accessible but is integrated into the DISEASES database." ;
     dcterms:identifier "amyco" ;
     dcterms:isReferencedBy <doi:10.1080/13506129.2019.1603143> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:amyco.annotations ;
     schema1:identifier "amyco" ;
@@ -1300,7 +1301,7 @@ kgr:babel a schema1:Aggregator ;
     dcterms:identifier "babel" ;
     dcterms:isReferencedBy <doi:10.48550/arXiv.2601.10008> ;
     dcterms:license <https://opensource.org/licenses/MIT> ;
-    dcterms:modified "2026-10-04T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:babel.code,
         kgr:babel.compendia,
         kgr:babel.conflation,
@@ -1312,6 +1313,7 @@ kgr:babel a schema1:Aggregator ;
         kgr:name-resolver.translator-api,
         kgr:node-normalizer.api,
         kgr:node-normalizer.api.translator ;
+    schema1:identifier "RRID:SCR_028595" ;
     schema1:name "Babel" ;
     doap:repository <https://github.com/NCATSTranslator/Babel> ;
     skos:altLabel "NCATS Babel",
@@ -1390,7 +1392,7 @@ kgr:bao a schema1:Ontology ;
     dcterms:isReferencedBy <doi:10.1186/1471-2105-12-257>,
         <doi:10.1186/2041-1480-5-S1-S5> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:bao.complete-owl,
         kgr:bao.core-owl,
         kgr:bao.kg-bioportal,
@@ -1704,7 +1706,7 @@ kgr:bind a schema1:DataSource ;
     dcterms:identifier "bind" ;
     dcterms:isReferencedBy <doi:10.1093/nar/gkg056>,
         <doi:10.1093/nar/gki051> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:bind.data,
         kgr:hippie.current.mitab,
         kgr:hippie.current.tab,
@@ -2432,7 +2434,7 @@ kgr:bioplanet a schema1:DataSource ;
     dcterms:description "The NCATS BioPlanet is a comprehensive, publicly accessible informatics resource that catalogues all pathways, their healthy and disease state annotations, and targets within and relationships among them." ;
     dcterms:identifier "bioplanet" ;
     dcterms:isReferencedBy <doi:10.3389/fphar.2019.00445> ;
-    dcterms:modified "2026-09-16T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:bioplanet.data,
         kgr:enrichr.libraries,
         kgr:service-kp.trapi ;
@@ -2846,7 +2848,7 @@ kgr:brenda a schema1:DataSource ;
     dcterms:isReferencedBy <PMID:33211880>,
         <PMID:41206471> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:131567> ;
     schema1:hasPart kgr:biobtree.api,
         kgr:biobtree.graph.human-subgraph,
@@ -3065,7 +3067,7 @@ kgr:cadd a schema1:DataSource ;
         <doi:10.1093/nar/gkad989>,
         <doi:10.1093/nar/gky1016> ;
     dcterms:license <https://els2.comotion.uw.edu/product/cadd-scores> ;
-    dcterms:modified "2026-10-05T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cadd.api,
         kgr:cadd.docs,
         kgr:cadd.downloads,
@@ -3078,6 +3080,7 @@ kgr:cadd a schema1:DataSource ;
         kgr:myvariant.api ;
     schema1:identifier "RRID:SCR_018393" ;
     schema1:name "CADD" ;
+    doap:repository <https://github.com/kircherlab/CADD-scripts> ;
     skos:altLabel "Combined Annotation Dependent Depletion" ;
     skos:inScheme "biomedical",
         "genetic variation",
@@ -3183,8 +3186,9 @@ kgr:cancer-genome-interpreter a schema1:DataSource ;
     dcterms:created "2025-08-12T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "Cancer Genome Interpreter (CGI) is a resource that annotates tumor genomic alterations to identify likely oncogenic events and interpret their potential therapeutic, prognostic, and diagnostic relevance using curated knowledge bases, machine learning (BoostDM, OncodriveMUT), and clinical evidence levels." ;
     dcterms:identifier "cancer-genome-interpreter" ;
+    dcterms:isReferencedBy <PMID:29592813> ;
     dcterms:license <https://www.cancergenomeinterpreter.org/conditions#license> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:cancer-genome-interpreter.api,
         kgr:cancer-genome-interpreter.clinicalkg.graph,
@@ -3209,7 +3213,7 @@ kgr:cancer-registry-kg a schema1:KnowledgeGraph ;
     dcterms:identifier "cancer-registry-kg" ;
     dcterms:isReferencedBy <doi:10.1109/JBHI.2020.2990797> ;
     dcterms:license <https://www.hhs.gov/open/public-access-guiding-principles/index.html> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:cancer-registry-kg.api,
         kgr:cancer-registry-kg.cdi,
@@ -3845,7 +3849,7 @@ kgr:cellphonedb a schema1:DataSource ;
     dcterms:identifier "cellphonedb" ;
     dcterms:isReferencedBy <doi:10.1038/s41596-020-0292-x> ;
     dcterms:license <https://opensource.org/licenses/MIT> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biobtree.api,
         kgr:biobtree.graph.human-subgraph,
         kgr:cellphonedb.database,
@@ -4412,7 +4416,7 @@ kgr:chemont a schema1:Ontology ;
     dcterms:description "ChemOnt (Chemical Ontology) is a comprehensive chemical ontology that provides a hierarchical classification of chemical entities. It is designed to support chemical informatics applications and enable semantic integration of chemical data across biomedical systems. ChemOnt is developed and maintained by the Wishart Lab and integrates chemical structures with ontological classifications." ;
     dcterms:identifier "chemont" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/27867422> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:chemont.classyfire,
         kgr:chemont.obo,
         kgr:forum.graph.dump ;
@@ -4591,7 +4595,7 @@ kgr:circbase a schema1:Aggregator ;
     dcterms:identifier "circbase" ;
     dcterms:isReferencedBy <doi:10.1261/rna.043687.113> ;
     dcterms:license <http://www.circbase.org/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:circbase.docs,
         kgr:circbase.downloads,
         kgr:circbase.portal,
@@ -4613,7 +4617,7 @@ kgr:cito a schema1:Ontology ;
     dcterms:description "CiTO (Citation Typing Ontology) is a formal ontology that provides a machine-readable vocabulary for describing the nature and type of citations within bibliographic references. It enables the semantic representation of the relationships between citing and cited scholarly works, supporting the analysis of citation networks and the characterization of how one publication cites another." ;
     dcterms:identifier "cito" ;
     dcterms:isReferencedBy <https://doi.org/10.1016/j.websem.2012.08.001> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cito.documentation,
         kgr:cito.ttl,
         kgr:forum.graph.dump ;
@@ -5369,7 +5373,7 @@ kgr:cog a schema1:DataSource ;
     dcterms:identifier "cog" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/33167031> ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cog.download.cog-24-csv,
         kgr:cog.download.cogorg24-fasta,
         kgr:cog.portal,
@@ -5449,7 +5453,7 @@ kgr:collectri a schema1:DataSource ;
     dcterms:identifier "collectri" ;
     dcterms:isReferencedBy <doi:10.1093/nar/gkad841> ;
     dcterms:license <https://www.gnu.org/licenses/gpl-3.0.en.html> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biobtree.api,
         kgr:biobtree.graph.human-subgraph,
         kgr:collectri.decoupler,
@@ -5471,7 +5475,7 @@ kgr:compartments a schema1:DataSource ;
     dcterms:identifier "compartments" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/24573882> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:bioteque.embeddings,
         kgr:compartments.downloads,
         kgr:compartments.portal,
@@ -5850,7 +5854,7 @@ kgr:cpdb a schema1:Aggregator ;
     dcterms:isReferencedBy <doi:10.1093/nar/gkn698>,
         <doi:10.1093/nar/gkq1156> ;
     dcterms:license <http://cpdb.molgen.mpg.de/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:10090>,
         <NCBITaxon:4932>,
         <NCBITaxon:9606> ;
@@ -5974,7 +5978,7 @@ kgr:crd a schema1:Aggregator ;
     dcterms:description "The Comparative RNA Database (CRD) is an aggregator of comparative RNA sequence and secondary structure data, covering ribosomal, intron, and other RNAs. It is published through the Comparative RNA Web (CRW) Site, which relocated from its original University of Texas host to CRW2 (Comparative RNA Web-2)." ;
     dcterms:identifier "crd" ;
     dcterms:isReferencedBy <https://doi.org/10.1089/jir.1998.18.799> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:rnacentral.api,
         kgr:rnacentral.ftp,
         kgr:rnacentral.portal,
@@ -6460,7 +6464,7 @@ kgr:darkkinasekb a schema1:DataSource ;
     dcterms:description "The Dark Kinase Knowledgebase (DKK) is a comprehensive resource focused on providing data and reagents for 162 poorly studied or 'dark' kinases to the broader research community. Supported through NIH's Illuminating the Druggable Genome (IDG) Program, the DKK collects and disseminates experimental and computational data that provides functional context for understudied kinases, including parallel reaction monitoring peptides, protein interactions, NanoBRET reagents, kinase-specific compounds, tissue expression profiles, and functional relationships." ;
     dcterms:identifier "darkkinasekb" ;
     dcterms:isReferencedBy <PMID:33079988> ;
-    dcterms:modified "2026-10-04T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:darkkinasekb.compounds,
         kgr:darkkinasekb.expression,
         kgr:darkkinasekb.github,
@@ -6886,7 +6890,7 @@ kgr:dct a schema1:Ontology ;
     dcterms:description "Dublin Core Metadata Terms (DCT) is a vocabulary of standardized metadata elements for describing resources, providing interoperable metadata standards for resource discovery across digital libraries and information systems." ;
     dcterms:identifier "dct" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:dct.kg-bioportal,
         kgr:dct.rdf,
         kgr:dct.spec,
@@ -6963,7 +6967,7 @@ kgr:ddinter a schema1:DataSource ;
     dcterms:description "DDInter is an open-access database specific to drug-drug interactions (DDIs) with comprehensive annotations including mechanism descriptions, risk levels, management strategies, and alternative medications to improve clinical decision-making and patient safety." ;
     dcterms:identifier "ddinter" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/34634800> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:ddinter.ddi_annotations,
         kgr:pharmebinet.graphml,
@@ -7162,7 +7166,7 @@ kgr:dictybase a schema1:DataSource ;
     dcterms:description "dictyBase is a comprehensive genomic database for the social amoeba Dictyostelium discoideum and related species. It provides genomic, phenotypic, and molecular data including gene annotations, protein sequences, expression data, phenotypes, literature, and community annotations. The database serves as the central resource for Dictyostelium researchers worldwide." ;
     dcterms:identifier "dictybase" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/23172289> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:44689> ;
     schema1:hasPart kgr:babel.compendia,
         kgr:dictybase.annotations.gff,
@@ -7308,7 +7312,7 @@ kgr:disbiome a schema1:DataSource ;
     dcterms:description "Database of microbiome-disease associations, cataloging relationships between microbial taxa and human diseases based on experimental and clinical evidence." ;
     dcterms:identifier "disbiome" ;
     dcterms:isReferencedBy <doi:10.1186/s12866-018-1197-5> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:2>,
         <NCBITaxon:9606> ;
     schema1:hasPart kgr:disbiome.api,
@@ -7486,7 +7490,7 @@ kgr:disprot a schema1:DataSource ;
         <PMID:34850135>,
         <PMID:37904585> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:disprot.api,
         kgr:disprot.browser,
         kgr:disprot.deposition,
@@ -7741,7 +7745,7 @@ kgr:dorothea a schema1:KnowledgeGraph ;
     dcterms:isReferencedBy <doi:10.1101/2023.03.30.534849>,
         <doi:10.1101/gr.240663.118> ;
     dcterms:license <https://github.com/saezlab/dorothea/blob/master/LICENSE> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:10090>,
         <NCBITaxon:9606> ;
     schema1:hasPart kgr:bioteque.embeddings,
@@ -8795,7 +8799,7 @@ kgr:eggnog a schema1:DataSource ;
     dcterms:description "A database of orthologous groups and functional annotations derived from comparative genomics, supporting cross-species gene function inference." ;
     dcterms:identifier "eggnog" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/36399505> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:eggnog.download,
         kgr:eggnog.download.e7.clu2ogs,
         kgr:eggnog.download.e7.og-fasta-sequences,
@@ -8885,7 +8889,7 @@ kgr:ehrlink a schema1:DataSource ;
     dcterms:description "EHRLink is a drug-indication evidence source derived from a study in which clinicians linked prescribed medications to clinical problems in an electronic health record workflow; PharmacotherapyDB later processed these relationships for indication catalog construction." ;
     dcterms:identifier "ehrlink" ;
     dcterms:isReferencedBy <doi:10.1136/amiajnl-2012-000852> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:ehrlink.pharmacotherapydb-processing,
         kgr:ehrlink.publication,
         kgr:pharmacotherapydb.indications ;
@@ -9052,7 +9056,7 @@ kgr:emi a schema1:Ontology ;
     dcterms:description "The Earth Metabolome Initiative (EMI) Ontology provides classes and properties for metabolites, taxonomy, traits, interactions, and associated metadata used to build METRIN-KG." ;
     dcterms:identifier "emi" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:emi.ttl,
         kgr:emikg.kg,
         kgr:emikg.sparql,
@@ -9109,7 +9113,7 @@ kgr:ena a schema1:DataSource ;
     dcterms:description "The European Nucleotide Archive (ENA) is a comprehensive database providing free and open access to nucleotide sequence data, functional genomics data, and associated metadata. It is operated by EMBL-EBI and serves as an ELIXIR Core Data Resource and a Global Core Biodata Resource." ;
     dcterms:identifier "ena" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/36399492> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cngbdb.portal,
         kgr:ddbj.arsa,
         kgr:ddbj.dra,
@@ -9858,7 +9862,7 @@ kgr:epsd a schema1:DataSource ;
     dcterms:identifier "epsd" ;
     dcterms:isReferencedBy <doi:10.1093/bib/bbz169>,
         <doi:10.1093/gpbjnl/qzaf057> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:10090>,
         <NCBITaxon:10116>,
         <NCBITaxon:2759>,
@@ -9890,7 +9894,7 @@ kgr:eqtlgen a schema1:DataSource ;
     dcterms:description "The eQTLGen Consortium conducts large-scale meta-analyses of expression quantitative trait loci (eQTLs) in blood samples to investigate the genetic architecture of gene expression and understand the genetic underpinnings of complex traits. Phase I analyzed 31,684 blood and PBMC samples from 37 cohorts, identifying thousands of cis-eQTLs, trans-eQTLs, and expression quantitative trait score (eQTS) associations. The consortium also includes a single-cell eQTLGen project. Phase II is expanding to genome-wide eQTL meta-analysis across even more blood-based cohorts. The resulting summary statistics provide a valuable resource for interpreting genome-wide association studies (GWAS), developing novel methods, and understanding molecular mechanisms of complex traits." ;
     dcterms:identifier "eqtlgen" ;
     dcterms:isReferencedBy <https://doi.org/10.1038/s41588-021-00913-z> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:epigraphdb.graph,
         kgr:eqtlgen.allele_frequencies,
         kgr:eqtlgen.cis_eqtl_full,
@@ -9940,7 +9944,7 @@ kgr:eram a schema1:DataSource ;
     dcterms:identifier "eram" ;
     dcterms:isReferencedBy <doi:10.1093/nar/gkx1062> ;
     dcterms:license <http://119.3.41.228/eram/download.php> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:40674>,
         <NCBITaxon:9606> ;
     schema1:hasPart kgr:eram.downloads,
@@ -10108,7 +10112,7 @@ kgr:eupathdb a schema1:DataSource ;
     dcterms:description "The Eukaryotic Pathogen Database (EuPathDB) is an integrated genomics database covering numerous eukaryotic pathogens including Plasmodium, Trypanosoma, and other parasites. It provides functional genomics resources integrating data from human and veterinary parasites, now known as VEuPathDB (Vectorbase and EuPathDB)." ;
     dcterms:identifier "eupathdb" ;
     dcterms:isReferencedBy <https://doi.org/10.1093/nar/gks1113> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:2759>,
         <NCBITaxon:9606> ;
     schema1:hasPart kgr:eupathdb.api,
@@ -10232,7 +10236,7 @@ kgr:evlncrnas a schema1:DataSource ;
     dcterms:description "EVLncRNAs is a comprehensive database of experimentally validated functional long non-coding RNAs (lncRNAs) curated manually from low-throughput experimental studies. The database covers functional lncRNAs from 162 species, including disease associations, biological functions, interaction partners, structures, circular RNAs, exosomal lncRNAs, peptide-coding lncRNAs, and resistant lncRNAs. EVLncRNAs provides functional classifications based on Gene Ontology categories (biological processes, cellular components, molecular functions, and clinical applications), detailed interaction pathways, and integration with homologous lncRNAs, subcellular localization, phase separation, COVID-19, and organoid-related data." ;
     dcterms:identifier "evlncrnas" ;
     dcterms:isReferencedBy <https://doi.org/10.1093/nar/gkad1057> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:evlncrnas.circrnas,
         kgr:evlncrnas.diseases,
@@ -10383,7 +10387,7 @@ kgr:fabio a schema1:Ontology ;
     dcterms:description "FABIO (Functional Requirements for Bibliographic Records Object) is a comprehensive ontology for describing bibliographic resources and their properties. It extends the FRBR (Functional Requirements for Bibliographic Records) model into a machine-readable ontology format, enabling semantic representation of bibliographic entities, relationships, and metadata. FABIO supports the organization and discovery of scholarly works and publication resources across knowledge systems." ;
     dcterms:identifier "fabio" ;
     dcterms:isReferencedBy <https://doi.org/10.1016/j.websem.2012.08.001> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:fabio.documentation,
         kgr:fabio.ttl,
         kgr:forum.graph.dump,
@@ -10508,8 +10512,9 @@ kgr:faldo a schema1:Ontology ;
     dcterms:created "2025-06-04T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "FALDO (Feature Annotation Location Description Ontology) is an ontology for describing sequence feature locations using RDF/OWL. It provides a standardized way to represent genomic and protein sequence positions, regions, and strands in Semantic Web formats." ;
     dcterms:identifier "faldo" ;
+    dcterms:isReferencedBy <PMID:27296299> ;
     dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:faldo.browser,
         kgr:faldo.kg-bioportal,
         kgr:faldo.rdf,
@@ -10518,7 +10523,7 @@ kgr:faldo a schema1:Ontology ;
         kgr:ubkg.csv,
         kgr:ubkg.neo4j ;
     schema1:name "FALDO" ;
-    doap:repository <https://github.com/OBioFoundry/FALDO> ;
+    doap:repository <https://github.com/OBF/FALDO> ;
     rdfs:seeAlso <https://semantic.farm/registry/faldo> ;
     skos:altLabel "Feature Annotation Location Description Ontology" ;
     skos:inScheme "genomics",
@@ -15160,7 +15165,7 @@ kgr:icd10 a schema1:DataSource ;
     dcterms:description "The International Classification of Diseases, 10th Revision (ICD-10) is a standardized system for classifying diseases, injuries, and causes of death maintained by the World Health Organization (WHO). Originating in the 19th century with over 150 years of continuous development, ICD-10 came into effect on January 1, 1993, following adoption by the World Health Assembly in May 1990. ICD-10 provides a comprehensive hierarchical classification system with alphanumeric codes that allow systematic recording, analysis, interpretation, and comparison of mortality and morbidity data collected across countries and time periods. The system is used globally for health recording and statistics, including cause of death certification, morbidity coding in primary through tertiary care, resource allocation, reimbursement systems, quality and safety assessment, and epidemiological research. ICD-10 serves as the foundation for diagnostic-related grouping (DRG), cancer registries, and clinical trials that require standardized disease classification. The classification has been translated into dozens of languages and adapted by many countries for national use, with variants like ICD-10-CM (Clinical Modification) used in the United States and ICD-10-CA used in Canada. While ICD-11 officially came into effect in January 2022, ICD-10 remains widely used during the transition period as countries implement the newer revision. ICD-10 continues to be maintained with periodic updates and serves as the basis for various mapping projects to other terminology systems including SNOMED CT, MedDRA, and LOINC." ;
     dcterms:identifier "icd10" ;
     dcterms:isReferencedBy <https://doi.org/10.1186/s12911-021-01534-6> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:athena.mappings,
         kgr:athena.vocabularies,
@@ -15182,7 +15187,6 @@ kgr:icd10 a schema1:DataSource ;
         kgr:ubkg.neo4j ;
     schema1:identifier "icd10" ;
     schema1:name "ICD-10" ;
-    doap:repository <https://github.com/ICD-Codes> ;
     rdfs:seeAlso <https://semantic.farm/registry/icd10> ;
     skos:altLabel "ICD-10",
         "ICD10",
@@ -16981,7 +16985,7 @@ kgr:kg-monarch a schema1:KnowledgeGraph ;
     dcterms:description "The Monarch Initiative is an international consortium that leads key global standards and semantic data integration technologies. To maximize utility and impact, the Monarch platform is composed of multiple open-source, open-access components." ;
     dcterms:identifier "kg-monarch" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-03T16:07:55+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T21:27:47+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cpathkg.code,
         kgr:epigraphdb.graph,
         kgr:genecards.web.interface,
@@ -32393,8 +32397,9 @@ kgr:toxcast a schema1:DataSource ;
     dcterms:created "2025-09-04T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "ToxCast (US EPA Toxicity Forecaster) is a high-throughput screening program generating bioactivity profiles for thousands of environmental chemicals across diverse in vitro assays to prioritize substances for hazard characterization, integrate exposure and pathway information, and support predictive toxicology." ;
     dcterms:identifier "toxcast" ;
+    dcterms:isReferencedBy <PMID:16963515> ;
     dcterms:license <https://www.epa.gov/privacy/privacy-and-security-notice> ;
-    dcterms:modified "2026-10-19T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:aop-db.data,
         kgr:biobricks-toxcast.graph,
         kgr:comptox-dashboard.ctx-api,
@@ -35001,16 +35006,27 @@ kgr:zfs a schema1:Ontology ;
     foaf:homepage <https://wiki.zfin.org/display/general/Anatomy+Atlases+and+Resources> .
 
 kgr:zinc a schema1:DataSource ;
-    rdfs:label "Zinc" ;
+    rdfs:label "ZINC" ;
     dcterms:created "2026-11-22T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "Stub Resource page for zinc. This page was automatically generated because it was referenced by other resources." ;
+    dcterms:description "ZINC (ZINC Is Not Commercial) is a free database of commercially available chemical compounds prepared for virtual screening, molecular docking, and ligand discovery, developed by the Irwin and Shoichet Laboratories at the University of California, San Francisco (UCSF). Across releases such as ZINC15, ZINC20, and ZINC-22, it provides 3D-ready molecule tranches, SMILES, and vendor catalog annotations for billions of purchasable small molecules." ;
     dcterms:identifier "zinc" ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:bitterdb.downloads.zinc_mapping ;
-    schema1:name "Zinc" ;
+    dcterms:isReferencedBy <PMID:33118813> ;
+    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:bitterdb.downloads.zinc_mapping,
+        kgr:zinc.cartblanche22,
+        kgr:zinc.files,
+        kgr:zinc.portal,
+        kgr:zinc.zinc15 ;
+    schema1:name "ZINC" ;
     rdfs:seeAlso <https://semantic.farm/registry/zinc> ;
-    skos:inScheme "stub" ;
-    adms:status "Active" .
+    skos:altLabel "ZINC Database",
+        "ZINC-22",
+        "ZINC15",
+        "ZINC20" ;
+    skos:inScheme "chemistry and biochemistry",
+        "drug discovery" ;
+    adms:status "Active" ;
+    foaf:homepage <https://zinc.docking.org/> .
 
 kgr:zirc a schema1:DataSource ;
     rdfs:label "Zebrafish International Resource Center" ;
@@ -35452,7 +35468,7 @@ kgr:alphafold.api a schema1:ProgrammingInterface ;
 kgr:alphafold.docs a schema1:DocumentationProduct ;
     rdfs:label "AlphaFold DB Documentation" ;
     dcterms:description "Documentation, FAQs, and help describing AlphaFold DB data, the confidence metrics, download options, and usage guidance." ;
-    schema1:url <https://alphafold.ebi.ac.uk/help> .
+    schema1:url <https://alphafold.ebi.ac.uk/faq> .
 
 kgr:alphafold.downloads a schema1:Product ;
     rdfs:label "AlphaFold DB Bulk Downloads" ;
@@ -37260,7 +37276,7 @@ kgr:cellosaurus.xrefs a schema1:MappingProduct ;
 kgr:cellphonedb.database a schema1:MappingProduct ;
     rdfs:label "CellPhoneDB Interactions Database" ;
     dcterms:description "Curated database of human receptors, ligands and their interactions, including heteromeric complex composition, distributed as downloadable files for use with the CellPhoneDB analysis package." ;
-    schema1:url <https://www.cellphonedb.org/downloads> .
+    schema1:url <https://github.com/ventolab/cellphonedb-data> .
 
 kgr:cellphonedb.docs a schema1:DocumentationProduct ;
     rdfs:label "CellPhoneDB Repository and Documentation" ;
@@ -39272,7 +39288,7 @@ kgr:disgenet.browser a schema1:GraphicalInterface ;
 kgr:disprot.api a schema1:ProgrammingInterface ;
     rdfs:label "DisProt API" ;
     dcterms:description "RESTful API for programmatic access to DisProt data" ;
-    schema1:url <https://www.disprot.org/api> .
+    schema1:url <https://www.disprot.org/api/search> .
 
 kgr:disprot.browser a schema1:GraphicalInterface ;
     rdfs:label "DisProt Browser" ;
@@ -40364,22 +40380,22 @@ kgr:epsd.search a schema1:GraphicalInterface ;
 kgr:eqtlgen.allele_frequencies a schema1:Product ;
     rdfs:label "Allele Frequencies" ;
     dcterms:description "Allele frequencies for all tested SNPs based on 26,609 eQTLGen samples (excluding FHS), including combined allele counts and minor allele frequencies." ;
-    schema1:url <https://molgenis26.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/2018-07-18_SNP_AF_for_AlleleB_combined_allele_counts_and_MAF_pos_added.txt.gz> .
+    schema1:url <https://download.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/2018-07-18_SNP_AF_for_AlleleB_combined_allele_counts_and_MAF_pos_added.txt.gz> .
 
 kgr:eqtlgen.cis_eqtl_full a schema1:Product ;
     rdfs:label "Full cis-eQTL Summary Statistics" ;
     dcterms:description "Full cis-eQTL summary statistics from Phase I meta-analysis at the probe level, with cohort information removed and Bonferroni-adjusted p-values added." ;
-    schema1:url <https://molgenis26.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/2019-12-11-cis-eQTLsFDR-ProbeLevel-CohortInfoRemoved-BonferroniAdded.txt.gz> .
+    schema1:url <https://download.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/2019-12-11-cis-eQTLsFDR-ProbeLevel-CohortInfoRemoved-BonferroniAdded.txt.gz> .
 
 kgr:eqtlgen.cis_eqtl_significant a schema1:Product ;
     rdfs:label "Significant cis-eQTLs" ;
     dcterms:description "Significant cis-eQTL associations from Phase I meta-analysis (FDR < 0.05, tested in at least 2 cohorts), including Bonferroni-adjusted p-values." ;
-    schema1:url <https://molgenis26.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/2019-12-11-cis-eQTLsFDR0.05-ProbeLevel-CohortInfoRemoved-BonferroniAdded.txt.gz> .
+    schema1:url <https://download.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/2019-12-11-cis-eQTLsFDR0.05-ProbeLevel-CohortInfoRemoved-BonferroniAdded.txt.gz> .
 
 kgr:eqtlgen.cis_eqtl_smr a schema1:Product ;
     rdfs:label "SMR-formatted cis-eQTLs" ;
     dcterms:description "cis-eQTL results formatted for Summary-data-based Mendelian Randomization (SMR) analysis, enabling inference of putatively causal genes." ;
-    schema1:url <https://molgenis26.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/SMR_formatted/cis-eQTL-SMR_20191212.tar.gz> .
+    schema1:url <https://download.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/SMR_formatted/cis-eQTL-SMR_20191212.tar.gz> .
 
 kgr:eqtlgen.phase1_browser a schema1:GraphicalInterface ;
     rdfs:label "eQTLGen Phase I Browser" ;
@@ -40399,12 +40415,12 @@ kgr:eqtlgen.sc_website a schema1:GraphicalInterface ;
 kgr:eqtlgen.trans_eqtl_full a schema1:Product ;
     rdfs:label "Full trans-eQTL Summary Statistics" ;
     dcterms:description "Full trans-eQTL summary statistics from Phase I meta-analysis for ~10,000 known genetic risk variants, with cohort information removed and Bonferroni-adjusted p-values added." ;
-    schema1:url <https://molgenis26.gcc.rug.nl/downloads/eqtlgen/trans-eqtl/2018-09-04-trans-eQTLsFDR-CohortInfoRemoved-BonferroniAdded.txt.gz> .
+    schema1:url <https://download.gcc.rug.nl/downloads/eqtlgen/trans-eqtl/2018-09-04-trans-eQTLsFDR-CohortInfoRemoved-BonferroniAdded.txt.gz> .
 
 kgr:eqtlgen.trans_eqtl_significant a schema1:Product ;
     rdfs:label "Significant trans-eQTLs" ;
     dcterms:description "Significant trans-eQTL associations from Phase I meta-analysis for ~10,000 known genetic risk variants (FDR < 0.05), including Bonferroni-adjusted p-values." ;
-    schema1:url <https://molgenis26.gcc.rug.nl/downloads/eqtlgen/trans-eqtl/2018-09-04-trans-eQTLsFDR0.05-CohortInfoRemoved-BonferroniAdded.txt.gz> .
+    schema1:url <https://download.gcc.rug.nl/downloads/eqtlgen/trans-eqtl/2018-09-04-trans-eQTLsFDR0.05-CohortInfoRemoved-BonferroniAdded.txt.gz> .
 
 kgr:era-kg.api a schema1:ProgrammingInterface ;
     rdfs:label "ERA Knowledge Graph SPARQL API" ;
@@ -54187,6 +54203,26 @@ kgr:zfs.owl a schema1:OntologyProduct ;
 
 kgr:zhenglab a "Organization" ;
     rdfs:label "Zheng Lab, School of Information Science and Technology, ShanghaiTech University" .
+
+kgr:zinc.cartblanche22 a schema1:GraphicalInterface ;
+    rdfs:label "CartBlanche22 (ZINC-22 Search)" ;
+    dcterms:description "CartBlanche22 web interface for searching the multi-billion-molecule ZINC-22 chemical space by SMILES, ZINC ID, and similarity." ;
+    schema1:url <https://cartblanche22.docking.org/> .
+
+kgr:zinc.files a schema1:Product ;
+    rdfs:label "ZINC Bulk File Downloads" ;
+    dcterms:description "Bulk download file server hosting ZINC compound tranches, 3D structures, and database subsets for virtual screening." ;
+    schema1:url <https://files.docking.org/> .
+
+kgr:zinc.portal a schema1:GraphicalInterface ;
+    rdfs:label "ZINC Web Portal" ;
+    dcterms:description "Primary ZINC web portal for searching and browsing purchasable compounds, tranches, and catalog subsets." ;
+    schema1:url <https://zinc.docking.org/> .
+
+kgr:zinc.zinc15 a schema1:GraphicalInterface ;
+    rdfs:label "ZINC15 Portal" ;
+    dcterms:description "ZINC15 web interface for searching and downloading 3D-ready purchasable compounds and catalogs." ;
+    schema1:url <https://zinc15.docking.org/> .
 
 kgr:zirc.antibody-catalog a schema1:GraphicalInterface ;
     rdfs:label "ZIRC Antibodies Catalog" ;

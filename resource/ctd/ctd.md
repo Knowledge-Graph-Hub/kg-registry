@@ -501,7 +501,7 @@ products:
   product_url: https://github.com/SuLab/MechRepoNet/releases/tag/publication
 - category: GraphProduct
   description: KGX Distribution of KG-Monarch
-  edge_count: 16958940
+  edge_count: 17306704
   format: kgx
   id: kg-monarch.graph
   name: KGX Distribution of KG-Monarch
@@ -526,7 +526,7 @@ products:
   - biolink:PhenotypicFeature
   - biolink:Protein
   - biolink:SequenceVariant
-  node_count: 2006605
+  node_count: 2013749
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -581,6 +581,7 @@ products:
   - biolink:causes
   - biolink:coexists_with
   - biolink:colocalizes_with
+  - biolink:condition_associated_with_gene
   - biolink:contraindicated_in
   - biolink:contributes_to
   - biolink:correlated_with
@@ -636,7 +637,7 @@ products:
   product_url: http://data.monarchinitiative.org/monarch-kg/latest/monarch-kg.tar.gz
 - category: GraphProduct
   description: KGX JSON-Lines Distribution of KG-Monarch
-  edge_count: 16958940
+  edge_count: 17306704
   format: kgx-jsonl
   id: kg-monarch.graph.jsonl
   name: KGX JSON-L Distribution of KG-Monarch
@@ -661,7 +662,7 @@ products:
   - biolink:PhenotypicFeature
   - biolink:Protein
   - biolink:SequenceVariant
-  node_count: 2006605
+  node_count: 2013749
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -716,6 +717,7 @@ products:
   - biolink:causes
   - biolink:coexists_with
   - biolink:colocalizes_with
+  - biolink:condition_associated_with_gene
   - biolink:contraindicated_in
   - biolink:contributes_to
   - biolink:correlated_with
@@ -771,7 +773,7 @@ products:
   product_url: https://data.monarchinitiative.org/monarch-kg/latest/monarch-kg.jsonl.tar.gz
 - category: GraphProduct
   description: RDF Distribution of KG-Monarch
-  edge_count: 16958940
+  edge_count: 17306704
   format: rdfxml
   id: kg-monarch.graph.rdf
   name: RDF Distribution of KG-Monarch
@@ -796,7 +798,7 @@ products:
   - biolink:PhenotypicFeature
   - biolink:Protein
   - biolink:SequenceVariant
-  node_count: 2006605
+  node_count: 2013749
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -851,6 +853,7 @@ products:
   - biolink:causes
   - biolink:coexists_with
   - biolink:colocalizes_with
+  - biolink:condition_associated_with_gene
   - biolink:contraindicated_in
   - biolink:contributes_to
   - biolink:correlated_with
@@ -907,7 +910,7 @@ products:
 - category: GraphProduct
   description: Neo4j Dump of KG-Monarch
   dump_format: neo4j
-  edge_count: 16958940
+  edge_count: 17306704
   format: neo4j
   id: kg-monarch.graph.neo4j
   name: Neo4j Dump of KG-Monarch
@@ -932,7 +935,7 @@ products:
   - biolink:PhenotypicFeature
   - biolink:Protein
   - biolink:SequenceVariant
-  node_count: 2006605
+  node_count: 2013749
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -987,6 +990,7 @@ products:
   - biolink:causes
   - biolink:coexists_with
   - biolink:colocalizes_with
+  - biolink:condition_associated_with_gene
   - biolink:contraindicated_in
   - biolink:contributes_to
   - biolink:correlated_with
@@ -1043,7 +1047,7 @@ products:
   warnings: []
 - category: GraphProduct
   description: DuckDB database of KG-Monarch
-  edge_count: 16958940
+  edge_count: 17306704
   format: mixed
   id: kg-monarch.graph.duckdb
   name: DuckDB database of KG-Monarch
@@ -1068,7 +1072,7 @@ products:
   - biolink:PhenotypicFeature
   - biolink:Protein
   - biolink:SequenceVariant
-  node_count: 2006605
+  node_count: 2013749
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -1123,6 +1127,7 @@ products:
   - biolink:causes
   - biolink:coexists_with
   - biolink:colocalizes_with
+  - biolink:condition_associated_with_gene
   - biolink:contraindicated_in
   - biolink:contributes_to
   - biolink:correlated_with
@@ -1247,7 +1252,7 @@ products:
 - category: GraphProduct
   compression: targz
   description: KGX JSON-Lines Distribution of KG-Monarch (Edges)
-  edge_count: 16958940
+  edge_count: 17306704
   format: kgx-jsonl
   id: kg-monarch.graph.jsonl.edges
   name: KGX JSON-L Distribution of KG-Monarch Edges
@@ -1272,7 +1277,7 @@ products:
   - biolink:PhenotypicFeature
   - biolink:Protein
   - biolink:SequenceVariant
-  node_count: 2006605
+  node_count: 2013749
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -1327,6 +1332,7 @@ products:
   - biolink:causes
   - biolink:coexists_with
   - biolink:colocalizes_with
+  - biolink:condition_associated_with_gene
   - biolink:contraindicated_in
   - biolink:contributes_to
   - biolink:correlated_with
@@ -1383,7 +1389,7 @@ products:
 - category: GraphProduct
   compression: targz
   description: KGX JSON-Lines Distribution of KG-Monarch (Nodes)
-  edge_count: 16958940
+  edge_count: 17306704
   format: kgx-jsonl
   id: kg-monarch.graph.jsonl.nodes
   name: KGX JSON-L Distribution of KG-Monarch Nodes
@@ -1408,7 +1414,7 @@ products:
   - biolink:PhenotypicFeature
   - biolink:Protein
   - biolink:SequenceVariant
-  node_count: 2006605
+  node_count: 2013749
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -1463,6 +1469,7 @@ products:
   - biolink:causes
   - biolink:coexists_with
   - biolink:colocalizes_with
+  - biolink:condition_associated_with_gene
   - biolink:contraindicated_in
   - biolink:contributes_to
   - biolink:correlated_with
@@ -1518,7 +1525,7 @@ products:
   product_url: https://data.monarchinitiative.org/monarch-kg/latest/monarch-kg.jsonl.tar.gz
 - category: GraphProduct
   description: Neo4j Dump of KG-Monarch Edges
-  edge_count: 16958940
+  edge_count: 17306704
   format: neo4j
   id: kg-monarch.graph.neo4j.edges
   name: Neo4j Dump of KG-Monarch Edges
@@ -1543,7 +1550,7 @@ products:
   - biolink:PhenotypicFeature
   - biolink:Protein
   - biolink:SequenceVariant
-  node_count: 2006605
+  node_count: 2013749
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -1598,6 +1605,7 @@ products:
   - biolink:causes
   - biolink:coexists_with
   - biolink:colocalizes_with
+  - biolink:condition_associated_with_gene
   - biolink:contraindicated_in
   - biolink:contributes_to
   - biolink:correlated_with
@@ -1653,7 +1661,7 @@ products:
   product_url: https://data.monarchinitiative.org/monarch-kg/latest/monarch-kg_edges.neo4j.csv
 - category: GraphProduct
   description: Neo4j Dump of KG-Monarch Nodes
-  edge_count: 16958940
+  edge_count: 17306704
   format: neo4j
   id: kg-monarch.graph.neo4j.nodes
   name: Neo4j Dump of KG-Monarch Nodes
@@ -1678,7 +1686,7 @@ products:
   - biolink:PhenotypicFeature
   - biolink:Protein
   - biolink:SequenceVariant
-  node_count: 2006605
+  node_count: 2013749
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -1733,6 +1741,7 @@ products:
   - biolink:causes
   - biolink:coexists_with
   - biolink:colocalizes_with
+  - biolink:condition_associated_with_gene
   - biolink:contraindicated_in
   - biolink:contributes_to
   - biolink:correlated_with

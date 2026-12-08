@@ -64,9 +64,9 @@ products:
   warnings:
   - The SFTP service requires a NODE account and was not tested when checked on 2026-10-04.
     Host and ports are taken from the NODE help pages.
-  - 'File was not able to be retrieved when checked on 2026-11-30: Error connecting
-    to URL: No connection adapters were found for ''sftp://fms.biosino.org'''
   - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    to URL: No connection adapters were found for ''sftp://fms.biosino.org'''
+  - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
     to URL: No connection adapters were found for ''sftp://fms.biosino.org'''
 - category: GraphicalInterface
   description: NODE statistics pages summarizing data volume, data flow, popular datasets

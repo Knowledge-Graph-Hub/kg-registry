@@ -35,9 +35,9 @@ products:
     source: mirnao
   product_url: http://purl.obolibrary.org/obo/mirnao.owl
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
-    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
     when accessing file'
 - category: GraphProduct
   compression: targz

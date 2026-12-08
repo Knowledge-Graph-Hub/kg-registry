@@ -50,11 +50,7 @@ products:
   - relation_type: prov:hadPrimarySource
     source: rapdb
   product_url: https://rapdb.dna.affrc.go.jp/download/index.html
-  warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-30: Timeout connecting
-    to URL'
-  - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
-    to URL'
+  warnings: []
 - category: GraphProduct
   compression: tar
   description: Knowledge graph containing plant traits data from Planteome and EOL

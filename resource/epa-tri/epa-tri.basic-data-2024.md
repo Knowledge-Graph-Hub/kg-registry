@@ -11,7 +11,7 @@ original_source:
   source: epa-tri
 product_url: https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_US/csv
 warnings:
-- File was not able to be retrieved when checked on 2026-11-30_ HTTP 500 error when
+- File was not able to be retrieved when checked on 2026-12-03_ HTTP 500 error when
   accessing file
 layout: product_detail
 ---

@@ -1504,9 +1504,9 @@ products:
   warnings:
   - The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html,
     returned HTTP 404 during curation on 2026-06-02.
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 502 error
-    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 502 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 502 error
     when accessing file'
 - category: ProgrammingInterface
   description: MarkerDB API documentation and endpoint examples for condition, chemical,
@@ -3450,9 +3450,9 @@ products:
     source: sep-l1000
   product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
-    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
     when accessing file'
 - category: Product
   description: Metadata for the profiled drugs and small molecules indexed by pert_id,

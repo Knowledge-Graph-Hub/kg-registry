@@ -1,7 +1,7 @@
 ---
 category: GraphProduct
 description: Neo4j Dump of KG-Monarch Nodes
-edge_count: 16958940
+edge_count: 17306704
 format: neo4j
 id: kg-monarch.graph.neo4j.nodes
 name: Neo4j Dump of KG-Monarch Nodes
@@ -26,7 +26,7 @@ node_categories:
 - biolink:PhenotypicFeature
 - biolink:Protein
 - biolink:SequenceVariant
-node_count: 2006605
+node_count: 2013749
 original_source:
 - relation_type: prov:hadPrimarySource
   source: alliance
@@ -81,6 +81,7 @@ predicates:
 - biolink:causes
 - biolink:coexists_with
 - biolink:colocalizes_with
+- biolink:condition_associated_with_gene
 - biolink:contraindicated_in
 - biolink:contributes_to
 - biolink:correlated_with
