@@ -1,6 +1,12 @@
 ---
 activity_status: active
 category: DataSource
+contacts:
+  - category: Organization
+    contact_details:
+      - contact_type: url
+        value: https://www.sdklab-biophysics-dzu.net/EVLncRNAs3/
+    label: Shandong Key Laboratory of Biophysics, Dezhou University
 creation_date: '2018-01-05T00:00:00Z'
 description: EVLncRNAs is a comprehensive database of experimentally validated functional long non-coding RNAs (lncRNAs) curated manually from low-throughput experimental studies. The database covers functional lncRNAs from 162 species, including disease associations, biological functions, interaction partners, structures, circular RNAs, exosomal lncRNAs, peptide-coding lncRNAs, and resistant lncRNAs. EVLncRNAs provides functional classifications based on Gene Ontology categories (biological processes, cellular components, molecular functions, and clinical applications), detailed interaction pathways, and integration with homologous lncRNAs, subcellular localization, phase separation, COVID-19, and organoid-related data.
 domains:
@@ -8,7 +14,7 @@ domains:
   - non-coding RNA
 homepage_url: https://www.sdklab-biophysics-dzu.net/EVLncRNAs3/
 id: evlncrnas
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-08T00:00:00Z'
 layout: resource_detail
 name: EVLncRNAs
 products:
@@ -500,31 +506,31 @@ products:
         relation_type: prov:hadPrimarySource
     product_url: https://rnacentral.org/help/public-database
 publications:
-- authors:
-  - Bailing Zhou
-  - Baohua Ji
-  - Congcong Shen
-  - Xia Zhang
-  - Xue Yu
-  - Pingping Huang
-  - Ru Yu
-  - Hongmei Zhang
-  - Xianghua Dou
-  - Qingshuai Chen
-  - Gang Hu
-  - Keren Wang
-  - Fengcui Qian
-  - Fengxia Chen
-  - Xiaojuan Zhi
-  - Chunqing Wang
-  - Jian Ren
-  - Yan Wang
-  doi: 10.1093/nar/gkad1057
-  id: https://doi.org/10.1093/nar/gkad1057
-  journal: Nucleic Acids Research
-  preferred: true
-  title: 'EVLncRNAs 3.0: an updated comprehensive database for manually curated functional long non-coding RNAs validated by low-throughput experiments'
-  year: '2024'
+  - authors:
+      - Bailing Zhou
+      - Baohua Ji
+      - Congcong Shen
+      - Xia Zhang
+      - Xue Yu
+      - Pingping Huang
+      - Ru Yu
+      - Hongmei Zhang
+      - Xianghua Dou
+      - Qingshuai Chen
+      - Gang Hu
+      - Keren Wang
+      - Fengcui Qian
+      - Fengxia Chen
+      - Xiaojuan Zhi
+      - Chunqing Wang
+      - Jian Ren
+      - Yan Wang
+    doi: 10.1093/nar/gkad1057
+    id: https://doi.org/10.1093/nar/gkad1057
+    journal: Nucleic Acids Research
+    preferred: true
+    title: 'EVLncRNAs 3.0: an updated comprehensive database for manually curated functional long non-coding RNAs validated by low-throughput experiments'
+    year: '2024'
 taxon:
   - NCBITaxon:9606
 ---

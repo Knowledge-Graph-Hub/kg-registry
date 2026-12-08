@@ -1,6 +1,17 @@
 ---
 activity_status: active
 category: Aggregator
+contacts:
+  - category: Individual
+    contact_details:
+      - contact_type: email
+        value: robin.gutell@austin.utexas.edu
+    label: Robin R. Gutell
+  - category: Organization
+    contact_details:
+      - contact_type: url
+        value: https://crw2-comparative-rna-web.org/contact-us/
+    label: Gutell Lab, University of Texas at Austin
 creation_date: '2025-09-09T00:00:00Z'
 description: The Comparative RNA Database (CRD) is an aggregator of comparative RNA sequence and secondary structure data, covering ribosomal, intron, and other RNAs. It is published through the Comparative RNA Web (CRW) Site, which relocated from its original University of Texas host to CRW2 (Comparative RNA Web-2).
 domains:
@@ -8,7 +19,7 @@ domains:
   - non-coding RNA
 homepage_url: https://crw2-comparative-rna-web.org/
 id: crd
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-08T00:00:00Z'
 layout: resource_detail
 name: Comparative RNA Database (CRD)
 products:
@@ -401,14 +412,14 @@ products:
         relation_type: prov:hadPrimarySource
     product_url: https://rnacentral.org/help/public-database
 publications:
-- authors:
-  - James M. Sorace
-  - Kip Canfield
-  doi: 10.1089/jir.1998.18.799
-  id: https://doi.org/10.1089/jir.1998.18.799
-  journal: Journal of Interferon & Cytokine Research
-  title: 'Collaborative Bioinformatics: Data Warehouses for Targeted Experimental Results'
-  year: '1998'
+  - authors:
+      - James M. Sorace
+      - Kip Canfield
+    doi: 10.1089/jir.1998.18.799
+    id: https://doi.org/10.1089/jir.1998.18.799
+    journal: Journal of Interferon & Cytokine Research
+    title: 'Collaborative Bioinformatics: Data Warehouses for Targeted Experimental Results'
+    year: '1998'
 ---
 
 # Comparative RNA Database (CRD)

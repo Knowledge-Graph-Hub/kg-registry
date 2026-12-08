@@ -8,7 +8,6 @@ name: AlphaFold DB Documentation
 original_source:
 - relation_type: prov:hadPrimarySource
   source: alphafold
-product_url: https://alphafold.ebi.ac.uk/help
-warnings: []
+product_url: https://alphafold.ebi.ac.uk/faq
 layout: product_detail
 ---

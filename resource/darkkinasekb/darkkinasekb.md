@@ -1,476 +1,463 @@
 ---
 activity_status: active
 category: DataSource
+contacts:
+  - category: Individual
+    contact_details:
+      - contact_type: email
+        value: smgomez@unc.edu
+    label: Shawn M. Gomez
+  - category: Organization
+    contact_details:
+      - contact_type: github
+        value: IDG-Kinase
+      - contact_type: url
+        value: https://darkkinome.org
+    label: IDG Dark Kinase Knowledgebase Team, University of North Carolina at Chapel Hill
 creation_date: '2025-11-13T00:00:00Z'
-description: The Dark Kinase Knowledgebase (DKK) is a comprehensive resource focused
-  on providing data and reagents for 162 poorly studied or 'dark' kinases to the broader
-  research community. Supported through NIH's Illuminating the Druggable Genome (IDG)
-  Program, the DKK collects and disseminates experimental and computational data that
-  provides functional context for understudied kinases, including parallel reaction
-  monitoring peptides, protein interactions, NanoBRET reagents, kinase-specific compounds,
-  tissue expression profiles, and functional relationships.
+description: The Dark Kinase Knowledgebase (DKK) is a comprehensive resource focused on providing data and reagents for 162 poorly studied or 'dark' kinases to the broader research community. Supported through NIH's Illuminating the Druggable Genome (IDG) Program, the DKK collects and disseminates experimental and computational data that provides functional context for understudied kinases, including parallel reaction monitoring peptides, protein interactions, NanoBRET reagents, kinase-specific compounds, tissue expression profiles, and functional relationships.
 domains:
-- genomics
-- proteomics
+  - genomics
+  - proteomics
 homepage_url: https://darkkinome.org
 id: darkkinasekb
 infores_id: darkkinasekb
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-08T00:00:00Z'
 layout: resource_detail
 name: Dark Kinase Knowledgebase
 products:
-- category: GraphicalInterface
-  description: Main web portal for Dark Kinase Knowledgebase providing comprehensive
-    data on 162 understudied kinases including tool compounds, PRM peptides, protein
-    interactions, and expression profiles
-  format: http
-  id: darkkinasekb.portal
-  name: DKK Main Portal
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: darkkinasekb
-  product_url: https://darkkinome.org
-- category: GraphicalInterface
-  description: Expression browser data and source code showing tissue-specific expression
-    of dark kinases using GTEx RNA-seq and Human Proteome Map data with kinome-wide
-    comparisons. The hosted Shiny application formerly at expression.darkkinome.org
-    has been retired; the underlying data and code remain available in this GitHub
-    repository.
-  format: http
-  id: darkkinasekb.expression
-  name: DKK Expression Browser
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: darkkinasekb
-  - relation_type: prov:hadPrimarySource
-    source: human-proteome-map
-  - relation_type: prov:hadPrimarySource
-    source: gtex
-  product_url: https://github.com/IDG-Kinase/kinase_expression
-- category: Product
-  description: Parallel reaction monitoring (PRM) peptides for quantitative mass spectrometry
-    of dark kinases with standard curves and detection limits
-  format: http
-  id: darkkinasekb.prm
-  name: DKK PRM Peptides
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: darkkinasekb
-  product_url: https://darkkinome.org/PRM_params
-- category: Product
-  description: Tool compounds for dark kinases with kinome-wide selectivity profiles
-    and NanoBRET validation
-  format: http
-  id: darkkinasekb.compounds
-  name: DKK Tool Compounds
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: darkkinasekb
-  product_url: https://darkkinome.org/compounds
-- category: Product
-  description: Protein interaction networks for dark kinases from affinity purification
-    mass spectrometry and proximity labeling experiments
-  format: http
-  id: darkkinasekb.interactions
-  name: DKK Protein Interactions
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: darkkinasekb
-  product_url: https://darkkinome.org
-- category: Product
-  description: GitHub repository containing source code for Dark Kinase Knowledgebase
-    website
-  format: http
-  id: darkkinasekb.github
-  name: DKK GitHub Repository
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: darkkinasekb
-  product_url: https://github.com/IDG-Kinase/darkkinasekb
-- category: Product
-  description: Bulk datasets and resources distributed through Synapse platform
-  format: http
-  id: darkkinasekb.synapse
-  name: DKK Synapse Data Repository
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: darkkinasekb
-  product_url: https://www.synapse.org/#!Synapse:syn18360482/files/
-- category: GraphicalInterface
-  description: Interactive Shiny web interface for exploring and visualizing human
-    kinase-substrate interactions
-  format: http
-  id: kinace.portal
-  name: KiNet Web Portal
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: kinace
-  product_url: https://kinet.kinametrix.com/
-  secondary_source:
-  - relation_type: prov:wasDerivedFrom
-    source: coralkinome
-  - relation_type: prov:wasDerivedFrom
-    source: darkkinasekb
-  - relation_type: prov:wasDerivedFrom
-    source: epsd
-  - relation_type: prov:wasDerivedFrom
-    source: hgnc
-  - relation_type: prov:wasDerivedFrom
-    source: interpro
-  - relation_type: prov:wasDerivedFrom
-    source: iptmnet
-  - relation_type: prov:wasDerivedFrom
-    source: kegg
-  - relation_type: prov:wasDerivedFrom
-    source: kinhub
-  - relation_type: prov:wasDerivedFrom
-    source: phosphositeplus
-  - relation_type: prov:wasDerivedFrom
-    source: uniprot
-- category: GraphicalInterface
-  description: Web interface for searching, browsing, and analyzing protein target
-    information with advanced filtering, visualizations, and data export capabilities
-    across the druggable genome
-  format: http
-  id: pharos.portal
-  name: Pharos Web Portal
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: pharos
-  - relation_type: prov:hadPrimarySource
-    source: tcrd
-  - relation_type: prov:hadPrimarySource
-    source: uniprot
-  - relation_type: prov:hadPrimarySource
-    source: ncbigene
-  - relation_type: prov:hadPrimarySource
-    source: hgnc
-  - relation_type: prov:hadPrimarySource
-    source: ensembl
-  - relation_type: prov:hadPrimarySource
-    source: chembl
-  - relation_type: prov:hadPrimarySource
-    source: drugcentral
-  - relation_type: prov:hadPrimarySource
-    source: gtopdb
-  - relation_type: prov:hadPrimarySource
-    source: pubchem
-  - relation_type: prov:hadPrimarySource
-    source: disgenet
-  - relation_type: prov:hadPrimarySource
-    source: diseases
-  - relation_type: prov:hadPrimarySource
-    source: compartments
-  - relation_type: prov:hadPrimarySource
-    source: tissues
-  - relation_type: prov:hadPrimarySource
-    source: omim
-  - relation_type: prov:hadPrimarySource
-    source: clinvar
-  - relation_type: prov:hadPrimarySource
-    source: ctd
-  - relation_type: prov:hadPrimarySource
-    source: doid
-  - relation_type: prov:hadPrimarySource
-    source: eram
-  - relation_type: prov:hadPrimarySource
-    source: monarchinitiative
-  - relation_type: prov:hadPrimarySource
-    source: gwascatalog
-  - relation_type: prov:hadPrimarySource
-    source: tiga
-  - relation_type: prov:hadPrimarySource
-    source: gtex
-  - relation_type: prov:hadPrimarySource
-    source: hpa
-  - relation_type: prov:hadPrimarySource
-    source: human-proteome-map
-  - relation_type: prov:hadPrimarySource
-    source: expressionatlas
-  - relation_type: prov:hadPrimarySource
-    source: archs4
-  - relation_type: prov:hadPrimarySource
-    source: ccle
-  - relation_type: prov:hadPrimarySource
-    source: cspa
-  - relation_type: prov:hadPrimarySource
-    source: harmonizome
-  - relation_type: prov:hadPrimarySource
-    source: lincs-l1000
-  - relation_type: prov:hadPrimarySource
-    source: go
-  - relation_type: prov:hadPrimarySource
-    source: reactome
-  - relation_type: prov:hadPrimarySource
-    source: kegg
-  - relation_type: prov:hadPrimarySource
-    source: wikipathways
-  - relation_type: prov:hadPrimarySource
-    source: pathwaycommons
-  - relation_type: prov:hadPrimarySource
-    source: panther
-  - relation_type: prov:hadPrimarySource
-    source: string
-  - relation_type: prov:hadPrimarySource
-    source: bioplex
-  - relation_type: prov:hadPrimarySource
-    source: impc
-  - relation_type: prov:hadPrimarySource
-    source: mgi
-  - relation_type: prov:hadPrimarySource
-    source: rgd
-  - relation_type: prov:hadPrimarySource
-    source: homologene
-  - relation_type: prov:hadPrimarySource
-    source: hcop
-  - relation_type: prov:hadPrimarySource
-    source: pdb
-  - relation_type: prov:hadPrimarySource
-    source: glygen
-  - relation_type: prov:hadPrimarySource
-    source: darkkinasekb
-  - relation_type: prov:hadPrimarySource
-    source: pubmed
-  - relation_type: prov:hadPrimarySource
-    source: pubtator
-  product_url: https://pharos.nih.gov/
-- category: Product
-  description: Target Central Resource Database (TCRD) downloadable database files
-    containing comprehensive protein target information including druggability classifications,
-    expression data, disease associations, and chemical probe information
-  format: http
-  id: pharos.tcrd.download
-  name: TCRD Database Downloads
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: pharos
-  - relation_type: prov:hadPrimarySource
-    source: tcrd
-  - relation_type: prov:hadPrimarySource
-    source: uniprot
-  - relation_type: prov:hadPrimarySource
-    source: ncbigene
-  - relation_type: prov:hadPrimarySource
-    source: hgnc
-  - relation_type: prov:hadPrimarySource
-    source: ensembl
-  - relation_type: prov:hadPrimarySource
-    source: chembl
-  - relation_type: prov:hadPrimarySource
-    source: drugcentral
-  - relation_type: prov:hadPrimarySource
-    source: gtopdb
-  - relation_type: prov:hadPrimarySource
-    source: pubchem
-  - relation_type: prov:hadPrimarySource
-    source: disgenet
-  - relation_type: prov:hadPrimarySource
-    source: diseases
-  - relation_type: prov:hadPrimarySource
-    source: compartments
-  - relation_type: prov:hadPrimarySource
-    source: tissues
-  - relation_type: prov:hadPrimarySource
-    source: omim
-  - relation_type: prov:hadPrimarySource
-    source: clinvar
-  - relation_type: prov:hadPrimarySource
-    source: ctd
-  - relation_type: prov:hadPrimarySource
-    source: doid
-  - relation_type: prov:hadPrimarySource
-    source: eram
-  - relation_type: prov:hadPrimarySource
-    source: monarchinitiative
-  - relation_type: prov:hadPrimarySource
-    source: gwascatalog
-  - relation_type: prov:hadPrimarySource
-    source: tiga
-  - relation_type: prov:hadPrimarySource
-    source: gtex
-  - relation_type: prov:hadPrimarySource
-    source: hpa
-  - relation_type: prov:hadPrimarySource
-    source: human-proteome-map
-  - relation_type: prov:hadPrimarySource
-    source: expressionatlas
-  - relation_type: prov:hadPrimarySource
-    source: archs4
-  - relation_type: prov:hadPrimarySource
-    source: ccle
-  - relation_type: prov:hadPrimarySource
-    source: cspa
-  - relation_type: prov:hadPrimarySource
-    source: harmonizome
-  - relation_type: prov:hadPrimarySource
-    source: lincs-l1000
-  - relation_type: prov:hadPrimarySource
-    source: go
-  - relation_type: prov:hadPrimarySource
-    source: reactome
-  - relation_type: prov:hadPrimarySource
-    source: kegg
-  - relation_type: prov:hadPrimarySource
-    source: wikipathways
-  - relation_type: prov:hadPrimarySource
-    source: pathwaycommons
-  - relation_type: prov:hadPrimarySource
-    source: panther
-  - relation_type: prov:hadPrimarySource
-    source: string
-  - relation_type: prov:hadPrimarySource
-    source: bioplex
-  - relation_type: prov:hadPrimarySource
-    source: impc
-  - relation_type: prov:hadPrimarySource
-    source: mgi
-  - relation_type: prov:hadPrimarySource
-    source: rgd
-  - relation_type: prov:hadPrimarySource
-    source: homologene
-  - relation_type: prov:hadPrimarySource
-    source: hcop
-  - relation_type: prov:hadPrimarySource
-    source: pdb
-  - relation_type: prov:hadPrimarySource
-    source: glygen
-  - relation_type: prov:hadPrimarySource
-    source: darkkinasekb
-  - relation_type: prov:hadPrimarySource
-    source: pubmed
-  - relation_type: prov:hadPrimarySource
-    source: pubtator
-  product_url: https://opendata.ncats.nih.gov/public/pharos/
-  warnings:
-  - The Pharos footer still links the historical Juniper TCRD download host, but the
-    about page points Pharos data downloads to NCATS OpenData; the registry uses the
-    NCATS OpenData URL.
-- category: ProgrammingInterface
-  connection_url: https://pharos-api.ncats.io/graphql
-  description: GraphQL API for programmatic access to Pharos and TCRD data enabling
-    custom queries and integrations. The pharos.nih.gov/graphql page is the in-browser
-    explorer; queries are served by the pharos-api.ncats.io/graphql endpoint used
-    by the Pharos frontend.
-  format: graphql
-  id: pharos.api
-  name: Pharos GraphQL API
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: pharos
-  - relation_type: prov:hadPrimarySource
-    source: tcrd
-  - relation_type: prov:hadPrimarySource
-    source: uniprot
-  - relation_type: prov:hadPrimarySource
-    source: ncbigene
-  - relation_type: prov:hadPrimarySource
-    source: hgnc
-  - relation_type: prov:hadPrimarySource
-    source: ensembl
-  - relation_type: prov:hadPrimarySource
-    source: chembl
-  - relation_type: prov:hadPrimarySource
-    source: drugcentral
-  - relation_type: prov:hadPrimarySource
-    source: gtopdb
-  - relation_type: prov:hadPrimarySource
-    source: pubchem
-  - relation_type: prov:hadPrimarySource
-    source: disgenet
-  - relation_type: prov:hadPrimarySource
-    source: diseases
-  - relation_type: prov:hadPrimarySource
-    source: compartments
-  - relation_type: prov:hadPrimarySource
-    source: tissues
-  - relation_type: prov:hadPrimarySource
-    source: omim
-  - relation_type: prov:hadPrimarySource
-    source: clinvar
-  - relation_type: prov:hadPrimarySource
-    source: ctd
-  - relation_type: prov:hadPrimarySource
-    source: doid
-  - relation_type: prov:hadPrimarySource
-    source: eram
-  - relation_type: prov:hadPrimarySource
-    source: monarchinitiative
-  - relation_type: prov:hadPrimarySource
-    source: gwascatalog
-  - relation_type: prov:hadPrimarySource
-    source: tiga
-  - relation_type: prov:hadPrimarySource
-    source: gtex
-  - relation_type: prov:hadPrimarySource
-    source: hpa
-  - relation_type: prov:hadPrimarySource
-    source: human-proteome-map
-  - relation_type: prov:hadPrimarySource
-    source: expressionatlas
-  - relation_type: prov:hadPrimarySource
-    source: archs4
-  - relation_type: prov:hadPrimarySource
-    source: ccle
-  - relation_type: prov:hadPrimarySource
-    source: cspa
-  - relation_type: prov:hadPrimarySource
-    source: harmonizome
-  - relation_type: prov:hadPrimarySource
-    source: lincs-l1000
-  - relation_type: prov:hadPrimarySource
-    source: go
-  - relation_type: prov:hadPrimarySource
-    source: reactome
-  - relation_type: prov:hadPrimarySource
-    source: kegg
-  - relation_type: prov:hadPrimarySource
-    source: wikipathways
-  - relation_type: prov:hadPrimarySource
-    source: pathwaycommons
-  - relation_type: prov:hadPrimarySource
-    source: panther
-  - relation_type: prov:hadPrimarySource
-    source: string
-  - relation_type: prov:hadPrimarySource
-    source: bioplex
-  - relation_type: prov:hadPrimarySource
-    source: impc
-  - relation_type: prov:hadPrimarySource
-    source: mgi
-  - relation_type: prov:hadPrimarySource
-    source: rgd
-  - relation_type: prov:hadPrimarySource
-    source: homologene
-  - relation_type: prov:hadPrimarySource
-    source: hcop
-  - relation_type: prov:hadPrimarySource
-    source: pdb
-  - relation_type: prov:hadPrimarySource
-    source: glygen
-  - relation_type: prov:hadPrimarySource
-    source: darkkinasekb
-  - relation_type: prov:hadPrimarySource
-    source: pubmed
-  - relation_type: prov:hadPrimarySource
-    source: pubtator
-  product_url: https://pharos.nih.gov/graphql
+  - category: GraphicalInterface
+    description: Main web portal for Dark Kinase Knowledgebase providing comprehensive data on 162 understudied kinases including tool compounds, PRM peptides, protein interactions, and expression profiles
+    format: http
+    id: darkkinasekb.portal
+    name: DKK Main Portal
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: darkkinasekb
+    product_url: https://darkkinome.org
+  - category: GraphicalInterface
+    description: Expression browser data and source code showing tissue-specific expression of dark kinases using GTEx RNA-seq and Human Proteome Map data with kinome-wide comparisons. The hosted Shiny application formerly at expression.darkkinome.org has been retired; the underlying data and code remain available in this GitHub repository.
+    format: http
+    id: darkkinasekb.expression
+    name: DKK Expression Browser
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: darkkinasekb
+      - relation_type: prov:hadPrimarySource
+        source: human-proteome-map
+      - relation_type: prov:hadPrimarySource
+        source: gtex
+    product_url: https://github.com/IDG-Kinase/kinase_expression
+  - category: Product
+    description: Parallel reaction monitoring (PRM) peptides for quantitative mass spectrometry of dark kinases with standard curves and detection limits
+    format: http
+    id: darkkinasekb.prm
+    name: DKK PRM Peptides
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: darkkinasekb
+    product_url: https://darkkinome.org/PRM_params
+  - category: Product
+    description: Tool compounds for dark kinases with kinome-wide selectivity profiles and NanoBRET validation
+    format: http
+    id: darkkinasekb.compounds
+    name: DKK Tool Compounds
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: darkkinasekb
+    product_url: https://darkkinome.org/compounds
+  - category: Product
+    description: Protein interaction networks for dark kinases from affinity purification mass spectrometry and proximity labeling experiments
+    format: http
+    id: darkkinasekb.interactions
+    name: DKK Protein Interactions
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: darkkinasekb
+    product_url: https://darkkinome.org
+  - category: Product
+    description: GitHub repository containing source code for Dark Kinase Knowledgebase website
+    format: http
+    id: darkkinasekb.github
+    name: DKK GitHub Repository
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: darkkinasekb
+    product_url: https://github.com/IDG-Kinase/darkkinasekb
+  - category: Product
+    description: Bulk datasets and resources distributed through Synapse platform
+    format: http
+    id: darkkinasekb.synapse
+    name: DKK Synapse Data Repository
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: darkkinasekb
+    product_url: https://www.synapse.org/#!Synapse:syn18360482/files/
+  - category: GraphicalInterface
+    description: Interactive Shiny web interface for exploring and visualizing human kinase-substrate interactions
+    format: http
+    id: kinace.portal
+    name: KiNet Web Portal
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: kinace
+    product_url: https://kinet.kinametrix.com/
+    secondary_source:
+      - relation_type: prov:wasDerivedFrom
+        source: coralkinome
+      - relation_type: prov:wasDerivedFrom
+        source: darkkinasekb
+      - relation_type: prov:wasDerivedFrom
+        source: epsd
+      - relation_type: prov:wasDerivedFrom
+        source: hgnc
+      - relation_type: prov:wasDerivedFrom
+        source: interpro
+      - relation_type: prov:wasDerivedFrom
+        source: iptmnet
+      - relation_type: prov:wasDerivedFrom
+        source: kegg
+      - relation_type: prov:wasDerivedFrom
+        source: kinhub
+      - relation_type: prov:wasDerivedFrom
+        source: phosphositeplus
+      - relation_type: prov:wasDerivedFrom
+        source: uniprot
+  - category: GraphicalInterface
+    description: Web interface for searching, browsing, and analyzing protein target information with advanced filtering, visualizations, and data export capabilities across the druggable genome
+    format: http
+    id: pharos.portal
+    name: Pharos Web Portal
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: pharos
+      - relation_type: prov:hadPrimarySource
+        source: tcrd
+      - relation_type: prov:hadPrimarySource
+        source: uniprot
+      - relation_type: prov:hadPrimarySource
+        source: ncbigene
+      - relation_type: prov:hadPrimarySource
+        source: hgnc
+      - relation_type: prov:hadPrimarySource
+        source: ensembl
+      - relation_type: prov:hadPrimarySource
+        source: chembl
+      - relation_type: prov:hadPrimarySource
+        source: drugcentral
+      - relation_type: prov:hadPrimarySource
+        source: gtopdb
+      - relation_type: prov:hadPrimarySource
+        source: pubchem
+      - relation_type: prov:hadPrimarySource
+        source: disgenet
+      - relation_type: prov:hadPrimarySource
+        source: diseases
+      - relation_type: prov:hadPrimarySource
+        source: compartments
+      - relation_type: prov:hadPrimarySource
+        source: tissues
+      - relation_type: prov:hadPrimarySource
+        source: omim
+      - relation_type: prov:hadPrimarySource
+        source: clinvar
+      - relation_type: prov:hadPrimarySource
+        source: ctd
+      - relation_type: prov:hadPrimarySource
+        source: doid
+      - relation_type: prov:hadPrimarySource
+        source: eram
+      - relation_type: prov:hadPrimarySource
+        source: monarchinitiative
+      - relation_type: prov:hadPrimarySource
+        source: gwascatalog
+      - relation_type: prov:hadPrimarySource
+        source: tiga
+      - relation_type: prov:hadPrimarySource
+        source: gtex
+      - relation_type: prov:hadPrimarySource
+        source: hpa
+      - relation_type: prov:hadPrimarySource
+        source: human-proteome-map
+      - relation_type: prov:hadPrimarySource
+        source: expressionatlas
+      - relation_type: prov:hadPrimarySource
+        source: archs4
+      - relation_type: prov:hadPrimarySource
+        source: ccle
+      - relation_type: prov:hadPrimarySource
+        source: cspa
+      - relation_type: prov:hadPrimarySource
+        source: harmonizome
+      - relation_type: prov:hadPrimarySource
+        source: lincs-l1000
+      - relation_type: prov:hadPrimarySource
+        source: go
+      - relation_type: prov:hadPrimarySource
+        source: reactome
+      - relation_type: prov:hadPrimarySource
+        source: kegg
+      - relation_type: prov:hadPrimarySource
+        source: wikipathways
+      - relation_type: prov:hadPrimarySource
+        source: pathwaycommons
+      - relation_type: prov:hadPrimarySource
+        source: panther
+      - relation_type: prov:hadPrimarySource
+        source: string
+      - relation_type: prov:hadPrimarySource
+        source: bioplex
+      - relation_type: prov:hadPrimarySource
+        source: impc
+      - relation_type: prov:hadPrimarySource
+        source: mgi
+      - relation_type: prov:hadPrimarySource
+        source: rgd
+      - relation_type: prov:hadPrimarySource
+        source: homologene
+      - relation_type: prov:hadPrimarySource
+        source: hcop
+      - relation_type: prov:hadPrimarySource
+        source: pdb
+      - relation_type: prov:hadPrimarySource
+        source: glygen
+      - relation_type: prov:hadPrimarySource
+        source: darkkinasekb
+      - relation_type: prov:hadPrimarySource
+        source: pubmed
+      - relation_type: prov:hadPrimarySource
+        source: pubtator
+    product_url: https://pharos.nih.gov/
+  - category: Product
+    description: Target Central Resource Database (TCRD) downloadable database files containing comprehensive protein target information including druggability classifications, expression data, disease associations, and chemical probe information
+    format: http
+    id: pharos.tcrd.download
+    name: TCRD Database Downloads
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: pharos
+      - relation_type: prov:hadPrimarySource
+        source: tcrd
+      - relation_type: prov:hadPrimarySource
+        source: uniprot
+      - relation_type: prov:hadPrimarySource
+        source: ncbigene
+      - relation_type: prov:hadPrimarySource
+        source: hgnc
+      - relation_type: prov:hadPrimarySource
+        source: ensembl
+      - relation_type: prov:hadPrimarySource
+        source: chembl
+      - relation_type: prov:hadPrimarySource
+        source: drugcentral
+      - relation_type: prov:hadPrimarySource
+        source: gtopdb
+      - relation_type: prov:hadPrimarySource
+        source: pubchem
+      - relation_type: prov:hadPrimarySource
+        source: disgenet
+      - relation_type: prov:hadPrimarySource
+        source: diseases
+      - relation_type: prov:hadPrimarySource
+        source: compartments
+      - relation_type: prov:hadPrimarySource
+        source: tissues
+      - relation_type: prov:hadPrimarySource
+        source: omim
+      - relation_type: prov:hadPrimarySource
+        source: clinvar
+      - relation_type: prov:hadPrimarySource
+        source: ctd
+      - relation_type: prov:hadPrimarySource
+        source: doid
+      - relation_type: prov:hadPrimarySource
+        source: eram
+      - relation_type: prov:hadPrimarySource
+        source: monarchinitiative
+      - relation_type: prov:hadPrimarySource
+        source: gwascatalog
+      - relation_type: prov:hadPrimarySource
+        source: tiga
+      - relation_type: prov:hadPrimarySource
+        source: gtex
+      - relation_type: prov:hadPrimarySource
+        source: hpa
+      - relation_type: prov:hadPrimarySource
+        source: human-proteome-map
+      - relation_type: prov:hadPrimarySource
+        source: expressionatlas
+      - relation_type: prov:hadPrimarySource
+        source: archs4
+      - relation_type: prov:hadPrimarySource
+        source: ccle
+      - relation_type: prov:hadPrimarySource
+        source: cspa
+      - relation_type: prov:hadPrimarySource
+        source: harmonizome
+      - relation_type: prov:hadPrimarySource
+        source: lincs-l1000
+      - relation_type: prov:hadPrimarySource
+        source: go
+      - relation_type: prov:hadPrimarySource
+        source: reactome
+      - relation_type: prov:hadPrimarySource
+        source: kegg
+      - relation_type: prov:hadPrimarySource
+        source: wikipathways
+      - relation_type: prov:hadPrimarySource
+        source: pathwaycommons
+      - relation_type: prov:hadPrimarySource
+        source: panther
+      - relation_type: prov:hadPrimarySource
+        source: string
+      - relation_type: prov:hadPrimarySource
+        source: bioplex
+      - relation_type: prov:hadPrimarySource
+        source: impc
+      - relation_type: prov:hadPrimarySource
+        source: mgi
+      - relation_type: prov:hadPrimarySource
+        source: rgd
+      - relation_type: prov:hadPrimarySource
+        source: homologene
+      - relation_type: prov:hadPrimarySource
+        source: hcop
+      - relation_type: prov:hadPrimarySource
+        source: pdb
+      - relation_type: prov:hadPrimarySource
+        source: glygen
+      - relation_type: prov:hadPrimarySource
+        source: darkkinasekb
+      - relation_type: prov:hadPrimarySource
+        source: pubmed
+      - relation_type: prov:hadPrimarySource
+        source: pubtator
+    product_url: https://opendata.ncats.nih.gov/public/pharos/
+    warnings:
+      - The Pharos footer still links the historical Juniper TCRD download host, but the about page points Pharos data downloads to NCATS OpenData; the registry uses the NCATS OpenData URL.
+  - category: ProgrammingInterface
+    connection_url: https://pharos-api.ncats.io/graphql
+    description: GraphQL API for programmatic access to Pharos and TCRD data enabling custom queries and integrations. The pharos.nih.gov/graphql page is the in-browser explorer; queries are served by the pharos-api.ncats.io/graphql endpoint used by the Pharos frontend.
+    format: graphql
+    id: pharos.api
+    name: Pharos GraphQL API
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: pharos
+      - relation_type: prov:hadPrimarySource
+        source: tcrd
+      - relation_type: prov:hadPrimarySource
+        source: uniprot
+      - relation_type: prov:hadPrimarySource
+        source: ncbigene
+      - relation_type: prov:hadPrimarySource
+        source: hgnc
+      - relation_type: prov:hadPrimarySource
+        source: ensembl
+      - relation_type: prov:hadPrimarySource
+        source: chembl
+      - relation_type: prov:hadPrimarySource
+        source: drugcentral
+      - relation_type: prov:hadPrimarySource
+        source: gtopdb
+      - relation_type: prov:hadPrimarySource
+        source: pubchem
+      - relation_type: prov:hadPrimarySource
+        source: disgenet
+      - relation_type: prov:hadPrimarySource
+        source: diseases
+      - relation_type: prov:hadPrimarySource
+        source: compartments
+      - relation_type: prov:hadPrimarySource
+        source: tissues
+      - relation_type: prov:hadPrimarySource
+        source: omim
+      - relation_type: prov:hadPrimarySource
+        source: clinvar
+      - relation_type: prov:hadPrimarySource
+        source: ctd
+      - relation_type: prov:hadPrimarySource
+        source: doid
+      - relation_type: prov:hadPrimarySource
+        source: eram
+      - relation_type: prov:hadPrimarySource
+        source: monarchinitiative
+      - relation_type: prov:hadPrimarySource
+        source: gwascatalog
+      - relation_type: prov:hadPrimarySource
+        source: tiga
+      - relation_type: prov:hadPrimarySource
+        source: gtex
+      - relation_type: prov:hadPrimarySource
+        source: hpa
+      - relation_type: prov:hadPrimarySource
+        source: human-proteome-map
+      - relation_type: prov:hadPrimarySource
+        source: expressionatlas
+      - relation_type: prov:hadPrimarySource
+        source: archs4
+      - relation_type: prov:hadPrimarySource
+        source: ccle
+      - relation_type: prov:hadPrimarySource
+        source: cspa
+      - relation_type: prov:hadPrimarySource
+        source: harmonizome
+      - relation_type: prov:hadPrimarySource
+        source: lincs-l1000
+      - relation_type: prov:hadPrimarySource
+        source: go
+      - relation_type: prov:hadPrimarySource
+        source: reactome
+      - relation_type: prov:hadPrimarySource
+        source: kegg
+      - relation_type: prov:hadPrimarySource
+        source: wikipathways
+      - relation_type: prov:hadPrimarySource
+        source: pathwaycommons
+      - relation_type: prov:hadPrimarySource
+        source: panther
+      - relation_type: prov:hadPrimarySource
+        source: string
+      - relation_type: prov:hadPrimarySource
+        source: bioplex
+      - relation_type: prov:hadPrimarySource
+        source: impc
+      - relation_type: prov:hadPrimarySource
+        source: mgi
+      - relation_type: prov:hadPrimarySource
+        source: rgd
+      - relation_type: prov:hadPrimarySource
+        source: homologene
+      - relation_type: prov:hadPrimarySource
+        source: hcop
+      - relation_type: prov:hadPrimarySource
+        source: pdb
+      - relation_type: prov:hadPrimarySource
+        source: glygen
+      - relation_type: prov:hadPrimarySource
+        source: darkkinasekb
+      - relation_type: prov:hadPrimarySource
+        source: pubmed
+      - relation_type: prov:hadPrimarySource
+        source: pubtator
+    product_url: https://pharos.nih.gov/graphql
 publications:
-- authors:
-  - Berginski ME
-  - Moret N
-  - Liu C
-  - Goldfarb D
-  - Sorger PK
-  - Gomez SM
-  doi: 10.1093/nar/gkaa853
-  id: PMID:33079988
-  journal: Nucleic Acids Res
-  title: 'The Dark Kinase Knowledgebase: an online compendium of knowledge and experimental
-    results of understudied kinases.'
-  year: '2021'
+  - authors:
+      - Berginski ME
+      - Moret N
+      - Liu C
+      - Goldfarb D
+      - Sorger PK
+      - Gomez SM
+    doi: 10.1093/nar/gkaa853
+    id: PMID:33079988
+    journal: Nucleic Acids Res
+    title: 'The Dark Kinase Knowledgebase: an online compendium of knowledge and experimental results of understudied kinases.'
+    year: '2021'
 synonyms:
-- DKK
+  - DKK
 ---
+
 # Dark Kinase Knowledgebase
 
 ## Description

@@ -1,6 +1,12 @@
 ---
 activity_status: orphaned
 category: DataSource
+contacts:
+  - category: Organization
+    contact_details:
+      - contact_type: url
+        value: https://doi.org/10.1080/13506129.2019.1603143
+    label: Iconomidou Lab, National and Kapodistrian University of Athens
 creation_date: '2025-10-30T00:00:00Z'
 description: The Amyloidoses Collection (AmyCo) database contains manually curated data from biomedical literature on amyloidoses and other diseases related to amyloid deposition. It classifies 75 diseases and provides disease-gene associations. The resource is no longer independently accessible but is integrated into the DISEASES database.
 domains:
@@ -9,7 +15,7 @@ domains:
   - rare disease
 id: amyco
 infores_id: amyco
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-08T00:00:00Z'
 layout: resource_detail
 name: The Amyloidoses Collection (AmyCo) Database
 homepage_url: https://github.com/NCATSTranslator/Translator-All/wiki/AmyCo
