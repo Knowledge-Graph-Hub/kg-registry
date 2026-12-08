@@ -23,9 +23,9 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 ```mermaid
  classDiagram
     class Ontology
-    click Ontology href "Ontology/.html"
+    click Ontology href "Ontology.html"
       Resource <|-- Ontology
-        click Resource href "Resource/.html"
+        click Resource href "Resource.html"
 
       Ontology : activity_status
 
@@ -34,7 +34,7 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 
 
         Ontology --> "0..1" ActivityStatusEnum : activity_status
-        click ActivityStatusEnum href "ActivityStatusEnum/.html"
+        click ActivityStatusEnum href "ActivityStatusEnum.html"
 
 
 
@@ -47,7 +47,7 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 
 
         Ontology --> "*" CollectionEnum : collection
-        click CollectionEnum href "CollectionEnum/.html"
+        click CollectionEnum href "CollectionEnum.html"
 
 
 
@@ -58,7 +58,7 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 
 
         Ontology --> "*" Contact : contacts
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -71,7 +71,7 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 
 
         Ontology --> "*" Contact : curators
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -84,7 +84,7 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 
 
         Ontology --> "1..*" DomainEnum : domains
-        click DomainEnum href "DomainEnum/.html"
+        click DomainEnum href "DomainEnum.html"
 
 
 
@@ -97,7 +97,7 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 
 
         Ontology --> "*" FundingSource : funding
-        click FundingSource href "FundingSource/.html"
+        click FundingSource href "FundingSource.html"
 
 
 
@@ -120,7 +120,7 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 
 
         Ontology --> "0..1" License : license
-        click License href "License/.html"
+        click License href "License.html"
 
 
 
@@ -133,7 +133,7 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 
 
         Ontology --> "*" Product : products
-        click Product href "Product/.html"
+        click Product href "Product.html"
 
 
 
@@ -144,7 +144,7 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 
 
         Ontology --> "*" Publication : publications
-        click Publication href "Publication/.html"
+        click Publication href "Publication.html"
 
 
 
@@ -159,7 +159,7 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 
 
         Ontology --> "*" TagEnum : tags
-        click TagEnum href "TagEnum/.html"
+        click TagEnum href "TagEnum.html"
 
 
 
@@ -172,7 +172,7 @@ URI: [kgr:Ontology](https://w3id.org/bridge2ai/data-sheets-schema/Ontology)
 
 
         Ontology --> "*" Usage : usages
-        click Usage href "Usage/.html"
+        click Usage href "Usage.html"
 
 
 

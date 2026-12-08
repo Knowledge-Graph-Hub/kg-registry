@@ -23,9 +23,9 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 ```mermaid
  classDiagram
     class KnowledgeGraph
-    click KnowledgeGraph href "KnowledgeGraph/.html"
+    click KnowledgeGraph href "KnowledgeGraph.html"
       Resource <|-- KnowledgeGraph
-        click Resource href "Resource/.html"
+        click Resource href "Resource.html"
 
       KnowledgeGraph : activity_status
 
@@ -34,7 +34,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "0..1" ActivityStatusEnum : activity_status
-        click ActivityStatusEnum href "ActivityStatusEnum/.html"
+        click ActivityStatusEnum href "ActivityStatusEnum.html"
 
 
 
@@ -47,7 +47,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "*" CollectionEnum : collection
-        click CollectionEnum href "CollectionEnum/.html"
+        click CollectionEnum href "CollectionEnum.html"
 
 
 
@@ -58,7 +58,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "*" Resource : components
-        click Resource href "Resource/.html"
+        click Resource href "Resource.html"
 
 
 
@@ -69,7 +69,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "*" Contact : contacts
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -86,7 +86,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "*" Contact : curators
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -103,7 +103,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "1..*" DomainEnum : domains
-        click DomainEnum href "DomainEnum/.html"
+        click DomainEnum href "DomainEnum.html"
 
 
 
@@ -116,7 +116,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "*" FundingSource : funding
-        click FundingSource href "FundingSource/.html"
+        click FundingSource href "FundingSource.html"
 
 
 
@@ -139,7 +139,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "0..1" License : license
-        click License href "License/.html"
+        click License href "License.html"
 
 
 
@@ -152,7 +152,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "*" Product : products
-        click Product href "Product/.html"
+        click Product href "Product.html"
 
 
 
@@ -163,7 +163,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "*" Publication : publications
-        click Publication href "Publication/.html"
+        click Publication href "Publication.html"
 
 
 
@@ -178,7 +178,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "*" TagEnum : tags
-        click TagEnum href "TagEnum/.html"
+        click TagEnum href "TagEnum.html"
 
 
 
@@ -191,7 +191,7 @@ URI: [kgr:KnowledgeGraph](https://w3id.org/bridge2ai/data-sheets-schema/Knowledg
 
 
         KnowledgeGraph --> "*" Usage : usages
-        click Usage href "Usage/.html"
+        click Usage href "Usage.html"
 
 
 

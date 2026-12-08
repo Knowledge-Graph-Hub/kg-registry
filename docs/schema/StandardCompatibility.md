@@ -23,7 +23,7 @@ URI: [kgr:StandardCompatibility](https://w3id.org/bridge2ai/data-sheets-schema/S
 ```mermaid
  classDiagram
     class StandardCompatibility
-    click StandardCompatibility href "StandardCompatibility/.html"
+    click StandardCompatibility href "StandardCompatibility.html"
       StandardCompatibility : standard
 
 
@@ -31,7 +31,7 @@ URI: [kgr:StandardCompatibility](https://w3id.org/bridge2ai/data-sheets-schema/S
 
 
         StandardCompatibility --> "0..1" StandardEnum : standard
-        click StandardEnum href "StandardEnum/.html"
+        click StandardEnum href "StandardEnum.html"
 
 
 

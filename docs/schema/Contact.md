@@ -23,11 +23,11 @@ URI: [kgr:Contact](https://w3id.org/bridge2ai/data-sheets-schema/Contact)
 ```mermaid
  classDiagram
     class Contact
-    click Contact href "Contact/.html"
+    click Contact href "Contact.html"
       Contact <|-- Individual
-        click Individual href "Individual/.html"
+        click Individual href "Individual.html"
       Contact <|-- Organization
-        click Organization href "Organization/.html"
+        click Organization href "Organization.html"
 
       Contact : category
 
@@ -38,7 +38,7 @@ URI: [kgr:Contact](https://w3id.org/bridge2ai/data-sheets-schema/Contact)
 
 
         Contact --> "*" ContactDetails : contact_details
-        click ContactDetails href "ContactDetails/.html"
+        click ContactDetails href "ContactDetails.html"
 
 
 

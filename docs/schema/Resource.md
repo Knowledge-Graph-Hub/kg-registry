@@ -23,21 +23,21 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 ```mermaid
  classDiagram
     class Resource
-    click Resource href "Resource/.html"
+    click Resource href "Resource.html"
       NamedThing <|-- Resource
-        click NamedThing href "NamedThing/.html"
+        click NamedThing href "NamedThing.html"
 
 
       Resource <|-- KnowledgeGraph
-        click KnowledgeGraph href "KnowledgeGraph/.html"
+        click KnowledgeGraph href "KnowledgeGraph.html"
       Resource <|-- DataSource
-        click DataSource href "DataSource/.html"
+        click DataSource href "DataSource.html"
       Resource <|-- DataModel
-        click DataModel href "DataModel/.html"
+        click DataModel href "DataModel.html"
       Resource <|-- Ontology
-        click Ontology href "Ontology/.html"
+        click Ontology href "Ontology.html"
       Resource <|-- Aggregator
-        click Aggregator href "Aggregator/.html"
+        click Aggregator href "Aggregator.html"
 
 
       Resource : activity_status
@@ -47,7 +47,7 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 
 
         Resource --> "0..1" ActivityStatusEnum : activity_status
-        click ActivityStatusEnum href "ActivityStatusEnum/.html"
+        click ActivityStatusEnum href "ActivityStatusEnum.html"
 
 
 
@@ -60,7 +60,7 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 
 
         Resource --> "*" CollectionEnum : collection
-        click CollectionEnum href "CollectionEnum/.html"
+        click CollectionEnum href "CollectionEnum.html"
 
 
 
@@ -71,7 +71,7 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 
 
         Resource --> "*" Contact : contacts
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -84,7 +84,7 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 
 
         Resource --> "*" Contact : curators
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -97,7 +97,7 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 
 
         Resource --> "1..*" DomainEnum : domains
-        click DomainEnum href "DomainEnum/.html"
+        click DomainEnum href "DomainEnum.html"
 
 
 
@@ -110,7 +110,7 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 
 
         Resource --> "*" FundingSource : funding
-        click FundingSource href "FundingSource/.html"
+        click FundingSource href "FundingSource.html"
 
 
 
@@ -133,7 +133,7 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 
 
         Resource --> "0..1" License : license
-        click License href "License/.html"
+        click License href "License.html"
 
 
 
@@ -146,7 +146,7 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 
 
         Resource --> "*" Product : products
-        click Product href "Product/.html"
+        click Product href "Product.html"
 
 
 
@@ -157,7 +157,7 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 
 
         Resource --> "*" Publication : publications
-        click Publication href "Publication/.html"
+        click Publication href "Publication.html"
 
 
 
@@ -172,7 +172,7 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 
 
         Resource --> "*" TagEnum : tags
-        click TagEnum href "TagEnum/.html"
+        click TagEnum href "TagEnum.html"
 
 
 
@@ -185,7 +185,7 @@ URI: [kgr:Resource](https://w3id.org/bridge2ai/data-sheets-schema/Resource)
 
 
         Resource --> "*" Usage : usages
-        click Usage href "Usage/.html"
+        click Usage href "Usage.html"
 
 
 

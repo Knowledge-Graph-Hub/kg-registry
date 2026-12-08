@@ -257,3 +257,24 @@ td[data-bs-toggle="tooltip"] {
   cursor: help;
 }
 </style>
+
+{% if page.mermaid %}
+<style>
+.mermaid {
+    overflow-x: auto;
+    margin-bottom: 1.5rem;
+}
+
+.mermaid svg {
+    max-width: 100%;
+    height: auto;
+}
+
+.mermaid p,
+.mermaid span,
+.mermaid div {
+    overflow-wrap: normal;
+    word-break: normal;
+}
+</style>
+{% endif %}

@@ -23,9 +23,9 @@ URI: [kgr:Usage](https://w3id.org/bridge2ai/data-sheets-schema/Usage)
 ```mermaid
  classDiagram
     class Usage
-    click Usage href "Usage/.html"
+    click Usage href "Usage.html"
       NamedThing <|-- Usage
-        click NamedThing href "NamedThing/.html"
+        click NamedThing href "NamedThing.html"
 
       Usage : category
 
@@ -36,7 +36,7 @@ URI: [kgr:Usage](https://w3id.org/bridge2ai/data-sheets-schema/Usage)
 
 
         Usage --> "*" CollectionEnum : collection
-        click CollectionEnum href "CollectionEnum/.html"
+        click CollectionEnum href "CollectionEnum.html"
 
 
 
@@ -59,7 +59,7 @@ URI: [kgr:Usage](https://w3id.org/bridge2ai/data-sheets-schema/Usage)
 
 
         Usage --> "*" Publication : publications
-        click Publication href "Publication/.html"
+        click Publication href "Publication.html"
 
 
 
@@ -70,7 +70,7 @@ URI: [kgr:Usage](https://w3id.org/bridge2ai/data-sheets-schema/Usage)
 
 
         Usage --> "0..1" UsageEnum : type
-        click UsageEnum href "UsageEnum/.html"
+        click UsageEnum href "UsageEnum.html"
 
 
 
@@ -83,7 +83,7 @@ URI: [kgr:Usage](https://w3id.org/bridge2ai/data-sheets-schema/Usage)
 
 
         Usage --> "*" Contact : users
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 

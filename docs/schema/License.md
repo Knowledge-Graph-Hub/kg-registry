@@ -23,9 +23,9 @@ URI: [kgr:License](https://w3id.org/bridge2ai/data-sheets-schema/License)
 ```mermaid
  classDiagram
     class License
-    click License href "License/.html"
+    click License href "License.html"
       NamedThing <|-- License
-        click NamedThing href "NamedThing/.html"
+        click NamedThing href "NamedThing.html"
 
       License : category
 
@@ -36,7 +36,7 @@ URI: [kgr:License](https://w3id.org/bridge2ai/data-sheets-schema/License)
 
 
         License --> "*" CollectionEnum : collection
-        click CollectionEnum href "CollectionEnum/.html"
+        click CollectionEnum href "CollectionEnum.html"
 
 
 
@@ -55,12 +55,12 @@ URI: [kgr:License](https://w3id.org/bridge2ai/data-sheets-schema/License)
       License : status
 
         License --> "0..1" LicenseStatusEnum : status
-        click LicenseStatusEnum href "LicenseStatusEnum/.html"
+        click LicenseStatusEnum href "LicenseStatusEnum.html"
 
       License : restrictiveness
 
         License --> "0..1" LicenseRestrictivenessEnum : restrictiveness
-        click LicenseRestrictivenessEnum href "LicenseRestrictivenessEnum/.html"
+        click LicenseRestrictivenessEnum href "LicenseRestrictivenessEnum.html"
 
       License : inferred_from
 

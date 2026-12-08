@@ -23,19 +23,19 @@ URI: [schema:Thing](http://schema.org/Thing)
 ```mermaid
  classDiagram
     class NamedThing
-    click NamedThing href "NamedThing/.html"
+    click NamedThing href "NamedThing.html"
       NamedThing <|-- Resource
-        click Resource href "Resource/.html"
+        click Resource href "Resource.html"
       NamedThing <|-- Product
-        click Product href "Product/.html"
+        click Product href "Product.html"
       NamedThing <|-- FundingSource
-        click FundingSource href "FundingSource/.html"
+        click FundingSource href "FundingSource.html"
       NamedThing <|-- License
-        click License href "License/.html"
+        click License href "License.html"
       NamedThing <|-- Publication
-        click Publication href "Publication/.html"
+        click Publication href "Publication.html"
       NamedThing <|-- Usage
-        click Usage href "Usage/.html"
+        click Usage href "Usage.html"
 
       NamedThing : category
 
@@ -46,7 +46,7 @@ URI: [schema:Thing](http://schema.org/Thing)
 
 
         NamedThing --> "*" CollectionEnum : collection
-        click CollectionEnum href "CollectionEnum/.html"
+        click CollectionEnum href "CollectionEnum.html"
 
 
 

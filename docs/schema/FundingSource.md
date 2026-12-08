@@ -23,9 +23,9 @@ URI: [kgr:FundingSource](https://w3id.org/bridge2ai/data-sheets-schema/FundingSo
 ```mermaid
  classDiagram
     class FundingSource
-    click FundingSource href "FundingSource/.html"
+    click FundingSource href "FundingSource.html"
       NamedThing <|-- FundingSource
-        click NamedThing href "NamedThing/.html"
+        click NamedThing href "NamedThing.html"
 
       FundingSource : category
 
@@ -36,7 +36,7 @@ URI: [kgr:FundingSource](https://w3id.org/bridge2ai/data-sheets-schema/FundingSo
 
 
         FundingSource --> "*" CollectionEnum : collection
-        click CollectionEnum href "CollectionEnum/.html"
+        click CollectionEnum href "CollectionEnum.html"
 
 
 
@@ -51,7 +51,7 @@ URI: [kgr:FundingSource](https://w3id.org/bridge2ai/data-sheets-schema/FundingSo
 
 
         FundingSource --> "0..1" Organization : label
-        click Organization href "Organization/.html"
+        click Organization href "Organization.html"
 
 
 

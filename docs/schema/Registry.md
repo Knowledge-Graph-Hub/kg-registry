@@ -23,7 +23,7 @@ URI: [kgr:Registry](https://w3id.org/bridge2ai/data-sheets-schema/Registry)
 ```mermaid
  classDiagram
     class Registry
-    click Registry href "Registry/.html"
+    click Registry href "Registry.html"
       Registry : resources
 
 
@@ -31,7 +31,7 @@ URI: [kgr:Registry](https://w3id.org/bridge2ai/data-sheets-schema/Registry)
 
 
         Registry --> "*" Resource : resources
-        click Resource href "Resource/.html"
+        click Resource href "Resource.html"
 
 
 
