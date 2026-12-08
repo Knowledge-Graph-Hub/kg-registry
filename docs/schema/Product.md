@@ -23,27 +23,27 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 ```mermaid
  classDiagram
     class Product
-    click Product href "Product/.html"
+    click Product href "Product.html"
       NamedThing <|-- Product
-        click NamedThing href "NamedThing/.html"
+        click NamedThing href "NamedThing.html"
 
 
       Product <|-- GraphProduct
-        click GraphProduct href "GraphProduct/.html"
+        click GraphProduct href "GraphProduct.html"
       Product <|-- DataModelProduct
-        click DataModelProduct href "DataModelProduct/.html"
+        click DataModelProduct href "DataModelProduct.html"
       Product <|-- OntologyProduct
-        click OntologyProduct href "OntologyProduct/.html"
+        click OntologyProduct href "OntologyProduct.html"
       Product <|-- MappingProduct
-        click MappingProduct href "MappingProduct/.html"
+        click MappingProduct href "MappingProduct.html"
       Product <|-- ProcessProduct
-        click ProcessProduct href "ProcessProduct/.html"
+        click ProcessProduct href "ProcessProduct.html"
       Product <|-- GraphicalInterface
-        click GraphicalInterface href "GraphicalInterface/.html"
+        click GraphicalInterface href "GraphicalInterface.html"
       Product <|-- ProgrammingInterface
-        click ProgrammingInterface href "ProgrammingInterface/.html"
+        click ProgrammingInterface href "ProgrammingInterface.html"
       Product <|-- DocumentationProduct
-        click DocumentationProduct href "DocumentationProduct/.html"
+        click DocumentationProduct href "DocumentationProduct.html"
 
 
       Product : category
@@ -55,7 +55,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "*" CollectionEnum : collection
-        click CollectionEnum href "CollectionEnum/.html"
+        click CollectionEnum href "CollectionEnum.html"
 
 
 
@@ -66,7 +66,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "*" StandardCompatibility : compatibility
-        click StandardCompatibility href "StandardCompatibility/.html"
+        click StandardCompatibility href "StandardCompatibility.html"
 
 
 
@@ -77,7 +77,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "0..1" CompressionEnum : compression
-        click CompressionEnum href "CompressionEnum/.html"
+        click CompressionEnum href "CompressionEnum.html"
 
 
 
@@ -88,7 +88,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "*" Contact : contacts
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -101,7 +101,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "*" Contact : curators
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -114,7 +114,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "0..1" DumpFormatEnum : dump_format
-        click DumpFormatEnum href "DumpFormatEnum/.html"
+        click DumpFormatEnum href "DumpFormatEnum.html"
 
 
 
@@ -125,7 +125,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "0..1" FormatEnum : format
-        click FormatEnum href "FormatEnum/.html"
+        click FormatEnum href "FormatEnum.html"
 
 
 
@@ -146,7 +146,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "0..1" License : license
-        click License href "License/.html"
+        click License href "License.html"
 
 
 
@@ -159,7 +159,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "*" SourceAssociation : original_source
-        click SourceAssociation href "SourceAssociation/.html"
+        click SourceAssociation href "SourceAssociation.html"
 
 
 
@@ -170,7 +170,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "*" ProcessProduct : produced_by
-        click ProcessProduct href "ProcessProduct/.html"
+        click ProcessProduct href "ProcessProduct.html"
 
 
 
@@ -187,7 +187,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "*" SourceAssociation : secondary_source
-        click SourceAssociation href "SourceAssociation/.html"
+        click SourceAssociation href "SourceAssociation.html"
 
 
 
@@ -198,7 +198,7 @@ URI: [kgr:Product](https://w3id.org/bridge2ai/data-sheets-schema/Product)
 
 
         Product --> "*" TagEnum : tags
-        click TagEnum href "TagEnum/.html"
+        click TagEnum href "TagEnum.html"
 
 
 

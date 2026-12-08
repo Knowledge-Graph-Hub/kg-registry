@@ -23,7 +23,7 @@ URI: [kgr:ContactDetails](https://w3id.org/bridge2ai/data-sheets-schema/ContactD
 ```mermaid
  classDiagram
     class ContactDetails
-    click ContactDetails href "ContactDetails/.html"
+    click ContactDetails href "ContactDetails.html"
       ContactDetails : contact_type
 
 
@@ -31,7 +31,7 @@ URI: [kgr:ContactDetails](https://w3id.org/bridge2ai/data-sheets-schema/ContactD
 
 
         ContactDetails --> "1" ContactTypeEnum : contact_type
-        click ContactTypeEnum href "ContactTypeEnum/.html"
+        click ContactTypeEnum href "ContactTypeEnum.html"
 
 
 

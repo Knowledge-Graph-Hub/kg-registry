@@ -23,9 +23,9 @@ URI: [kgr:Individual](https://w3id.org/bridge2ai/data-sheets-schema/Individual)
 ```mermaid
  classDiagram
     class Individual
-    click Individual href "Individual/.html"
+    click Individual href "Individual.html"
       Contact <|-- Individual
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
       Individual : category
 
@@ -36,7 +36,7 @@ URI: [kgr:Individual](https://w3id.org/bridge2ai/data-sheets-schema/Individual)
 
 
         Individual --> "*" ContactDetails : contact_details
-        click ContactDetails href "ContactDetails/.html"
+        click ContactDetails href "ContactDetails.html"
 
 
 

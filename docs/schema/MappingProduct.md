@@ -23,9 +23,9 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 ```mermaid
  classDiagram
     class MappingProduct
-    click MappingProduct href "MappingProduct/.html"
+    click MappingProduct href "MappingProduct.html"
       Product <|-- MappingProduct
-        click Product href "Product/.html"
+        click Product href "Product.html"
 
       MappingProduct : category
 
@@ -36,7 +36,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "*" CollectionEnum : collection
-        click CollectionEnum href "CollectionEnum/.html"
+        click CollectionEnum href "CollectionEnum.html"
 
 
 
@@ -47,7 +47,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "*" StandardCompatibility : compatibility
-        click StandardCompatibility href "StandardCompatibility/.html"
+        click StandardCompatibility href "StandardCompatibility.html"
 
 
 
@@ -58,7 +58,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "0..1" CompressionEnum : compression
-        click CompressionEnum href "CompressionEnum/.html"
+        click CompressionEnum href "CompressionEnum.html"
 
 
 
@@ -69,7 +69,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "*" Contact : contacts
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -82,7 +82,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "*" Contact : curators
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -95,7 +95,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "0..1" DumpFormatEnum : dump_format
-        click DumpFormatEnum href "DumpFormatEnum/.html"
+        click DumpFormatEnum href "DumpFormatEnum.html"
 
 
 
@@ -106,7 +106,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "0..1" FormatEnum : format
-        click FormatEnum href "FormatEnum/.html"
+        click FormatEnum href "FormatEnum.html"
 
 
 
@@ -127,7 +127,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "0..1" License : license
-        click License href "License/.html"
+        click License href "License.html"
 
 
 
@@ -140,7 +140,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "*" SourceAssociation : original_source
-        click SourceAssociation href "SourceAssociation/.html"
+        click SourceAssociation href "SourceAssociation.html"
 
 
 
@@ -151,7 +151,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "*" ProcessProduct : produced_by
-        click ProcessProduct href "ProcessProduct/.html"
+        click ProcessProduct href "ProcessProduct.html"
 
 
 
@@ -168,7 +168,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "*" SourceAssociation : secondary_source
-        click SourceAssociation href "SourceAssociation/.html"
+        click SourceAssociation href "SourceAssociation.html"
 
 
 
@@ -179,7 +179,7 @@ URI: [kgr:MappingProduct](https://w3id.org/bridge2ai/data-sheets-schema/MappingP
 
 
         MappingProduct --> "*" TagEnum : tags
-        click TagEnum href "TagEnum/.html"
+        click TagEnum href "TagEnum.html"
 
 
 

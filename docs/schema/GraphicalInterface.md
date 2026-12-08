@@ -23,9 +23,9 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 ```mermaid
  classDiagram
     class GraphicalInterface
-    click GraphicalInterface href "GraphicalInterface/.html"
+    click GraphicalInterface href "GraphicalInterface.html"
       Product <|-- GraphicalInterface
-        click Product href "Product/.html"
+        click Product href "Product.html"
 
       GraphicalInterface : category
 
@@ -36,7 +36,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "*" CollectionEnum : collection
-        click CollectionEnum href "CollectionEnum/.html"
+        click CollectionEnum href "CollectionEnum.html"
 
 
 
@@ -47,7 +47,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "*" StandardCompatibility : compatibility
-        click StandardCompatibility href "StandardCompatibility/.html"
+        click StandardCompatibility href "StandardCompatibility.html"
 
 
 
@@ -58,7 +58,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "0..1" CompressionEnum : compression
-        click CompressionEnum href "CompressionEnum/.html"
+        click CompressionEnum href "CompressionEnum.html"
 
 
 
@@ -69,7 +69,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "*" Contact : contacts
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -82,7 +82,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "*" Contact : curators
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
 
 
@@ -95,7 +95,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "0..1" DumpFormatEnum : dump_format
-        click DumpFormatEnum href "DumpFormatEnum/.html"
+        click DumpFormatEnum href "DumpFormatEnum.html"
 
 
 
@@ -106,7 +106,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "0..1" FormatEnum : format
-        click FormatEnum href "FormatEnum/.html"
+        click FormatEnum href "FormatEnum.html"
 
 
 
@@ -127,7 +127,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "0..1" License : license
-        click License href "License/.html"
+        click License href "License.html"
 
 
 
@@ -140,7 +140,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "*" SourceAssociation : original_source
-        click SourceAssociation href "SourceAssociation/.html"
+        click SourceAssociation href "SourceAssociation.html"
 
 
 
@@ -151,7 +151,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "*" ProcessProduct : produced_by
-        click ProcessProduct href "ProcessProduct/.html"
+        click ProcessProduct href "ProcessProduct.html"
 
 
 
@@ -168,7 +168,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "*" SourceAssociation : secondary_source
-        click SourceAssociation href "SourceAssociation/.html"
+        click SourceAssociation href "SourceAssociation.html"
 
 
 
@@ -179,7 +179,7 @@ URI: [kgr:GraphicalInterface](https://w3id.org/bridge2ai/data-sheets-schema/Grap
 
 
         GraphicalInterface --> "*" TagEnum : tags
-        click TagEnum href "TagEnum/.html"
+        click TagEnum href "TagEnum.html"
 
 
 

@@ -23,7 +23,7 @@ URI: [kgr:SourceAssociation](https://w3id.org/bridge2ai/data-sheets-schema/Sourc
 ```mermaid
  classDiagram
     class SourceAssociation
-    click SourceAssociation href "SourceAssociation/.html"
+    click SourceAssociation href "SourceAssociation.html"
       SourceAssociation : relation_type
 
 
@@ -31,7 +31,7 @@ URI: [kgr:SourceAssociation](https://w3id.org/bridge2ai/data-sheets-schema/Sourc
 
 
         SourceAssociation --> "1" ProvenanceRelationEnum : relation_type
-        click ProvenanceRelationEnum href "ProvenanceRelationEnum/.html"
+        click ProvenanceRelationEnum href "ProvenanceRelationEnum.html"
 
 
 
@@ -42,7 +42,7 @@ URI: [kgr:SourceAssociation](https://w3id.org/bridge2ai/data-sheets-schema/Sourc
 
 
         SourceAssociation --> "1" NamedThing : source
-        click NamedThing href "NamedThing/.html"
+        click NamedThing href "NamedThing.html"
 
 
 

@@ -23,9 +23,9 @@ URI: [kgr:Publication](https://w3id.org/bridge2ai/data-sheets-schema/Publication
 ```mermaid
  classDiagram
     class Publication
-    click Publication href "Publication/.html"
+    click Publication href "Publication.html"
       NamedThing <|-- Publication
-        click NamedThing href "NamedThing/.html"
+        click NamedThing href "NamedThing.html"
 
       Publication : authors
 
@@ -38,7 +38,7 @@ URI: [kgr:Publication](https://w3id.org/bridge2ai/data-sheets-schema/Publication
 
 
         Publication --> "*" CollectionEnum : collection
-        click CollectionEnum href "CollectionEnum/.html"
+        click CollectionEnum href "CollectionEnum.html"
 
 
 

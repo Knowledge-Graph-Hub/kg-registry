@@ -23,9 +23,9 @@ URI: [kgr:Organization](https://w3id.org/bridge2ai/data-sheets-schema/Organizati
 ```mermaid
  classDiagram
     class Organization
-    click Organization href "Organization/.html"
+    click Organization href "Organization.html"
       Contact <|-- Organization
-        click Contact href "Contact/.html"
+        click Contact href "Contact.html"
 
       Organization : category
 
@@ -36,7 +36,7 @@ URI: [kgr:Organization](https://w3id.org/bridge2ai/data-sheets-schema/Organizati
 
 
         Organization --> "*" ContactDetails : contact_details
-        click ContactDetails href "ContactDetails/.html"
+        click ContactDetails href "ContactDetails.html"
 
 
 

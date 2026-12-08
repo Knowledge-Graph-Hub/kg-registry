@@ -2,6 +2,31 @@
 <script src="https://d3js.org/d3.v7.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
 
+{% if page.mermaid %}
+<!-- Render Kramdown/Rouge mermaid code blocks before Prism highlights them -->
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.min.js"></script>
+<script>
+    if (typeof mermaid !== 'undefined') {
+        document.querySelectorAll('code.language-mermaid').forEach(function (codeBlock) {
+            var target = codeBlock.closest('div.highlighter-rouge') || codeBlock.closest('pre') || codeBlock;
+            var container = document.createElement('div');
+            container.className = 'mermaid';
+            container.textContent = codeBlock.textContent;
+            target.parentNode.replaceChild(container, target);
+        });
+        mermaid.initialize({ startOnLoad: false, securityLevel: 'loose' });
+        var renderMermaidDiagrams = function () {
+            mermaid.run({ querySelector: '.mermaid' }).catch(console.error);
+        };
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', renderMermaidDiagrams);
+        } else {
+            renderMermaidDiagrams();
+        }
+    }
+</script>
+{% endif %}
+
 <!-- prism.js is for code blocks, see https://prismjs.com -->
 <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
