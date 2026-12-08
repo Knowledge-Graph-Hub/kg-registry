@@ -1,6 +1,12 @@
 ---
 activity_status: active
 category: KnowledgeGraph
+contacts:
+  - category: Organization
+    contact_details:
+      - contact_type: url
+        value: https://pmc.ncbi.nlm.nih.gov/articles/PMC8324069/
+    label: Oak Ridge National Laboratory (Cancer Registry KG)
 creation_date: '2025-11-22T00:00:00Z'
 description: A semantic web-based knowledge graph integrating cancer registry data from multiple U.S. state registries with external datasets to enable advanced analytics, complex queries, hypothesis generation, and visualization for cancer surveillance and research
 domains:
@@ -11,7 +17,7 @@ domains:
   - disease registries
 homepage_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8324069/
 id: cancer-registry-kg
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-08T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.hhs.gov/open/public-access-guiding-principles/index.html
