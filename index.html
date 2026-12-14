@@ -1,12 +1,14 @@
 ---
 layout: default
 title: The Knowledge Graph Registry
+# The home page draws nothing with d3 (the logo is a self-animating SVG), so skip loading it.
+d3: false
 ---
 
-<!-- Rotating network visualization for the main page -->
+<!-- Rotating network logo: a self-animating SVG generated with svgoat (see util/logo/) -->
 <div class="row mb-2">
     <div class="col-auto">
-        <div id="network-logo" style="width: 180px; height: 180px;"></div>
+        <div id="network-logo" style="width: 180px; height: 180px;">{% include network-logo.svg %}</div>
     </div>
 </div>
 

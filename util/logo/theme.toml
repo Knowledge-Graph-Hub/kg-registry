@@ -1,0 +1,10 @@
+min_delta_e = 10.0
+
+[roles.ink]
+color = "#2F5F8F"
+
+[roles.paper]
+color = "#FFFFFF"
+
+[roles.edge]
+color = "#6699CC"
