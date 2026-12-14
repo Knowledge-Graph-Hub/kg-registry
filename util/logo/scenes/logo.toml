@@ -1,0 +1,59 @@
+# One turn every 12 s (30 degrees per second, the speed of the old d3 logo). Each node swells
+# as it passes the top of the turn, so the swell seems to hand itself round the graph.
+id = "kglogo"
+view_box = { x = 0.0, y = 0.0, width = 180.0, height = 180.0 }
+duration = 12.0
+
+[[instances]]
+id = "g"
+asset = "graph"
+at = [90.0, 90.0]
+
+[[steps]]
+animation = "tween"
+targets = ["g"]
+start = 0.0
+end = 12.0
+params = { rotate = 360.0, easing = "linear" }
+
+[[steps]]
+animation = "tween"
+targets = ["g"]
+start = 0.3
+end = 0.9
+params = { part = "n1", scale = [1.25, 1.25] }
+
+[[steps]]
+animation = "tween"
+targets = ["g"]
+start = 1.2
+end = 1.9
+params = { part = "n1", scale = [0.8, 0.8] }
+
+[[steps]]
+animation = "tween"
+targets = ["g"]
+start = 4.3
+end = 4.9
+params = { part = "n2", scale = [1.25, 1.25] }
+
+[[steps]]
+animation = "tween"
+targets = ["g"]
+start = 5.2
+end = 5.9
+params = { part = "n2", scale = [0.8, 0.8] }
+
+[[steps]]
+animation = "tween"
+targets = ["g"]
+start = 8.3
+end = 8.9
+params = { part = "n3", scale = [1.25, 1.25] }
+
+[[steps]]
+animation = "tween"
+targets = ["g"]
+start = 9.2
+end = 9.9
+params = { part = "n3", scale = [0.8, 0.8] }

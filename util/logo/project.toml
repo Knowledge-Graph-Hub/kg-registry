@@ -1,0 +1,4 @@
+title = "KG-Registry logo"
+theme = "theme.toml"
+assets = "assets"
+scenes = "scenes"
