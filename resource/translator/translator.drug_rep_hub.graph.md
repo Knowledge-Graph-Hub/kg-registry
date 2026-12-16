@@ -2,17 +2,17 @@
 category: GraphProduct
 compatibility:
 - standard: biolink
-  version: 4.3.6
+  version: 4.4.4
 description: KGX JSONL graph package for Drug Repurposing Hub distributed via the
-  NCATS Translator release site (release 2026_03_06; build drug_rep_hub_2025-08-19_99c18ef1_2025sep1_4.3.6;
-  source version 2025-08-19; Biolink 4.3.6; Node Normalizer 2025sep1).
+  NCATS Translator release site (release 1.0.2; source version 2025-08-19; Biolink
+  4.4.4; Node Normalizer data 2025sep1).
 edge_count: 19389
 format: kgx-jsonl
 id: translator.drug_rep_hub.graph
-latest_version: '2026_03_06'
+latest_version: 1.0.2
 license:
-  id: https://opensource.org/license/mit/
-  label: MIT
+  id: https://creativecommons.org/licenses/by/4.0/
+  label: CC BY 4.0
 name: Translator Drug Repurposing Hub KGX Graph
 node_count: 8842
 original_source:
@@ -22,9 +22,9 @@ original_source:
   source: translator
 - relation_type: prov:wasInfluencedBy
   source: node-normalizer
-product_url: https://kgx-storage.rtx.ai/releases/drug_rep_hub/latest/
+product_url: https://kgx-storage.ci.transltr.io/releases/drug_rep_hub/latest/
 versions:
-- '2026_03_06'
-- drug_rep_hub_2025-08-19_99c18ef1_2025sep1_4.3.6
+- 1.0.2
+- drug_rep_hub_2025-08-19_0897977c_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 layout: product_detail
 ---

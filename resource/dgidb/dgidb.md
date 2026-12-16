@@ -378,19 +378,16 @@ products:
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for DGIdb distributed via the NCATS Translator
-    release site (release 2026_03_06; build dgidb_2024_12_06_755e30d8_2025sep1_4.3.6;
-    source version 2024_12_06; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 52065
+    release site (release 1.0.3; source version 2026-10; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 63297
   format: kgx-jsonl
   id: translator.dgidb.graph
-  latest_version: '2026_03_06'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.3
   name: Translator DGIdb KGX Graph
-  node_count: 11691
+  node_count: 14826
   original_source:
   - relation_type: prov:hadPrimarySource
     source: dgidb
@@ -398,26 +395,22 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/dgidb/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/dgidb/latest/
   versions:
-  - '2026_03_06'
-  - dgidb_2024_12_06_755e30d8_2025sep1_4.3.6
+  - 1.0.3
+  - dgidb_2026-10_356e7c26_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
-  description: Aggregated KGX JSONL graph package combining 29 Translator release
-    sources (release 2026_03_27; build 423af7989cac; Biolink 4.3.6; Node Normalizer
-    2025sep1).
-  edge_count: 29243943
+    version: 4.4.4
+  description: Aggregated KGX JSONL graph package combining 29 Translator release sources
+    (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1).
+  edge_count: 28935121
   format: kgx-jsonl
   id: translator.translator_kg.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.4
   name: Translator Aggregate KGX Graph
-  node_count: 1696790
+  node_count: 1791278
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -434,15 +427,15 @@ products:
   - relation_type: prov:hadPrimarySource
     source: ctkp
   - relation_type: prov:hadPrimarySource
+    source: drug-approvals-kp
+  - relation_type: prov:hadPrimarySource
     source: dgidb
   - relation_type: prov:hadPrimarySource
     source: diseases
   - relation_type: prov:hadPrimarySource
-    source: drug-approvals-kp
+    source: repohub
   - relation_type: prov:hadPrimarySource
     source: drugcentral
-  - relation_type: prov:hadPrimarySource
-    source: repohub
   - relation_type: prov:hadPrimarySource
     source: gene2phenotype
   - relation_type: prov:hadPrimarySource
@@ -474,17 +467,17 @@ products:
   - relation_type: prov:hadPrimarySource
     source: text-mining-kp
   - relation_type: prov:hadPrimarySource
-    source: translator
-  - relation_type: prov:hadPrimarySource
     source: ttd
   - relation_type: prov:hadPrimarySource
     source: ubergraph
+  - relation_type: prov:hadPrimarySource
+    source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/translator_kg/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/translator_kg/latest/
   versions:
-  - '2026_03_27'
-  - 423af7989cac
+  - 1.0.4
+  - 1bc59421ea9c
 - category: GraphProduct
   compression: targz
   description: DRKG graph files, including a TSV of triples, embeddings, ID mappings,

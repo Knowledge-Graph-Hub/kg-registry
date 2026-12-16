@@ -14,7 +14,7 @@ contacts:
 - category: Organization
   contact_details:
   - contact_type: url
-    value: http://toxbai.com/
+    value: https://toxbai.com/
   label: Environmental Systems Toxicology (EST) Group, University of Seoul
 creation_date: '2026-10-28T00:00:00Z'
 description: ToxBAI is a desktop application for predicting the toxicity of chemicals
@@ -39,12 +39,12 @@ domains:
 - machine learning
 - information technology
 - chemistry and biochemistry
-homepage_url: http://toxbai.com/
+homepage_url: https://toxbai.com/
 id: toxbai
-last_modified_date: '2026-10-28T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 license:
-  id: http://toxbai.com/
+  id: https://toxbai.com/
   label: Custom (free to use; requires Google sign-in and in-app terms acceptance)
 name: ToxBAI
 products:
@@ -66,7 +66,32 @@ products:
     source: toxcast
   - relation_type: prov:hadPrimarySource
     source: aop-wiki
-  product_url: http://toxbai.com/
+  product_url: https://toxbai.com/
+- category: Product
+  compression: zip
+  description: ToxBAI desktop application for Windows, version 1.0.4, as a zipped
+    installer.
+  format: mixed
+  id: toxbai.app-windows
+  latest_version: 1.0.4
+  name: ToxBAI for Windows
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: toxbai
+  product_file_size: 142032272
+  product_url: https://toxbai.com/downloads/win/ToxBAI%20v1.0.4.zip
+- category: Product
+  description: ToxBAI desktop application for macOS on Apple silicon, version 1.0.4, as
+    a disk image.
+  format: mixed
+  id: toxbai.app-macos
+  latest_version: 1.0.4
+  name: ToxBAI for macOS
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: toxbai
+  product_file_size: 90225592
+  product_url: https://toxbai.com/downloads/mac/ToxBAI-1.0.4-arm64.dmg
 - category: DocumentationProduct
   description: ToxBAI user guide (beta, English), covering installation, sign-in,
     substance entry, model selection, and result review and export.
@@ -77,8 +102,21 @@ products:
   - relation_type: prov:hadPrimarySource
     source: toxbai
   product_file_size: 12208208
-  product_url: http://toxbai.com/downloads/manual/TOXBAI_Userguide_beta_EN.pdf
-version: '1.0'
+  product_url: https://toxbai.com/downloads/manual/TOXBAI_Userguide_beta_EN.pdf
+publications:
+- authors:
+  - Donghyeon Kim
+  - Chaein Chong
+  - Ga-Eul Yang
+  - Hyunwoo Kim
+  - Jinhee Choi
+  doi: 10.1016/j.envint.2026.110556
+  id: https://doi.org/10.1016/j.envint.2026.110556
+  journal: Environment International
+  title: 'Toward NGRA for safer phthalate substitution: An AOP-informed IATA case study integrating
+    AI-based predictions and in vitro NAM evidence for DART prioritization'
+  year: '2026'
+version: 1.0.4
 ---
 # ToxBAI
 
@@ -97,11 +135,12 @@ ToxBAI is developed by the Environmental Systems Toxicology (EST) group at the U
 
 ## Access
 
-- Download the Windows or macOS application from http://toxbai.com/. A Google sign-in and one-time acceptance of the terms are required.
+- Download the Windows or macOS application from https://toxbai.com/. A Google sign-in and one-time acceptance of the terms are required.
 - The user guide is available as a PDF from the same site.
+- The site describes ToxBAI as a beta service that is provided free of charge.
 
 Version 1.0 provides the prediction toolbox; the AOP-based AI and NGRA 1.0 panels are shown as coming-soon placeholders. There is no public API or bulk data download.
 
 ## Citation
 
-A describing manuscript (Kim et al., 2026) is in preparation; no DOI is available yet.
+Kim et al. (2026) in *Environment International*, [doi:10.1016/j.envint.2026.110556](https://doi.org/10.1016/j.envint.2026.110556), applies ToxBAI in a case study. No paper dedicated to describing the application itself was found.

@@ -11,7 +11,7 @@ domains:
 - non-coding RNA
 homepage_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi
 id: snopy
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 name: snOPY
 products:
@@ -43,7 +43,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: snopy
-  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=orthologs
+  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=ortho_table
 - category: GraphicalInterface
   description: Target RNA viewer for exploring modification sites on rRNA and snRNA
     targets
@@ -53,8 +53,8 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: snopy
-  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=target
-- category: ProgrammingInterface
+  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view
+- category: GraphicalInterface
   description: BLAST interface for sequence similarity searches against snoRNA sequences
   format: http
   id: snopy.blast
@@ -62,7 +62,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: snopy
-  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=blast
+  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=blast_form
 - category: Product
   description: Curated snoRNA sequences for box C/D class guiding 2'-O-methylation
   format: http
@@ -118,7 +118,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: snopy
-  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=target
+  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view
 - category: Product
   description: Mapped modification sites on snRNA targets
   format: http
@@ -127,7 +127,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: snopy
-  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=target
+  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view
 - category: Product
   description: Orthologous snoRNA relationships identified through target RNA conservation
   format: http
@@ -136,7 +136,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: snopy
-  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=orthologs
+  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=ortho_table
 - category: DocumentationProduct
   description: About page with database description, methods, and citation information
   format: http
@@ -154,7 +154,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: snopy
-  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=statistics
+  product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi
 - category: GraphicalInterface
   description: Web portal for searching and browsing ncRNA sequences, structures,
     and annotations
@@ -811,15 +811,18 @@ products:
   product_url: https://www.genecards.org/
 publications:
 - authors:
-  - Yoshihama
-  - Nakao
-  - Kenmochi
+  - Maki Yoshihama
+  - Akihiro Nakao
+  - Naoya Kenmochi
   doi: 10.1186/1756-0500-6-426
   id: doi:10.1186/1756-0500-6-426
   journal: BMC Research Notes
   preferred: true
   title: 'snOPY: a small nucleolar RNA orthological gene database'
   year: '2013'
+warnings:
+- The snOPY server did not respond when checked on 2026-12-16, so the links here could not be
+  tested. An archived copy shows the site working on 2026-06-18.
 ---
 # snOPY
 

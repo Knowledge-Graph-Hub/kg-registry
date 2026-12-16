@@ -1,11 +1,17 @@
 ---
 activity_status: inactive
 category: DataSource
+contacts:
+- category: Individual
+  contact_details:
+  - contact_type: url
+    value: https://hadleylab.org/
+  label: Dexter Hadley
 creation_date: '2025-10-30T00:00:00Z'
-description: STARGEO is a gene expression search application that enables researchers
-  to search and analyze gene expression data from the Gene Expression Omnibus (GEO)
-  repository using statistical methods to identify differentially expressed genes
-  and relevant datasets.
+description: STARGEO (Search Tag Analyze Resource for the Gene Expression Omnibus) was
+  a web platform for annotating samples in NCBI GEO and running meta-analyses on them.
+  Its users tagged samples with disease and phenotype labels, and the tagged samples could
+  then be compared across studies. The site is no longer reachable.
 domains:
 - genomics
 - biomedical
@@ -13,127 +19,105 @@ domains:
 homepage_url: https://stargeo.org/
 id: startgeo
 infores_id: startgeo
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
+license:
+  id: https://creativecommons.org/licenses/by/4.0/
+  label: CC BY 4.0
 name: STAR GEO Search Application
 products:
 - category: GraphicalInterface
-  description: Historical STARGEO web application for searching GEO datasets by differential
-    expression signatures
+  description: Former STARGEO web application for tagging GEO samples, browsing sample
+    annotations, and running meta-analyses of tagged samples.
   format: http
   id: startgeo.portal
   name: STARGEO Web Application
   original_source:
   - relation_type: prov:hadPrimarySource
     source: startgeo
+  - relation_type: prov:hadPrimarySource
+    source: gene-expression-omnibus
   product_url: https://stargeo.org/
-  warnings: []
+  warnings:
+  - The site returned HTTP 522 when checked on 2026-12-16, which means its server did
+    not respond.
+- category: ProcessProduct
+  description: Code and notebooks showing access to the STARGEO API. The API itself is
+    no longer reachable.
+  format: python
+  id: startgeo.api-code
+  name: STARGEO API Examples
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: startgeo
+  product_url: https://github.com/iDrDex/star_api
+publications:
+- authors:
+  - Dexter Hadley
+  - James Pan
+  - Osama El-Sayed
+  - Jihad Aljabban
+  - Imad Aljabban
+  - Tej D. Azad
+  - Mohamad O. Hadied
+  - Shuaib Raza
+  - Benjamin Abhishek Rayikanti
+  - Bin Chen
+  - Hyojung Paik
+  - Dvir Aran
+  - Jordan Spatz
+  - Daniel Himmelstein
+  - Maryam Panahiazar
+  - Sanchita Bhattacharya
+  - Marina Sirota
+  - Mark A. Musen
+  - Atul J. Butte
+  doi: 10.1038/sdata.2017.125
+  id: https://doi.org/10.1038/sdata.2017.125
+  journal: Scientific Data
+  preferred: true
+  title: Precision annotation of digital samples in NCBI's gene expression omnibus
+  year: '2017'
 synonyms:
 - STARGEO
+- Search Tag Analyze Resource for GEO
 warnings:
-- The STARGEO homepage (https://stargeo.org/) was unreachable when checked on 2026-07-01, returning HTTP 522 (origin server down) over both http and https including the www host; the resource is marked inactive.
+- The STARGEO site was unreachable when checked on 2026-07-01 and again on 2026-12-16,
+  returning HTTP 522 (server not responding) both times. The resource is marked inactive.
 ---
 # STAR GEO Search Application
 
 ## Overview
 
-STARGEO (Search Tool for Analysis of GEO) is a web-based application designed to search and analyze gene expression data from NCBI's Gene Expression Omnibus (GEO), one of the largest public repositories of genomics data. STARGEO enables researchers to identify datasets containing significant differential expression for genes of interest, facilitating discovery of relevant experimental data and biological insights.
+STARGEO (Search Tag Analyze Resource for the Gene Expression Omnibus) was a web platform for making use of the public gene expression samples in NCBI's Gene Expression Omnibus (GEO). It was created by Dexter Hadley and colleagues.
 
-**Note:** The historical STARGEO site currently returns HTTP 404, so the application should be treated as inactive unless a maintained replacement is identified.
+GEO samples are described in free text, which makes it hard to collect comparable samples across studies. STARGEO addressed this in three steps:
 
-## Key Features
+1. **Search** GEO for studies on a topic.
+2. **Tag** the samples with labels such as disease or control status.
+3. **Analyze** the tagged samples together in a meta-analysis, to find genes that are consistently up- or down-regulated.
 
-### Gene Expression Search
-- **Query by Gene**: Search for datasets where specific genes show differential expression
-- **Statistical Significance**: Identify datasets with significant expression changes
-- **Cross-Dataset Search**: Discover relevant experiments across thousands of GEO datasets
-- **Multiple Gene Queries**: Search for expression patterns of multiple genes simultaneously
+The registry id is spelled `startgeo` to match the Translator identifier `infores:startgeo`. The project's own name is STARGEO.
 
-### Data Integration
-- **GEO Integration**: Direct access to Gene Expression Omnibus metadata and samples
-- **Automated Processing**: Pre-processed gene expression data from GEO Series
-- **Standardized Analysis**: Consistent differential expression analysis across datasets
-- **Dataset Annotations**: Access to experimental condition and sample metadata
+## Content
 
-### Analysis Capabilities
-- **Differential Expression**: Statistical identification of significantly changed genes
-- **Dataset Ranking**: Prioritize datasets by relevance and statistical significance
-- **Expression Visualization**: Graphical representation of gene expression patterns
-- **Sample Comparisons**: Compare expression across experimental conditions
+The last archived copy of the site, from August 2025, listed:
 
-## Use Cases
+- 1,650,605 samples from 46,951 experiments on 3,349 platforms
+- 1,084 tags
+- 3,040,407 sample annotations
+- 763 meta-analyses
 
-### Research Discovery
-- Finding datasets relevant to specific genes or pathways
-- Literature validation through independent datasets
-- Meta-analysis planning and dataset identification
-- Hypothesis generation from expression patterns
+## Status
 
-### Biomarker Discovery
-- Identifying consistent expression changes across studies
-- Validating potential biomarkers in multiple datasets
-- Discovering disease-associated expression signatures
+The site is not reachable. It returned HTTP 522 when checked on 2026-07-01 and 2026-12-16. Copies of the home page are available in the [Internet Archive](https://web.archive.org/web/2025/https://stargeo.org/).
 
-### Target Validation
-- Assessing gene expression changes in disease contexts
-- Exploring therapeutic target expression profiles
-- Identifying relevant experimental models
+## Related Code
 
-## Technical Details
+- [iDrDex/star_api](https://github.com/iDrDex/star_api): access to the STARGEO API
+- [iDrDex/stargeo](https://github.com/iDrDex/stargeo): STARGEO code
+- [dhimmel/stargeo](https://github.com/dhimmel/stargeo): disease expression signatures generated with STARGEO
 
-### Data Sources
-- **Gene Expression Omnibus (GEO)**: Primary data repository
-- **Platform Support**: Multiple microarray and RNA-seq platforms
-- **Dataset Coverage**: Extensive coverage of human, mouse, and other species
-- **Regular Updates**: Integration of new GEO submissions
+## License
 
-### Analytical Methods
-- Statistical differential expression testing
-- Multiple testing correction
-- Expression fold-change calculation
-- P-value and FDR computation
-
-### Access Methods
-- Web-based interface
-- Gene symbol or identifier queries
-- Interactive results browsing
-- Links to original GEO entries
-
-## Applications
-
-### Functional Genomics
-- Gene function investigation
-- Pathway analysis support
-- Expression pattern characterization
-- Biological process exploration
-
-### Translational Research
-- Disease mechanism investigation
-- Drug response profiling
-- Clinical relevance assessment
-- Biomarker development
-
-### Comparative Studies
-- Cross-study validation
-- Expression pattern conservation
-- Species comparison
-- Experimental condition analysis
-
-## Limitations
-
-- **Website Availability**: Service may experience downtime or connectivity issues
-- **Data Currency**: Depends on GEO update frequency
-- **Platform Coverage**: May not include all GEO datasets or platforms
-- **Analysis Scope**: Limited to differential expression analysis
-
-## Information Resource ID
-
-This resource has the Information Resource identifier: `infores:startgeo`
-
-## Related Resources
-
-- **GEO**: https://www.ncbi.nlm.nih.gov/geo/ - Gene Expression Omnibus
-- **GEO2R**: https://www.ncbi.nlm.nih.gov/geo/geo2r/ - GEO's built-in analysis tool
-- **ArrayExpress**: https://www.ebi.ac.uk/biostudies/arrayexpress - EBI gene expression repository
-
-For more information, visit http://stargeo.org/ (when available).
+The site stated that its content was available under CC BY 4.0.

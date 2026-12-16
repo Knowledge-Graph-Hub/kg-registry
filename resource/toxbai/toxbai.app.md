@@ -17,6 +17,6 @@ original_source:
   source: toxcast
 - relation_type: prov:hadPrimarySource
   source: aop-wiki
-product_url: http://toxbai.com/
+product_url: https://toxbai.com/
 layout: product_detail
 ---

@@ -5,35 +5,79 @@ contacts:
   - category: Organization
     contact_details:
       - contact_type: url
-        value: https://doi.org/10.1080/13506129.2019.1603143
-    label: Iconomidou Lab, National and Kapodistrian University of Athens
+        value: http://biophysics.biol.uoa.gr
+    label: Biophysics and Bioinformatics Laboratory, Department of Biology, National and Kapodistrian University of Athens
 creation_date: '2025-10-30T00:00:00Z'
-description: The Amyloidoses Collection (AmyCo) database contains manually curated data from biomedical literature on amyloidoses and other diseases related to amyloid deposition. It classifies 75 diseases and provides disease-gene associations. The resource is no longer independently accessible but is integrated into the DISEASES database.
+description: The Amyloidoses Collection (AmyCo) is a manually curated database of amyloidoses and other diseases related to amyloid deposition. It describes 75 diseases and 83 amyloidogenic proteins, with links to ICD-10, MeSH, OMIM, PubMed, AmyPro, and UniProtKB. The home page is still online, but its search, browse, and download pages are not.
 domains:
   - biomedical
   - clinical
   - rare disease
 id: amyco
 infores_id: amyco
-last_modified_date: '2026-12-08T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 name: The Amyloidoses Collection (AmyCo) Database
-homepage_url: https://github.com/NCATSTranslator/Translator-All/wiki/AmyCo
+homepage_url: http://bioinformatics.biol.uoa.gr/amyco/
 synonyms:
   - AmyCo
 products:
-  - id: amyco.annotations
+  - category: Product
+    description: Manually curated disease-protein associations and annotations for
+      amyloidoses and amyloid deposition-related diseases extracted from biomedical
+      literature.
+    format: http
+    id: amyco.annotations
+    latest_version: '1.1'
     name: AmyCo Curated Annotations
-    description: Manually curated disease-gene associations and annotations for amyloidoses and amyloid deposition-related diseases extracted from biomedical literature.
-    category: Product
     original_source:
-      - source: pubmed
-        relation_type: prov:hadPrimarySource
-      - source: amyco
-        relation_type: prov:hadPrimarySource
+    - relation_type: prov:hadPrimarySource
+      source: pubmed
+    - relation_type: prov:hadPrimarySource
+      source: amyco
+    product_url: http://bioinformatics.biol.uoa.gr/amyco/
     secondary_source:
-      - source: diseases
-        relation_type: prov:wasInfluencedBy
+    - relation_type: prov:used
+      source: icd10
+    - relation_type: prov:used
+      source: mesh
+    - relation_type: prov:used
+      source: omim
+    - relation_type: prov:used
+      source: uniprot
+    - relation_type: prov:used
+      source: amypro
+    warnings:
+    - The home page loads, but the search, browse, manual, and download pages returned
+      HTTP 404 when checked on 2026-12-16.
+  - category: Product
+    description: Disease-gene associations from manually curated knowledge channel with
+      evidence types and confidence scores (full dataset)
+    format: tsv
+    id: diseases.knowledge-full
+    name: Knowledge Channel (Full)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: diseases
+    product_file_size: 6883980
+    product_url: https://download.jensenlab.org/human_disease_knowledge_full.tsv
+    secondary_source:
+    - relation_type: prov:wasDerivedFrom
+      source: amyco
+  - category: Product
+    description: Disease-gene associations from manually curated knowledge channel with
+      evidence types and confidence scores (filtered non-redundant)
+    format: tsv
+    id: diseases.knowledge-filtered
+    name: Knowledge Channel (Filtered)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: diseases
+    product_file_size: 602129
+    product_url: https://download.jensenlab.org/human_disease_knowledge_filtered.tsv
+    secondary_source:
+    - relation_type: prov:wasDerivedFrom
+      source: amyco
 publications:
   - authors:
       - Nastou KC
@@ -48,6 +92,9 @@ publications:
     year: '2019'
 taxon:
   - NCBITaxon:9606
+version: '1.1'
+warnings:
+  - Only the AmyCo home page was reachable when checked on 2026-12-16. Its search, browse, manual, and download pages returned HTTP 404.
 ---
 
 # The Amyloidoses Collection (AmyCo) Database
@@ -93,9 +140,9 @@ AmyCo data has been integrated into the [DISEASES database](https://diseases.jen
 
 ## Current Status
 
-The AmyCo database is not directly accessible as an independent resource as of 2025 (previously at `http://bioinformatics.biol.uoa.gr/amyco`). Its manually curated content has been incorporated into downstream resources, particularly the DISEASES database which provides weekly updated disease-gene associations.
+The AmyCo home page is online at <http://bioinformatics.biol.uoa.gr/amyco/>. It describes version 1.1, released on 2 November 2018. The search, browse, manual, and download pages linked from it returned HTTP 404 when checked on 2026-12-16, so the curated entries cannot be read there.
 
-The Translator All Knowledge Provider Wiki page serves as the primary reference for this resource within the NCATS Biomedical Data Translator ecosystem.
+Many of the associations can still be obtained from DISEASES. Its full knowledge-channel file listed 4,553 rows with AmyCo as their source on 2026-12-16.
 
 ## References
 
@@ -103,6 +150,7 @@ The Translator All Knowledge Provider Wiki page serves as the primary reference 
 
 ## Related Resources
 
+- **[AmyPro](../amypro/amypro.html)**: proteins with validated amyloidogenic regions, linked from AmyCo entries
 - **DISEASES**: Weekly updated database integrating AmyCo data with other disease-gene association sources
 - **NCATS Translator**: Biomedical Data Translator project where AmyCo is registered as an information resource
 

@@ -2,17 +2,17 @@
 category: GraphProduct
 compatibility:
 - standard: biolink
-  version: 4.3.6
-description: KGX JSONL graph package for Pathbank distributed via the NCATS Translator
-  release site (release 2026_03_27; build pathbank_2019-09-13_4589e2d2_2025sep1_4.3.6;
-  source version 2019-09-13; Biolink 4.3.6; Node Normalizer 2025sep1).
+  version: 4.4.4
+description: KGX JSONL graph package for PathBank distributed via the NCATS Translator
+  release site (release 1.0.2; source version 2019-09-13; Biolink 4.4.4; Node Normalizer
+  data 2025sep1).
 edge_count: 1465291
 format: kgx-jsonl
 id: translator.pathbank.graph
-latest_version: '2026_03_27'
+latest_version: 1.0.2
 license:
-  id: https://opensource.org/license/mit/
-  label: MIT
+  id: https://opendatacommons.org/licenses/odbl/
+  label: Open Database License (ODbL)
 name: Translator PathBank KGX Graph
 node_count: 33443
 original_source:
@@ -22,9 +22,9 @@ original_source:
   source: translator
 - relation_type: prov:wasInfluencedBy
   source: node-normalizer
-product_url: https://kgx-storage.rtx.ai/releases/pathbank/latest/
+product_url: https://kgx-storage.ci.transltr.io/releases/pathbank/latest/
 versions:
-- '2026_03_27'
-- pathbank_2019-09-13_4589e2d2_2025sep1_4.3.6
+- 1.0.2
+- pathbank_2019-09-13_61b2b8bc_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 layout: product_detail
 ---

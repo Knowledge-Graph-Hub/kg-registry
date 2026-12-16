@@ -2,19 +2,16 @@
 category: GraphProduct
 compatibility:
 - standard: biolink
-  version: 4.3.6
+  version: 4.4.4
 description: KGX JSONL graph package for HPOA distributed via the NCATS Translator
-  release site (release 2026_03_06; build hpoa_2026-02-16_e80fcfa7_2025sep1_4.3.6;
-  source version 2026-02-16; Biolink 4.3.6; Node Normalizer 2025sep1).
-edge_count: 590588
+  release site (release 1.0.2; source version 2026-09-01; Biolink 4.4.4; Node Normalizer
+  data 2025sep1).
+edge_count: 596159
 format: kgx-jsonl
 id: translator.hpoa.graph
-latest_version: '2026_03_06'
-license:
-  id: https://opensource.org/license/mit/
-  label: MIT
+latest_version: 1.0.2
 name: Translator HPOA KGX Graph
-node_count: 27173
+node_count: 27130
 original_source:
 - relation_type: prov:hadPrimarySource
   source: hp
@@ -22,9 +19,9 @@ original_source:
   source: translator
 - relation_type: prov:wasInfluencedBy
   source: node-normalizer
-product_url: https://kgx-storage.rtx.ai/releases/hpoa/latest/
+product_url: https://kgx-storage.ci.transltr.io/releases/hpoa/latest/
 versions:
-- '2026_03_06'
-- hpoa_2026-02-16_e80fcfa7_2025sep1_4.3.6
+- 1.0.2
+- hpoa_2026-09-01_08ab6c0c_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 layout: product_detail
 ---

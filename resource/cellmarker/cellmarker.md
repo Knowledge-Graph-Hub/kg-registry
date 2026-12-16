@@ -5,19 +5,24 @@ contacts:
 - category: Individual
   contact_details:
   - contact_type: email
-    value: xiaoyun@ems.hrbmu.edu.cn
-  label: Yun Xiao
+    value: zhangyp@hrbmu.edu.cn
+  label: Yunpeng Zhang
+- category: Individual
+  contact_details:
+  - contact_type: email
+    value: lixia@hrbmu.edu.cn
+  label: Xia Li
 - category: Organization
   contact_details:
   - contact_type: url
     value: https://bio-bigdata.hrbmu.edu.cn/CellMarker/
   label: College of Bioinformatics Science and Technology, Harbin Medical University
 creation_date: '2025-07-20T00:00:00Z'
-description: CellMarker is a comprehensive and accurate resource of cell markers for
-  various cell types in tissues of human and mouse. CellMarker 2.0 provides a manually
-  curated collection of 26,915 markers across 2,578 cell types and 656 tissues, resulting
-  in 83,361 tissue-cell type-marker entries, and includes integrated web tools for
-  single-cell data analysis.
+description: CellMarker is a manually curated resource of cell markers for human and
+  mouse tissues. CellMarker 3.0 covers 90,955 markers for 4,455 cell types in 930 tissues,
+  in 1,329,284 tissue-cell type-marker entries. It adds markers computed from single-cell
+  data by six algorithms, along with web tools for single-cell and spatial transcriptomics
+  analysis.
 domains:
 - biomedical
 - genomics
@@ -27,62 +32,147 @@ domains:
 homepage_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/
 id: cellmarker
 infores_id: cellmarker
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 name: CellMarker
 products:
 - category: Product
-  description: Human CellMarker 2.0 marker dataset in spreadsheet format
-  format: mixed
+  compression: zip
+  description: CellMarker 3.0 markers for human tissues, as a tab-delimited text file.
+    Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed,
+    and GEO.
+  format: tsv
   id: cellmarker.human
+  latest_version: '3.0'
   name: Human Cell Markers
   original_source:
   - relation_type: prov:hadPrimarySource
     source: cellmarker
-  product_file_size: 7982475
-  product_url: http://117.50.127.228/CellMarker/CellMarker_download_files/file/Cell_marker_Human.xlsx
+  product_file_size: 48740702
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/human_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
 - category: Product
-  description: Mouse CellMarker 2.0 marker dataset in spreadsheet format
-  format: mixed
+  compression: zip
+  description: CellMarker 3.0 markers for mouse tissues, as a tab-delimited text file.
+    Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed,
+    and GEO.
+  format: tsv
   id: cellmarker.mouse
+  latest_version: '3.0'
   name: Mouse Cell Markers
   original_source:
   - relation_type: prov:hadPrimarySource
     source: cellmarker
-  product_file_size: 3740448
-  product_url: http://117.50.127.228/CellMarker/CellMarker_download_files/file/Cell_marker_Mouse.xlsx
+  product_file_size: 23071482
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/mouse_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
 - category: Product
-  description: CellMarker 2.0 marker dataset derived from single-cell sequencing studies
-    in human and mouse
-  format: mixed
+  compression: zip
+  description: CellMarker 3.0 markers derived from single-cell sequencing studies in
+    human and mouse, as a tab-delimited text file. Markers are cross-referenced to
+    Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed, and GEO.
+  format: tsv
   id: cellmarker.singlecell
+  latest_version: '3.0'
   name: Single Cell Markers
   original_source:
   - relation_type: prov:hadPrimarySource
     source: cellmarker
-  product_file_size: 6005874
-  product_url: http://117.50.127.228/CellMarker/CellMarker_download_files/file/Cell_marker_Seq.xlsx
+  product_file_size: 12101501
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/single_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
 - category: Product
-  description: Combined CellMarker 2.0 marker dataset for human and mouse in spreadsheet
-    format
-  format: mixed
+  compression: zip
+  description: Combined CellMarker 3.0 markers for human and mouse, as a tab-delimited
+    text file. Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene,
+    UniProt, PubMed, and GEO.
+  format: tsv
   id: cellmarker.all
+  latest_version: '3.0'
   name: All Cell Markers
   original_source:
   - relation_type: prov:hadPrimarySource
     source: cellmarker
-  product_file_size: 10010437
-  product_url: http://117.50.127.228/CellMarker/CellMarker_download_files/file/Cell_marker_All.xlsx
-- category: GraphicalInterface
-  description: CellMarker 2.0 annotation tool for assigning cell types using curated
-    marker genes
-  format: http
-  id: cellmarker.act
-  name: Cell Annotation Tool
+  product_file_size: 71844168
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/all_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  compression: zip
+  description: CellMarker 3.0 markers computed from single-cell data by six algorithms
+    (Spapros, Seurat FindAllMarkers, SEMITONES, Cepo, CelliD, and COSG), as a
+    tab-delimited text file.
+  format: tsv
+  id: cellmarker.computational
+  latest_version: '3.0'
+  name: Computational Cell Markers
   original_source:
   - relation_type: prov:hadPrimarySource
     source: cellmarker
-  product_url: http://117.50.127.228/CellMarker/CellMarker_annotation.jsp
+  product_file_size: 65182361
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/method_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: GraphicalInterface
+  description: CellMarker 3.0 web tools for cell annotation, clustering, malignancy,
+    differentiation, feature inspection, and cell communication, plus expression and
+    chat tools for spatial transcriptomics. The tools are opened from the menu on the
+    CellMarker home page.
+  format: http
+  id: cellmarker.act
+  name: CellMarker Web Tools
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/
 - category: ProcessProduct
   description: INDRA CoGEx is a graph database integrating causal relations, ontological
     relations, properties, and data, assembled at scale automatically from the scientific
@@ -556,6 +646,31 @@ products:
   product_url: https://maayanlab.cloud/Enrichr/#libraries
 publications:
 - authors:
+  - Congxue Hu
+  - Tengyue Li
+  - Minghui Zhu
+  - Liyuan Li
+  - Bolin Ren
+  - Kuan Yang
+  - Zhenzhen Wang
+  - Maohao Li
+  - Baobin Qi
+  - Yongjin Long
+  - Na Lv
+  - Xiaoxu Yang
+  - Rui Fu
+  - Jing Bai
+  - Xia Li
+  - Yunpeng Zhang
+  doi: 10.1093/nar/gkag1040
+  id: doi:10.1093/nar/gkag1040
+  journal: Nucleic Acids Research
+  preferred: true
+  title: 'CellMarker 3.0: an updated resource of manually curated and computationally predicted
+    cell markers in human/mouse and interactive web tools for single-cell and spatial
+    transcriptomics analysis'
+  year: '2026'
+- authors:
   - Hu C
   - Li T
   - Xu Y
@@ -571,7 +686,6 @@ publications:
   doi: 10.1093/nar/gkac947
   id: doi:10.1093/nar/gkac947
   journal: Nucleic Acids Research
-  preferred: true
   title: 'CellMarker 2.0: an updated database of manually curated cell markers in
     human/mouse and web tools based on scRNA-seq data'
   year: '2023'
@@ -602,30 +716,35 @@ rrid: SCR_018503
 taxon:
 - NCBITaxon:9606
 - NCBITaxon:10090
+version: '3.0'
 ---
 # CellMarker
 
-CellMarker is a curated resource of marker genes for cell types across human and mouse tissues. The current CellMarker 2.0 release expands the original database and adds integrated web tools for single-cell analysis workflows.
+CellMarker is a curated resource of marker genes for cell types across human and mouse tissues. It is developed at Harbin Medical University.
 
 ## Overview
 
-CellMarker 2.0 reports:
-- 26,915 cell markers
-- 2,578 cell types
-- 656 tissues
-- 83,361 tissue-cell type-marker entries
+CellMarker 3.0 reports:
+- 90,955 cell markers
+- 4,455 cell types
+- 930 tissues
+- 1,329,284 tissue-cell type-marker entries
 
-The database provides browsing, search, download, and analysis interfaces for markers of diverse cell types from different tissues. It also captures sequencing technology, marker type, and related metadata for each curated entry.
+For comparison, CellMarker 2.0 reported 26,915 markers, 2,578 cell types, 656 tissues, and 83,361 entries.
+
+Much of the growth comes from markers computed from single-cell data. Version 3.0 runs six algorithms for this: Spapros, Seurat FindAllMarkers, SEMITONES, Cepo, CelliD, and COSG. These computed markers can be downloaded separately.
 
 ## Features
 
 Users can:
-- Browse cell markers in different cells of different tissues in human and mouse
-- Retrieve cell markers of particular cell types in any tissues of interest
-- Obtain prevalence of cell markers in each cell type through statistical graphs
-- Download cell markers of diverse cell types of different tissues
-- Submit data to CellMarker
+- Search and browse markers by tissue and cell type
+- Download markers for human, mouse, single-cell studies, or all of them together
+- Follow cross-references to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed, and GEO
+- Run web tools for cell annotation, clustering, malignancy, differentiation, feature inspection, and cell communication
+- Explore spatial transcriptomics data with the Spatial Expression and Spatial Chat tools
 
-## CellMarker 2.0 Web Tools
+## Access
 
-CellMarker 2.0 includes integrated tools for cell annotation, clustering, malignancy analysis, differentiation, feature inspection, and cell-cell communication analysis based on single-cell datasets and the curated CellMarker resource.
+Each download is a zip archive that holds one tab-delimited text file. The files were generated in July 2026.
+
+Older links to the CellMarker 2.0 host at `117.50.127.228` did not respond when checked on 2026-12-16. Use the links on this page instead.

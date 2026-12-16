@@ -2,19 +2,16 @@
 category: GraphProduct
 compatibility:
 - standard: biolink
-  version: 4.3.6
+  version: 4.4.4
 description: KGX JSONL graph package for TMKP distributed via the NCATS Translator
-  release site (release 2026_03_06; build tmkp_tmkp-2023-03-05_6dadae40_2025sep1_4.3.6;
-  source version tmkp-2023-03-05; Biolink 4.3.6; Node Normalizer 2025sep1).
-edge_count: 1861988
+  release site (release 1.0.2; source version tmkp-2024-09-07; Biolink 4.4.4; Node
+  Normalizer data 2025sep1).
+edge_count: 1380821
 format: kgx-jsonl
 id: translator.tmkp.graph
-latest_version: '2026_03_06'
-license:
-  id: https://opensource.org/license/mit/
-  label: MIT
+latest_version: 1.0.2
 name: Translator TMKP KGX Graph
-node_count: 32276
+node_count: 31884
 original_source:
 - relation_type: prov:hadPrimarySource
   source: text-mining-kp
@@ -22,9 +19,9 @@ original_source:
   source: translator
 - relation_type: prov:wasInfluencedBy
   source: node-normalizer
-product_url: https://kgx-storage.rtx.ai/releases/tmkp/latest/
+product_url: https://kgx-storage.ci.transltr.io/releases/tmkp/latest/
 versions:
-- '2026_03_06'
-- tmkp_tmkp-2023-03-05_6dadae40_2025sep1_4.3.6
+- 1.0.2
+- tmkp_tmkp-2024-09-07_debfa247_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 layout: product_detail
 ---

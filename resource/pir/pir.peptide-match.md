@@ -12,6 +12,6 @@ original_source:
   source: uniprot
 product_url: https://proteininformationresource.org/peptidematch/
 warnings:
-- The service returned HTTP 503 when checked on 2026-11-24.
+- The service returned HTTP 503 when checked on 2026-12-16.
 layout: product_detail
 ---

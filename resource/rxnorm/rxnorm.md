@@ -270,6 +270,9 @@ products:
     source: dailymed
   - relation_type: prov:wasInformedBy
     source: rxnorm
+  warnings:
+  - The medic repository returned HTTP 404 when checked on 2026-12-16, so this link
+    no longer works.
 - category: Product
   description: Stringent drug list CSV from the medic v1.0.1 release
   format: csv
@@ -286,6 +289,9 @@ products:
     source: dailymed
   - relation_type: prov:wasInformedBy
     source: rxnorm
+  warnings:
+  - The medic repository returned HTTP 404 when checked on 2026-12-16, so this link
+    no longer works.
 - category: Product
   description: Pipe-delimited structured LabeledIn results (September 2014 release),
     with one row per annotated drug label giving the DailyMed SPL Set ID, UMLS CUIs

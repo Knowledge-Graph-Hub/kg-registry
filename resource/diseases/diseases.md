@@ -25,7 +25,7 @@ domains:
 homepage_url: https://diseases.jensenlab.org/
 id: diseases
 infores_id: diseases
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -75,6 +75,9 @@ products:
     source: diseases
   product_file_size: 6883980
   product_url: https://download.jensenlab.org/human_disease_knowledge_full.tsv
+  secondary_source:
+  - relation_type: prov:wasDerivedFrom
+    source: amyco
 - category: Product
   description: Disease-gene associations from manually curated knowledge channel with
     evidence types and confidence scores (filtered non-redundant)
@@ -86,6 +89,9 @@ products:
     source: diseases
   product_file_size: 602129
   product_url: https://download.jensenlab.org/human_disease_knowledge_filtered.tsv
+  secondary_source:
+  - relation_type: prov:wasDerivedFrom
+    source: amyco
 - category: Product
   description: Disease-gene associations from experimental data channel including
     cancer mutations and GWAS with source scores and confidence scores (full dataset)
@@ -416,35 +422,22 @@ products:
   - relation_type: prov:hadPrimarySource
     source: wikipathways
   product_url: https://spoke.ucsf.edu/data-tools
-- category: Product
-  description: Manually curated disease-gene associations and annotations for amyloidoses
-    and amyloid deposition-related diseases extracted from biomedical literature.
-  id: amyco.annotations
-  name: AmyCo Curated Annotations
-  original_source:
-  - relation_type: prov:hadPrimarySource
-    source: pubmed
-  - relation_type: prov:hadPrimarySource
-    source: amyco
-  secondary_source:
-  - relation_type: prov:wasInfluencedBy
-    source: diseases
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for DISEASES distributed via the NCATS Translator
-    release site (release 2026_03_19; build diseases_2026_03_17_d92e2cc6_2025sep1_4.3.6;
-    source version 2026_03_17; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 270546
+    release site (release 1.0.5; source version 2026_10_16; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 3912
   format: kgx-jsonl
   id: translator.diseases.graph
-  latest_version: '2026_03_19'
+  latest_version: 1.0.5
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/licenses/by/4.0/
+    label: CC BY 4.0
   name: Translator DISEASES KGX Graph
-  node_count: 22024
+  node_count: 3577
   original_source:
   - relation_type: prov:hadPrimarySource
     source: diseases
@@ -452,10 +445,10 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/diseases/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/diseases/latest/
   versions:
-  - '2026_03_19'
-  - diseases_2026_03_17_d92e2cc6_2025sep1_4.3.6
+  - 1.0.5
+  - diseases_2026_10_16_ff4356ff_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compression: gzip
   description: protein network data (full network, scored links between proteins)
@@ -1154,19 +1147,15 @@ products:
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
-  description: Aggregated KGX JSONL graph package combining 29 Translator release
-    sources (release 2026_03_27; build 423af7989cac; Biolink 4.3.6; Node Normalizer
-    2025sep1).
-  edge_count: 29243943
+    version: 4.4.4
+  description: Aggregated KGX JSONL graph package combining 29 Translator release sources
+    (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1).
+  edge_count: 28935121
   format: kgx-jsonl
   id: translator.translator_kg.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.4
   name: Translator Aggregate KGX Graph
-  node_count: 1696790
+  node_count: 1791278
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -1183,15 +1172,15 @@ products:
   - relation_type: prov:hadPrimarySource
     source: ctkp
   - relation_type: prov:hadPrimarySource
+    source: drug-approvals-kp
+  - relation_type: prov:hadPrimarySource
     source: dgidb
   - relation_type: prov:hadPrimarySource
     source: diseases
   - relation_type: prov:hadPrimarySource
-    source: drug-approvals-kp
+    source: repohub
   - relation_type: prov:hadPrimarySource
     source: drugcentral
-  - relation_type: prov:hadPrimarySource
-    source: repohub
   - relation_type: prov:hadPrimarySource
     source: gene2phenotype
   - relation_type: prov:hadPrimarySource
@@ -1223,17 +1212,17 @@ products:
   - relation_type: prov:hadPrimarySource
     source: text-mining-kp
   - relation_type: prov:hadPrimarySource
-    source: translator
-  - relation_type: prov:hadPrimarySource
     source: ttd
   - relation_type: prov:hadPrimarySource
     source: ubergraph
+  - relation_type: prov:hadPrimarySource
+    source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/translator_kg/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/translator_kg/latest/
   versions:
-  - '2026_03_27'
-  - 423af7989cac
+  - 1.0.4
+  - 1bc59421ea9c
 - category: GraphProduct
   compression: zip
   description: PharMeBINet V3 JSON release (Zenodo version published July 9, 2026;
@@ -3036,6 +3025,72 @@ products:
   - relation_type: prov:hadPrimarySource
     source: pubtator
   product_url: https://pharos.nih.gov/graphql
+- category: GraphProduct
+  compatibility:
+  - standard: biolink
+    version: 4.4.4
+  description: Aggregated KGX JSONL graph package combining 22 Translator release sources,
+    leaving out sources with restrictive licenses (release 1.0.4; Biolink 4.4.4; Node
+    Normalizer data 2025sep1).
+  edge_count: 19778056
+  format: kgx-jsonl
+  id: translator.translator_kg_open.graph
+  latest_version: 1.0.4
+  name: Translator Open Aggregate KGX Graph
+  node_count: 1694033
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: alliance
+  - relation_type: prov:hadPrimarySource
+    source: bgee
+  - relation_type: prov:hadPrimarySource
+    source: bindingdb
+  - relation_type: prov:hadPrimarySource
+    source: chembl
+  - relation_type: prov:hadPrimarySource
+    source: cohd
+  - relation_type: prov:hadPrimarySource
+    source: ctkp
+  - relation_type: prov:hadPrimarySource
+    source: drug-approvals-kp
+  - relation_type: prov:hadPrimarySource
+    source: diseases
+  - relation_type: prov:hadPrimarySource
+    source: repohub
+  - relation_type: prov:hadPrimarySource
+    source: drugcentral
+  - relation_type: prov:hadPrimarySource
+    source: gene2phenotype
+  - relation_type: prov:hadPrimarySource
+    source: genetics-kp
+  - relation_type: prov:hadPrimarySource
+    source: go-cam
+  - relation_type: prov:hadPrimarySource
+    source: goa
+  - relation_type: prov:hadPrimarySource
+    source: gtopdb
+  - relation_type: prov:hadPrimarySource
+    source: icees-kg
+  - relation_type: prov:hadPrimarySource
+    source: intact
+  - relation_type: prov:hadPrimarySource
+    source: ncbigene
+  - relation_type: prov:hadPrimarySource
+    source: panther
+  - relation_type: prov:hadPrimarySource
+    source: sider
+  - relation_type: prov:hadPrimarySource
+    source: signor
+  - relation_type: prov:hadPrimarySource
+    source: ubergraph
+  - relation_type: prov:hadPrimarySource
+    source: translator
+  - relation_type: prov:wasInfluencedBy
+    source: node-normalizer
+  product_url: https://kgx-storage.ci.transltr.io/releases/translator_kg_open/latest/
+  versions:
+  - 1.0.4
+  - 102050731dd0
 publications:
 - authors:
   - Wright AJ

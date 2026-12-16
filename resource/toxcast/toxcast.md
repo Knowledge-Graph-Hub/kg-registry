@@ -157,7 +157,7 @@ products:
         source: toxcast
       - relation_type: prov:hadPrimarySource
         source: aop-wiki
-    product_url: http://toxbai.com/
+    product_url: https://toxbai.com/
   - category: GraphicalInterface
     description: NICE Search, the interactive query interface for exploring curated chemical, in vitro and high-throughput screening, physicochemical, and reference in vivo toxicity data by chemical, assay, endpoint, and mechanistic target, with filtering and export.
     format: http

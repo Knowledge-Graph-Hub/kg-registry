@@ -1,68 +1,79 @@
 ---
 activity_status: inactive
 category: DataSource
-creation_date: '2010-11-25T00:00:00Z'
-description: A reference database for long noncoding RNAs (lncRNAs) that have been shown to have, or be associated with, biological functions in eukaryotes. Contained over 150 lncRNAs from around 60 different species with comprehensive annotations including sequences, structural information, genomic context, expression, subcellular localization, conservation, and functional evidence.
+creation_date: '2025-09-09T00:00:00Z'
+description: A former reference database for long noncoding RNAs (lncRNAs) with reported biological functions in eukaryotes. Version 2.0 held 287 lncRNAs curated from the literature, with sequences, structural information, genomic context, expression, subcellular localization, conservation, and functional evidence. The website is gone and its address now leads to an unrelated site.
 domains:
   - genomics
   - non-coding RNA
-homepage_url: http://www.lncrnadb.org/
+homepage_url: https://web.archive.org/web/20180105123026/http://lncrnadb.org/
 id: lncrnadb
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 name: lncRNAdb
 products:
   - category: GraphicalInterface
-    description: Main web portal for searching and browsing long noncoding RNAs by name, sequence, species, or annotations
+    description: Archived home page (Internet Archive Wayback Machine) of the former web portal for searching and browsing long noncoding RNAs by name, sequence, species, or annotations
     format: http
     id: lncrnadb.portal
     name: lncRNAdb Portal
-    product_url: http://www.lncrnadb.org/
+    product_url: https://web.archive.org/web/20180105123026/http://lncrnadb.org/
     original_source:
       - source: lncrnadb
         relation_type: prov:hadPrimarySource
   - category: GraphicalInterface
-    description: Search interface supporting queries by lncRNA name or alias, nucleotide sequence string, species, annotation status, and full-text search
+    description: Former search interface supporting queries by lncRNA name or alias, nucleotide sequence string, species, annotation status, and full-text search
     format: http
     id: lncrnadb.search
     name: Search Interface
-    product_url: http://www.lncrnadb.org/
     original_source:
       - source: lncrnadb
         relation_type: prov:hadPrimarySource
+    warnings:
+      - The lncRNAdb address now leads to an unrelated website. It was checked on 2026-12-16.
   - category: Product
-    description: Tab-delimited file download of search results
+    description: Former tab-delimited file download of search results
     format: tsv
     id: lncrnadb.export
     name: Export Results
-    product_url: http://www.lncrnadb.org/
     original_source:
       - source: lncrnadb
         relation_type: prov:hadPrimarySource
+    warnings:
+      - The lncRNAdb address now leads to an unrelated website. It was checked on 2026-12-16.
   - category: GraphicalInterface
-    description: Integration with UCSC Genome Browser for genomic context visualization
+    description: Former integration with UCSC Genome Browser for genomic context visualization
     format: http
     id: lncrnadb.ucsc-integration
     name: UCSC Genome Browser Integration
     original_source:
       - source: lncrnadb
         relation_type: prov:hadPrimarySource
+    secondary_source:
+      - source: ucsc
+        relation_type: prov:used
+    warnings:
+      - The lncRNAdb address now leads to an unrelated website. It was checked on 2026-12-16.
   - category: GraphicalInterface
-    description: Integration with Noncoding RNA Expression Database (NRED) for expression information from various sources
+    description: Former integration with Noncoding RNA Expression Database (NRED) for expression information from various sources
     format: http
     id: lncrnadb.nred-integration
     name: NRED Integration
     original_source:
       - source: lncrnadb
         relation_type: prov:hadPrimarySource
+    warnings:
+      - The lncRNAdb address now leads to an unrelated website. It was checked on 2026-12-16.
   - category: DocumentationProduct
-    description: User submission interface for adding new entries and updating existing data with published information
+    description: Former user submission interface for adding new entries and updating existing data with published information
     format: http
     id: lncrnadb.submit
     name: User Submission System
     original_source:
       - source: lncrnadb
         relation_type: prov:hadPrimarySource
+    warnings:
+      - The lncRNAdb address now leads to an unrelated website. It was checked on 2026-12-16.
   - category: GraphicalInterface
     description: Web portal for searching and browsing ncRNA sequences, structures, and annotations
     format: http
@@ -453,6 +464,22 @@ products:
     product_url: https://rnacentral.org/help/public-database
 publications:
 - authors:
+  - Xiu Cheng Quek
+  - Daniel W. Thomson
+  - Jesper L.V. Maag
+  - Nenad Bartonicek
+  - Bethany Signal
+  - Michael B. Clark
+  - Brian S. Gloss
+  - Marcel E. Dinger
+  doi: 10.1093/nar/gku988
+  id: https://doi.org/10.1093/nar/gku988
+  journal: Nucleic Acids Research
+  preferred: true
+  title: 'lncRNAdb v2.0: expanding the reference database for functional long noncoding
+    RNAs'
+  year: '2015'
+- authors:
   - Paulo P Amaral
   - Michael B Clark
   - Dennis K Gascoigne
@@ -461,23 +488,31 @@ publications:
   doi: 10.1093/nar/gkq1138
   id: https://doi.org/10.1093/nar/gkq1138
   journal: Nucleic Acids Research
-  preferred: true
   title: 'lncRNAdb: a reference database for long noncoding RNAs'
   year: '2011'
 rrid: SCR_015491
 warnings:
-  - This database is no longer active and the website is no longer accessible.
+  - This database is no longer active. When checked on 2026-12-16, lncrnadb.com did not resolve and lncrnadb.org led to an unrelated website. Do not use links to either address.
 taxon:
   - NCBITaxon:2759
+version: '2.0'
 ---
 
 # lncRNAdb
 
 lncRNAdb was a comprehensive reference database for long noncoding RNAs (lncRNAs) that have been shown to have, or be associated with, biological functions in eukaryotes. The database was developed to enable systematic compilation and updating of information about lncRNAs in response to the rapid increase in their identification and characterization across multiple species.
 
+## Status
+
+The database is no longer online. Its former address now leads to an unrelated website. An [archived copy of the home page](https://web.archive.org/web/20180105123026/http://lncrnadb.org/) from January 2018 is available, but searches do not work there.
+
+## Version 2.0
+
+Version 2.0 was published in 2015 by the Garvan Institute of Medical Research. It held 287 lncRNAs curated from the literature, and added a BLAST search, a REST API, and expression data from the Illumina Body Atlas. The sections below describe the first version unless they say otherwise.
+
 ## Database Contents
 
-The database contained over 150 lncRNAs identified from the literature in around 60 different species. Each entry included a comprehensive range of available information about the RNA, including:
+The first version of the database contained over 150 lncRNAs identified from the literature in around 60 different species. Each entry included a comprehensive range of available information about the RNA, including:
 
 - **Sequences and Structural Information**: Complete sequence data and structural annotations
 - **Genomic Context**: Chromosomal location and genomic coordinates with hyperlinks to UCSC Genome Browser

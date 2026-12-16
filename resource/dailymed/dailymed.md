@@ -164,7 +164,7 @@ products:
   - relation_type: prov:wasInformedBy
     source: umls
 - category: ProcessProduct
-  description: Active GitHub repository for MeDI/medic medicines, diseases, indications,
+  description: Former GitHub repository for MeDI/medic medicines, diseases, indications,
     and contraindications data and processing code
   format: http
   id: medi.github
@@ -178,6 +178,9 @@ products:
     source: dailymed
   - relation_type: prov:wasInformedBy
     source: mondo
+  warnings:
+  - The medic repository returned HTTP 404 when checked on 2026-12-16, so this link
+    no longer works.
 - category: Product
   description: Matrix indication list spreadsheet from the medic v1.0.1 release
   format: xlsx
@@ -194,6 +197,9 @@ products:
     source: dailymed
   - relation_type: prov:used
     source: mondo
+  warnings:
+  - The medic repository returned HTTP 404 when checked on 2026-12-16, so this link
+    no longer works.
 - category: Product
   description: Flexible drug list CSV from the medic v1.0.1 release
   format: csv
@@ -210,6 +216,9 @@ products:
     source: dailymed
   - relation_type: prov:wasInformedBy
     source: rxnorm
+  warnings:
+  - The medic repository returned HTTP 404 when checked on 2026-12-16, so this link
+    no longer works.
 - category: Product
   description: Stringent drug list CSV from the medic v1.0.1 release
   format: csv
@@ -226,6 +235,9 @@ products:
     source: dailymed
   - relation_type: prov:wasInformedBy
     source: rxnorm
+  warnings:
+  - The medic repository returned HTTP 404 when checked on 2026-12-16, so this link
+    no longer works.
 - category: Product
   description: Pipe-delimited structured LabeledIn results (September 2014 release),
     with one row per annotated drug label giving the DailyMed SPL Set ID, UMLS CUIs
@@ -479,6 +491,46 @@ products:
     source: dailymed
   product_file_size: 14477857
   product_url: https://precision.fda.gov/uniisearch/archive/latest/UNII_Data.zip
+- category: Product
+  description: Drug indications extracted from US, European, and Japanese regulatory
+    sources and mapped to Mondo disease terms, from the v1.4.1 release of the archived
+    MATRIX Indication List repository.
+  format: xlsx
+  id: medi.indication_list
+  latest_version: v1.4.1
+  name: MATRIX Indication List v1.4.1
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: medi
+  product_file_size: 2139846
+  product_url: https://github.com/everycure-org/matrix-indication-list/releases/download/v1.4.1/indicationList.xlsx
+  secondary_source:
+  - relation_type: prov:wasDerivedFrom
+    source: dailymed
+  - relation_type: prov:wasDerivedFrom
+    source: ema
+  - relation_type: prov:wasDerivedFrom
+    source: pmda
+  - relation_type: prov:used
+    source: mondo
+- category: Product
+  description: Drug contraindications extracted from DailyMed product labels and mapped
+    to Mondo disease terms, from the v1.4.1 release of the archived MATRIX Indication
+    List repository.
+  format: xlsx
+  id: medi.contraindication_list
+  latest_version: v1.4.1
+  name: MATRIX Contraindication List v1.4.1
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: medi
+  product_file_size: 759527
+  product_url: https://github.com/everycure-org/matrix-indication-list/releases/download/v1.4.1/contraindicationList.xlsx
+  secondary_source:
+  - relation_type: prov:wasDerivedFrom
+    source: dailymed
+  - relation_type: prov:used
+    source: mondo
 semantic_farm_prefixes:
 - dailymed
 taxon:

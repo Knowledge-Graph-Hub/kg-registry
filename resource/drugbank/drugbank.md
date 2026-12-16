@@ -4723,6 +4723,46 @@ products:
     source: drugbank
   product_file_size: 10030011
   product_url: https://dataverse.harvard.edu/api/access/datafile/6180619
+- category: Product
+  description: Manually curated list of 1,935 drugs used for repurposing predictions,
+    with approval status, drug class flags, therapeutic area, ATC classification,
+    and DrugBank identifiers.
+  format: parquet
+  id: everycure-kg.drug-list
+  license:
+    id: https://creativecommons.org/licenses/by/4.0/
+    label: CC BY 4.0
+  name: Every Cure Drug List
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: everycure-kg
+  product_file_size: 245953
+  product_url: https://huggingface.co/datasets/everycure/drug-list
+  secondary_source:
+  - relation_type: prov:used
+    source: drugbank
+  - relation_type: prov:used
+    source: atc
+- category: Product
+  description: Manually curated list of 2,780 on-label and off-label drug-disease
+    indications. It covers interventional treatments and leaves out preventative use
+    and symptomatic relief.
+  format: parquet
+  id: everycure-kg.indications-list
+  license:
+    id: https://creativecommons.org/licenses/by/4.0/
+    label: CC BY 4.0
+  name: Every Cure Indications List
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: everycure-kg
+  product_file_size: 105673
+  product_url: https://huggingface.co/datasets/everycure/indications-list
+  secondary_source:
+  - relation_type: prov:used
+    source: mondo
+  - relation_type: prov:used
+    source: drugbank
 publications:
 - authors:
   - Craig Knox

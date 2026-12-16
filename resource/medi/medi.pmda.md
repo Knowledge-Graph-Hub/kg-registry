@@ -13,5 +13,8 @@ product_url: https://github.com/marcello-deluca/medic/releases/download/v1.0.1/p
 secondary_source:
 - relation_type: prov:wasDerivedFrom
   source: pmda
+warnings:
+- The medic repository returned HTTP 404 when checked on 2026-12-16, so this link
+  no longer works.
 layout: product_detail
 ---
