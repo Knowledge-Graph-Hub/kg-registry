@@ -10416,9 +10416,9 @@ resources:
       source: aop-wiki
     product_url: https://github.com/biobricks-ai/aopwikirdf-kg
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: ProgrammingInterface
     connection_url: https://aopwiki.rdf.bigcat-bioinformatics.org/sparql
@@ -12015,9 +12015,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: Product
     description: Downloadable Enrichr gene set libraries (more than 200 libraries
@@ -14032,12 +14032,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     compression: targz
@@ -14267,9 +14267,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: ProgrammingInterface
     connection_url: https://annotator.transltr.io
@@ -25404,9 +25404,9 @@ resources:
       source: aop-wiki
     product_url: https://github.com/biobricks-ai/aopwikirdf-kg
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   repository: https://github.com/biobricks-ai/aopwikirdf-kg
 - activity_status: active
@@ -25548,9 +25548,9 @@ resources:
       source: mesh
     product_url: https://github.com/biobricks-ai/mesh-kg
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   repository: https://github.com/biobricks-ai/mesh-kg
 - activity_status: active
@@ -32492,11 +32492,11 @@ resources:
       on 2026-06-02.
     - The historical AgBase HPI downloads URL redirected and then returned HTTP 403
       during curation on 2026-06-02.
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
@@ -39406,9 +39406,9 @@ resources:
       source: biothings
     product_url: https://biothings.io/specs/
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 204 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 204 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 204 error
       when accessing file'
   - category: ProgrammingInterface
     connection_url: https://biothings.ncats.io/gtrx/query
@@ -56868,9 +56868,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
@@ -56910,12 +56910,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
@@ -61698,9 +61698,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
@@ -61926,9 +61926,9 @@ resources:
     - relation_type: prov:wasInfluencedBy
       source: chembl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 406 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 406 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error
       when accessing file'
   - category: GraphProduct
     description: Integrated rare-disease knowledge graph produced by the RD-Clust
@@ -94090,9 +94090,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphicalInterface
     description: Interactive fireworks and t-SNE maps of drug-induced L1000 signatures
@@ -104242,9 +104242,9 @@ resources:
       source: dbnsfp
     product_url: https://usf.box.com/shared/static/ffwlywsat3q5ijypvunno3rg6steqfs8
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: ProgrammingInterface
     description: MyVariant.info REST API (v1) for variant query and annotation retrieval
@@ -104706,13 +104706,13 @@ resources:
     - relation_type: prov:wasDerivedFrom
       source: uniprot
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 500 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 500 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-06-27: HTTP 500 error
       when accessing file. The dbSNO 3.0 download page (download.php) renders its
       page shell but the server errors before emitting download links; the rest of
       the site (index.php, statistics.php) is live (200).'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 500 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 500 error
       when accessing file'
   - category: GraphProduct
     description: Current iPTMnet PTM record table with PTM type, source, UniProt protein,
@@ -118254,11 +118254,11 @@ resources:
       on 2026-06-02.
     - The historical AgBase HPI downloads URL redirected and then returned HTTP 403
       during curation on 2026-06-02.
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
@@ -135769,9 +135769,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphicalInterface
     description: Web portal for browsing and searching predicted and known drug-side
@@ -137852,9 +137852,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
@@ -137894,12 +137894,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
@@ -139082,9 +139082,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: Product
     description: Downloadable Enrichr gene set libraries (more than 200 libraries
@@ -140524,9 +140524,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphicalInterface
     description: Drugmonizome-ML Appyter, a Jupyter-notebook-based web app that builds
@@ -141067,9 +141067,9 @@ resources:
       source: dsstoxdb
     product_url: https://clowder.edap-cluster.com/files/6616d945e4b063812d70fcb5?dataset=61147fefe4b0856fdc65639b&space=&folder=6616d85ce4b063812d70fc8f
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
@@ -153979,9 +153979,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   publications:
   - authors:
@@ -161662,9 +161662,9 @@ resources:
       source: epa-tri
     product_url: https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_US/csv
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 500 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 500 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 500 error
       when accessing file'
   - category: GraphicalInterface
     description: Envirofacts web tool for generating TRI release reports by chemical,
@@ -172411,9 +172411,9 @@ resources:
       source: fda-orange-book
     product_url: https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: DocumentationProduct
     description: FDA Orange Book preface describing publication structure, therapeutic
@@ -172426,9 +172426,9 @@ resources:
       source: fda-orange-book
     product_url: https://www.fda.gov/drugs/development-approval-process-drugs/orange-book-preface
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: Product
     description: FDA Orange Book regulatory source extract from the medic v1.0.1 release
@@ -172675,9 +172675,9 @@ resources:
       source: fda-orphan-drugs
     product_url: https://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/designating-orphan-product-drugs-and-biological-products
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: ProgrammingInterface
     description: MyChem.info REST API (v1) for querying chemical and drug annotation
@@ -188171,10 +188171,10 @@ resources:
       source: gene-expression-omnibus
     product_url: http://bigdata.ibp.ac.cn/npinter5/download/file/dna_interactions.npinter5.txt.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
   rrid: SCR_005012
@@ -191113,9 +191113,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: Product
     description: Downloadable Enrichr gene set libraries (more than 200 libraries
@@ -198280,9 +198280,9 @@ resources:
     - relation_type: prov:wasInfluencedBy
       source: chembl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 406 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 406 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error
       when accessing file'
   - category: GraphicalInterface
     description: Web portal for searching and browsing integrated omics dataset metadata
@@ -205217,9 +205217,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
@@ -205259,12 +205259,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: Merged KG with ontology-grounded KG and literature-based graph as
@@ -207785,9 +207785,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphicalInterface
     description: Web portal for browsing and searching predicted and known drug-side
@@ -219100,9 +219100,9 @@ resources:
     warnings:
     - The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html,
       returned HTTP 404 during curation on 2026-06-02.
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 502 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 502 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 502 error
       when accessing file'
   - category: ProgrammingInterface
     description: TRAPI endpoint for the Service Provider team, served by BioThings
@@ -219296,14 +219296,14 @@ resources:
       source: gutmdisorder
     product_url: http://bio-annotation.cn/gutMDisorder/public/res/2.0-literature-associations.xlsx
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: HTTPConnectionPool(host=''bio-annotation.cn'', port=80): Max retries
       exceeded with url: /gutMDisorder/public/res/2.0-literature-associations.xlsx
       (Caused by NewConnectionError("HTTPConnection(host=''bio-annotation.cn'', port=80):
       Failed to establish a new connection: [Errno 111] Connection refused"))'
     - 'File was not able to be retrieved when checked on 2026-11-24: Timeout connecting
       to URL'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: HTTPConnectionPool(host=''bio-annotation.cn'', port=80): Max retries
       exceeded with url: /gutMDisorder/public/res/2.0-literature-associations.xlsx
       (Caused by NewConnectionError("HTTPConnection(host=''bio-annotation.cn'', port=80):
@@ -219319,14 +219319,14 @@ resources:
       source: gutmdisorder
     product_url: http://bio-annotation.cn/gutMDisorder/public/res/2.0-raw%20data-associations.xlsx
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: HTTPConnectionPool(host=''bio-annotation.cn'', port=80): Max retries
       exceeded with url: /gutMDisorder/public/res/2.0-raw%20data-associations.xlsx
       (Caused by NewConnectionError("HTTPConnection(host=''bio-annotation.cn'', port=80):
       Failed to establish a new connection: [Errno 111] Connection refused"))'
     - 'File was not able to be retrieved when checked on 2026-11-24: Timeout connecting
       to URL'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: HTTPConnectionPool(host=''bio-annotation.cn'', port=80): Max retries
       exceeded with url: /gutMDisorder/public/res/2.0-raw%20data-associations.xlsx
       (Caused by NewConnectionError("HTTPConnection(host=''bio-annotation.cn'', port=80):
@@ -241829,9 +241829,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
@@ -241871,12 +241871,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: Merged KG with ontology-grounded KG and literature-based graph as
@@ -245819,12 +245819,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: The SPOKE-OKN knowledge graph, an OKN-hosted RDF publication of the
@@ -258744,11 +258744,11 @@ resources:
       source: imo-knowledge-graph
     product_url: https://developer.imohealth.com/
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 406 error
       when accessing file'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
   - category: DocumentationProduct
     description: Product page describing the IMO Health Knowledge Graph, its clinical
@@ -264500,11 +264500,11 @@ resources:
       on 2026-06-02.
     - The historical AgBase HPI downloads URL redirected and then returned HTTP 403
       during curation on 2026-06-02.
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
@@ -265767,9 +265767,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: Robokop KG (Automat)
@@ -277327,9 +277327,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: Product
     description: Downloadable Enrichr gene set libraries (more than 200 libraries
@@ -278167,9 +278167,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: OntologyProduct
     description: OWL release of neo
@@ -278493,9 +278493,9 @@ resources:
     - relation_type: prov:wasInfluencedBy
       source: chembl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 406 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 406 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error
       when accessing file'
   - category: ProcessProduct
     description: Full ENPKG workflow repository for generating experimental natural
@@ -278754,12 +278754,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   repository: https://github.com/Knowledge-Graph-Hub/kg-idg
 - activity_status: active
@@ -279215,7 +279215,7 @@ resources:
   evaluation_page: resource/kg-monarch/kg-monarch_eval.html
   homepage_url: https://monarchinitiative.org/kg/downloads
   id: kg-monarch
-  last_modified_date: '2026-12-08T21:27:47Z'
+  last_modified_date: '2026-12-16T22:05:26Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -282396,9 +282396,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: Product
     description: Downloadable Enrichr gene set libraries (more than 200 libraries
@@ -283255,9 +283255,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   publications:
   - authors:
@@ -285364,9 +285364,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphicalInterface
     description: Interactive fireworks and t-SNE maps of drug-induced L1000 signatures
@@ -290016,9 +290016,9 @@ resources:
     - relation_type: prov:wasInfluencedBy
       source: chembl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 406 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 406 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error
       when accessing file'
   publications:
   - authors:
@@ -302216,9 +302216,9 @@ resources:
       source: mesh
     product_url: https://github.com/biobricks-ai/mesh-kg
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: The SPOKE-OKN knowledge graph, an OKN-hosted RDF publication of the
@@ -310472,11 +310472,11 @@ resources:
       on 2026-06-02.
     - The historical AgBase HPI downloads URL redirected and then returned HTTP 403
       during curation on 2026-06-02.
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
@@ -314373,7 +314373,7 @@ resources:
       exceeded with url_ /~miRTarBase/miRTarBase_2025/php/download.php (Caused by
       SSLError(SSLError(1, '[SSL_ SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c_1017)')))
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
     - 'File was not able to be retrieved when checked on 2026-10-10: Timeout connecting
@@ -314389,7 +314389,7 @@ resources:
       retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused
       by SSLError(SSLError(1, ''[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c:1028)'')))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
   - category: Product
@@ -314417,7 +314417,7 @@ resources:
       exceeded with url_ /~miRTarBase/miRTarBase_2025/php/download.php (Caused by
       SSLError(SSLError(1, '[SSL_ SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c_1017)')))
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
     - 'File was not able to be retrieved when checked on 2026-10-10: Timeout connecting
@@ -314433,7 +314433,7 @@ resources:
       retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused
       by SSLError(SSLError(1, ''[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c:1028)'')))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
   - category: Product
@@ -314461,7 +314461,7 @@ resources:
       exceeded with url_ /~miRTarBase/miRTarBase_2025/php/download.php (Caused by
       SSLError(SSLError(1, '[SSL_ SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c_1017)')))
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
     - 'File was not able to be retrieved when checked on 2026-10-10: Timeout connecting
@@ -314477,7 +314477,7 @@ resources:
       retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused
       by SSLError(SSLError(1, ''[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c:1028)'')))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
   - category: Product
@@ -314505,7 +314505,7 @@ resources:
       exceeded with url_ /~miRTarBase/miRTarBase_2025/php/download.php (Caused by
       SSLError(SSLError(1, '[SSL_ SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c_1017)')))
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
     - 'File was not able to be retrieved when checked on 2026-10-10: Timeout connecting
@@ -314521,7 +314521,7 @@ resources:
       retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused
       by SSLError(SSLError(1, ''[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c:1028)'')))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
   - category: Product
@@ -314549,7 +314549,7 @@ resources:
       exceeded with url_ /~miRTarBase/miRTarBase_2025/php/download.php (Caused by
       SSLError(SSLError(1, '[SSL_ SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c_1017)')))
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
     - 'File was not able to be retrieved when checked on 2026-10-10: Timeout connecting
@@ -314565,7 +314565,7 @@ resources:
       retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused
       by SSLError(SSLError(1, ''[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c:1028)'')))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
   - description: The MechRepoNet knowledge graph in its original format
@@ -320498,9 +320498,9 @@ resources:
     warnings:
     - The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html,
       returned HTTP 404 during curation on 2026-06-02.
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 502 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 502 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 502 error
       when accessing file'
   - category: ProcessProduct
     description: Active GitHub repository for MeDI/medic medicines, diseases, indications,
@@ -321328,9 +321328,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
@@ -321370,12 +321370,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: Merged KG with ontology-grounded KG and literature-based graph as
@@ -337664,9 +337664,9 @@ resources:
     warnings:
     - The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html,
       returned HTTP 404 during curation on 2026-06-02.
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 502 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 502 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 502 error
       when accessing file'
   - category: ProgrammingInterface
     description: REST API for searching identifiers and special keywords, mapping
@@ -338411,9 +338411,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: Integrated pharmacological knowledge graph (PharmDB-K) of drugs,
@@ -339792,9 +339792,9 @@ resources:
     warnings:
     - Site did not respond (connection timed out) when checked on 2026-10-19; the
       last Internet Archive snapshot is from 2022-08-17.
-    - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
-      to URL'
     - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
   - category: GraphicalInterface
     description: Interactive web interface for exploring the neighborhood of related
@@ -351783,12 +351783,12 @@ resources:
       source: noaa-ncei
     product_url: https://www.ncei.noaa.gov/products/international-best-track-archive
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
     - 'File was not able to be retrieved when checked on 2026-10-28: Timeout connecting
       to URL'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
   - category: GraphProduct
@@ -353093,9 +353093,9 @@ resources:
     warnings:
     - The SFTP service requires a NODE account and was not tested when checked on
       2026-10-04. Host and ports are taken from the NODE help pages.
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
-      to URL: No connection adapters were found for ''sftp://fms.biosino.org'''
     - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+      to URL: No connection adapters were found for ''sftp://fms.biosino.org'''
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: No connection adapters were found for ''sftp://fms.biosino.org'''
   - category: GraphicalInterface
     description: NODE statistics pages summarizing data volume, data flow, popular
@@ -354631,10 +354631,10 @@ resources:
       source: npinter
     product_url: http://bigdata.ibp.ac.cn/npinter5/download/file/bindingsite_NPInterv5.txt.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
   - category: GraphProduct
@@ -354652,10 +354652,10 @@ resources:
       source: gene-expression-omnibus
     product_url: http://bigdata.ibp.ac.cn/npinter5/download/file/dna_interactions.npinter5.txt.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
       without response''))'
   - category: ProgrammingInterface
@@ -364313,9 +364313,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphicalInterface
     description: Web portal for browsing and searching predicted and known drug-side
@@ -364695,12 +364695,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     compression: targz
@@ -369871,12 +369871,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: Integrated pharmacological knowledge graph (PharmDB-K) of drugs,
@@ -375259,9 +375259,9 @@ resources:
     - relation_type: prov:wasInfluencedBy
       source: chembl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 406 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 406 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error
       when accessing file'
   publications:
   - authors:
@@ -378421,9 +378421,9 @@ resources:
       source: optimuskg
     product_url: https://doi.org/10.7910/DVN/IYNGEV
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 202 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 202 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error
       when accessing file'
   - category: ProgrammingInterface
     description: Python package for downloading OptimusKG files and loading the graph
@@ -381192,12 +381192,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX distribution of the SRI-Reference KG
@@ -403863,12 +403863,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
@@ -419966,9 +419966,9 @@ resources:
       source: primekg
     product_url: https://doi.org/10.7910/DVN/IXA7BM
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 202 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 202 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error
       when accessing file'
   - category: ProcessProduct
     description: Scripts and notebooks for building PrimeKG, with updates in July
@@ -425131,9 +425131,9 @@ resources:
     warnings:
     - Feed was not able to be retrieved when checked on 2026-10-04. The URL listed
       on the ProteomeXchange subscription page returned HTTP 404.
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: DocumentationProduct
     description: ProteomeXchange data submission and dissemination guidelines for
@@ -428702,9 +428702,9 @@ resources:
     warnings:
     - The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html,
       returned HTTP 404 during curation on 2026-06-02.
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 502 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 502 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 502 error
       when accessing file'
   - category: ProgrammingInterface
     description: MarkerDB API documentation and endpoint examples for condition, chemical,
@@ -430649,9 +430649,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: Product
     description: Metadata for the profiled drugs and small molecules indexed by pert_id,
@@ -432571,13 +432571,13 @@ resources:
     - relation_type: prov:wasDerivedFrom
       source: uniprot
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 500 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 500 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-06-27: HTTP 500 error
       when accessing file. The dbSNO 3.0 download page (download.php) renders its
       page shell but the server errors before emitting download links; the rest of
       the site (index.php, statistics.php) is live (200).'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 500 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 500 error
       when accessing file'
   - category: Product
     description: Phospho.ELM version 9.0 dataset request page for phosphorylation
@@ -434357,9 +434357,9 @@ resources:
     warnings:
     - Site did not respond (connection timed out) when checked on 2026-10-19; the
       last Internet Archive snapshot is from 2022-08-17.
-    - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
-      to URL'
     - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
   - category: GraphicalInterface
     description: REDfly search interface for querying CRMs, CRM segments, predicted
@@ -437761,8 +437761,7 @@ resources:
     - relation_type: prov:hadPrimarySource
       source: rapdb
     product_url: https://rapdb.dna.affrc.go.jp/
-  - _replace_warnings: true
-    category: Product
+  - category: Product
     description: Bulk download area providing RAP-DB annotation files, including the
       RAP-MSU locus identifier mapping table and IRGSP-1.0-based gene annotation data.
     format: http
@@ -445033,12 +445032,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
@@ -453424,9 +453423,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   publications:
   - authors:
@@ -470988,9 +470987,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   publications:
   - authors:
@@ -488443,9 +488442,9 @@ resources:
       source: ssurgo
     product_url: https://nrcs.app.box.com/v/soils
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KnowWhereGraph knowledge graph with 29+ billion RDF triples integrating
@@ -493513,9 +493512,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
@@ -493555,12 +493554,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX nodes file for JensenLab DISEASES KG
@@ -500683,13 +500682,13 @@ resources:
     warnings:
     - File was not able to be retrieved when checked on 2026-03-30_ Timeout connecting
       to URL
-    - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-09-08: HTTP 500 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-08-12: HTTP 404 error
       when accessing file'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
   - category: Product
     description: Tab-delimited table with TC family definitions. The URL ends in .py,
@@ -502034,12 +502033,12 @@ resources:
       source: tcrd
     product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
@@ -504136,9 +504135,9 @@ resources:
       source: tga-approved-terminology
     product_url: https://www.tga.gov.au/publication/tga-approved-terminology-therapeutic-goods
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
-      to URL'
     - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
   - category: DocumentationProduct
     description: Downloadable guidance document describing approved ingredient naming
@@ -504151,9 +504150,9 @@ resources:
       source: tga-approved-terminology
     product_url: https://www.tga.gov.au/sites/default/files/2024-10/tga-approved-terminology-therapeutic-goods.pdf
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
-      to URL'
     - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
   - category: GraphicalInterface
     description: TGA page directing users to the Ingredients Table and Code Tables
@@ -510326,551 +510325,6 @@ resources:
   contacts:
   - category: Organization
     contact_details:
-    - contact_type: url
-      value: http://www.treefam.org/
-    label: TreeFam
-  creation_date: '2026-06-17T00:00:00Z'
-  description: TreeFam (Tree families database) is a database of phylogenetic trees
-    of animal gene families. It provides curated and automatically generated gene
-    trees, inferred orthologs and paralogs, and gene family annotations across a wide
-    range of animal species.
-  domains:
-  - genomics
-  - organisms
-  - molecular evolution
-  homepage_url: http://www.treefam.org/
-  id: treefam
-  last_modified_date: '2026-12-03T00:00:00Z'
-  layout: resource_detail
-  name: TreeFam
-  products:
-  - category: GraphicalInterface
-    description: Web interface for browsing and searching gene families and their
-      phylogenetic trees.
-    format: http
-    id: treefam.site
-    is_public: true
-    name: TreeFam Website
-    original_source:
-    - relation_type: prov:hadPrimarySource
-      source: treefam
-    product_url: http://www.treefam.org/
-  - category: Product
-    description: Bulk downloads of gene trees, alignments, and family annotations.
-    format: mixed
-    id: treefam.downloads
-    name: TreeFam Downloads
-    original_source:
-    - relation_type: prov:hadPrimarySource
-      source: treefam
-    product_url: http://www.treefam.org/download
-  - category: GraphicalInterface
-    description: Web-based interface for searching and browsing comprehensive gene-centric
-      information integrating data from over 200 sources
-    format: http
-    id: genecards.web.interface
-    name: GeneCards Web Interface
-    original_source:
-    - relation_type: prov:hadPrimarySource
-      source: 5srrnadb
-    - relation_type: prov:hadPrimarySource
-      source: alliance
-    - relation_type: prov:hadPrimarySource
-      source: alphafold
-    - relation_type: prov:hadPrimarySource
-      source: aminode
-    - relation_type: prov:hadPrimarySource
-      source: bgee
-    - relation_type: prov:hadPrimarySource
-      source: biocyc
-    - relation_type: prov:hadPrimarySource
-      source: biogps
-    - relation_type: prov:hadPrimarySource
-      source: biogrid
-    - relation_type: prov:hadPrimarySource
-      source: bitterdb
-    - relation_type: prov:hadPrimarySource
-      source: cdd
-    - relation_type: prov:hadPrimarySource
-      source: chebi
-    - relation_type: prov:hadPrimarySource
-      source: chembl
-    - relation_type: prov:hadPrimarySource
-      source: civic
-    - relation_type: prov:hadPrimarySource
-      source: clinicaltrialsgov
-    - relation_type: prov:hadPrimarySource
-      source: clinvar
-    - relation_type: prov:hadPrimarySource
-      source: compartments
-    - relation_type: prov:hadPrimarySource
-      source: cosmic
-    - relation_type: prov:hadPrimarySource
-      source: craft
-    - relation_type: prov:hadPrimarySource
-      source: ctd
-    - relation_type: prov:hadPrimarySource
-      source: dbsnp
-    - relation_type: prov:hadPrimarySource
-      source: dbsuper
-    - relation_type: prov:hadPrimarySource
-      source: dgidb
-    - relation_type: prov:hadPrimarySource
-      source: dgv
-    - relation_type: prov:hadPrimarySource
-      source: diseases
-    - relation_type: prov:hadPrimarySource
-      source: doid
-    - relation_type: prov:hadPrimarySource
-      source: drugbank
-    - relation_type: prov:hadPrimarySource
-      source: efo
-    - relation_type: prov:hadPrimarySource
-      source: ena
-    - relation_type: prov:hadPrimarySource
-      source: encode
-    - relation_type: prov:hadPrimarySource
-      source: ensembl
-    - relation_type: prov:hadPrimarySource
-      source: epd
-    - relation_type: prov:hadPrimarySource
-      source: fabric
-    - relation_type: prov:hadPrimarySource
-      source: fantom5
-    - relation_type: prov:hadPrimarySource
-      source: flybase
-    - relation_type: prov:hadPrimarySource
-      source: gard
-    - relation_type: prov:hadPrimarySource
-      source: gencode
-    - relation_type: prov:hadPrimarySource
-      source: genecards
-    - relation_type: prov:hadPrimarySource
-      source: geneorganizer
-    - relation_type: prov:hadPrimarySource
-      source: genomernai
-    - relation_type: prov:hadPrimarySource
-      source: glyconnect
-    - relation_type: prov:hadPrimarySource
-      source: glygen
-    - relation_type: prov:hadPrimarySource
-      source: go
-    - relation_type: prov:hadPrimarySource
-      source: gtex
-    - relation_type: prov:hadPrimarySource
-      source: gtopdb
-    - relation_type: prov:hadPrimarySource
-      source: gtrnadb
-    - relation_type: prov:hadPrimarySource
-      source: gwascatalog
-    - relation_type: prov:hadPrimarySource
-      source: hgnc
-    - relation_type: prov:hadPrimarySource
-      source: hmdb
-    - relation_type: prov:hadPrimarySource
-      source: homologene
-    - relation_type: prov:hadPrimarySource
-      source: hp
-    - relation_type: prov:hadPrimarySource
-      source: hpa
-    - relation_type: prov:hadPrimarySource
-      source: hprd
-    - relation_type: prov:hadPrimarySource
-      source: humancyc
-    - relation_type: prov:hadPrimarySource
-      source: icd10
-    - relation_type: prov:hadPrimarySource
-      source: icd11
-    - relation_type: prov:hadPrimarySource
-      source: iid
-    - relation_type: prov:hadPrimarySource
-      source: imgt
-    - relation_type: prov:hadPrimarySource
-      source: innatedb
-    - relation_type: prov:hadPrimarySource
-      source: intact
-    - relation_type: prov:hadPrimarySource
-      source: interpro
-    - relation_type: prov:hadPrimarySource
-      source: kg-monarch
-    - relation_type: prov:hadPrimarySource
-      source: lncbase
-    - relation_type: prov:hadPrimarySource
-      source: lncbook
-    - relation_type: prov:hadPrimarySource
-      source: lncipedia
-    - relation_type: prov:hadPrimarySource
-      source: lncrnadisease
-    - relation_type: prov:hadPrimarySource
-      source: malacards
-    - relation_type: prov:hadPrimarySource
-      source: medgen
-    - relation_type: prov:hadPrimarySource
-      source: medlineplus
-    - relation_type: prov:hadPrimarySource
-      source: mesh
-    - relation_type: prov:hadPrimarySource
-      source: mgi
-    - relation_type: prov:hadPrimarySource
-      source: mint
-    - relation_type: prov:hadPrimarySource
-      source: mirbase
-    - relation_type: prov:hadPrimarySource
-      source: mirgenedb
-    - relation_type: prov:hadPrimarySource
-      source: mirtarbase
-    - relation_type: prov:hadPrimarySource
-      source: modomics
-    - relation_type: prov:hadPrimarySource
-      source: mondo
-    - relation_type: prov:hadPrimarySource
-      source: ncbigene
-    - relation_type: prov:hadPrimarySource
-      source: ncit
-    - relation_type: prov:hadPrimarySource
-      source: nextprot
-    - relation_type: prov:hadPrimarySource
-      source: noncode
-    - relation_type: prov:hadPrimarySource
-      source: omim
-    - relation_type: prov:hadPrimarySource
-      source: opentargets
-    - relation_type: prov:hadPrimarySource
-      source: orphanet
-    - relation_type: prov:hadPrimarySource
-      source: panther
-    - relation_type: prov:hadPrimarySource
-      source: pathwaycommons
-    - relation_type: prov:hadPrimarySource
-      source: paxdb
-    - relation_type: prov:hadPrimarySource
-      source: pdb
-    - relation_type: prov:hadPrimarySource
-      source: pdbe
-    - relation_type: prov:hadPrimarySource
-      source: pfam
-    - relation_type: prov:hadPrimarySource
-      source: pharmgkb
-    - relation_type: prov:hadPrimarySource
-      source: pid
-    - relation_type: prov:hadPrimarySource
-      source: pirsf
-    - relation_type: prov:hadPrimarySource
-      source: prosite
-    - relation_type: prov:hadPrimarySource
-      source: proteomicsdb
-    - relation_type: prov:hadPrimarySource
-      source: proteopedia
-    - relation_type: prov:hadPrimarySource
-      source: pubchem
-    - relation_type: prov:hadPrimarySource
-      source: pubmed
-    - relation_type: prov:hadPrimarySource
-      source: pubtator
-    - relation_type: prov:hadPrimarySource
-      source: reactome
-    - relation_type: prov:hadPrimarySource
-      source: refseq
-    - relation_type: prov:hadPrimarySource
-      source: rfam
-    - relation_type: prov:hadPrimarySource
-      source: rgd
-    - relation_type: prov:hadPrimarySource
-      source: rnacentral
-    - relation_type: prov:hadPrimarySource
-      source: scop
-    - relation_type: prov:hadPrimarySource
-      source: sfld
-    - relation_type: prov:hadPrimarySource
-      source: sgd
-    - relation_type: prov:hadPrimarySource
-      source: signor
-    - relation_type: prov:hadPrimarySource
-      source: silva
-    - relation_type: prov:hadPrimarySource
-      source: simap
-    - relation_type: prov:hadPrimarySource
-      source: smart
-    - relation_type: prov:hadPrimarySource
-      source: snodb
-    - relation_type: prov:hadPrimarySource
-      source: snomedct
-    - relation_type: prov:hadPrimarySource
-      source: snopy
-    - relation_type: prov:hadPrimarySource
-      source: srpdb
-    - relation_type: prov:hadPrimarySource
-      source: string
-    - relation_type: prov:hadPrimarySource
-      source: tair
-    - relation_type: prov:hadPrimarySource
-      source: tarbase
-    - relation_type: prov:hadPrimarySource
-      source: tissues
-    - relation_type: prov:hadPrimarySource
-      source: treefam
-    - relation_type: prov:hadPrimarySource
-      source: ttd
-    - relation_type: prov:hadPrimarySource
-      source: ucnebase
-    - relation_type: prov:hadPrimarySource
-      source: ucsc
-    - relation_type: prov:hadPrimarySource
-      source: umls
-    - relation_type: prov:hadPrimarySource
-      source: uniprot
-    - relation_type: prov:hadPrimarySource
-      source: vista
-    - relation_type: prov:hadPrimarySource
-      source: wikipathways
-    - relation_type: prov:hadPrimarySource
-      source: wikipedia
-    - relation_type: prov:hadPrimarySource
-      source: wormbase
-    product_url: https://www.genecards.org/
-  - category: GraphicalInterface
-    description: HCOP web search for orthologs of one or more genes (by symbol, name,
-      Ensembl, NCBI Gene, or species database ID, with wildcards) between human and
-      selected species, filterable by orthology source; supports direct-link URLs
-      and tab-delimited export of results.
-    format: http
-    id: hcop.web
-    name: HCOP Search
-    original_source:
-    - relation_type: prov:hadPrimarySource
-      source: hcop
-    product_url: https://www.genenames.org/tools/hcop/
-    secondary_source:
-    - relation_type: prov:wasDerivedFrom
-      source: eggnog
-    - relation_type: prov:wasDerivedFrom
-      source: ensembl
-    - relation_type: prov:wasDerivedFrom
-      source: hgnc
-    - relation_type: prov:wasDerivedFrom
-      source: homologene
-    - relation_type: prov:wasDerivedFrom
-      source: inparanoid
-    - relation_type: prov:wasDerivedFrom
-      source: ncbigene
-    - relation_type: prov:wasDerivedFrom
-      source: ncbigene.gene_orthologs
-    - relation_type: prov:wasDerivedFrom
-      source: oma
-    - relation_type: prov:wasDerivedFrom
-      source: orthodb
-    - relation_type: prov:wasDerivedFrom
-      source: orthomcl
-    - relation_type: prov:wasDerivedFrom
-      source: panther
-    - relation_type: prov:wasDerivedFrom
-      source: phylomedb
-    - relation_type: prov:wasDerivedFrom
-      source: pombase
-    - relation_type: prov:wasDerivedFrom
-      source: treefam
-    - relation_type: prov:wasDerivedFrom
-      source: zfin
-    - relation_type: prov:wasDerivedFrom
-      source: mgi
-    - relation_type: prov:wasDerivedFrom
-      source: rgd
-    - relation_type: prov:wasDerivedFrom
-      source: sgd
-    - relation_type: prov:wasDerivedFrom
-      source: vgnc
-    - relation_type: prov:wasDerivedFrom
-      source: wormbase
-    - relation_type: prov:wasDerivedFrom
-      source: xenbase
-  - category: MappingProduct
-    compression: gzip
-    description: All human ortholog assertions from HCOP for every ortholog species
-      in one tab-delimited file (7 columns) with the ortholog species taxon ID, human
-      and ortholog NCBI Gene and Ensembl gene IDs, and the assertion IDs.
-    format: tsv
-    id: hcop.all-seven-column
-    name: HCOP All Species Orthologs (7 column)
-    original_source:
-    - relation_type: prov:hadPrimarySource
-      source: hcop
-    product_file_size: 26393603
-    product_url: https://storage.googleapis.com/public-download-files/hcop/human_all_hcop_seven_column.txt.gz
-    secondary_source:
-    - relation_type: prov:wasDerivedFrom
-      source: eggnog
-    - relation_type: prov:wasDerivedFrom
-      source: ensembl
-    - relation_type: prov:wasDerivedFrom
-      source: hgnc
-    - relation_type: prov:wasDerivedFrom
-      source: homologene
-    - relation_type: prov:wasDerivedFrom
-      source: inparanoid
-    - relation_type: prov:wasDerivedFrom
-      source: ncbigene
-    - relation_type: prov:wasDerivedFrom
-      source: ncbigene.gene_orthologs
-    - relation_type: prov:wasDerivedFrom
-      source: oma
-    - relation_type: prov:wasDerivedFrom
-      source: orthodb
-    - relation_type: prov:wasDerivedFrom
-      source: orthomcl
-    - relation_type: prov:wasDerivedFrom
-      source: panther
-    - relation_type: prov:wasDerivedFrom
-      source: phylomedb
-    - relation_type: prov:wasDerivedFrom
-      source: pombase
-    - relation_type: prov:wasDerivedFrom
-      source: treefam
-    - relation_type: prov:wasDerivedFrom
-      source: zfin
-    - relation_type: prov:wasDerivedFrom
-      source: mgi
-    - relation_type: prov:wasDerivedFrom
-      source: rgd
-    - relation_type: prov:wasDerivedFrom
-      source: sgd
-    - relation_type: prov:wasDerivedFrom
-      source: vgnc
-    - relation_type: prov:wasDerivedFrom
-      source: wormbase
-    - relation_type: prov:wasDerivedFrom
-      source: xenbase
-  - category: MappingProduct
-    compression: gzip
-    description: All human ortholog assertions from HCOP for every ortholog species
-      in one tab-delimited file (16 columns), adding HGNC and species database IDs,
-      approved symbols and names, chromosomal locations, and the list of supporting
-      orthology sources to the 7-column file.
-    format: tsv
-    id: hcop.all-sixteen-column
-    name: HCOP All Species Orthologs (16 column)
-    original_source:
-    - relation_type: prov:hadPrimarySource
-      source: hcop
-    product_file_size: 41825073
-    product_url: https://storage.googleapis.com/public-download-files/hcop/human_all_hcop_sixteen_column.txt.gz
-    secondary_source:
-    - relation_type: prov:wasDerivedFrom
-      source: eggnog
-    - relation_type: prov:wasDerivedFrom
-      source: ensembl
-    - relation_type: prov:wasDerivedFrom
-      source: hgnc
-    - relation_type: prov:wasDerivedFrom
-      source: homologene
-    - relation_type: prov:wasDerivedFrom
-      source: inparanoid
-    - relation_type: prov:wasDerivedFrom
-      source: ncbigene
-    - relation_type: prov:wasDerivedFrom
-      source: ncbigene.gene_orthologs
-    - relation_type: prov:wasDerivedFrom
-      source: oma
-    - relation_type: prov:wasDerivedFrom
-      source: orthodb
-    - relation_type: prov:wasDerivedFrom
-      source: orthomcl
-    - relation_type: prov:wasDerivedFrom
-      source: panther
-    - relation_type: prov:wasDerivedFrom
-      source: phylomedb
-    - relation_type: prov:wasDerivedFrom
-      source: pombase
-    - relation_type: prov:wasDerivedFrom
-      source: treefam
-    - relation_type: prov:wasDerivedFrom
-      source: zfin
-    - relation_type: prov:wasDerivedFrom
-      source: mgi
-    - relation_type: prov:wasDerivedFrom
-      source: rgd
-    - relation_type: prov:wasDerivedFrom
-      source: sgd
-    - relation_type: prov:wasDerivedFrom
-      source: vgnc
-    - relation_type: prov:wasDerivedFrom
-      source: wormbase
-    - relation_type: prov:wasDerivedFrom
-      source: xenbase
-  - category: Product
-    description: HCOP bulk downloads page with pre-computed per-species files of human
-      orthologs for each of the 19 ortholog species, as gzipped tab-delimited files
-      in 6-column (raw assertions with Ensembl and NCBI Gene IDs) and 15-column (adding
-      nomenclature, locations, and supporting sources) layouts, e.g. human_mouse_hcop_fifteen_column.txt.gz.
-    format: http
-    id: hcop.species-downloads
-    name: HCOP Per-species Bulk Downloads
-    original_source:
-    - relation_type: prov:hadPrimarySource
-      source: hcop
-    product_url: https://www.genenames.org/download/hcop/tsv/
-    secondary_source:
-    - relation_type: prov:wasDerivedFrom
-      source: eggnog
-    - relation_type: prov:wasDerivedFrom
-      source: ensembl
-    - relation_type: prov:wasDerivedFrom
-      source: hgnc
-    - relation_type: prov:wasDerivedFrom
-      source: homologene
-    - relation_type: prov:wasDerivedFrom
-      source: inparanoid
-    - relation_type: prov:wasDerivedFrom
-      source: ncbigene
-    - relation_type: prov:wasDerivedFrom
-      source: ncbigene.gene_orthologs
-    - relation_type: prov:wasDerivedFrom
-      source: oma
-    - relation_type: prov:wasDerivedFrom
-      source: orthodb
-    - relation_type: prov:wasDerivedFrom
-      source: orthomcl
-    - relation_type: prov:wasDerivedFrom
-      source: panther
-    - relation_type: prov:wasDerivedFrom
-      source: phylomedb
-    - relation_type: prov:wasDerivedFrom
-      source: pombase
-    - relation_type: prov:wasDerivedFrom
-      source: treefam
-    - relation_type: prov:wasDerivedFrom
-      source: zfin
-    - relation_type: prov:wasDerivedFrom
-      source: mgi
-    - relation_type: prov:wasDerivedFrom
-      source: rgd
-    - relation_type: prov:wasDerivedFrom
-      source: sgd
-    - relation_type: prov:wasDerivedFrom
-      source: vgnc
-    - relation_type: prov:wasDerivedFrom
-      source: wormbase
-    - relation_type: prov:wasDerivedFrom
-      source: xenbase
-  publications:
-  - authors:
-    - Fabian Schreiber
-    - Mateus Patricio
-    - Matthieu Muffato
-    - Miguel Pignatelli
-    - Alex Bateman
-    doi: 10.1093/nar/gkt1055
-    id: https://doi.org/10.1093/nar/gkt1055
-    journal: Nucleic Acids Research
-    preferred: true
-    title: 'TreeFam v9: a new website, more species and orthology-on-the-fly'
-    year: '2014'
-  semantic_farm_prefixes:
-  - treefam
-- activity_status: active
-  category: DataSource
-  contacts:
-  - category: Organization
-    contact_details:
     - contact_type: email
       value: trna@soe.ucsc.edu
     - contact_type: url
@@ -513343,9 +512797,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: Integrated pharmacological knowledge graph (PharmDB-K) of drugs,
@@ -530731,13 +530185,13 @@ resources:
     - relation_type: prov:wasDerivedFrom
       source: uniprot
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 500 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 500 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-06-27: HTTP 500 error
       when accessing file. The dbSNO 3.0 download page (download.php) renders its
       page shell but the server errors before emitting download links; the rest of
       the site (index.php, statistics.php) is live (200).'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 500 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 500 error
       when accessing file'
   - category: GraphicalInterface
     description: neXtProt web platform for searching and browsing curated human protein
@@ -531826,9 +531280,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX nodes file for JensenLab DISEASES KG
@@ -541689,9 +541143,9 @@ resources:
     - relation_type: prov:wasInfluencedBy
       source: chembl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 406 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 406 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error
       when accessing file'
   - category: Product
     compression: gzip
@@ -558353,13 +557807,13 @@ resources:
       source: aao
     product_url: http://purl.obolibrary.org/obo/aao.owl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
       when accessing file'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   publications: []
   semantic_farm_prefixes:
@@ -558503,11 +557957,11 @@ resources:
       source: adw
     product_url: http://purl.obolibrary.org/obo/adw.owl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     compression: targz
@@ -560288,13 +559742,13 @@ resources:
     warnings:
     - File was not able to be retrieved when checked on 2026-03-30_ Timeout connecting
       to URL
-    - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-07-10: Error connecting
       to URL: HTTPSConnectionPool(host=''biosemantics.org'', port=443): Max retries
       exceeded with url: /biosearch (Caused by NewConnectionError("HTTPSConnection(host=''biosemantics.org'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
   - category: GraphProduct
     description: The OREGANO knowledge graph dataset integrating drug, protein, gene,
@@ -560718,11 +560172,11 @@ resources:
       source: bootstrep
     product_url: http://purl.obolibrary.org/obo/bootstrep.owl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   publications: []
   use_instead:
@@ -561251,9 +560705,9 @@ resources:
       source: cameo
     warnings:
     - ICEWS was discontinued on 11 April 2023; no further event data will be added.
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 202 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 202 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error
       when accessing file'
   - category: Product
     description: ICEWS event aggregations, time series (typically monthly) built from
@@ -561271,9 +560725,9 @@ resources:
     - relation_type: prov:used
       source: cameo
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 202 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 202 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error
       when accessing file'
   - category: DocumentationProduct
     description: ICEWS Expanded CAMEO Annotation Guidelines, the document describing
@@ -562432,11 +561886,11 @@ resources:
       source: cmf
     product_url: http://purl.obolibrary.org/obo/cmf.owl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-11-24: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   publications: []
 - activity_status: inactive
@@ -562538,9 +561992,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: 'Robokop Plus: the ROBOKOP KG extended with CORD-19 and text-mined
@@ -562842,13 +562296,13 @@ resources:
       source: dc_cl
     product_url: http://purl.obolibrary.org/obo/dc_cl.owl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
       when accessing file'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   publications: []
   semantic_farm_prefixes:
@@ -563813,9 +563267,9 @@ resources:
       source: eo
     product_url: http://purl.obolibrary.org/obo/eo.owl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: OntologyProduct
     description: Plant Environment Ontology in OBO format
@@ -563827,9 +563281,9 @@ resources:
       source: eo
     product_url: http://purl.obolibrary.org/obo/eo.obo
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: OntologyProduct
     description: FoodOn ontology with import file references and over 9,000 food products
@@ -563908,11 +563362,11 @@ resources:
       source: epo
     product_url: http://purl.obolibrary.org/obo/epo.owl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   publications: []
   semantic_farm_prefixes:
@@ -564229,11 +563683,11 @@ resources:
       source: ev
     product_url: http://purl.obolibrary.org/obo/ev.owl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: OntologyProduct
     description: eVOC in OBO format
@@ -564245,13 +563699,13 @@ resources:
       source: ev
     product_url: http://purl.obolibrary.org/obo/ev.obo
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
       when accessing file'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   publications: []
   semantic_farm_prefixes:
@@ -566773,9 +566227,9 @@ resources:
     warnings:
     - Site did not respond (connection timed out) when checked on 2026-10-19; the
       last Internet Archive snapshot is from 2022-08-17.
-    - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
-      to URL'
     - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
   - category: GraphicalInterface
     description: Web server and query interface to the hmChIP database, retrieving
@@ -567983,11 +567437,11 @@ resources:
       on 2026-06-02.
     - The historical AgBase HPI downloads URL redirected and then returned HTTP 403
       during curation on 2026-06-02.
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
@@ -568178,9 +567632,9 @@ resources:
       when accessing file
     - Original HPRD website is no longer accessible. Data has been archived in iRefIndex
       and other interaction databases.
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 503 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 503 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 503 error
       when accessing file'
   - category: DocumentationProduct
     description: HPRD data in XML format for programmatic access
@@ -568196,9 +567650,9 @@ resources:
       when accessing file
     - Original HPRD website is no longer accessible. Data may be available through
       archive.org or integrated databases.
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 503 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 503 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 503 error
       when accessing file'
   - category: DocumentationProduct
     description: HPRD data in tab-delimited format for programmatic access
@@ -568214,9 +567668,9 @@ resources:
       when accessing file
     - Original HPRD website is no longer accessible. Data may be available through
       archive.org or integrated databases.
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 503 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 503 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 503 error
       when accessing file'
   - category: GraphicalInterface
     description: PhosphoMotif Finder tool for identifying kinase/phosphatase substrate
@@ -569925,9 +569379,9 @@ resources:
     warnings:
     - Site did not respond (connection timed out) when checked on 2026-10-19; the
       last Internet Archive snapshot is from 2022-08-17.
-    - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
-      to URL'
     - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
   - category: Product
     description: Download page listing interaction tables, MITAB files, GMT gene sets,
@@ -570961,9 +570415,9 @@ resources:
       source: cameo
     warnings:
     - ICEWS was discontinued on 11 April 2023; no further event data will be added.
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 202 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 202 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error
       when accessing file'
   - category: Product
     description: ICEWS dictionaries of named actors and generic agents, with their
@@ -570977,9 +570431,9 @@ resources:
       source: icews
     product_url: https://doi.org/10.7910/DVN/28118
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 202 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 202 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error
       when accessing file'
   - category: Product
     description: ICEWS event aggregations, time series (typically monthly) built from
@@ -570997,9 +570451,9 @@ resources:
     - relation_type: prov:used
       source: cameo
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 202 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 202 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error
       when accessing file'
   - category: Product
     description: ICEWS Events of Interest Ground Truth Data Set, recording for each
@@ -571458,12 +570912,12 @@ resources:
       source: inoh
     product_url: http://www.inoh.org/
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
       to URL: HTTPConnectionPool(host=''www.inoh.org'', port=80): Max retries exceeded
       with url: / (Caused by NameResolutionError("HTTPConnection(host=''www.inoh.org'',
       port=80): Failed to resolve ''www.inoh.org'' ([Errno -3] Temporary failure in
       name resolution)"))'
-    - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
+    - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
       to URL: HTTPConnectionPool(host=''www.inoh.org'', port=80): Max retries exceeded
       with url: / (Caused by NameResolutionError("HTTPConnection(host=''www.inoh.org'',
       port=80): Failed to resolve ''www.inoh.org'' ([Errno -3] Temporary failure in
@@ -574548,9 +574002,9 @@ resources:
       source: mirnao
     product_url: http://purl.obolibrary.org/obo/mirnao.owl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     compression: targz
@@ -574888,13 +574342,13 @@ resources:
     - The original OBO PURL (http://purl.obolibrary.org/obo/mo.owl) no longer resolves
       (HTTP 404); product_url now points to a Wayback Machine archived snapshot of
       the MGED Ontology OWL.
-    - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
       when accessing file'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     compression: targz
@@ -575339,9 +574793,9 @@ resources:
       source: netpath
     product_url: http://www.netpath.org/
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 503 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 503 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 503 error
       when accessing file'
   - category: Product
     compression: gzip
@@ -576067,13 +575521,13 @@ resources:
       source: nmr
     product_url: http://purl.obolibrary.org/obo/nmr.owl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
       when accessing file'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     compression: targz
@@ -576356,9 +575810,9 @@ resources:
       source: ogi
     product_url: http://purl.obolibrary.org/obo/ogi.owl
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     compression: targz
@@ -576482,11 +575936,11 @@ resources:
     warnings:
     - OIO is deprecated and retained for legacy compatibility; use OMO for current
       ontology metadata.
-    - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
-    - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: OntologyProduct
     description: OBO Interoperability Ontology in OBO format
@@ -580942,9 +580396,9 @@ resources:
       file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
@@ -581658,9 +581112,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   publications:
   - authors:
@@ -588567,9 +588021,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: GraphicalInterface
     description: Web portal for browsing and searching predicted and known drug-side
@@ -588737,9 +588191,9 @@ resources:
     warnings:
     - File was not able to be retrieved when checked on 2026-03-30_ Timeout connecting
       to URL
-    - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
-      to URL'
     - 'File was not able to be retrieved when checked on 2026-12-08: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
   - category: GraphProduct
     compression: gzip
@@ -591525,9 +590979,9 @@ resources:
       source: sep-l1000
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-03: HTTP 404 error
-      when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
       when accessing file'
   - category: Product
     compression: targz
@@ -593129,6 +592583,576 @@ resources:
   - NCBITaxon:9606
   - NCBITaxon:10090
   - NCBITaxon:10116
+- activity_status: inactive
+  category: DataSource
+  contacts:
+  - category: Organization
+    contact_details:
+    - contact_type: url
+      value: https://www.ebi.ac.uk/about/contact/support/
+    label: EMBL-EBI
+  creation_date: '2026-06-17T00:00:00Z'
+  description: TreeFam (Tree families database) was a database of phylogenetic trees
+    of animal gene families. It provided curated and automatically generated gene
+    trees, inferred orthologs and paralogs, and gene family annotations across a wide
+    range of animal species. The last release was TreeFam 9 (March 2013). The website
+    has been shut down, and EMBL-EBI keeps the data files in an FTP archive.
+  domains:
+  - genomics
+  - organisms
+  - molecular evolution
+  homepage_url: https://ftp.ebi.ac.uk/pub/archive/treefam/
+  id: treefam
+  last_modified_date: '2026-12-16T00:00:00Z'
+  layout: resource_detail
+  name: TreeFam
+  products:
+  - category: GraphicalInterface
+    description: Former web interface for browsing and searching gene families and
+      their phylogenetic trees. The website has been shut down.
+    format: http
+    id: treefam.site
+    name: TreeFam Website
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: treefam
+    product_url: http://www.treefam.org/
+    warnings:
+    - The TreeFam website has been shut down. As checked on 2026-12-16, its address
+      shows only a notice pointing to the EMBL-EBI FTP archive.
+  - category: Product
+    description: Archived TreeFam 9 data files, including gene trees, alignments,
+      pairwise homologies, OrthoXML, family HMMs, sequences, the species tree, family
+      annotations, and identifier mappings.
+    format: mixed
+    id: treefam.downloads
+    name: TreeFam Downloads
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: treefam
+    product_url: https://ftp.ebi.ac.uk/pub/archive/treefam/download/
+    warnings:
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
+      to URL'
+  - category: Product
+    description: Archived database dumps for TreeFam releases 4 through 9 (2007 to
+      2013). Each release has an SQL schema file, one gzipped text file per table,
+      and a checksum file.
+    format: mysql
+    id: treefam.databases
+    name: TreeFam Database Dumps
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: treefam
+    product_url: https://ftp.ebi.ac.uk/pub/archive/treefam/databases/
+    warnings:
+    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
+      to URL'
+  - category: GraphicalInterface
+    description: Web-based interface for searching and browsing comprehensive gene-centric
+      information integrating data from over 200 sources
+    format: http
+    id: genecards.web.interface
+    name: GeneCards Web Interface
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: 5srrnadb
+    - relation_type: prov:hadPrimarySource
+      source: alliance
+    - relation_type: prov:hadPrimarySource
+      source: alphafold
+    - relation_type: prov:hadPrimarySource
+      source: aminode
+    - relation_type: prov:hadPrimarySource
+      source: bgee
+    - relation_type: prov:hadPrimarySource
+      source: biocyc
+    - relation_type: prov:hadPrimarySource
+      source: biogps
+    - relation_type: prov:hadPrimarySource
+      source: biogrid
+    - relation_type: prov:hadPrimarySource
+      source: bitterdb
+    - relation_type: prov:hadPrimarySource
+      source: cdd
+    - relation_type: prov:hadPrimarySource
+      source: chebi
+    - relation_type: prov:hadPrimarySource
+      source: chembl
+    - relation_type: prov:hadPrimarySource
+      source: civic
+    - relation_type: prov:hadPrimarySource
+      source: clinicaltrialsgov
+    - relation_type: prov:hadPrimarySource
+      source: clinvar
+    - relation_type: prov:hadPrimarySource
+      source: compartments
+    - relation_type: prov:hadPrimarySource
+      source: cosmic
+    - relation_type: prov:hadPrimarySource
+      source: craft
+    - relation_type: prov:hadPrimarySource
+      source: ctd
+    - relation_type: prov:hadPrimarySource
+      source: dbsnp
+    - relation_type: prov:hadPrimarySource
+      source: dbsuper
+    - relation_type: prov:hadPrimarySource
+      source: dgidb
+    - relation_type: prov:hadPrimarySource
+      source: dgv
+    - relation_type: prov:hadPrimarySource
+      source: diseases
+    - relation_type: prov:hadPrimarySource
+      source: doid
+    - relation_type: prov:hadPrimarySource
+      source: drugbank
+    - relation_type: prov:hadPrimarySource
+      source: efo
+    - relation_type: prov:hadPrimarySource
+      source: ena
+    - relation_type: prov:hadPrimarySource
+      source: encode
+    - relation_type: prov:hadPrimarySource
+      source: ensembl
+    - relation_type: prov:hadPrimarySource
+      source: epd
+    - relation_type: prov:hadPrimarySource
+      source: fabric
+    - relation_type: prov:hadPrimarySource
+      source: fantom5
+    - relation_type: prov:hadPrimarySource
+      source: flybase
+    - relation_type: prov:hadPrimarySource
+      source: gard
+    - relation_type: prov:hadPrimarySource
+      source: gencode
+    - relation_type: prov:hadPrimarySource
+      source: genecards
+    - relation_type: prov:hadPrimarySource
+      source: geneorganizer
+    - relation_type: prov:hadPrimarySource
+      source: genomernai
+    - relation_type: prov:hadPrimarySource
+      source: glyconnect
+    - relation_type: prov:hadPrimarySource
+      source: glygen
+    - relation_type: prov:hadPrimarySource
+      source: go
+    - relation_type: prov:hadPrimarySource
+      source: gtex
+    - relation_type: prov:hadPrimarySource
+      source: gtopdb
+    - relation_type: prov:hadPrimarySource
+      source: gtrnadb
+    - relation_type: prov:hadPrimarySource
+      source: gwascatalog
+    - relation_type: prov:hadPrimarySource
+      source: hgnc
+    - relation_type: prov:hadPrimarySource
+      source: hmdb
+    - relation_type: prov:hadPrimarySource
+      source: homologene
+    - relation_type: prov:hadPrimarySource
+      source: hp
+    - relation_type: prov:hadPrimarySource
+      source: hpa
+    - relation_type: prov:hadPrimarySource
+      source: hprd
+    - relation_type: prov:hadPrimarySource
+      source: humancyc
+    - relation_type: prov:hadPrimarySource
+      source: icd10
+    - relation_type: prov:hadPrimarySource
+      source: icd11
+    - relation_type: prov:hadPrimarySource
+      source: iid
+    - relation_type: prov:hadPrimarySource
+      source: imgt
+    - relation_type: prov:hadPrimarySource
+      source: innatedb
+    - relation_type: prov:hadPrimarySource
+      source: intact
+    - relation_type: prov:hadPrimarySource
+      source: interpro
+    - relation_type: prov:hadPrimarySource
+      source: kg-monarch
+    - relation_type: prov:hadPrimarySource
+      source: lncbase
+    - relation_type: prov:hadPrimarySource
+      source: lncbook
+    - relation_type: prov:hadPrimarySource
+      source: lncipedia
+    - relation_type: prov:hadPrimarySource
+      source: lncrnadisease
+    - relation_type: prov:hadPrimarySource
+      source: malacards
+    - relation_type: prov:hadPrimarySource
+      source: medgen
+    - relation_type: prov:hadPrimarySource
+      source: medlineplus
+    - relation_type: prov:hadPrimarySource
+      source: mesh
+    - relation_type: prov:hadPrimarySource
+      source: mgi
+    - relation_type: prov:hadPrimarySource
+      source: mint
+    - relation_type: prov:hadPrimarySource
+      source: mirbase
+    - relation_type: prov:hadPrimarySource
+      source: mirgenedb
+    - relation_type: prov:hadPrimarySource
+      source: mirtarbase
+    - relation_type: prov:hadPrimarySource
+      source: modomics
+    - relation_type: prov:hadPrimarySource
+      source: mondo
+    - relation_type: prov:hadPrimarySource
+      source: ncbigene
+    - relation_type: prov:hadPrimarySource
+      source: ncit
+    - relation_type: prov:hadPrimarySource
+      source: nextprot
+    - relation_type: prov:hadPrimarySource
+      source: noncode
+    - relation_type: prov:hadPrimarySource
+      source: omim
+    - relation_type: prov:hadPrimarySource
+      source: opentargets
+    - relation_type: prov:hadPrimarySource
+      source: orphanet
+    - relation_type: prov:hadPrimarySource
+      source: panther
+    - relation_type: prov:hadPrimarySource
+      source: pathwaycommons
+    - relation_type: prov:hadPrimarySource
+      source: paxdb
+    - relation_type: prov:hadPrimarySource
+      source: pdb
+    - relation_type: prov:hadPrimarySource
+      source: pdbe
+    - relation_type: prov:hadPrimarySource
+      source: pfam
+    - relation_type: prov:hadPrimarySource
+      source: pharmgkb
+    - relation_type: prov:hadPrimarySource
+      source: pid
+    - relation_type: prov:hadPrimarySource
+      source: pirsf
+    - relation_type: prov:hadPrimarySource
+      source: prosite
+    - relation_type: prov:hadPrimarySource
+      source: proteomicsdb
+    - relation_type: prov:hadPrimarySource
+      source: proteopedia
+    - relation_type: prov:hadPrimarySource
+      source: pubchem
+    - relation_type: prov:hadPrimarySource
+      source: pubmed
+    - relation_type: prov:hadPrimarySource
+      source: pubtator
+    - relation_type: prov:hadPrimarySource
+      source: reactome
+    - relation_type: prov:hadPrimarySource
+      source: refseq
+    - relation_type: prov:hadPrimarySource
+      source: rfam
+    - relation_type: prov:hadPrimarySource
+      source: rgd
+    - relation_type: prov:hadPrimarySource
+      source: rnacentral
+    - relation_type: prov:hadPrimarySource
+      source: scop
+    - relation_type: prov:hadPrimarySource
+      source: sfld
+    - relation_type: prov:hadPrimarySource
+      source: sgd
+    - relation_type: prov:hadPrimarySource
+      source: signor
+    - relation_type: prov:hadPrimarySource
+      source: silva
+    - relation_type: prov:hadPrimarySource
+      source: simap
+    - relation_type: prov:hadPrimarySource
+      source: smart
+    - relation_type: prov:hadPrimarySource
+      source: snodb
+    - relation_type: prov:hadPrimarySource
+      source: snomedct
+    - relation_type: prov:hadPrimarySource
+      source: snopy
+    - relation_type: prov:hadPrimarySource
+      source: srpdb
+    - relation_type: prov:hadPrimarySource
+      source: string
+    - relation_type: prov:hadPrimarySource
+      source: tair
+    - relation_type: prov:hadPrimarySource
+      source: tarbase
+    - relation_type: prov:hadPrimarySource
+      source: tissues
+    - relation_type: prov:hadPrimarySource
+      source: treefam
+    - relation_type: prov:hadPrimarySource
+      source: ttd
+    - relation_type: prov:hadPrimarySource
+      source: ucnebase
+    - relation_type: prov:hadPrimarySource
+      source: ucsc
+    - relation_type: prov:hadPrimarySource
+      source: umls
+    - relation_type: prov:hadPrimarySource
+      source: uniprot
+    - relation_type: prov:hadPrimarySource
+      source: vista
+    - relation_type: prov:hadPrimarySource
+      source: wikipathways
+    - relation_type: prov:hadPrimarySource
+      source: wikipedia
+    - relation_type: prov:hadPrimarySource
+      source: wormbase
+    product_url: https://www.genecards.org/
+  - category: GraphicalInterface
+    description: HCOP web search for orthologs of one or more genes (by symbol, name,
+      Ensembl, NCBI Gene, or species database ID, with wildcards) between human and
+      selected species, filterable by orthology source; supports direct-link URLs
+      and tab-delimited export of results.
+    format: http
+    id: hcop.web
+    name: HCOP Search
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: hcop
+    product_url: https://www.genenames.org/tools/hcop/
+    secondary_source:
+    - relation_type: prov:wasDerivedFrom
+      source: eggnog
+    - relation_type: prov:wasDerivedFrom
+      source: ensembl
+    - relation_type: prov:wasDerivedFrom
+      source: hgnc
+    - relation_type: prov:wasDerivedFrom
+      source: homologene
+    - relation_type: prov:wasDerivedFrom
+      source: inparanoid
+    - relation_type: prov:wasDerivedFrom
+      source: ncbigene
+    - relation_type: prov:wasDerivedFrom
+      source: ncbigene.gene_orthologs
+    - relation_type: prov:wasDerivedFrom
+      source: oma
+    - relation_type: prov:wasDerivedFrom
+      source: orthodb
+    - relation_type: prov:wasDerivedFrom
+      source: orthomcl
+    - relation_type: prov:wasDerivedFrom
+      source: panther
+    - relation_type: prov:wasDerivedFrom
+      source: phylomedb
+    - relation_type: prov:wasDerivedFrom
+      source: pombase
+    - relation_type: prov:wasDerivedFrom
+      source: treefam
+    - relation_type: prov:wasDerivedFrom
+      source: zfin
+    - relation_type: prov:wasDerivedFrom
+      source: mgi
+    - relation_type: prov:wasDerivedFrom
+      source: rgd
+    - relation_type: prov:wasDerivedFrom
+      source: sgd
+    - relation_type: prov:wasDerivedFrom
+      source: vgnc
+    - relation_type: prov:wasDerivedFrom
+      source: wormbase
+    - relation_type: prov:wasDerivedFrom
+      source: xenbase
+  - category: MappingProduct
+    compression: gzip
+    description: All human ortholog assertions from HCOP for every ortholog species
+      in one tab-delimited file (7 columns) with the ortholog species taxon ID, human
+      and ortholog NCBI Gene and Ensembl gene IDs, and the assertion IDs.
+    format: tsv
+    id: hcop.all-seven-column
+    name: HCOP All Species Orthologs (7 column)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: hcop
+    product_file_size: 26393603
+    product_url: https://storage.googleapis.com/public-download-files/hcop/human_all_hcop_seven_column.txt.gz
+    secondary_source:
+    - relation_type: prov:wasDerivedFrom
+      source: eggnog
+    - relation_type: prov:wasDerivedFrom
+      source: ensembl
+    - relation_type: prov:wasDerivedFrom
+      source: hgnc
+    - relation_type: prov:wasDerivedFrom
+      source: homologene
+    - relation_type: prov:wasDerivedFrom
+      source: inparanoid
+    - relation_type: prov:wasDerivedFrom
+      source: ncbigene
+    - relation_type: prov:wasDerivedFrom
+      source: ncbigene.gene_orthologs
+    - relation_type: prov:wasDerivedFrom
+      source: oma
+    - relation_type: prov:wasDerivedFrom
+      source: orthodb
+    - relation_type: prov:wasDerivedFrom
+      source: orthomcl
+    - relation_type: prov:wasDerivedFrom
+      source: panther
+    - relation_type: prov:wasDerivedFrom
+      source: phylomedb
+    - relation_type: prov:wasDerivedFrom
+      source: pombase
+    - relation_type: prov:wasDerivedFrom
+      source: treefam
+    - relation_type: prov:wasDerivedFrom
+      source: zfin
+    - relation_type: prov:wasDerivedFrom
+      source: mgi
+    - relation_type: prov:wasDerivedFrom
+      source: rgd
+    - relation_type: prov:wasDerivedFrom
+      source: sgd
+    - relation_type: prov:wasDerivedFrom
+      source: vgnc
+    - relation_type: prov:wasDerivedFrom
+      source: wormbase
+    - relation_type: prov:wasDerivedFrom
+      source: xenbase
+  - category: MappingProduct
+    compression: gzip
+    description: All human ortholog assertions from HCOP for every ortholog species
+      in one tab-delimited file (16 columns), adding HGNC and species database IDs,
+      approved symbols and names, chromosomal locations, and the list of supporting
+      orthology sources to the 7-column file.
+    format: tsv
+    id: hcop.all-sixteen-column
+    name: HCOP All Species Orthologs (16 column)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: hcop
+    product_file_size: 41825073
+    product_url: https://storage.googleapis.com/public-download-files/hcop/human_all_hcop_sixteen_column.txt.gz
+    secondary_source:
+    - relation_type: prov:wasDerivedFrom
+      source: eggnog
+    - relation_type: prov:wasDerivedFrom
+      source: ensembl
+    - relation_type: prov:wasDerivedFrom
+      source: hgnc
+    - relation_type: prov:wasDerivedFrom
+      source: homologene
+    - relation_type: prov:wasDerivedFrom
+      source: inparanoid
+    - relation_type: prov:wasDerivedFrom
+      source: ncbigene
+    - relation_type: prov:wasDerivedFrom
+      source: ncbigene.gene_orthologs
+    - relation_type: prov:wasDerivedFrom
+      source: oma
+    - relation_type: prov:wasDerivedFrom
+      source: orthodb
+    - relation_type: prov:wasDerivedFrom
+      source: orthomcl
+    - relation_type: prov:wasDerivedFrom
+      source: panther
+    - relation_type: prov:wasDerivedFrom
+      source: phylomedb
+    - relation_type: prov:wasDerivedFrom
+      source: pombase
+    - relation_type: prov:wasDerivedFrom
+      source: treefam
+    - relation_type: prov:wasDerivedFrom
+      source: zfin
+    - relation_type: prov:wasDerivedFrom
+      source: mgi
+    - relation_type: prov:wasDerivedFrom
+      source: rgd
+    - relation_type: prov:wasDerivedFrom
+      source: sgd
+    - relation_type: prov:wasDerivedFrom
+      source: vgnc
+    - relation_type: prov:wasDerivedFrom
+      source: wormbase
+    - relation_type: prov:wasDerivedFrom
+      source: xenbase
+  - category: Product
+    description: HCOP bulk downloads page with pre-computed per-species files of human
+      orthologs for each of the 19 ortholog species, as gzipped tab-delimited files
+      in 6-column (raw assertions with Ensembl and NCBI Gene IDs) and 15-column (adding
+      nomenclature, locations, and supporting sources) layouts, e.g. human_mouse_hcop_fifteen_column.txt.gz.
+    format: http
+    id: hcop.species-downloads
+    name: HCOP Per-species Bulk Downloads
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: hcop
+    product_url: https://www.genenames.org/download/hcop/tsv/
+    secondary_source:
+    - relation_type: prov:wasDerivedFrom
+      source: eggnog
+    - relation_type: prov:wasDerivedFrom
+      source: ensembl
+    - relation_type: prov:wasDerivedFrom
+      source: hgnc
+    - relation_type: prov:wasDerivedFrom
+      source: homologene
+    - relation_type: prov:wasDerivedFrom
+      source: inparanoid
+    - relation_type: prov:wasDerivedFrom
+      source: ncbigene
+    - relation_type: prov:wasDerivedFrom
+      source: ncbigene.gene_orthologs
+    - relation_type: prov:wasDerivedFrom
+      source: oma
+    - relation_type: prov:wasDerivedFrom
+      source: orthodb
+    - relation_type: prov:wasDerivedFrom
+      source: orthomcl
+    - relation_type: prov:wasDerivedFrom
+      source: panther
+    - relation_type: prov:wasDerivedFrom
+      source: phylomedb
+    - relation_type: prov:wasDerivedFrom
+      source: pombase
+    - relation_type: prov:wasDerivedFrom
+      source: treefam
+    - relation_type: prov:wasDerivedFrom
+      source: zfin
+    - relation_type: prov:wasDerivedFrom
+      source: mgi
+    - relation_type: prov:wasDerivedFrom
+      source: rgd
+    - relation_type: prov:wasDerivedFrom
+      source: sgd
+    - relation_type: prov:wasDerivedFrom
+      source: vgnc
+    - relation_type: prov:wasDerivedFrom
+      source: wormbase
+    - relation_type: prov:wasDerivedFrom
+      source: xenbase
+  publications:
+  - authors:
+    - Fabian Schreiber
+    - Mateus Patricio
+    - Matthieu Muffato
+    - Miguel Pignatelli
+    - Alex Bateman
+    doi: 10.1093/nar/gkt1055
+    id: https://doi.org/10.1093/nar/gkt1055
+    journal: Nucleic Acids Research
+    preferred: true
+    title: 'TreeFam v9: a new website, more species and orthology-on-the-fly'
+    year: '2014'
+  semantic_farm_prefixes:
+  - treefam
+  warnings:
+  - The TreeFam website has been shut down. Data files remain available from the EMBL-EBI
+    FTP archive.
 - activity_status: inactive
   category: DataSource
   contacts:

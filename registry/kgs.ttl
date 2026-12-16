@@ -16985,7 +16985,7 @@ kgr:kg-monarch a schema1:KnowledgeGraph ;
     dcterms:description "The Monarch Initiative is an international consortium that leads key global standards and semantic data integration technologies. To maximize utility and impact, the Monarch platform is composed of multiple open-source, open-access components." ;
     dcterms:identifier "kg-monarch" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-08T21:27:47+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T22:05:26+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cpathkg.code,
         kgr:epigraphdb.graph,
         kgr:genecards.web.interface,
@@ -32619,15 +32619,16 @@ kgr:tred a schema1:DataSource ;
 kgr:treefam a schema1:DataSource ;
     rdfs:label "TreeFam" ;
     dcterms:created "2026-06-17T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "TreeFam (Tree families database) is a database of phylogenetic trees of animal gene families. It provides curated and automatically generated gene trees, inferred orthologs and paralogs, and gene family annotations across a wide range of animal species." ;
+    dcterms:description "TreeFam (Tree families database) was a database of phylogenetic trees of animal gene families. It provided curated and automatically generated gene trees, inferred orthologs and paralogs, and gene family annotations across a wide range of animal species. The last release was TreeFam 9 (March 2013). The website has been shut down, and EMBL-EBI keeps the data files in an FTP archive." ;
     dcterms:identifier "treefam" ;
     dcterms:isReferencedBy <https://doi.org/10.1093/nar/gkt1055> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:genecards.web.interface,
         kgr:hcop.all-seven-column,
         kgr:hcop.all-sixteen-column,
         kgr:hcop.species-downloads,
         kgr:hcop.web,
+        kgr:treefam.databases,
         kgr:treefam.downloads,
         kgr:treefam.site ;
     schema1:name "TreeFam" ;
@@ -32635,8 +32636,8 @@ kgr:treefam a schema1:DataSource ;
     skos:inScheme "genomics",
         "molecular evolution",
         "organisms" ;
-    adms:status "Active" ;
-    foaf:homepage <http://www.treefam.org/> .
+    adms:status "Inactive" ;
+    foaf:homepage <https://ftp.ebi.ac.uk/pub/archive/treefam/> .
 
 kgr:trnascan-se a schema1:DataSource ;
     rdfs:label "tRNAscan-SE" ;
@@ -52811,14 +52812,19 @@ kgr:tred.wayback a schema1:GraphicalInterface ;
     dcterms:description "Archived snapshot of the former TRED web portal (rulai.cshl.edu) in the Internet Archive Wayback Machine, preserved because the original site now redirects elsewhere. The portal offered database statistics and browsing, promoter retrieval, TF target gene and TF motif searches, gene regulatory networks, ortholog search and sequence analysis tools." ;
     schema1:url <https://web.archive.org/web/20220901081356/http://rulai.cshl.edu/cgi-bin/TRED/tred.cgi?process=home> .
 
+kgr:treefam.databases a schema1:Product ;
+    rdfs:label "TreeFam Database Dumps" ;
+    dcterms:description "Archived database dumps for TreeFam releases 4 through 9 (2007 to 2013). Each release has an SQL schema file, one gzipped text file per table, and a checksum file." ;
+    schema1:url <https://ftp.ebi.ac.uk/pub/archive/treefam/databases/> .
+
 kgr:treefam.downloads a schema1:Product ;
     rdfs:label "TreeFam Downloads" ;
-    dcterms:description "Bulk downloads of gene trees, alignments, and family annotations." ;
-    schema1:url <http://www.treefam.org/download> .
+    dcterms:description "Archived TreeFam 9 data files, including gene trees, alignments, pairwise homologies, OrthoXML, family HMMs, sequences, the species tree, family annotations, and identifier mappings." ;
+    schema1:url <https://ftp.ebi.ac.uk/pub/archive/treefam/download/> .
 
 kgr:treefam.site a schema1:GraphicalInterface ;
     rdfs:label "TreeFam Website" ;
-    dcterms:description "Web interface for browsing and searching gene families and their phylogenetic trees." ;
+    dcterms:description "Former web interface for browsing and searching gene families and their phylogenetic trees. The website has been shut down." ;
     schema1:url <http://www.treefam.org/> .
 
 kgr:trnascan-se.bioconda a schema1:ProcessProduct ;

@@ -910,7 +910,7 @@ trans	Pathogen Transmission Ontology	Ontology	https://github.com/DiseaseOntology
 translator	NCATS Translator Graph Releases	Aggregator	https://kgx-storage.rtx.ai/releases/	resource/translator/translator.md
 treatkb	TreatKB	DataSource	http://nlp.case.edu/public/data/treatKB/	resource/treatkb/treatkb.md
 tred	Transcriptional Regulatory Element Database	DataSource	https://rulai.cshl.edu/TRED/	resource/tred/tred.md
-treefam	TreeFam	DataSource	http://www.treefam.org/	resource/treefam/treefam.md
+treefam	TreeFam	DataSource	https://ftp.ebi.ac.uk/pub/archive/treefam/	resource/treefam/treefam.md
 trnascan-se	tRNAscan-SE	DataSource	https://trna.ucsc.edu/tRNAscan-SE/	resource/trnascan-se/trnascan-se.md
 trrd	Transcription Regulatory Regions Database	DataSource	https://wwwmgs.bionet.nsc.ru/mgs/gnw/trrd/	resource/trrd/trrd.md
 trrust	TRRUST	DataSource	https://www.grnpedia.org/trrust/	resource/trrust/trrust.md
