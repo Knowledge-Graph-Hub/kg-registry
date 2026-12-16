@@ -138,7 +138,10 @@ def test_build_product_reads_current_metadata_format():
         "id": "https://creativecommons.org/licenses/by/4.0/",
         "label": "CC BY 4.0",
     }
-    assert "source version 2026.3.1; Biolink 4.4.4; Node Normalizer data 2025sep1" in product["description"]
+    assert (
+        "source version 2026.3.1; Biolink 4.4.4; Node Normalizer data 2025sep1"
+        in product["description"]
+    )
     assert product["versions"] == ["1.0.2", "gtopdb_build"]
 
 
