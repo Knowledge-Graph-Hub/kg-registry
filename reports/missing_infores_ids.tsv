@@ -28,6 +28,7 @@ alphamissense	AlphaMissense	DataSource	https://github.com/google-deepmind/alpham
 alzkb	Alzheimer's Knowledge Base	KnowledgeGraph	https://alzkb.ai/Home	resource/alzkb/alzkb.md
 aminode	Aminode	DataSource	http://www.aminode.org/	resource/aminode/aminode.md
 amphx	The Amphioxus Development and Anatomy Ontology	Ontology	https://github.com/EBISPOT/amphx_ontology	resource/amphx/amphx.md
+amypro	AmyPro	DataSource	https://amypro.net/	resource/amypro/amypro.md
 aop-db	AOP-DB	Aggregator	https://www.epa.gov/healthresearch/adverse-outcome-pathway-database-aop-db	resource/aop-db/aop-db.md
 aop-wiki	AOP-Wiki	DataSource	https://aopwiki.org/	resource/aop-wiki/aop-wiki.md
 aopwiki-rdf	AOP-Wiki RDF	KnowledgeGraph	https://aopwiki.rdf.bigcat-bioinformatics.org/	resource/aopwiki-rdf/aopwiki-rdf.md
@@ -51,7 +52,7 @@ bbmri-eric-directory	BBMRI-ERIC Directory	DataSource	https://directory.bbmri-eri
 bcgo	Beta Cell Genomics Ontology	Ontology	https://github.com/obi-bcgo/bcgo	resource/bcgo/bcgo.md
 bco	Biological Collections Ontology	Ontology	https://github.com/BiodiversityOntologies/bco	resource/bco/bco.md
 bila	Bilateria anatomy	Ontology	http://4dx.embl.de/4DXpress	resource/bila/bila.md
-bind	Biomolecular Interaction Network Database (BIND)	DataSource	http://bind.ca	resource/bind/bind.md
+bind	Biomolecular Interaction Network Database (BIND)	DataSource	https://download.baderlab.org/BINDTranslation/	resource/bind/bind.md
 bio101	KB Bio 101	KnowledgeGraph	https://www.ai.sri.com/~halo/public/exported-kb/biokb.html	resource/bio101/bio101.md
 biobricks-aopwiki	BioBricks AOP-Wiki	KnowledgeGraph	https://github.com/biobricks-ai/aopwikirdf-kg	resource/biobricks-aopwiki/biobricks-aopwiki.md
 biobricks-ice	BioBricks ICE	KnowledgeGraph	https://github.com/biobricks-ai/biobricks-okg	resource/biobricks-ice/biobricks-ice.md
@@ -296,6 +297,7 @@ eurio	EURIO Knowledge Graph	KnowledgeGraph	https://cordis.europa.eu/datalab	reso
 europepmc	Europe PMC	Aggregator	https://europepmc.org/	resource/europepmc/europepmc.md
 ev	eVOC (Expressed Sequence Annotation for Humans)	Ontology	https://obofoundry.org/ontology/ev	resource/ev/ev.md
 eva	European Variation Archive	DataSource	https://www.ebi.ac.uk/eva/	resource/eva/eva.md
+everycure-kg	Every Cure Knowledge Graph	KnowledgeGraph	https://docs.dev.everycure.org/releases/public_data_releases/	resource/everycure-kg/everycure-kg.md
 evlncrnas	EVLncRNAs	DataSource	https://www.sdklab-biophysics-dzu.net/EVLncRNAs3/	resource/evlncrnas/evlncrnas.md
 evoweb	EvoWeb	KnowledgeGraph	https://data.niaid.nih.gov/	resource/evoweb/evoweb.md
 excape-db	ExCAPE-DB	Aggregator	https://solr.ideaconsult.net/search/excape/	resource/excape-db/excape-db.md
@@ -492,7 +494,7 @@ lmha	LungMAP Human Anatomy Ontology	Ontology	https://github.com/duke-lungmap-tea
 lncbase	DIANA-LncBase	DataSource	http://www.microrna.gr/LncBase	resource/lncbase/lncbase.md
 lncbook	LncBook	DataSource	https://ngdc.cncb.ac.cn/lncbook/home	resource/lncbook/lncbook.md
 lncipedia	LncIPedia	DataSource	https://lncipedia.org/	resource/lncipedia/lncipedia.md
-lncrnadb	lncRNAdb	DataSource	http://www.lncrnadb.org/	resource/lncrnadb/lncrnadb.md
+lncrnadb	lncRNAdb	DataSource	https://web.archive.org/web/20180105123026/http://lncrnadb.org/	resource/lncrnadb/lncrnadb.md
 lncrnadisease	LncRNADisease	DataSource	http://www.rnanut.net/lncrnadisease/	resource/lncrnadisease/lncrnadisease.md
 lncrnalyzr	lncRNAlyzr	KnowledgeGraph	https://lncrnalyzr.maayanlab.cloud/	resource/lncrnalyzr/lncrnalyzr.md
 lnhpd	Licensed Natural Health Products Database	DataSource	https://health-products.canada.ca/lnhpd-bdpsnh/	resource/lnhpd/lnhpd.md
@@ -901,13 +903,13 @@ tmrnawebsite	The tmRNA Website	DataSource	https://rnacentral.org/expert-database
 to	Plant Trait Ontology	Ontology	http://browser.planteome.org/amigo	resource/to/to.md
 togows	TogoWS	Aggregator	http://togows.org/	resource/togows/togows.md
 tox21	Tox21 (Toxicology in the 21st Century)	DataSource	https://tox21.gov/	resource/tox21/tox21.md
-toxbai	ToxBAI	DataSource	http://toxbai.com/	resource/toxbai/toxbai.md
+toxbai	ToxBAI	DataSource	https://toxbai.com/	resource/toxbai/toxbai.md
 toxcast	ToxCast	DataSource	https://www.epa.gov/comptox-tools/toxicity-forecasting-toxcast	resource/toxcast/toxcast.md
 toxin	TOXIN	KnowledgeGraph	https://toxin-search.netlify.app/	resource/toxin/toxin.md
 toxrefdb	ToxRefDB (Toxicity Reference Database)	DataSource	https://www.epa.gov/comptox-tools/downloadable-computational-toxicology-data	resource/toxrefdb/toxrefdb.md
 toxvaldb	ToxValDB (Toxicity Values Database)	Aggregator	https://www.epa.gov/comptox-tools/downloadable-computational-toxicology-data	resource/toxvaldb/toxvaldb.md
 trans	Pathogen Transmission Ontology	Ontology	https://github.com/DiseaseOntology/PathogenTransmissionOntology	resource/trans/trans.md
-translator	NCATS Translator Graph Releases	Aggregator	https://kgx-storage.rtx.ai/releases/	resource/translator/translator.md
+translator	NCATS Translator Graph Releases	Aggregator	https://kgx-storage.ci.transltr.io/releases/	resource/translator/translator.md
 treatkb	TreatKB	DataSource	http://nlp.case.edu/public/data/treatKB/	resource/treatkb/treatkb.md
 tred	Transcriptional Regulatory Element Database	DataSource	https://rulai.cshl.edu/TRED/	resource/tred/tred.md
 treefam	TreeFam	DataSource	https://ftp.ebi.ac.uk/pub/archive/treefam/	resource/treefam/treefam.md

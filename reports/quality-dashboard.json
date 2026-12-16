@@ -1,19 +1,19 @@
 {
   "citations": {
-    "publication_entries_total": 1263,
+    "publication_entries_total": 1270,
     "publication_entries_with_issues": 43,
     "resources_with_citation_issues": 32,
-    "resources_without_publications": 369,
+    "resources_without_publications": 368,
     "validation_errors": 2,
     "validation_warnings": 67
   },
   "dates": {
     "missing_creation_date": 0,
     "missing_last_modified_date": 0,
-    "modified_after_creation": 1091,
+    "modified_after_creation": 1092,
     "stale_over_365_days": 0,
-    "unchanged_since_creation": 147,
-    "with_both_dates": 1238
+    "unchanged_since_creation": 148,
+    "with_both_dates": 1240
   },
   "detail_lists": {
     "broken_link_page_ids": [
@@ -36,7 +36,7 @@
       "arax.api",
       "arax.examples",
       "bila",
-      "bind",
+      "bind.translation-code",
       "bio2rdf.biosearch",
       "biobricks-aopwiki",
       "biobricks-aopwiki.graph",
@@ -56,11 +56,6 @@
       "cargo.website",
       "cdcdb.csv",
       "cdcdb.sqlite",
-      "cellmarker.act",
-      "cellmarker.all",
-      "cellmarker.human",
-      "cellmarker.mouse",
-      "cellmarker.singlecell",
       "cellosaurus",
       "cfde-gse",
       "civic.api.v1",
@@ -386,36 +381,6 @@
       "tga-approved-terminology.publication",
       "tga-approved-terminology.where-to-find",
       "tgma",
-      "translator",
-      "translator.alliance.graph",
-      "translator.bgee.graph",
-      "translator.bindingdb.graph",
-      "translator.chembl.graph",
-      "translator.cohd.graph",
-      "translator.ctd.graph",
-      "translator.ctkp.graph",
-      "translator.dakp.graph",
-      "translator.dgidb.graph",
-      "translator.diseases.graph",
-      "translator.drug_rep_hub.graph",
-      "translator.drugcentral.graph",
-      "translator.gene2phenotype.graph",
-      "translator.geneticskp.graph",
-      "translator.go_cam.graph",
-      "translator.goa.graph",
-      "translator.gtopdb.graph",
-      "translator.hpoa.graph",
-      "translator.icees.graph",
-      "translator.intact.graph",
-      "translator.panther.graph",
-      "translator.pathbank.graph",
-      "translator.semmeddb.graph",
-      "translator.sider.graph",
-      "translator.signor.graph",
-      "translator.tmkp.graph",
-      "translator.translator_kg.graph",
-      "translator.ttd.graph",
-      "translator.ubergraph.graph",
       "txpo",
       "vdjserver.adc-api",
       "vdjserver.adc-async-api",
@@ -728,6 +693,7 @@
       "aminode",
       "amphx",
       "amyco",
+      "amypro",
       "aopwiki-rdf",
       "apo",
       "apollo_sv",
@@ -978,6 +944,7 @@
       "eurio",
       "europepmc",
       "ev",
+      "everycure-kg",
       "evlncrnas",
       "evoweb",
       "excape-db",
@@ -1493,6 +1460,7 @@
       "sra",
       "sri-reference-kg",
       "ssurgo",
+      "startgeo",
       "stato",
       "stellar",
       "stitch",
@@ -1724,6 +1692,12 @@
       "amphx.obo",
       "amphx.owl",
       "amyco",
+      "amyco.annotations",
+      "amypro",
+      "amypro.fasta",
+      "amypro.json",
+      "amypro.portal",
+      "amypro.txt",
       "annotator",
       "annotator.api",
       "annotator.code",
@@ -1884,6 +1858,9 @@
       "bgee.sparql",
       "bigg",
       "bila.owl",
+      "bind",
+      "bind.data",
+      "bind.psimi-xml",
       "bindingdb",
       "bindingdb.all_2d",
       "bindingdb.all_3d",
@@ -2267,6 +2244,12 @@
       "cellcollective.portal",
       "cellcollective.research",
       "cellmarker",
+      "cellmarker.act",
+      "cellmarker.all",
+      "cellmarker.computational",
+      "cellmarker.human",
+      "cellmarker.mouse",
+      "cellmarker.singlecell",
       "cellminer",
       "cellminer.cellminercdb",
       "cellminer.dataset-metadata",
@@ -3372,6 +3355,15 @@
       "eva.portal",
       "eva.rs-releases",
       "eva.variant-browser",
+      "everycure-kg",
+      "everycure-kg.code",
+      "everycure-kg.disease-list",
+      "everycure-kg.docs",
+      "everycure-kg.drug-list",
+      "everycure-kg.edges",
+      "everycure-kg.indications-list",
+      "everycure-kg.matrix-scores",
+      "everycure-kg.nodes",
       "evlncrnas",
       "evlncrnas.circrnas",
       "evlncrnas.diseases",
@@ -4632,9 +4624,7 @@
       "lncbook.statistics",
       "lncbook.variation",
       "lncrnadb",
-      "lncrnadb.export",
       "lncrnadb.portal",
-      "lncrnadb.search",
       "lncrnadisease",
       "lncrnadisease.site",
       "lncrnalyzr",
@@ -4784,7 +4774,9 @@
       "medgen.sources",
       "medgen.uid-cui-history",
       "medi",
+      "medi.contraindication_list",
       "medi.github",
+      "medi.indication_list",
       "medi.legacy_github",
       "medi.release",
       "mediacloud",
@@ -7291,6 +7283,7 @@
       "ssurgo",
       "ssurgo.download",
       "ssurgo.websoilsurvey",
+      "startgeo.api-code",
       "stato",
       "stato.kg-bioportal",
       "stato.owl",
@@ -7521,6 +7514,8 @@
       "tox21.data",
       "toxbai",
       "toxbai.app",
+      "toxbai.app-macos",
+      "toxbai.app-windows",
       "toxbai.userguide",
       "toxcast",
       "toxcast.api",
@@ -7540,6 +7535,37 @@
       "trans.obo",
       "trans.owl",
       "translator",
+      "translator.alliance.graph",
+      "translator.bgee.graph",
+      "translator.bindingdb.graph",
+      "translator.chembl.graph",
+      "translator.cohd.graph",
+      "translator.ctd.graph",
+      "translator.ctkp.graph",
+      "translator.dakp.graph",
+      "translator.dgidb.graph",
+      "translator.diseases.graph",
+      "translator.drug_rep_hub.graph",
+      "translator.drugcentral.graph",
+      "translator.gene2phenotype.graph",
+      "translator.geneticskp.graph",
+      "translator.go_cam.graph",
+      "translator.goa.graph",
+      "translator.gtopdb.graph",
+      "translator.hpoa.graph",
+      "translator.icees.graph",
+      "translator.intact.graph",
+      "translator.ncbi_gene.graph",
+      "translator.panther.graph",
+      "translator.pathbank.graph",
+      "translator.semmeddb.graph",
+      "translator.sider.graph",
+      "translator.signor.graph",
+      "translator.tmkp.graph",
+      "translator.translator_kg.graph",
+      "translator.translator_kg_open.graph",
+      "translator.ttd.graph",
+      "translator.ubergraph.graph",
       "treatkb",
       "treatkb.goldstandard",
       "treatkb.publication",
@@ -8093,6 +8119,7 @@
       "era-kg",
       "eu-knowledge-graph",
       "eurio",
+      "everycure-kg",
       "foodkg",
       "freebase",
       "gdelt",
@@ -8191,7 +8218,6 @@
       "snopy",
       "snornadatabase",
       "srpdb",
-      "startgeo",
       "surechembl",
       "swissmodel",
       "t3db",
@@ -8238,6 +8264,7 @@
       "aminode",
       "amphx",
       "amyco",
+      "amypro",
       "annotator",
       "aop-db",
       "aop-wiki",
@@ -8565,6 +8592,7 @@
       "europepmc",
       "ev",
       "eva",
+      "everycure-kg",
       "evlncrnas",
       "evoweb",
       "excape-db",
@@ -9458,6 +9486,7 @@
       "alzkb",
       "aminode",
       "amphx",
+      "amypro",
       "aop-db",
       "aop-wiki",
       "aopwiki-rdf",
@@ -9726,6 +9755,7 @@
       "europepmc",
       "ev",
       "eva",
+      "everycure-kg",
       "evlncrnas",
       "evoweb",
       "excape-db",
@@ -10413,6 +10443,7 @@
       "alzkb",
       "aminode",
       "amyco",
+      "amypro",
       "araport",
       "arax",
       "atc",
@@ -10424,7 +10455,6 @@
       "batman",
       "bbmri-eric-directory",
       "bila",
-      "bind",
       "biobricks-aopwiki",
       "biobricks-mesh",
       "biobricks-pubchem-annotations",
@@ -10795,7 +10825,6 @@
       "sra",
       "sri-reference-kg",
       "srpdb",
-      "startgeo",
       "sudokn",
       "suppkg",
       "swissmodel",
@@ -10851,6 +10880,7 @@
       "alliance",
       "aminode",
       "amyco",
+      "amypro",
       "aop-db",
       "aop-wiki",
       "araport",
@@ -12491,6 +12521,7 @@
       "togows",
       "topmed",
       "tox21",
+      "toxbai",
       "toxcast",
       "toxin",
       "trans",
@@ -12680,6 +12711,10 @@
       "amphx.obo",
       "amphx.owl",
       "amyco.annotations",
+      "amypro.fasta",
+      "amypro.json",
+      "amypro.portal",
+      "amypro.txt",
       "annotator.api",
       "annotator.code",
       "annotator.portal",
@@ -12815,6 +12850,8 @@
       "bgee.sparql",
       "bila.owl",
       "bind.data",
+      "bind.psimi-xml",
+      "bind.translation-code",
       "bindingdb.all_2d",
       "bindingdb.all_3d",
       "bindingdb.all_tsv",
@@ -13145,6 +13182,7 @@
       "cellcollective.research",
       "cellmarker.act",
       "cellmarker.all",
+      "cellmarker.computational",
       "cellmarker.human",
       "cellmarker.mouse",
       "cellmarker.singlecell",
@@ -14078,6 +14116,14 @@
       "eva.portal",
       "eva.rs-releases",
       "eva.variant-browser",
+      "everycure-kg.code",
+      "everycure-kg.disease-list",
+      "everycure-kg.docs",
+      "everycure-kg.drug-list",
+      "everycure-kg.edges",
+      "everycure-kg.indications-list",
+      "everycure-kg.matrix-scores",
+      "everycure-kg.nodes",
       "evlncrnas.circrnas",
       "evlncrnas.diseases",
       "evlncrnas.download",
@@ -15299,10 +15345,12 @@
       "medgen.search",
       "medgen.sources",
       "medgen.uid-cui-history",
+      "medi.contraindication_list",
       "medi.drug_list_flexible",
       "medi.drug_list_stringent",
       "medi.ema",
       "medi.github",
+      "medi.indication_list",
       "medi.legacy_github",
       "medi.matrix_indication_list",
       "medi.orangebook",
@@ -17502,6 +17550,7 @@
       "srpdb.structures",
       "ssurgo.download",
       "ssurgo.websoilsurvey",
+      "startgeo.api-code",
       "startgeo.portal",
       "stato.kg-bioportal",
       "stato.owl",
@@ -17705,6 +17754,8 @@
       "topmed.wgs-counts",
       "tox21.data",
       "toxbai.app",
+      "toxbai.app-macos",
+      "toxbai.app-windows",
       "toxbai.userguide",
       "toxcast.api",
       "toxcast.downloads",
@@ -17738,6 +17789,7 @@
       "translator.hpoa.graph",
       "translator.icees.graph",
       "translator.intact.graph",
+      "translator.ncbi_gene.graph",
       "translator.panther.graph",
       "translator.pathbank.graph",
       "translator.semmeddb.graph",
@@ -17745,6 +17797,7 @@
       "translator.signor.graph",
       "translator.tmkp.graph",
       "translator.translator_kg.graph",
+      "translator.translator_kg_open.graph",
       "translator.ttd.graph",
       "translator.ubergraph.graph",
       "treatkb.goldstandard",
@@ -18086,8 +18139,6 @@
       "zwd.seqid-taxid"
     ],
     "products_missing_format_ids": [
-      "amyco.annotations",
-      "bind.data",
       "cancer-registry-kg.cdi",
       "cancer-registry-kg.kcr",
       "cancer-registry-kg.ltr",
@@ -18108,8 +18159,6 @@
     ],
     "products_missing_original_source_ids": [],
     "products_missing_product_url_ids": [
-      "amyco.annotations",
-      "bind.data",
       "cam-kp.ctd-interactions",
       "cam-kp.reactome-cams",
       "cfde-gse.graph",
@@ -18122,7 +18171,9 @@
       "irefindex.irefr",
       "irefindex.irefscape",
       "irefindex.irefweb",
+      "lncrnadb.export",
       "lncrnadb.nred-integration",
+      "lncrnadb.search",
       "lncrnadb.submit",
       "lncrnadb.ucsc-integration",
       "pharmdb.graph",
@@ -18163,6 +18214,7 @@
       "aminode",
       "amphx",
       "amyco",
+      "amypro",
       "annotator",
       "aop-db",
       "aop-wiki",
@@ -18500,6 +18552,7 @@
       "europepmc",
       "ev",
       "eva",
+      "everycure-kg",
       "evlncrnas",
       "evoweb",
       "excape-db",
@@ -19394,7 +19447,6 @@
       "cam-kp",
       "cargo",
       "cdcdb",
-      "cellmarker",
       "cellosaurus",
       "cfde-gse",
       "civic",
@@ -19565,7 +19617,6 @@
       "tflink",
       "tga-approved-terminology",
       "tgma",
-      "translator",
       "txpo",
       "vdjserver",
       "venomkb",
@@ -19735,6 +19786,7 @@
       "eu-ctr",
       "eurio",
       "ev",
+      "everycure-kg",
       "faers",
       "fao",
       "fbbi",
@@ -19955,7 +20007,6 @@
       "spoke-genelab",
       "sri-reference-kg",
       "ssurgo",
-      "startgeo",
       "strider",
       "tads",
       "tahe",
@@ -19963,7 +20014,6 @@
       "text-mining-kp",
       "tga-approved-terminology",
       "tgma",
-      "toxbai",
       "tsar",
       "ubergraph",
       "ubkg",
@@ -20050,17 +20100,19 @@
       "primekg.dataverse",
       "proteomexchange.rss",
       "simap.portal",
+      "snopy.ortholog-data",
+      "snopy.rrna-modifications",
+      "snopy.snrna-modifications",
       "ssurgo.download",
       "tcdb.download.substrates",
       "tga-approved-terminology.guidance-pdf",
-      "tga-approved-terminology.publication",
-      "treefam.databases",
-      "treefam.downloads"
+      "tga-approved-terminology.publication"
     ],
     "stale_over_365_days_resource_ids": [],
     "stub_resource_ids": [],
     "unchanged_since_creation_resource_ids": [
       "afcd",
+      "amypro",
       "bbmri-eric-directory",
       "biodata-catalyst",
       "biolincc",
@@ -20100,6 +20152,7 @@
       "era-kg",
       "europepmc",
       "eva",
+      "everycure-kg",
       "excape-db",
       "fairdomhub",
       "fda-orphan-drugs",
@@ -20194,7 +20247,6 @@
       "terminologia-anatomica",
       "tflink",
       "therasabdab",
-      "toxbai",
       "toxrefdb",
       "toxvaldb",
       "trnascan-se",
@@ -20210,58 +20262,58 @@
     ],
     "unchecked_link_page_ids": []
   },
-  "generated_at": "2026-12-16T22:16:26Z",
+  "generated_at": "2026-12-16T23:44:54Z",
   "knowledge_graph_evaluations": {
-    "knowledge_graph_total": 169,
+    "knowledge_graph_total": 170,
     "with_evaluation_page": 125,
-    "without_evaluation_page": 44
+    "without_evaluation_page": 45
   },
   "links": {
-    "broken_urls": 339,
-    "cache_hits": 5633,
+    "broken_urls": 303,
+    "cache_hits": 6035,
     "cache_path": "cache/quality_url_status_cache.yml",
-    "healthy_urls": 5741,
-    "live_checked_urls": 447,
+    "healthy_urls": 5798,
+    "live_checked_urls": 66,
     "mode": "live",
-    "total_unique_urls": 6080,
+    "total_unique_urls": 6101,
     "unchecked_urls": 0
   },
   "products": {
-    "missing_format": 19,
+    "missing_format": 17,
     "missing_original_source": 0,
     "missing_product_url": 21,
-    "total": 5515,
-    "with_retrieval_warning": 63
+    "total": 5537,
+    "with_retrieval_warning": 64
   },
-  "resource_count": 1238,
+  "resource_count": 1240,
   "resources": {
     "contacts_with_org_connection": 272,
-    "contacts_without_org_connection": 889,
-    "missing_contacts": 77,
+    "contacts_without_org_connection": 892,
+    "missing_contacts": 76,
     "missing_description": 0,
-    "missing_fairsharing_id": 1219,
+    "missing_fairsharing_id": 1221,
     "missing_homepage_url": 0,
-    "missing_infores_id": 968,
-    "missing_license": 430,
-    "missing_repository": 642,
+    "missing_infores_id": 970,
+    "missing_license": 429,
+    "missing_repository": 643,
     "status_counts": {
-      "active": 1068,
-      "inactive": 147,
+      "active": 1069,
+      "inactive": 148,
       "orphaned": 15,
       "unknown": 1,
       "unresponsive": 7
     },
     "stub_count": 0,
-    "total": 1238,
-    "with_broken_links": 203,
+    "total": 1240,
+    "with_broken_links": 201,
     "with_citation_issues": 32,
     "without_products": 10,
-    "without_publications": 369
+    "without_publications": 368
   },
   "scoring": {
-    "average_score": 6.88,
+    "average_score": 6.78,
     "median_score": 6.0,
-    "resources_with_issues": 1198,
+    "resources_with_issues": 1200,
     "tracked_but_unscored_metrics": [
       "missing_fairsharing_id"
     ],
@@ -20296,286 +20348,71 @@
           "sources": [
             "cache"
           ],
-          "url": "https://kgx-storage.rtx.ai/releases/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/alliance/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/bgee/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/bindingdb/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/chembl/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/cohd/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/ctd/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/ctkp/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/dakp/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/dgidb/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/diseases/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/drug_rep_hub/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/drugcentral/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/gene2phenotype/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/geneticskp/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/go_cam/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/goa/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/gtopdb/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/hpoa/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/icees/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/intact/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/panther/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/pathbank/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/semmeddb/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/sider/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/signor/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/tmkp/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/translator_kg/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/ttd/latest/"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "https://kgx-storage.rtx.ai/releases/ubergraph/latest/"
-        }
-      ],
-      "id": "translator",
-      "issues": [
-        {
-          "count": 30,
-          "issue_key": "broken_link",
-          "label": "Broken/inaccessible links",
-          "points": 90
-        },
-        {
-          "count": 2,
-          "issue_key": "citation_metadata_issue",
-          "label": "Publication citation metadata issues",
-          "points": 6
-        },
-        {
-          "count": 1,
-          "issue_key": "missing_infores_id",
-          "label": "Missing infores_id",
-          "points": 3
-        },
-        {
-          "count": 1,
-          "issue_key": "contacts_not_connected_to_org",
-          "label": "Contacts not linked to Organization entry",
-          "points": 1
-        }
-      ],
-      "name": "NCATS Translator Graph Releases",
-      "resource_page": "resource/translator/translator.html",
-      "score": 100
-    },
-    {
-      "activity_status": "active",
-      "broken_links": [
-        {
-          "sources": [
-            "live"
-          ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Caenorhabditis_elegans_interactions_All_simpleFormat_v1.0.tsv"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Danio_rerio_interactions_All_simpleFormat_v1.0.tsv"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Drosophila_melanogaster_interactions_All_simpleFormat_v1.0.tsv"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Homo_sapiens_bindingSites_All_annotation_v1.0.gff3"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Homo_sapiens_bindingSites_All_annotation_v1.0.tsv.gz"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Homo_sapiens_bindingSites_All_v1.0.fasta"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Homo_sapiens_interactions_All_GMT_ncbiGeneID_v1.0.gmt"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Homo_sapiens_interactions_All_mitab_v1.0.tsv.gz"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv.gz"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Mus_musculus_interactions_All_simpleFormat_v1.0.tsv.gz"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Rattus_norvegicus_interactions_All_simpleFormat_v1.0.tsv"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://cdn.netbiol.org/tflink/download_files/TFLink_Saccharomyces_cerevisiae_interactions_All_simpleFormat_v1.0.tsv"
         }
@@ -20712,36 +20549,32 @@
         },
         {
           "sources": [
-            "cache"
+            "warning",
+            "live"
           ],
-          "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=blast"
+          "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view"
         },
         {
           "sources": [
-            "cache"
+            "live"
           ],
-          "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=orthologs"
+          "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=blast_form"
         },
         {
           "sources": [
-            "cache"
+            "warning",
+            "live"
           ],
-          "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=statistics"
-        },
-        {
-          "sources": [
-            "cache"
-          ],
-          "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=target"
+          "url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=ortho_table"
         }
       ],
       "id": "snopy",
       "issues": [
         {
-          "count": 6,
+          "count": 5,
           "issue_key": "broken_link",
           "label": "Broken/inaccessible links",
-          "points": 18
+          "points": 15
         },
         {
           "count": 1,
@@ -20770,7 +20603,7 @@
       ],
       "name": "snOPY",
       "resource_page": "resource/snopy/snopy.html",
-      "score": 27
+      "score": 24
     },
     {
       "activity_status": "active",
@@ -20844,7 +20677,7 @@
       "score": 23
     },
     {
-      "activity_status": "active",
+      "activity_status": "inactive",
       "broken_links": [
         {
           "sources": [
@@ -21031,25 +20864,25 @@
       "broken_links": [
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://zenodo.org/api/records/21276722/files/PharMeBINet_26_07_06.zip/content"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://zenodo.org/api/records/21276722/files/PharMeBINet_dump_26_07_06.zip/content"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://zenodo.org/api/records/21276722/files/PharMeBINet_json_26_07_06.zip/content"
         },
         {
           "sources": [
-            "live"
+            "cache"
           ],
           "url": "https://zenodo.org/api/records/21276722/files/PharMeBINet_tsv_26_07_06.zip/content"
         }
@@ -21155,6 +20988,71 @@
       "name": "Protein Information Resource",
       "resource_page": "resource/pir/pir.html",
       "score": 21
+    },
+    {
+      "activity_status": "orphaned",
+      "broken_links": [
+        {
+          "sources": [
+            "cache"
+          ],
+          "url": "http://phospho.elm.eu.org/"
+        },
+        {
+          "sources": [
+            "cache"
+          ],
+          "url": "http://phospho.elm.eu.org/dataset.html"
+        },
+        {
+          "sources": [
+            "cache"
+          ],
+          "url": "http://phospho.elm.eu.org/pELMBlastSearch.html"
+        },
+        {
+          "sources": [
+            "cache"
+          ],
+          "url": "http://phospho.elm.eu.org/webservice/phosphoELMdb.wsdl"
+        }
+      ],
+      "id": "phosphoelm",
+      "issues": [
+        {
+          "count": 4,
+          "issue_key": "broken_link",
+          "label": "Broken/inaccessible links",
+          "points": 12
+        },
+        {
+          "count": 1,
+          "issue_key": "missing_infores_id",
+          "label": "Missing infores_id",
+          "points": 3
+        },
+        {
+          "count": 1,
+          "issue_key": "missing_license",
+          "label": "Missing license",
+          "points": 2
+        },
+        {
+          "count": 1,
+          "issue_key": "missing_repository",
+          "label": "Missing repository",
+          "points": 2
+        },
+        {
+          "count": 1,
+          "issue_key": "contacts_not_connected_to_org",
+          "label": "Contacts not linked to Organization entry",
+          "points": 1
+        }
+      ],
+      "name": "Phospho.ELM",
+      "resource_page": "resource/phosphoelm/phosphoelm.html",
+      "score": 20
     }
   ]
 }

@@ -127,12 +127,11 @@ products:
     source: npinter
   product_url: http://bigdata.ibp.ac.cn/npinter5/download/file/bindingsite_NPInterv5.txt.gz
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
-    to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
-    without response''))'
   - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
     to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
     without response''))'
+  - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
+    to URL'
 - category: GraphProduct
   compression: gzip
   description: Genome-wide RNA-DNA interactions collected by NPInter v5.0 from iMARGI,
@@ -148,12 +147,11 @@ products:
     source: gene-expression-omnibus
   product_url: http://bigdata.ibp.ac.cn/npinter5/download/file/dna_interactions.npinter5.txt.gz
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-08: Error connecting
-    to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
-    without response''))'
   - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
     to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
     without response''))'
+  - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
+    to URL'
 - category: ProgrammingInterface
   description: REST API for searching identifiers and special keywords, mapping between
     data sources with a chain-query syntax, and retrieving entries across the integrated

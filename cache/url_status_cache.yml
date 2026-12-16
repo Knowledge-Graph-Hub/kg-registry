@@ -93,13 +93,11 @@ http://bigdata.ibp.ac.cn/npinter5/download/:
   skip_reason: html_page
   status_code: 200
 http://bigdata.ibp.ac.cn/npinter5/download/file/bindingsite_NPInterv5.txt.gz:
-  checked_at: '2026-12-16T22:08:14Z'
-  error: 'Error connecting to URL: (''Connection aborted.'', RemoteDisconnected(''Remote
-    end closed connection without response''))'
+  checked_at: '2026-12-16T23:39:00Z'
+  error: Timeout connecting to URL
 http://bigdata.ibp.ac.cn/npinter5/download/file/dna_interactions.npinter5.txt.gz:
-  checked_at: '2026-12-16T22:08:13Z'
-  error: 'Error connecting to URL: (''Connection aborted.'', RemoteDisconnected(''Remote
-    end closed connection without response''))'
+  checked_at: '2026-12-16T23:38:57Z'
+  error: Timeout connecting to URL
 http://bigdata.ibp.ac.cn/npinter5/download/file/interaction_NPInterv5.comp.txt.gz:
   checked_at: '2026-11-12T19:47:38Z'
   content_length: 42613351
@@ -131,13 +129,13 @@ http://bigdata.ibp.ac.cn/piRBase/download.php:
   skip_reason: html_page
   status_code: 200
 http://bio-annotation.cn/gutMDisorder/public/res/2.0-literature-associations.xlsx:
-  checked_at: '2026-12-16T22:08:11Z'
+  checked_at: '2026-12-16T23:38:47Z'
   error: 'Error connecting to URL: HTTPConnectionPool(host=''bio-annotation.cn'',
     port=80): Max retries exceeded with url: /gutMDisorder/public/res/2.0-literature-associations.xlsx
     (Caused by NewConnectionError("HTTPConnection(host=''bio-annotation.cn'', port=80):
     Failed to establish a new connection: [Errno 111] Connection refused"))'
 http://bio-annotation.cn/gutMDisorder/public/res/2.0-raw%20data-associations.xlsx:
-  checked_at: '2026-12-16T22:08:11Z'
+  checked_at: '2026-12-16T23:38:47Z'
   error: 'Error connecting to URL: HTTPConnectionPool(host=''bio-annotation.cn'',
     port=80): Max retries exceeded with url: /gutMDisorder/public/res/2.0-raw%20data-associations.xlsx
     (Caused by NewConnectionError("HTTPConnection(host=''bio-annotation.cn'', port=80):
@@ -168,6 +166,11 @@ http://biohackathon.org/resource/faldo.ttl:
   content_length: 13615
   content_type: text/turtle
   last_success_bytes: 13615
+  status_code: 200
+http://bioinformatics.biol.uoa.gr/amyco/:
+  checked_at: '2026-12-16T23:38:45Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
   status_code: 200
 http://bioinformatics.sandia.gov/tmrna/:
   checked_at: '2026-06-12T16:39:49Z'
@@ -278,7 +281,7 @@ http://lincs.hms.harvard.edu/wordpress/wp-content/uploads/2013/11/HMS-LINCS_Kino
   last_success_bytes: 17872
   status_code: 200
 http://mips.helmholtz-muenchen.de/simap/:
-  checked_at: '2026-12-16T22:08:23Z'
+  checked_at: '2026-12-16T23:39:01Z'
   error: Timeout connecting to URL
 http://mirgate.bioinfo.cnio.es:
   checked_at: '2026-09-21T15:58:47Z'
@@ -339,7 +342,7 @@ http://purl.obolibrary.org/obo/EPIO_merged.owl:
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/aao.owl:
-  checked_at: '2026-12-16T22:08:10Z'
+  checked_at: '2026-12-16T23:38:45Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/ado.owl:
@@ -349,7 +352,7 @@ http://purl.obolibrary.org/obo/ado.owl:
   last_success_bytes: 1166665
   status_code: 200
 http://purl.obolibrary.org/obo/adw.owl:
-  checked_at: '2026-12-16T22:08:10Z'
+  checked_at: '2026-12-16T23:38:45Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/aeo.owl:
@@ -477,7 +480,7 @@ http://purl.obolibrary.org/obo/bila.owl:
   skip_reason: access_restricted
   status_code: 403
 http://purl.obolibrary.org/obo/bootstrep.owl:
-  checked_at: '2026-12-16T22:08:10Z'
+  checked_at: '2026-12-16T23:38:46Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/bspo.obo:
@@ -717,7 +720,7 @@ http://purl.obolibrary.org/obo/clyh.owl:
   last_success_bytes: 13404
   status_code: 200
 http://purl.obolibrary.org/obo/cmf.owl:
-  checked_at: '2026-12-16T22:08:10Z'
+  checked_at: '2026-12-16T23:38:46Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/cmo.obo:
@@ -798,7 +801,7 @@ http://purl.obolibrary.org/obo/cvdo.owl:
   last_success_bytes: 105498
   status_code: 200
 http://purl.obolibrary.org/obo/dc_cl.owl:
-  checked_at: '2026-12-16T22:08:10Z'
+  checked_at: '2026-12-16T23:38:46Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/ddanat.obo:
@@ -1046,11 +1049,11 @@ http://purl.obolibrary.org/obo/envo/subsets/envoEmpo.owl:
   last_success_bytes: 19016
   status_code: 200
 http://purl.obolibrary.org/obo/eo.obo:
-  checked_at: '2026-12-16T22:08:10Z'
+  checked_at: '2026-12-16T23:38:45Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/eo.owl:
-  checked_at: '2026-12-16T22:08:09Z'
+  checked_at: '2026-12-16T23:38:45Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/epio.owl:
@@ -1060,7 +1063,7 @@ http://purl.obolibrary.org/obo/epio.owl:
   last_success_bytes: 415175
   status_code: 200
 http://purl.obolibrary.org/obo/epo.owl:
-  checked_at: '2026-12-16T22:08:11Z'
+  checked_at: '2026-12-16T23:38:47Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/ero.owl:
@@ -1079,11 +1082,11 @@ http://purl.obolibrary.org/obo/eupath.owl:
   last_success_bytes: 438457
   status_code: 200
 http://purl.obolibrary.org/obo/ev.obo:
-  checked_at: '2026-12-16T22:08:11Z'
+  checked_at: '2026-12-16T23:38:47Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/ev.owl:
-  checked_at: '2026-12-16T22:08:11Z'
+  checked_at: '2026-12-16T23:38:47Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/exmo.owl:
@@ -1907,7 +1910,7 @@ http://purl.obolibrary.org/obo/micro.owl:
   last_success_bytes: 665050
   status_code: 200
 http://purl.obolibrary.org/obo/mirnao.owl:
-  checked_at: '2026-12-16T22:08:11Z'
+  checked_at: '2026-12-16T23:38:48Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/miro.obo:
@@ -1947,7 +1950,7 @@ http://purl.obolibrary.org/obo/mmusdv.owl:
   last_success_bytes: 367557
   status_code: 200
 http://purl.obolibrary.org/obo/mo.owl:
-  checked_at: '2026-12-16T22:08:13Z'
+  checked_at: '2026-12-16T23:38:49Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/mod.obo:
@@ -2115,7 +2118,7 @@ http://purl.obolibrary.org/obo/ngbo.owl:
   last_success_bytes: 187540
   status_code: 200
 http://purl.obolibrary.org/obo/nmr.owl:
-  checked_at: '2026-12-16T22:08:13Z'
+  checked_at: '2026-12-16T23:38:50Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/nomen.owl:
@@ -2203,7 +2206,7 @@ http://purl.obolibrary.org/obo/ogg.owl:
   last_success_bytes: 127956460
   status_code: 200
 http://purl.obolibrary.org/obo/ogi.owl:
-  checked_at: '2026-12-16T22:08:12Z'
+  checked_at: '2026-12-16T23:38:50Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/ogms.owl:
@@ -2246,7 +2249,7 @@ http://purl.obolibrary.org/obo/oio.obo:
   skip_reason: access_restricted
   status_code: 429
 http://purl.obolibrary.org/obo/oio.owl:
-  checked_at: '2026-12-16T22:08:13Z'
+  checked_at: '2026-12-16T23:38:52Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 http://purl.obolibrary.org/obo/olatdv.obo:
@@ -3477,6 +3480,12 @@ http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=about:
   content_type: text/html
   skip_reason: html_page
   status_code: 200
+http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view:
+  checked_at: '2026-12-16T23:39:01Z'
+  error: Timeout connecting to URL
+http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=ortho_table:
+  checked_at: '2026-12-16T23:39:02Z'
+  error: Timeout connecting to URL
 http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=orthologs:
   checked_at: '2025-10-27T21:16:03Z'
   content_type: text/html
@@ -3654,7 +3663,7 @@ http://www.genomernai.org/Download:
   skip_reason: html_page
   status_code: 200
 http://www.hprd.org/:
-  checked_at: '2026-12-16T22:08:11Z'
+  checked_at: '2026-12-16T23:38:47Z'
   error: HTTP 503 error when accessing file
   status_code: 503
 http://www.humanproteomemap.org/download.php:
@@ -3663,7 +3672,7 @@ http://www.humanproteomemap.org/download.php:
   skip_reason: html_page
   status_code: 200
 http://www.inoh.org/:
-  checked_at: '2026-12-16T22:08:30Z'
+  checked_at: '2026-12-16T23:38:50Z'
   error: 'Error connecting to URL: HTTPConnectionPool(host=''www.inoh.org'', port=80):
     Max retries exceeded with url: / (Caused by NameResolutionError("HTTPConnection(host=''www.inoh.org'',
     port=80): Failed to resolve ''www.inoh.org'' ([Errno -3] Temporary failure in
@@ -3684,7 +3693,7 @@ http://www.kinhub.org/kinases.html:
   skip_reason: html_page
   status_code: 200
 http://www.lbbc.ibb.unesp.br/htri/pagdown.jsp:
-  checked_at: '2026-12-16T22:08:21Z'
+  checked_at: '2026-12-16T23:38:57Z'
   error: Timeout connecting to URL
 http://www.licpathway.net/ENdb/Download.php:
   checked_at: '2026-08-06T18:15:18Z'
@@ -3726,7 +3735,7 @@ http://www.microrna.gr/LncBase:
   skip_reason: html_page
   status_code: 200
 http://www.netpath.org/:
-  checked_at: '2026-12-16T22:08:12Z'
+  checked_at: '2026-12-16T23:38:48Z'
   error: HTTP 503 error when accessing file
   status_code: 503
 http://www.noncode.org/download.php:
@@ -4361,8 +4370,8 @@ https://biomics.lab.nycu.edu.tw/dbPTM/download.php:
   skip_reason: html_page
   status_code: 200
 https://biomics.lab.nycu.edu.tw/dbSNO/download.php:
-  checked_at: '2026-12-16T22:08:10Z'
-  error: HTTP 500 error when accessing file
+  checked_at: '2026-12-16T23:38:55Z'
+  error: Timeout connecting to URL
   status_code: 500
 https://biomuta.readthedocs.io/en/latest/:
   checked_at: '2026-06-12T16:38:02Z'
@@ -4388,7 +4397,7 @@ https://bioregistry.readthedocs.io/:
   skip_reason: html_page
   status_code: 200
 https://biosemantics.org/biosearch:
-  checked_at: '2026-12-16T22:08:18Z'
+  checked_at: '2026-12-16T23:38:54Z'
   error: Timeout connecting to URL
 https://bioteque.irbbarcelona.org/bqsupports:
   checked_at: '2025-08-26T18:14:45Z'
@@ -4401,11 +4410,11 @@ https://bioteque.irbbarcelona.org/downloads/embeddings:
   skip_reason: html_page
   status_code: 200
 https://biothings.io/specs/:
-  checked_at: '2026-12-16T22:08:08Z'
+  checked_at: '2026-12-16T23:38:44Z'
   error: HTTP 204 error when accessing file
   status_code: 204
 https://biothings.ncats.io/gtrx/metadata:
-  checked_at: '2026-12-16T22:08:10Z'
+  checked_at: '2026-12-16T23:38:47Z'
   error: HTTP 502 error when accessing file
   status_code: 502
 https://biothings.transltr.io/biggim_drugresponse_kp/metadata:
@@ -4634,7 +4643,7 @@ https://clinicaltrials.gov/data-about-studies/download-clinical-trial-data:
   skip_reason: html_page
   status_code: 200
 ? https://clowder.edap-cluster.com/files/6616d945e4b063812d70fcb5?dataset=61147fefe4b0856fdc65639b&space=&folder=6616d85ce4b063812d70fc8f
-: checked_at: '2026-12-16T22:08:10Z'
+: checked_at: '2026-12-16T23:38:45Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 https://clue.io/connectopedia:
@@ -4994,7 +5003,7 @@ https://data.earthportal.eu/documentation:
   skip_reason: html_page
   status_code: 200
 https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_US/csv:
-  checked_at: '2026-12-16T22:08:10Z'
+  checked_at: '2026-12-16T23:38:46Z'
   error: HTTP 500 error when accessing file
   status_code: 500
 https://data.europa.eu/data/datasets/named-graphs-from-eurio-knowledge-graph:
@@ -5256,19 +5265,19 @@ https://dbarchive.biosciencedbc.jp/data/open-tggates/LATEST/Rat/:
   skip_reason: html_page
   status_code: 200
 https://dbarchive.biosciencedbc.jp/en/databases.csv:
-  checked_at: '2026-12-16T22:08:12Z'
+  checked_at: '2026-12-16T23:38:48Z'
   content_length: 0
   content_type: text/csv
   last_success_bytes: 0
   status_code: 200
 https://dbarchive.biosciencedbc.jp/en/databases.json:
-  checked_at: '2026-12-16T22:08:12Z'
+  checked_at: '2026-12-16T23:38:48Z'
   content_length: 0
   content_type: application/json
   last_success_bytes: 0
   status_code: 200
 https://dbarchive.biosciencedbc.jp/en/databases/download.json:
-  checked_at: '2026-12-16T22:08:12Z'
+  checked_at: '2026-12-16T23:38:48Z'
   content_length: 0
   content_type: application/zip
   last_success_bytes: 0
@@ -5348,7 +5357,7 @@ https://depmap.org/portal/download/all/:
   skip_reason: html_page
   status_code: 200
 https://developer.imohealth.com/:
-  checked_at: '2026-12-16T22:08:21Z'
+  checked_at: '2026-12-16T23:38:57Z'
   error: Timeout connecting to URL
   status_code: 406
 https://developers.google.com/freebase:
@@ -5416,19 +5425,19 @@ https://dip.doe-mbi.ucla.edu/dip/Download.cgi:
   status_code: 200
   tls_verification_failed: true
 https://directory.bbmri-eric.eu/ERIC/api/jsonld:
-  checked_at: '2026-12-16T22:08:09Z'
+  checked_at: '2026-12-16T23:38:44Z'
   content_length: 0
   content_type: application/ld+json
   last_success_bytes: 0
   status_code: 200
 https://directory.bbmri-eric.eu/ERIC/api/ttl:
-  checked_at: '2026-12-16T22:08:09Z'
+  checked_at: '2026-12-16T23:38:44Z'
   content_length: 0
   content_type: text/turtle
   last_success_bytes: 0
   status_code: 200
 https://directory.bbmri-eric.eu/ERIC/api/zip:
-  checked_at: '2026-12-16T22:08:09Z'
+  checked_at: '2026-12-16T23:38:44Z'
   content_length: 0
   content_type: text/plain
   last_success_bytes: 0
@@ -5474,6 +5483,11 @@ https://dist.genos.us/release/dbNSFP5.4a_variant.columns.txt:
 https://docs.biothings.io/:
   checked_at: '2026-06-12T16:38:03Z'
   content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://docs.dev.everycure.org/releases/public_data_releases/:
+  checked_at: '2026-12-16T23:38:46Z'
+  content_type: text/html
   skip_reason: html_page
   status_code: 200
 https://docs.epigraphdb.org/:
@@ -5757,23 +5771,23 @@ https://doi.org/10.6084/m9.figshare.c.5375228.v1:
   skip_reason: html_page
   status_code: 200
 https://doi.org/10.7910/DVN/28075:
-  checked_at: '2026-12-16T22:08:09Z'
+  checked_at: '2026-12-16T23:38:44Z'
   error: HTTP 202 error when accessing file
   status_code: 202
 https://doi.org/10.7910/DVN/28117:
-  checked_at: '2026-12-16T22:08:09Z'
+  checked_at: '2026-12-16T23:38:44Z'
   error: HTTP 202 error when accessing file
   status_code: 202
 https://doi.org/10.7910/DVN/28118:
-  checked_at: '2026-12-16T22:08:11Z'
+  checked_at: '2026-12-16T23:38:47Z'
   error: HTTP 202 error when accessing file
   status_code: 202
 https://doi.org/10.7910/DVN/IXA7BM:
-  checked_at: '2026-12-16T22:08:13Z'
+  checked_at: '2026-12-16T23:38:50Z'
   error: HTTP 202 error when accessing file
   status_code: 202
 https://doi.org/10.7910/DVN/IYNGEV:
-  checked_at: '2026-12-16T22:08:13Z'
+  checked_at: '2026-12-16T23:38:50Z'
   error: HTTP 202 error when accessing file
   status_code: 202
 https://download.alliancegenome.org/:
@@ -5903,7 +5917,7 @@ https://download.xenbase.org/xenbase/:
   skip_reason: html_page
   status_code: 200
 https://downloads.immport.org/immport-download-client/:
-  checked_at: '2026-12-16T22:08:11Z'
+  checked_at: '2026-12-16T23:38:48Z'
   content_length: 0
   content_type: application/x-directory; charset=UTF-8
   last_success_bytes: 0
@@ -6080,7 +6094,7 @@ https://enpkg.commons-lab.org/doc/index.html:
   skip_reason: html_page
   status_code: 200
 https://enpkg.commons-lab.org/graphdb:
-  checked_at: '2026-12-16T22:08:09Z'
+  checked_at: '2026-12-16T23:38:45Z'
   error: HTTP 406 error when accessing file
   status_code: 406
 https://eol.org/docs/what-is-eol/data-services:
@@ -6440,11 +6454,17 @@ https://ftp.cngb.org/pub/CNSA/:
   skip_reason: html_page
   status_code: 200
 https://ftp.ebi.ac.uk/pub/archive/treefam/databases/:
-  checked_at: '2026-12-16T22:08:25Z'
+  checked_at: '2026-12-16T23:39:00Z'
+  content_type: text/html;charset=UTF-8
   error: Timeout connecting to URL
+  skip_reason: html_page
+  status_code: 200
 https://ftp.ebi.ac.uk/pub/archive/treefam/download/:
-  checked_at: '2026-12-16T22:08:25Z'
+  checked_at: '2026-12-16T23:39:00Z'
+  content_type: text/html;charset=UTF-8
   error: Timeout connecting to URL
+  skip_reason: html_page
+  status_code: 200
 https://ftp.ebi.ac.uk/pub/databases/GO/goa/:
   checked_at: '2026-06-16T20:35:00Z'
   content_type: text/html;charset=UTF-8
@@ -8154,7 +8174,7 @@ https://github.com/bio-ontology-research-group/pavs-knowledge-graph:
   skip_reason: html_page
   status_code: 200
 https://github.com/biobricks-ai/aopwikirdf-kg:
-  checked_at: '2026-12-16T22:08:08Z'
+  checked_at: '2026-12-16T23:38:43Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 https://github.com/biobricks-ai/biobricks-okg:
@@ -8163,7 +8183,7 @@ https://github.com/biobricks-ai/biobricks-okg:
   skip_reason: html_page
   status_code: 200
 https://github.com/biobricks-ai/mesh-kg:
-  checked_at: '2026-12-16T22:08:08Z'
+  checked_at: '2026-12-16T23:38:44Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 https://github.com/biobricks-ai/pubchem-annotations-kg:
@@ -8354,6 +8374,11 @@ https://github.com/enpkg/enpkg_full:
   content_type: text/html; charset=utf-8
   skip_reason: html_page
   status_code: 200
+https://github.com/everycure-org/matrix:
+  checked_at: '2026-12-16T23:38:46Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
 https://github.com/everycure-org/matrix-indication-list:
   checked_at: '2025-10-30T22:40:04Z'
   content_type: text/html; charset=utf-8
@@ -8465,6 +8490,11 @@ https://github.com/hetio/hetnetpy:
   status_code: 200
 https://github.com/i-adopt/ontology:
   checked_at: '2026-10-05T21:15:48Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://github.com/iDrDex/star_api:
+  checked_at: '2026-12-16T23:38:55Z'
   content_type: text/html; charset=utf-8
   skip_reason: html_page
   status_code: 200
@@ -10383,7 +10413,7 @@ https://gpn.readthedocs.io/en/latest/models/gpn-star/:
   skip_reason: html_page
   status_code: 200
 https://groups.google.com/forum/feed/proteomexchange/msgs/rss_v2_0.xml:
-  checked_at: '2026-12-16T22:08:13Z'
+  checked_at: '2026-12-16T23:38:51Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 https://gse.cfde.cloud/downloads/:
@@ -10494,7 +10524,7 @@ https://hpap.pmacs.upenn.edu/:
   skip_reason: html_page
   status_code: 200
 https://hpidb.igbb.msstate.edu/:
-  checked_at: '2026-12-16T22:08:09Z'
+  checked_at: '2026-12-16T23:38:44Z'
   error: 'Error connecting to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'',
     port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
     port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
@@ -10788,7 +10818,7 @@ https://kg-hub.berkeleybop.io/eco-kg/:
   skip_reason: html_page
   status_code: 200
 https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz:
-  checked_at: '2026-12-16T22:08:08Z'
+  checked_at: '2026-12-16T23:38:43Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 https://kg-hub.berkeleybop.io/kg-idg/current/kg-microbe.tar.gz:
@@ -10801,13 +10831,168 @@ https://kg.ebrains.eu/:
   skip_reason: html_page
   status_code: 200
 https://kghub.io/kg-covid-19/:
-  checked_at: '2026-12-16T22:08:09Z'
+  checked_at: '2026-12-16T23:38:44Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 https://kghub.io/kg-microbe/KGMicrobe-raw-20250222.tar.gz:
   checked_at: '2025-10-31T14:55:13Z'
   error: HTTP 403 error when accessing file
   status_code: 403
+https://kgx-storage.ci.transltr.io/releases/alliance/latest/:
+  checked_at: '2026-12-16T23:38:44Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/bgee/latest/:
+  checked_at: '2026-12-16T23:38:44Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/bindingdb/latest/:
+  checked_at: '2026-12-16T23:38:44Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/chembl/latest/:
+  checked_at: '2026-12-16T23:38:44Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/cohd/latest/:
+  checked_at: '2026-12-16T23:38:45Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/ctd/latest/:
+  checked_at: '2026-12-16T23:38:45Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/ctkp/latest/:
+  checked_at: '2026-12-16T23:38:44Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/dakp/latest/:
+  checked_at: '2026-12-16T23:38:45Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/dgidb/latest/:
+  checked_at: '2026-12-16T23:38:45Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/diseases/latest/:
+  checked_at: '2026-12-16T23:38:45Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/drug_rep_hub/latest/:
+  checked_at: '2026-12-16T23:38:49Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/drugcentral/latest/:
+  checked_at: '2026-12-16T23:38:45Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/gene2phenotype/latest/:
+  checked_at: '2026-12-16T23:38:46Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/geneticskp/latest/:
+  checked_at: '2026-12-16T23:38:45Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/go_cam/latest/:
+  checked_at: '2026-12-16T23:38:46Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/goa/latest/:
+  checked_at: '2026-12-16T23:38:46Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/gtopdb/latest/:
+  checked_at: '2026-12-16T23:38:47Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/hpoa/latest/:
+  checked_at: '2026-12-16T23:38:47Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/icees/latest/:
+  checked_at: '2026-12-16T23:38:47Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/intact/latest/:
+  checked_at: '2026-12-16T23:38:48Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/ncbi_gene/latest/:
+  checked_at: '2026-12-16T23:38:48Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/panther/latest/:
+  checked_at: '2026-12-16T23:38:49Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/pathbank/latest/:
+  checked_at: '2026-12-16T23:38:50Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/semmeddb/latest/:
+  checked_at: '2026-12-16T23:38:50Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/sider/latest/:
+  checked_at: '2026-12-16T23:38:50Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/signor/latest/:
+  checked_at: '2026-12-16T23:38:50Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/tmkp/latest/:
+  checked_at: '2026-12-16T23:38:50Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/translator_kg/latest/:
+  checked_at: '2026-12-16T23:38:44Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/translator_kg_open/latest/:
+  checked_at: '2026-12-16T23:38:44Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/ttd/latest/:
+  checked_at: '2026-12-16T23:38:50Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
+https://kgx-storage.ci.transltr.io/releases/ubergraph/latest/:
+  checked_at: '2026-12-16T23:38:50Z'
+  content_type: text/html; charset=utf-8
+  skip_reason: html_page
+  status_code: 200
 https://kgx-storage.rtx.ai/releases/alliance/latest/:
   checked_at: '2026-04-02T20:27:06Z'
   content_type: text/html; charset=utf-8
@@ -11070,7 +11255,7 @@ https://maayanlab.cloud/chea3/index.html#content4-13:
   skip_reason: html_page
   status_code: 200
 https://maayanlab.cloud/drugmonizome/metadata-api/libraries:
-  checked_at: '2026-12-16T22:08:08Z'
+  checked_at: '2026-12-16T23:38:43Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 https://maayanlab.cloud/drugshot/download.html:
@@ -11228,7 +11413,7 @@ https://mirgenedb.org/information:
   skip_reason: html_page
   status_code: 200
 https://mirtarbase.cuhk.edu.cn/~miRTarBase/miRTarBase_2025/php/download.php:
-  checked_at: '2026-12-16T22:08:13Z'
+  checked_at: '2026-12-16T23:38:58Z'
   error: 'Error connecting to URL: (''Connection aborted.'', RemoteDisconnected(''Remote
     end closed connection without response''))'
   status_code: 403
@@ -11456,7 +11641,7 @@ https://nlp.case.edu/public/data/GPKG-Predict/code/:
     Max retries exceeded with url: /public/data/GPKG-Predict/code/ (Caused by NewConnectionError("HTTPSConnection(host=''nlp.case.edu'',
     port=443): Failed to establish a new connection: [Errno 113] No route to host"))'
 https://nrcs.app.box.com/v/soils:
-  checked_at: '2026-12-16T22:08:13Z'
+  checked_at: '2026-12-16T23:38:54Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 https://ntp.niehs.nih.gov/data/controls:
@@ -13899,7 +14084,7 @@ https://unmtid-shinyapps.net/shiny/repodb/session/98046b0f66cea75c432b5576c1ba28
   error: HTTP 404 error when accessing file
   status_code: 404
 https://usf.box.com/shared/static/ffwlywsat3q5ijypvunno3rg6steqfs8:
-  checked_at: '2026-12-16T22:08:09Z'
+  checked_at: '2026-12-16T23:38:45Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 https://vdjserver.org/:
@@ -14901,7 +15086,7 @@ https://www.echemportal.org/echemportal/page/2:
   skip_reason: html_page
   status_code: 200
 ? https://www.ema.europa.eu/en/documents/scientific-guideline/ich-guideline-m5-data-elements-and-standards-drug-dictionaries_en.pdf
-: checked_at: '2026-12-16T22:08:12Z'
+: checked_at: '2026-12-16T23:38:47Z'
   content_length: 0
   content_type: application/pdf
   last_success_bytes: 0
@@ -15013,7 +15198,7 @@ https://www.fao.org/agrovoc/access:
   skip_reason: html_page
   status_code: 200
 https://www.fda.gov/drugs/development-approval-process-drugs/orange-book-preface:
-  checked_at: '2026-12-16T22:08:10Z'
+  checked_at: '2026-12-16T23:38:46Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 https://www.fda.gov/drugs/drug-approvals-and-databases/national-drug-code-directory:
@@ -15021,11 +15206,11 @@ https://www.fda.gov/drugs/drug-approvals-and-databases/national-drug-code-direct
   error: HTTP 404 error when accessing file
   status_code: 404
 https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files:
-  checked_at: '2026-12-16T22:08:10Z'
+  checked_at: '2026-12-16T23:38:46Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 ? https://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/designating-orphan-product-drugs-and-biological-products
-: checked_at: '2026-12-16T22:08:10Z'
+: checked_at: '2026-12-16T23:38:46Z'
   error: HTTP 404 error when accessing file
   status_code: 404
 https://www.fema.gov/about/openfema/data-sets:
@@ -15576,7 +15761,7 @@ https://www.ncdc.noaa.gov/stormevents/:
   skip_reason: html_page
   status_code: 200
 https://www.ncei.noaa.gov/products/international-best-track-archive:
-  checked_at: '2026-12-16T22:08:12Z'
+  checked_at: '2026-12-16T23:38:49Z'
   error: 'Error connecting to URL: (''Connection aborted.'', RemoteDisconnected(''Remote
     end closed connection without response''))'
 https://www.ndexbio.org/index.html#/networkset/7bc65b82-2a2f-11ed-ac45-0ac135e8bacf:
@@ -15921,14 +16106,14 @@ https://www.tcdb.org/cgi-bin/projectv/public/refseq.py:
   skip_reason: no_content_length
   status_code: 200
 https://www.tcdb.org/cgi-bin/substrates/getSubstrates.py:
-  checked_at: '2026-12-16T22:08:23Z'
+  checked_at: '2026-12-16T23:39:05Z'
   error: Timeout connecting to URL
   status_code: 500
 https://www.tga.gov.au/publication/tga-approved-terminology-therapeutic-goods:
-  checked_at: '2026-12-16T22:08:23Z'
+  checked_at: '2026-12-16T23:39:06Z'
   error: Timeout connecting to URL
 https://www.tga.gov.au/sites/default/files/2024-10/tga-approved-terminology-therapeutic-goods.pdf:
-  checked_at: '2026-12-16T22:08:24Z'
+  checked_at: '2026-12-16T23:39:07Z'
   error: Timeout connecting to URL
 https://www.thegpm.org/tandem/:
   checked_at: '2026-10-05T21:15:49Z'
@@ -16338,5 +16523,5 @@ https://zfin.org/downloads:
   skip_reason: html_page
   status_code: 200
 sftp://fms.biosino.org:
-  checked_at: '2026-12-16T22:08:12Z'
+  checked_at: '2026-12-16T23:38:50Z'
   error: 'Error connecting to URL: No connection adapters were found for ''sftp://fms.biosino.org'''

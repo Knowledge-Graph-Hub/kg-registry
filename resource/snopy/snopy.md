@@ -119,6 +119,9 @@ products:
   - relation_type: prov:hadPrimarySource
     source: snopy
   product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view
+  warnings:
+  - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
+    to URL'
 - category: Product
   description: Mapped modification sites on snRNA targets
   format: http
@@ -128,6 +131,9 @@ products:
   - relation_type: prov:hadPrimarySource
     source: snopy
   product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view
+  warnings:
+  - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
+    to URL'
 - category: Product
   description: Orthologous snoRNA relationships identified through target RNA conservation
   format: http
@@ -137,6 +143,9 @@ products:
   - relation_type: prov:hadPrimarySource
     source: snopy
   product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=ortho_table
+  warnings:
+  - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
+    to URL'
 - category: DocumentationProduct
   description: About page with database description, methods, and citation information
   format: http
@@ -821,8 +830,8 @@ publications:
   title: 'snOPY: a small nucleolar RNA orthological gene database'
   year: '2013'
 warnings:
-- The snOPY server did not respond when checked on 2026-12-16, so the links here could not be
-  tested. An archived copy shows the site working on 2026-06-18.
+- The snOPY server did not respond when checked on 2026-12-16, so the links here could
+  not be tested. An archived copy shows the site working on 2026-06-18.
 ---
 # snOPY
 

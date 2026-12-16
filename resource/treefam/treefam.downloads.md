@@ -10,5 +10,8 @@ original_source:
 - relation_type: prov:hadPrimarySource
   source: treefam
 product_url: https://ftp.ebi.ac.uk/pub/archive/treefam/download/
+warnings:
+- File was not able to be retrieved when checked on 2026-12-16_ Timeout connecting
+  to URL
 layout: product_detail
 ---

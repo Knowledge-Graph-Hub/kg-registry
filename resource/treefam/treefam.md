@@ -47,9 +47,7 @@ products:
   - relation_type: prov:hadPrimarySource
     source: treefam
   product_url: https://ftp.ebi.ac.uk/pub/archive/treefam/download/
-  warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
-    to URL'
+  warnings: []
 - category: Product
   description: Archived database dumps for TreeFam releases 4 through 9 (2007 to 2013).
     Each release has an SQL schema file, one gzipped text file per table, and a checksum
@@ -61,9 +59,7 @@ products:
   - relation_type: prov:hadPrimarySource
     source: treefam
   product_url: https://ftp.ebi.ac.uk/pub/archive/treefam/databases/
-  warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
-    to URL'
+  warnings: []
 - category: GraphicalInterface
   description: Web-based interface for searching and browsing comprehensive gene-centric
     information integrating data from over 200 sources

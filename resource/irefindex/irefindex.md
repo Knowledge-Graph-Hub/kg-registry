@@ -16,16 +16,14 @@ last_modified_date: '2026-09-23T00:00:00Z'
 layout: resource_detail
 license:
   display_note: 'No license is declared for this resource. This is the most restrictive
-    license (custom) among its sources: dip. Not accounted for, no known license:
-    bind.'
+    license (custom) among its sources: dip.'
   id: https://dip.doe-mbi.ucla.edu/dip/Download.cgi
   inferred_from:
   - dip
   label: DIP Terms of Use
   restrictiveness: custom
   status: inferred
-  unresolved_sources:
-  - bind
+  unresolved_sources: []
 name: iRefIndex
 products:
 - category: Product

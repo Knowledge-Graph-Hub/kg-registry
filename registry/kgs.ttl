@@ -618,7 +618,8 @@ kgr:alliance a schema1:Aggregator ;
         kgr:service-kp.trapi,
         kgr:sri-reference-kg.graph,
         kgr:translator.alliance.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:name "Alliance of Genome Resources" ;
     skos:inScheme "genomics",
         "model organisms",
@@ -746,12 +747,15 @@ kgr:amphx a schema1:Ontology ;
 kgr:amyco a schema1:DataSource ;
     rdfs:label "The Amyloidoses Collection (AmyCo) Database" ;
     dcterms:created "2025-10-30T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "The Amyloidoses Collection (AmyCo) database contains manually curated data from biomedical literature on amyloidoses and other diseases related to amyloid deposition. It classifies 75 diseases and provides disease-gene associations. The resource is no longer independently accessible but is integrated into the DISEASES database." ;
+    dcterms:description "The Amyloidoses Collection (AmyCo) is a manually curated database of amyloidoses and other diseases related to amyloid deposition. It describes 75 diseases and 83 amyloidogenic proteins, with links to ICD-10, MeSH, OMIM, PubMed, AmyPro, and UniProtKB. The home page is still online, but its search, browse, and download pages are not." ;
+    dcterms:hasVersion "1.1" ;
     dcterms:identifier "amyco" ;
     dcterms:isReferencedBy <doi:10.1080/13506129.2019.1603143> ;
-    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
-    schema1:hasPart kgr:amyco.annotations ;
+    schema1:hasPart kgr:amyco.annotations,
+        kgr:diseases.knowledge-filtered,
+        kgr:diseases.knowledge-full ;
     schema1:identifier "amyco" ;
     schema1:name "The Amyloidoses Collection (AmyCo) Database" ;
     skos:altLabel "AmyCo" ;
@@ -759,7 +763,27 @@ kgr:amyco a schema1:DataSource ;
         "clinical",
         "rare disease" ;
     adms:status "Orphaned" ;
-    foaf:homepage <https://github.com/NCATSTranslator/Translator-All/wiki/AmyCo> .
+    foaf:homepage <http://bioinformatics.biol.uoa.gr/amyco/> .
+
+kgr:amypro a schema1:DataSource ;
+    rdfs:label "AmyPro" ;
+    dcterms:created "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "AmyPro is a manually curated database of amyloid precursor proteins and their experimentally validated amyloidogenic sequence regions. Each entry gives the protein, its species, the amyloidogenic regions, known mutations, prion status, and supporting literature, with links to UniProt and PDB." ;
+    dcterms:identifier "amypro" ;
+    dcterms:isReferencedBy <https://doi.org/10.1093/nar/gkx950> ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:amyco.annotations,
+        kgr:amypro.fasta,
+        kgr:amypro.json,
+        kgr:amypro.portal,
+        kgr:amypro.txt ;
+    schema1:name "AmyPro" ;
+    skos:inScheme "biomedical",
+        "protein domains",
+        "protein structure",
+        "proteomics" ;
+    adms:status "Active" ;
+    foaf:homepage <https://amypro.net/> .
 
 kgr:annotator a schema1:Aggregator ;
     rdfs:label "Annotator Service" ;
@@ -1133,6 +1157,7 @@ kgr:atc a schema1:DataSource ;
         kgr:atc.methodology,
         kgr:drugenrichr.libraries,
         kgr:drugmonizome.libraries,
+        kgr:everycure-kg.drug-list,
         kgr:kg-idg.graph,
         kgr:pharmebinet.graphml,
         kgr:pharmebinet.json,
@@ -1626,7 +1651,8 @@ kgr:bgee a schema1:DataSource ;
         kgr:spoke.graph,
         kgr:sri-reference-kg.graph,
         kgr:translator.bgee.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "RRID:SCR_002028",
         "bgee" ;
     schema1:name "Bgee - Gene Expression Database" ;
@@ -1702,12 +1728,16 @@ kgr:bila a schema1:Ontology ;
 kgr:bind a schema1:DataSource ;
     rdfs:label "Biomolecular Interaction Network Database (BIND)" ;
     dcterms:created "2025-10-30T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "The Biomolecular Interaction Network Database (BIND) was a database designed to store full descriptions of interactions, molecular complexes, and pathways. It is no longer active as a standalone resource but its data has been incorporated into other databases like BOND and iRefIndex." ;
+    dcterms:description "The Biomolecular Interaction Network Database (BIND) was a database designed to store full descriptions of interactions, molecular complexes, and pathways. It is no longer active as a standalone resource. Its last data release, from 2005, was translated to PSI-MI 2.5 formats by the Bader Lab and can still be downloaded, and the data has been incorporated into other databases like BOND and iRefIndex." ;
     dcterms:identifier "bind" ;
     dcterms:isReferencedBy <doi:10.1093/nar/gkg056>,
-        <doi:10.1093/nar/gki051> ;
-    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
+        <doi:10.1093/nar/gki051>,
+        <https://doi.org/10.1093/database/baq037> ;
+    dcterms:license <https://download.baderlab.org/BINDTranslation/> ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:bind.data,
+        kgr:bind.psimi-xml,
+        kgr:bind.translation-code,
         kgr:hippie.current.mitab,
         kgr:hippie.current.tab,
         kgr:irefindex.database,
@@ -1716,13 +1746,14 @@ kgr:bind a schema1:DataSource ;
         kgr:pathwaycommons.gmt,
         kgr:pathwaycommons.sif,
         kgr:pathwaycommons.txt ;
+    schema1:identifier "RRID:SCR_003576" ;
     schema1:name "Biomolecular Interaction Network Database (BIND)" ;
     skos:altLabel "BIND" ;
     skos:inScheme "pathways",
         "protein interactions",
         "proteomics" ;
     adms:status "Inactive" ;
-    foaf:homepage <http://bind.ca> .
+    foaf:homepage <https://download.baderlab.org/BINDTranslation/> .
 
 kgr:bindingdb a schema1:DataSource ;
     rdfs:label "BindingDB" ;
@@ -1778,6 +1809,7 @@ kgr:bindingdb a schema1:DataSource ;
         kgr:spoke.graph,
         kgr:translator.bindingdb.graph,
         kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph,
         kgr:unibiomap.auxs,
         kgr:unibiomap.links,
         kgr:unibiomap.pred,
@@ -3685,15 +3717,18 @@ kgr:cellcollective a schema1:DataSource ;
 kgr:cellmarker a schema1:DataSource ;
     rdfs:label "CellMarker" ;
     dcterms:created "2025-07-20T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "CellMarker is a comprehensive and accurate resource of cell markers for various cell types in tissues of human and mouse. CellMarker 2.0 provides a manually curated collection of 26,915 markers across 2,578 cell types and 656 tissues, resulting in 83,361 tissue-cell type-marker entries, and includes integrated web tools for single-cell data analysis." ;
+    dcterms:description "CellMarker is a manually curated resource of cell markers for human and mouse tissues. CellMarker 3.0 covers 90,955 markers for 4,455 cell types in 930 tissues, in 1,329,284 tissue-cell type-marker entries. It adds markers computed from single-cell data by six algorithms, along with web tools for single-cell and spatial transcriptomics analysis." ;
+    dcterms:hasVersion "3.0" ;
     dcterms:identifier "cellmarker" ;
     dcterms:isReferencedBy <doi:10.1093/nar/gkac947>,
+        <doi:10.1093/nar/gkag1040>,
         <doi:10.1093/nar/gky900> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:10090>,
         <NCBITaxon:9606> ;
     schema1:hasPart kgr:cellmarker.act,
         kgr:cellmarker.all,
+        kgr:cellmarker.computational,
         kgr:cellmarker.human,
         kgr:cellmarker.mouse,
         kgr:cellmarker.singlecell,
@@ -4333,6 +4368,7 @@ kgr:chembl a schema1:DataSource ;
         kgr:tcrd.documentation,
         kgr:translator.chembl.graph,
         kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph,
         kgr:unibiomap.auxs,
         kgr:unibiomap.links,
         kgr:unibiomap.pred,
@@ -4698,6 +4734,10 @@ kgr:cl a schema1:Ontology ;
         kgr:biobtree.graph.human-subgraph,
         kgr:brain-cell-kg.owl-mappings,
         kgr:brain-cell-kg.repository,
+        kgr:cellmarker.all,
+        kgr:cellmarker.human,
+        kgr:cellmarker.mouse,
+        kgr:cellmarker.singlecell,
         kgr:cl-kg.api.neo4j,
         kgr:cl.cl-base.json,
         kgr:cl.cl-base.obo,
@@ -5415,7 +5455,8 @@ kgr:cohd a schema1:DataSource ;
         kgr:cohd.portal,
         kgr:cqs.code,
         kgr:translator.cohd.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "cohd" ;
     schema1:name "Columbia Open Health Data (COHD)" ;
     doap:repository <https://github.com/WengLab-InformaticsResearch/cohd_api> ;
@@ -6262,7 +6303,8 @@ kgr:ctkp a schema1:KnowledgeGraph ;
         kgr:ctkp.docs,
         kgr:ctkp.smartapi,
         kgr:translator.ctkp.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:name "Clinical Trials KP" ;
     doap:repository <https://github.com/multiomicsKP/clinical_trials_kp> ;
     skos:inScheme "biomedical",
@@ -6441,9 +6483,11 @@ kgr:dailymed a schema1:DataSource ;
         kgr:med-rt.core_dts,
         kgr:med-rt.core_spl,
         kgr:med-rt.core_xml,
+        kgr:medi.contraindication_list,
         kgr:medi.drug_list_flexible,
         kgr:medi.drug_list_stringent,
         kgr:medi.github,
+        kgr:medi.indication_list,
         kgr:medi.matrix_indication_list,
         kgr:multiomics-kp.graph,
         kgr:spoke.graph,
@@ -7361,10 +7405,9 @@ kgr:diseases a schema1:Aggregator ;
     dcterms:isReferencedBy <PMID:25484339>,
         <PMID:35348650> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
-    schema1:hasPart kgr:amyco.annotations,
-        kgr:cancer-genome-interpreter.clinicalkg.graph,
+    schema1:hasPart kgr:cancer-genome-interpreter.clinicalkg.graph,
         kgr:clinicalkg.graph,
         kgr:diseases.dictionary,
         kgr:diseases.experiments-filtered,
@@ -7404,7 +7447,8 @@ kgr:diseases a schema1:Aggregator ;
         kgr:string.protein.physical.links.detailed,
         kgr:string.protein.physical.links.full,
         kgr:translator.diseases.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "RRID:SCR_015664",
         "diseases" ;
     schema1:name "DISEASES" ;
@@ -7885,7 +7929,8 @@ kgr:drug-approvals-kp a schema1:KnowledgeGraph ;
         kgr:drug-approvals-kp.graph.edges,
         kgr:drug-approvals-kp.graph.nodes,
         kgr:translator.dakp.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:name "Drug Approvals KP" ;
     doap:repository <https://github.com/multiomicsKP/drug_approvals_kp> ;
     skos:inScheme "biomedical",
@@ -7923,6 +7968,8 @@ kgr:drugbank a schema1:DataSource ;
         kgr:drugbank.web,
         kgr:drugmechdb.graph,
         kgr:drugmonizome.libraries,
+        kgr:everycure-kg.drug-list,
+        kgr:everycure-kg.indications-list,
         kgr:genecards.pharmacogenomics,
         kgr:genecards.web.interface,
         kgr:gp-kg.graph,
@@ -8077,7 +8124,8 @@ kgr:drugcentral a schema1:DataSource ;
         kgr:tcrd.documentation,
         kgr:translator.dakp.graph,
         kgr:translator.drugcentral.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "RRID:SCR_015663",
         "drugcentral" ;
     schema1:name "DrugCentral" ;
@@ -8936,7 +8984,8 @@ kgr:ema a schema1:DataSource ;
         kgr:ema.medicine-data,
         kgr:ema.medicines,
         kgr:klocd.portal,
-        kgr:medi.ema ;
+        kgr:medi.ema,
+        kgr:medi.indication_list ;
     schema1:identifier "RRID:SCR_011215" ;
     schema1:name "European Medicines Agency" ;
     skos:altLabel "EMA" ;
@@ -10229,6 +10278,34 @@ kgr:eva a schema1:DataSource ;
     adms:status "Active" ;
     foaf:homepage <https://www.ebi.ac.uk/eva/> ;
     foaf:maker kgr:ebi .
+
+kgr:everycure-kg a schema1:KnowledgeGraph ;
+    rdfs:label "Every Cure Knowledge Graph" ;
+    dcterms:created "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "The Every Cure Knowledge Graph is a biomedical knowledge graph for drug repurposing. It merges, simplifies, and filters the ROBOKOP and RTX-KG2 graphs, and is the input to the MATRIX pipeline, which scores how likely each drug is to treat each disease. Every Cure publishes the graph together with curated drug, disease, and indication lists and the resulting scores." ;
+    dcterms:hasVersion "v0.15.0 + ARPA 5.5 proteomics edges" ;
+    dcterms:identifier "everycure-kg" ;
+    dcterms:license <https://huggingface.co/datasets/everycure/kg-nodes/blob/main/LICENSE.md> ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:everycure-kg.code,
+        kgr:everycure-kg.disease-list,
+        kgr:everycure-kg.docs,
+        kgr:everycure-kg.drug-list,
+        kgr:everycure-kg.edges,
+        kgr:everycure-kg.indications-list,
+        kgr:everycure-kg.matrix-scores,
+        kgr:everycure-kg.nodes ;
+    schema1:name "Every Cure Knowledge Graph" ;
+    doap:repository <https://github.com/everycure-org/matrix> ;
+    skos:altLabel "EC KG",
+        "Every Cure Integrated Knowledge Graph",
+        "MATRIX knowledge graph" ;
+    skos:inScheme "biomedical",
+        "drug discovery",
+        "drug repositioning",
+        "pharmacology" ;
+    adms:status "Active" ;
+    foaf:homepage <https://docs.dev.everycure.org/releases/public_data_releases/> .
 
 kgr:evlncrnas a schema1:DataSource ;
     rdfs:label "EVLncRNAs" ;
@@ -11699,6 +11776,11 @@ kgr:gene-expression-omnibus a schema1:Aggregator ;
         kgr:archs4.mouse.gene_counts,
         kgr:archs4.mouse.transcript_counts,
         kgr:archs4.zoo,
+        kgr:cellmarker.all,
+        kgr:cellmarker.computational,
+        kgr:cellmarker.human,
+        kgr:cellmarker.mouse,
+        kgr:cellmarker.singlecell,
         kgr:cfde-ddkg.archs4,
         kgr:chea-kg.graph,
         kgr:chea-kg.libraries,
@@ -11729,6 +11811,7 @@ kgr:gene-expression-omnibus a schema1:Aggregator ;
         kgr:organoiddb.organoid-specificity-samples,
         kgr:pankgraph.graph,
         kgr:sigcom-lincs.human-geo-signatures,
+        kgr:startgeo.portal,
         kgr:string.cog.links,
         kgr:string.cog.links.detailed,
         kgr:string.database,
@@ -11764,7 +11847,8 @@ kgr:gene2phenotype a schema1:DataSource ;
         kgr:kg-ebi-gene2pheno.nodes.kgx,
         kgr:service-kp.trapi,
         kgr:translator.gene2phenotype.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "gene2phenotype" ;
     schema1:name "Gene2Phenotype" ;
     doap:repository <https://github.com/EBI-G2P/gene2phenotype_api> ;
@@ -12034,7 +12118,8 @@ kgr:genetics-kp a schema1:KnowledgeGraph ;
         kgr:molepro.catalog,
         kgr:molepro.trapi,
         kgr:translator.geneticskp.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "genetics-data-provider" ;
     schema1:name "Genetics KP" ;
     doap:repository <https://github.com/broadinstitute/genetics-kp-dev> ;
@@ -12954,7 +13039,8 @@ kgr:go-cam a schema1:DataModel ;
         kgr:go-cam.model,
         kgr:go-cam.noctua,
         kgr:translator.go_cam.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "RRID:SCR_002811",
         "go-cam" ;
     schema1:name "Gene Ontology Causal Activity Modeling (GO-CAM)" ;
@@ -12997,7 +13083,8 @@ kgr:goa a schema1:DataSource ;
         kgr:proteomehd.data,
         kgr:sri-reference-kg.graph,
         kgr:translator.goa.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "RRID:SCR_007691",
         "goa" ;
     schema1:name "GOA" ;
@@ -13437,7 +13524,8 @@ kgr:gtopdb a schema1:DataSource ;
         kgr:rtx-kg2.graph.nodes,
         kgr:rtx-kg2.neo4j,
         kgr:translator.gtopdb.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "RRID:SCR_013077",
         "gtopdb" ;
     schema1:name "Guide to Pharmacology" ;
@@ -15167,7 +15255,8 @@ kgr:icd10 a schema1:DataSource ;
     dcterms:isReferencedBy <https://doi.org/10.1186/s12911-021-01534-6> ;
     dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
-    schema1:hasPart kgr:athena.mappings,
+    schema1:hasPart kgr:amyco.annotations,
+        kgr:athena.mappings,
         kgr:athena.vocabularies,
         kgr:bbmri-eric-directory.csv,
         kgr:bbmri-eric-directory.ttl,
@@ -15268,7 +15357,8 @@ kgr:icees-kg a schema1:KnowledgeGraph ;
         kgr:icees-kg.metadata,
         kgr:icees-kg.trapi,
         kgr:translator.icees.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "icees-kg" ;
     schema1:name "Exposures KP (icees-kg)" ;
     doap:repository <https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-ICEES> ;
@@ -16132,6 +16222,7 @@ kgr:intact a schema1:Aggregator ;
         kgr:string.protein.physical.links.full,
         kgr:translator.intact.graph,
         kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph,
         kgr:unibiomap.auxs,
         kgr:unibiomap.links,
         kgr:unibiomap.pred,
@@ -16985,7 +17076,7 @@ kgr:kg-monarch a schema1:KnowledgeGraph ;
     dcterms:description "The Monarch Initiative is an international consortium that leads key global standards and semantic data integration technologies. To maximize utility and impact, the Monarch platform is composed of multiple open-source, open-access components." ;
     dcterms:identifier "kg-monarch" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-16T22:05:26+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T23:36:47+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cpathkg.code,
         kgr:epigraphdb.graph,
         kgr:genecards.web.interface,
@@ -17662,11 +17753,13 @@ kgr:lncipedia a schema1:DataSource ;
 
 kgr:lncrnadb a schema1:DataSource ;
     rdfs:label "lncRNAdb" ;
-    dcterms:created "2010-11-25T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "A reference database for long noncoding RNAs (lncRNAs) that have been shown to have, or be associated with, biological functions in eukaryotes. Contained over 150 lncRNAs from around 60 different species with comprehensive annotations including sequences, structural information, genomic context, expression, subcellular localization, conservation, and functional evidence." ;
+    dcterms:created "2025-09-09T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "A former reference database for long noncoding RNAs (lncRNAs) with reported biological functions in eukaryotes. Version 2.0 held 287 lncRNAs curated from the literature, with sequences, structural information, genomic context, expression, subcellular localization, conservation, and functional evidence. The website is gone and its address now leads to an unrelated site." ;
+    dcterms:hasVersion "2.0" ;
     dcterms:identifier "lncrnadb" ;
-    dcterms:isReferencedBy <https://doi.org/10.1093/nar/gkq1138> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:isReferencedBy <https://doi.org/10.1093/nar/gkq1138>,
+        <https://doi.org/10.1093/nar/gku988> ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:2759> ;
     schema1:hasPart kgr:lncrnadb.export,
         kgr:lncrnadb.nred-integration,
@@ -17683,7 +17776,7 @@ kgr:lncrnadb a schema1:DataSource ;
     skos:inScheme "genomics",
         "non-coding RNA" ;
     adms:status "Inactive" ;
-    foaf:homepage <http://www.lncrnadb.org/> .
+    foaf:homepage <https://web.archive.org/web/20180105123026/http://lncrnadb.org/> .
 
 kgr:lncrnadisease a schema1:DataSource ;
     rdfs:label "LncRNADisease" ;
@@ -18426,15 +18519,17 @@ kgr:medgen a schema1:Aggregator ;
 kgr:medi a schema1:DataSource ;
     rdfs:label "MeDI" ;
     dcterms:created "2025-10-30T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "MeDI/MEDI is a curated dataset of medicines, diseases, indications, and contraindications for drug repurposing. The original Every Cure MATRIX Indication List repository is archived, with active development continued in the medic repository, which provides indication lists, drug lists, and regulatory source extracts." ;
+    dcterms:description "MeDI (also MEDI or medic) is a dataset of medicines, diseases, indications, and contraindications for drug repurposing. Indications and contraindications were extracted from drug labels with large language models and mapped to Mondo disease terms. The Every Cure MATRIX Indication List repository is archived but still serves its releases. The medic repository that replaced it is no longer public." ;
     dcterms:identifier "medi" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
-    schema1:hasPart kgr:medi.drug_list_flexible,
+    schema1:hasPart kgr:medi.contraindication_list,
+        kgr:medi.drug_list_flexible,
         kgr:medi.drug_list_stringent,
         kgr:medi.ema,
         kgr:medi.github,
+        kgr:medi.indication_list,
         kgr:medi.legacy_github,
         kgr:medi.matrix_indication_list,
         kgr:medi.orangebook,
@@ -18443,13 +18538,13 @@ kgr:medi a schema1:DataSource ;
         kgr:pharmacotherapydb.indications ;
     schema1:identifier "medi" ;
     schema1:name "MeDI" ;
-    doap:repository <https://github.com/marcello-deluca/medic> ;
+    doap:repository <https://github.com/everycure-org/matrix-indication-list> ;
     skos:inScheme "clinical",
         "drug discovery",
         "drug repositioning",
         "pharmacology" ;
-    adms:status "Active" ;
-    foaf:homepage <https://github.com/marcello-deluca/medic> .
+    adms:status "Inactive" ;
+    foaf:homepage <https://github.com/everycure-org/matrix-indication-list> .
 
 kgr:mediacloud a schema1:DataSource ;
     rdfs:label "Media Cloud" ;
@@ -18582,6 +18677,7 @@ kgr:mesh a schema1:Ontology ;
         kgr:acukg.rdf,
         kgr:alzkb.browser,
         kgr:alzkb.data,
+        kgr:amyco.annotations,
         kgr:athena.mappings,
         kgr:athena.vocabularies,
         kgr:babel.compendia,
@@ -19743,6 +19839,9 @@ kgr:mondo a schema1:Ontology ;
         kgr:efo.obo,
         kgr:efo.owl,
         kgr:epigraphdb.graph,
+        kgr:everycure-kg.disease-list,
+        kgr:everycure-kg.indications-list,
+        kgr:everycure-kg.matrix-scores,
         kgr:genecards.web.interface,
         kgr:gtrx.data,
         kgr:icees-kg.graph,
@@ -19764,7 +19863,9 @@ kgr:mondo a schema1:Ontology ;
         kgr:medgen.mgsat,
         kgr:medgen.mondo-history,
         kgr:medgen.names,
+        kgr:medi.contraindication_list,
         kgr:medi.github,
+        kgr:medi.indication_list,
         kgr:medi.matrix_indication_list,
         kgr:medkg.site,
         kgr:microbiomekg.api,
@@ -20763,6 +20864,10 @@ kgr:ncbigene a schema1:DataSource ;
         kgr:biobtree.api,
         kgr:biobtree.graph.human-subgraph,
         kgr:biogrid.identifiers,
+        kgr:cellmarker.all,
+        kgr:cellmarker.human,
+        kgr:cellmarker.mouse,
+        kgr:cellmarker.singlecell,
         kgr:cellmodelpassports.gene_identifiers,
         kgr:coralkinome.kinase-table,
         kgr:ctd.chem_gene_ixns,
@@ -20866,7 +20971,9 @@ kgr:ncbigene a schema1:DataSource ;
         kgr:spoke.graph,
         kgr:sri-reference-kg.graph,
         kgr:togows.rest-api,
+        kgr:translator.ncbi_gene.graph,
         kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph,
         kgr:unibiomap.auxs,
         kgr:unibiomap.links,
         kgr:unibiomap.pred,
@@ -21810,6 +21917,8 @@ kgr:node-normalizer a schema1:Aggregator ;
     dcterms:modified "2026-10-05T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:aragorn.api,
         kgr:aragorn.api.itrb,
+        kgr:everycure-kg.edges,
+        kgr:everycure-kg.nodes,
         kgr:kg-jensenlab-diseases.edges.kgx,
         kgr:kg-jensenlab-diseases.edges.trapi,
         kgr:kg-jensenlab-diseases.nodes.kgx,
@@ -21837,6 +21946,7 @@ kgr:node-normalizer a schema1:Aggregator ;
         kgr:translator.hpoa.graph,
         kgr:translator.icees.graph,
         kgr:translator.intact.graph,
+        kgr:translator.ncbi_gene.graph,
         kgr:translator.panther.graph,
         kgr:translator.pathbank.graph,
         kgr:translator.semmeddb.graph,
@@ -21844,6 +21954,7 @@ kgr:node-normalizer a schema1:Aggregator ;
         kgr:translator.signor.graph,
         kgr:translator.tmkp.graph,
         kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph,
         kgr:translator.ttd.graph,
         kgr:translator.ubergraph.graph ;
     schema1:identifier "sri-node-normalizer" ;
@@ -23221,7 +23332,8 @@ kgr:omim a schema1:DataSource ;
     dcterms:license <https://www.omim.org/help/agreement> ;
     dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
-    schema1:hasPart kgr:babel.compendia,
+    schema1:hasPart kgr:amyco.annotations,
+        kgr:babel.compendia,
         kgr:ctd.chemicals_diseases,
         kgr:ctd.genes_diseases,
         kgr:ctd.medic,
@@ -24699,7 +24811,8 @@ kgr:panther a schema1:Resource ;
         kgr:service-kp.trapi,
         kgr:sri-reference-kg.graph,
         kgr:translator.panther.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "RRID:SCR_004869",
         "panther" ;
     schema1:name "PANTHER" ;
@@ -25190,7 +25303,9 @@ kgr:pdb a schema1:DataSource ;
     dcterms:identifier "pdb" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/30357364> ;
     dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:biobtree.api,
+    schema1:hasPart kgr:amypro.json,
+        kgr:amypro.txt,
+        kgr:biobtree.api,
         kgr:biobtree.graph.human-subgraph,
         kgr:gencode.human.metadata.hgnc,
         kgr:genecards.web.interface,
@@ -26219,7 +26334,7 @@ kgr:pir a schema1:DataSource ;
         <doi:10.1371/journal.pone.0018910>,
         <https://www.ncbi.nlm.nih.gov/pubmed/12520019> ;
     dcterms:license <https://proteininformationresource.org/pirwww/about/linkpir.shtml> ;
-    dcterms:modified "2026-11-24T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:mirtex.portal,
         kgr:mygene.api,
         kgr:ncbi-protein.web,
@@ -26510,7 +26625,8 @@ kgr:pmda a schema1:DataSource ;
     dcterms:description "The Pharmaceuticals and Medical Devices Agency (PMDA) is Japan's regulatory agency for pharmaceuticals, medical devices, regenerative medical products, and related safety information, providing product searches, package inserts, review reports, adverse event information, and safety communications." ;
     dcterms:identifier "pmda" ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:medi.pmda,
+    schema1:hasPart kgr:medi.indication_list,
+        kgr:medi.pmda,
         kgr:pmda.e-package-inserts-info,
         kgr:pmda.english-search-index,
         kgr:pmda.iyaku-search,
@@ -27647,6 +27763,8 @@ kgr:pubmed a schema1:Aggregator ;
         kgr:acukg.json,
         kgr:acukg.rdf,
         kgr:amyco.annotations,
+        kgr:amypro.json,
+        kgr:amypro.txt,
         kgr:annotator.api,
         kgr:atom.kg,
         kgr:atom.pipeline,
@@ -27656,6 +27774,10 @@ kgr:pubmed a schema1:Aggregator ;
         kgr:cacao.gowiki,
         kgr:cacao.portal,
         kgr:camera.explore,
+        kgr:cellmarker.all,
+        kgr:cellmarker.human,
+        kgr:cellmarker.mouse,
+        kgr:cellmarker.singlecell,
         kgr:dbptm.downloads,
         kgr:dbsno.downloads,
         kgr:dcdb.plain_text_dump,
@@ -28637,7 +28759,8 @@ kgr:repohub a schema1:DataSource ;
         kgr:repohub.screening-info,
         kgr:repohub.screening-library,
         kgr:translator.drug_rep_hub.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "drug-repurposing-hub" ;
     schema1:name "Drug Repurposing Hub" ;
     skos:inScheme "biomedical",
@@ -29224,6 +29347,8 @@ kgr:robokop a schema1:KnowledgeGraph ;
         kgr:aragorn.api.itrb,
         kgr:automat.robokopkg,
         kgr:automat.robokopplus,
+        kgr:everycure-kg.edges,
+        kgr:everycure-kg.nodes,
         kgr:robokop.graph ;
     schema1:identifier "RRID:SCR_023437",
         "robokop" ;
@@ -29290,6 +29415,8 @@ kgr:rtx-kg2 a schema1:KnowledgeGraph ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cqs.code,
+        kgr:everycure-kg.edges,
+        kgr:everycure-kg.nodes,
         kgr:rtx-kg2.code,
         kgr:rtx-kg2.graph.edges,
         kgr:rtx-kg2.graph.nodes,
@@ -30122,6 +30249,7 @@ kgr:sider a schema1:DataSource ;
         kgr:spoke.graph,
         kgr:translator.sider.graph,
         kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph,
         kgr:unibiomap.auxs,
         kgr:unibiomap.links,
         kgr:unibiomap.pred,
@@ -30224,7 +30352,8 @@ kgr:signor a schema1:DataSource ;
         kgr:signor.pathways,
         kgr:signor.web,
         kgr:translator.signor.graph,
-        kgr:translator.translator_kg.graph ;
+        kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph ;
     schema1:identifier "RRID:SCR_018485",
         "signor" ;
     schema1:name "SIGNOR" ;
@@ -30649,7 +30778,7 @@ kgr:snopy a schema1:DataSource ;
     dcterms:description "snOPY (snoRNA Orthological Gene Database) provides comprehensive information about small nucleolar RNAs (snoRNAs), their gene loci, and target RNAs across multiple species. The database focuses on orthologous relationships between snoRNAs using target RNA conservation rather than snoRNA sequence similarity." ;
     dcterms:identifier "snopy" ;
     dcterms:isReferencedBy <doi:10.1186/1756-0500-6-426> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:genecards.web.interface,
         kgr:rnacentral.api,
         kgr:rnacentral.ftp,
@@ -31116,13 +31245,17 @@ kgr:ssurgo a schema1:DataSource ;
 kgr:startgeo a schema1:DataSource ;
     rdfs:label "STAR GEO Search Application" ;
     dcterms:created "2025-10-30T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "STARGEO is a gene expression search application that enables researchers to search and analyze gene expression data from the Gene Expression Omnibus (GEO) repository using statistical methods to identify differentially expressed genes and relevant datasets." ;
+    dcterms:description "STARGEO (Search Tag Analyze Resource for the Gene Expression Omnibus) was a web platform for annotating samples in NCBI GEO and running meta-analyses on them. Its users tagged samples with disease and phenotype labels, and the tagged samples could then be compared across studies. The site is no longer reachable." ;
     dcterms:identifier "startgeo" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:startgeo.portal ;
+    dcterms:isReferencedBy <https://doi.org/10.1038/sdata.2017.125> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:startgeo.api-code,
+        kgr:startgeo.portal ;
     schema1:identifier "startgeo" ;
     schema1:name "STAR GEO Search Application" ;
-    skos:altLabel "STARGEO" ;
+    skos:altLabel "STARGEO",
+        "Search Tag Analyze Resource for GEO" ;
     skos:inScheme "biomedical",
         "gene expression profiling",
         "genomics" ;
@@ -32376,11 +32509,14 @@ kgr:toxbai a schema1:DataSource ;
     rdfs:label "ToxBAI" ;
     dcterms:created "2026-10-28T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "ToxBAI is a desktop application for predicting the toxicity of chemicals with mechanistically explainable AI organized around the adverse outcome pathway (AOP) framework. From a chemical structure (CAS number or SMILES), it computes molecular descriptors and fingerprints and performs Active/Inactive binary classification across toxicity endpoints, reporting a confidence level, performance metrics (F1, recall, AUC), training dataset size, and an applicability-domain reliability flag for each prediction. It offers two families of models — apical-outcome (AO) prediction models trained on OECD Test Guideline data that map to regulatory endpoints, and mechanism prediction models trained on ToxCast high-throughput bioactivity data that correspond to molecular initiating events and key events; predicted MIEs and KEs are mapped to AOP networks in the OECD AOP-Wiki for mechanistic interpretation. ToxBAI is developed by the Environmental Systems Toxicology group at the University of Seoul and operated by ChemBAI, in collaboration with RTI International. It supports pre-screening of untested chemicals under the Next Generation Risk Assessment (NGRA) framework." ;
-    dcterms:hasVersion "1.0" ;
+    dcterms:hasVersion "1.0.4" ;
     dcterms:identifier "toxbai" ;
-    dcterms:license <http://toxbai.com/> ;
-    dcterms:modified "2026-10-28T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:isReferencedBy <https://doi.org/10.1016/j.envint.2026.110556> ;
+    dcterms:license <https://toxbai.com/> ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:toxbai.app,
+        kgr:toxbai.app-macos,
+        kgr:toxbai.app-windows,
         kgr:toxbai.userguide ;
     schema1:name "ToxBAI" ;
     skos:inScheme "adverse outcome pathways",
@@ -32390,7 +32526,7 @@ kgr:toxbai a schema1:DataSource ;
         "machine learning",
         "toxicology" ;
     adms:status "Active" ;
-    foaf:homepage <http://toxbai.com/> .
+    foaf:homepage <https://toxbai.com/> .
 
 kgr:toxcast a schema1:DataSource ;
     rdfs:label "ToxCast" ;
@@ -32508,10 +32644,11 @@ kgr:translator a schema1:Aggregator ;
     dcterms:created "2026-01-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "Aggregated, transformed graph datasets distributed by the NCATS Translator program via the Translator KGX release site. Each package provides a KGX graph built from an upstream source and normalized with Translator pipelines." ;
     dcterms:identifier "translator" ;
-    dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/30412337>,
+    dcterms:isReferencedBy <https://doi.org/10.1111/cts.70284>,
+        <https://www.ncbi.nlm.nih.gov/pubmed/30412337>,
         <https://www.ncbi.nlm.nih.gov/pubmed/30412340> ;
     dcterms:license <https://opensource.org/license/mit/> ;
-    dcterms:modified "2026-10-04T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:ctkp.docs,
         kgr:ctkp.smartapi,
         kgr:drug-approvals-kp.code,
@@ -32541,6 +32678,7 @@ kgr:translator a schema1:Aggregator ;
         kgr:translator.hpoa.graph,
         kgr:translator.icees.graph,
         kgr:translator.intact.graph,
+        kgr:translator.ncbi_gene.graph,
         kgr:translator.panther.graph,
         kgr:translator.pathbank.graph,
         kgr:translator.semmeddb.graph,
@@ -32548,16 +32686,17 @@ kgr:translator a schema1:Aggregator ;
         kgr:translator.signor.graph,
         kgr:translator.tmkp.graph,
         kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph,
         kgr:translator.ttd.graph,
         kgr:translator.ubergraph.graph ;
     schema1:name "NCATS Translator Graph Releases" ;
-    doap:repository <https://github.com/NCATSTranslator> ;
+    doap:repository <https://github.com/NCATSTranslator/translator-ingests> ;
     skos:inScheme "biomedical",
         "clinical",
         "drug discovery" ;
     skos:related "translator" ;
     adms:status "Active" ;
-    foaf:homepage <https://kgx-storage.rtx.ai/releases/> ;
+    foaf:homepage <https://kgx-storage.ci.transltr.io/releases/> ;
     foaf:maker kgr:translator-program .
 
 kgr:treatkb a schema1:DataSource ;
@@ -32881,6 +33020,7 @@ kgr:ubergraph a schema1:KnowledgeGraph ;
         kgr:automat.viralproteome,
         kgr:ontology-kp.graph,
         kgr:translator.translator_kg.graph,
+        kgr:translator.translator_kg_open.graph,
         kgr:translator.ubergraph.graph,
         kgr:ubergraph.blazegraph.jnl,
         kgr:ubergraph.nquads,
@@ -32919,6 +33059,10 @@ kgr:uberon a schema1:Ontology ;
         kgr:biobtree.graph.human-subgraph,
         kgr:biomarker.bkg.edges.anatomy,
         kgr:biomarker.bkg.nodes.anatomy,
+        kgr:cellmarker.all,
+        kgr:cellmarker.human,
+        kgr:cellmarker.mouse,
+        kgr:cellmarker.singlecell,
         kgr:chiro.obo,
         kgr:chiro.owl,
         kgr:cl.cl-basic.json,
@@ -33107,6 +33251,7 @@ kgr:ucsc a schema1:DataSource ;
         kgr:genecards.web.interface,
         kgr:gpn-star.ucsc-hub,
         kgr:gtrnadb.hg38_trnascan_results,
+        kgr:lncrnadb.ucsc-integration,
         kgr:mygene.api,
         kgr:nfiregulomedb.portal,
         kgr:togows.ucsc-api,
@@ -33413,7 +33558,11 @@ kgr:uniprot a schema1:DataSource ;
         <NCBITaxon:7227>,
         <NCBITaxon:7955>,
         <NCBITaxon:9606> ;
-    schema1:hasPart kgr:aopwiki-rdf.ttl,
+    schema1:hasPart kgr:amyco.annotations,
+        kgr:amypro.fasta,
+        kgr:amypro.json,
+        kgr:amypro.txt,
+        kgr:aopwiki-rdf.ttl,
         kgr:babel.compendia,
         kgr:biobtree.api,
         kgr:biobtree.graph.human-subgraph,
@@ -33427,6 +33576,10 @@ kgr:uniprot a schema1:DataSource ;
         kgr:cacao.portal,
         kgr:cancer-genome-interpreter.clinicalkg.graph,
         kgr:cardiokg.neo4j,
+        kgr:cellmarker.all,
+        kgr:cellmarker.human,
+        kgr:cellmarker.mouse,
+        kgr:cellmarker.singlecell,
         kgr:cellmodelpassports.gene_identifiers,
         kgr:cfde-ddkg.hgncuniprot,
         kgr:chembl.map_to_uniprot,
@@ -35511,6 +35664,11 @@ kgr:amphx.kg-bioportal a schema1:GraphProduct ;
     dcterms:description "KGX TSV transform of The Amphioxus Development and Anatomy Ontology (AMPHX), produced by KG-Bioportal from the BioPortal submission. The archive contains AMPHX_nodes.tsv and AMPHX_edges.tsv." ;
     schema1:url <https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/AMPHX.tar.gz> .
 
+kgr:amypro.portal a schema1:GraphicalInterface ;
+    rdfs:label "AmyPro Web Interface" ;
+    dcterms:description "Web interface for browsing and searching AmyPro entries and viewing amyloidogenic regions on protein sequences and structures." ;
+    schema1:url <https://amypro.net/> .
+
 kgr:annotator.portal a schema1:GraphicalInterface ;
     rdfs:label "Translator Annotator API Documentation" ;
     dcterms:description "Interactive Swagger UI for exploring and testing the Annotator Service REST API." ;
@@ -35880,8 +36038,19 @@ kgr:bila.owl a schema1:OntologyProduct ;
     schema1:url <http://purl.obolibrary.org/obo/bila.owl> .
 
 kgr:bind.data a schema1:Product ;
-    rdfs:label "BIND Data" ;
-    dcterms:description "Historical dataset of biomolecular interactions, complexes, and pathways." .
+    rdfs:label "BIND Data (PSI-MITAB)" ;
+    dcterms:description "BIND interactions for all species translated to PSI-MITAB 2.5, as a tar archive with one tab-delimited file per species. Translated by the Bader Lab from the last BIND release of 2005." ;
+    schema1:url <https://download.baderlab.org/BINDTranslation/release1_0/BINDTranslation_v1_mitab_AllSpecies.tar.gz> .
+
+kgr:bind.psimi-xml a schema1:Product ;
+    rdfs:label "BIND Data (PSI-MI XML)" ;
+    dcterms:description "BIND interactions and complexes for all species translated to PSI-MI XML 2.5. Translated by the Bader Lab from the last BIND release of 2005." ;
+    schema1:url <https://download.baderlab.org/BINDTranslation/release1_0/BINDTranslation_v1_xml_AllSpecies.tar.gz> .
+
+kgr:bind.translation-code a schema1:ProcessProduct ;
+    rdfs:label "BIND Translation Source Code" ;
+    dcterms:description "Source code used to translate BIND data to PSI-MI 2.5 formats." ;
+    schema1:url <https://download.baderlab.org/BINDTranslation/release1_0/BindTranslation_src.tar.gz> .
 
 kgr:bindingdb.all_2d a schema1:Product ;
     rdfs:label "BindingDB All Data (2D structures)" ;
@@ -37125,29 +37294,9 @@ kgr:cellcollective.research a schema1:GraphicalInterface ;
     schema1:url <https://research.cellcollective.org/> .
 
 kgr:cellmarker.act a schema1:GraphicalInterface ;
-    rdfs:label "Cell Annotation Tool" ;
-    dcterms:description "CellMarker 2.0 annotation tool for assigning cell types using curated marker genes" ;
-    schema1:url <http://117.50.127.228/CellMarker/CellMarker_annotation.jsp> .
-
-kgr:cellmarker.all a schema1:Product ;
-    rdfs:label "All Cell Markers" ;
-    dcterms:description "Combined CellMarker 2.0 marker dataset for human and mouse in spreadsheet format" ;
-    schema1:url <http://117.50.127.228/CellMarker/CellMarker_download_files/file/Cell_marker_All.xlsx> .
-
-kgr:cellmarker.human a schema1:Product ;
-    rdfs:label "Human Cell Markers" ;
-    dcterms:description "Human CellMarker 2.0 marker dataset in spreadsheet format" ;
-    schema1:url <http://117.50.127.228/CellMarker/CellMarker_download_files/file/Cell_marker_Human.xlsx> .
-
-kgr:cellmarker.mouse a schema1:Product ;
-    rdfs:label "Mouse Cell Markers" ;
-    dcterms:description "Mouse CellMarker 2.0 marker dataset in spreadsheet format" ;
-    schema1:url <http://117.50.127.228/CellMarker/CellMarker_download_files/file/Cell_marker_Mouse.xlsx> .
-
-kgr:cellmarker.singlecell a schema1:Product ;
-    rdfs:label "Single Cell Markers" ;
-    dcterms:description "CellMarker 2.0 marker dataset derived from single-cell sequencing studies in human and mouse" ;
-    schema1:url <http://117.50.127.228/CellMarker/CellMarker_download_files/file/Cell_marker_Seq.xlsx> .
+    rdfs:label "CellMarker Web Tools" ;
+    dcterms:description "CellMarker 3.0 web tools for cell annotation, clustering, malignancy, differentiation, feature inspection, and cell communication, plus expression and chat tools for spatial transcriptomics. The tools are opened from the menu on the CellMarker home page." ;
+    schema1:url <https://bio-bigdata.hrbmu.edu.cn/CellMarker/> .
 
 kgr:cellminer.dataset-metadata a schema1:DocumentationProduct ;
     rdfs:label "CellMiner Dataset Metadata" ;
@@ -39251,16 +39400,6 @@ kgr:diseases.integrated-full a schema1:Product ;
     dcterms:description "Experimental integrated channel combining evidence from all sources (full dataset)" ;
     schema1:url <https://download.jensenlab.org/human_disease_integrated_full.tsv> .
 
-kgr:diseases.knowledge-filtered a schema1:Product ;
-    rdfs:label "Knowledge Channel (Filtered)" ;
-    dcterms:description "Disease-gene associations from manually curated knowledge channel with evidence types and confidence scores (filtered non-redundant)" ;
-    schema1:url <https://download.jensenlab.org/human_disease_knowledge_filtered.tsv> .
-
-kgr:diseases.knowledge-full a schema1:Product ;
-    rdfs:label "Knowledge Channel (Full)" ;
-    dcterms:description "Disease-gene associations from manually curated knowledge channel with evidence types and confidence scores (full dataset)" ;
-    schema1:url <https://download.jensenlab.org/human_disease_knowledge_full.tsv> .
-
 kgr:diseases.portal a schema1:GraphicalInterface ;
     rdfs:label "DISEASES Web Search" ;
     dcterms:description "Web search interface for querying human genes and diseases to view integrated evidence from multiple channels" ;
@@ -40687,6 +40826,16 @@ kgr:eva.variant-browser a schema1:GraphicalInterface ;
     rdfs:label "EVA Variant Browser" ;
     dcterms:description "Variant Browser for querying EVA variants by study, gene, chromosomal location or variant identifier, per species and assembly." ;
     schema1:url <https://www.ebi.ac.uk/eva/?Variant-Browser> .
+
+kgr:everycure-kg.code a schema1:ProcessProduct ;
+    rdfs:label "MATRIX Pipeline Code" ;
+    dcterms:description "Source code of the MATRIX pipeline, which integrates the knowledge graph and trains the drug repurposing models." ;
+    schema1:url <https://github.com/everycure-org/matrix> .
+
+kgr:everycure-kg.docs a schema1:DocumentationProduct ;
+    rdfs:label "MATRIX Public Data Release Documentation" ;
+    dcterms:description "Documentation of the public data releases, including source attribution and the licenses of the knowledge sources." ;
+    schema1:url <https://docs.dev.everycure.org/releases/public_data_releases/> .
 
 kgr:evlncrnas.circrnas a schema1:GraphicalInterface ;
     rdfs:label "CircRNA Browser" ;
@@ -44796,30 +44945,24 @@ kgr:lncbook.variation a schema1:GraphicalInterface ;
 
 kgr:lncrnadb.export a schema1:Product ;
     rdfs:label "Export Results" ;
-    dcterms:description "Tab-delimited file download of search results" ;
-    schema1:url <http://www.lncrnadb.org/> .
+    dcterms:description "Former tab-delimited file download of search results" .
 
 kgr:lncrnadb.nred-integration a schema1:GraphicalInterface ;
     rdfs:label "NRED Integration" ;
-    dcterms:description "Integration with Noncoding RNA Expression Database (NRED) for expression information from various sources" .
+    dcterms:description "Former integration with Noncoding RNA Expression Database (NRED) for expression information from various sources" .
 
 kgr:lncrnadb.portal a schema1:GraphicalInterface ;
     rdfs:label "lncRNAdb Portal" ;
-    dcterms:description "Main web portal for searching and browsing long noncoding RNAs by name, sequence, species, or annotations" ;
-    schema1:url <http://www.lncrnadb.org/> .
+    dcterms:description "Archived home page (Internet Archive Wayback Machine) of the former web portal for searching and browsing long noncoding RNAs by name, sequence, species, or annotations" ;
+    schema1:url <https://web.archive.org/web/20180105123026/http://lncrnadb.org/> .
 
 kgr:lncrnadb.search a schema1:GraphicalInterface ;
     rdfs:label "Search Interface" ;
-    dcterms:description "Search interface supporting queries by lncRNA name or alias, nucleotide sequence string, species, annotation status, and full-text search" ;
-    schema1:url <http://www.lncrnadb.org/> .
+    dcterms:description "Former search interface supporting queries by lncRNA name or alias, nucleotide sequence string, species, annotation status, and full-text search" .
 
 kgr:lncrnadb.submit a schema1:DocumentationProduct ;
     rdfs:label "User Submission System" ;
-    dcterms:description "User submission interface for adding new entries and updating existing data with published information" .
-
-kgr:lncrnadb.ucsc-integration a schema1:GraphicalInterface ;
-    rdfs:label "UCSC Genome Browser Integration" ;
-    dcterms:description "Integration with UCSC Genome Browser for genomic context visualization" .
+    dcterms:description "Former user submission interface for adding new entries and updating existing data with published information" .
 
 kgr:lncrnadisease.site a schema1:GraphicalInterface ;
     rdfs:label "LncRNADisease Website" ;
@@ -45229,12 +45372,12 @@ kgr:medgen.uid-cui-history a schema1:Product ;
 
 kgr:medi.legacy_github a schema1:ProcessProduct ;
     rdfs:label "Archived MATRIX Indication List Repository" ;
-    dcterms:description "Archived Every Cure MATRIX Indication List repository that now points users to the medic repository" ;
+    dcterms:description "Archived Every Cure MATRIX Indication List repository. It holds the processing code and the releases up to v1.4.1, which can still be downloaded." ;
     schema1:url <https://github.com/everycure-org/matrix-indication-list> .
 
 kgr:medi.release a schema1:Product ;
     rdfs:label "MEDI Dataset Releases" ;
-    dcterms:description "Latest medic release of the MeDI dataset and related regulatory source extracts" ;
+    dcterms:description "Final known medic release of the MeDI dataset and related regulatory source extracts" ;
     schema1:url <https://github.com/marcello-deluca/medic/releases/tag/v1.0.1> .
 
 kgr:mediacloud.api-client a schema1:Product ;
@@ -51549,10 +51692,10 @@ kgr:snopy.about a schema1:DocumentationProduct ;
     dcterms:description "About page with database description, methods, and citation information" ;
     schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=about> .
 
-kgr:snopy.blast a schema1:ProgrammingInterface ;
+kgr:snopy.blast a schema1:GraphicalInterface ;
     rdfs:label "BLAST Interface" ;
     dcterms:description "BLAST interface for sequence similarity searches against snoRNA sequences" ;
-    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=blast> .
+    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=blast_form> .
 
 kgr:snopy.box-cd-snornas a schema1:Product ;
     rdfs:label "Box C/D snoRNAs" ;
@@ -51577,12 +51720,12 @@ kgr:snopy.monocistronic-loci a schema1:Product ;
 kgr:snopy.ortholog-data a schema1:Product ;
     rdfs:label "snoRNA Ortholog Data" ;
     dcterms:description "Orthologous snoRNA relationships identified through target RNA conservation" ;
-    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=orthologs> .
+    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=ortho_table> .
 
 kgr:snopy.orthologs a schema1:GraphicalInterface ;
     rdfs:label "Ortholog Browser" ;
     dcterms:description "Ortholog browser for exploring snoRNA orthologous relationships across species" ;
-    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=orthologs> .
+    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=ortho_table> .
 
 kgr:snopy.polycistronic-loci a schema1:Product ;
     rdfs:label "Polycistronic snoRNA Loci" ;
@@ -51597,7 +51740,7 @@ kgr:snopy.portal a schema1:GraphicalInterface ;
 kgr:snopy.rrna-modifications a schema1:Product ;
     rdfs:label "rRNA Modification Sites" ;
     dcterms:description "Mapped modification sites on rRNA targets" ;
-    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=target> .
+    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view> .
 
 kgr:snopy.search a schema1:GraphicalInterface ;
     rdfs:label "Search Interface" ;
@@ -51607,17 +51750,17 @@ kgr:snopy.search a schema1:GraphicalInterface ;
 kgr:snopy.snrna-modifications a schema1:Product ;
     rdfs:label "snRNA Modification Sites" ;
     dcterms:description "Mapped modification sites on snRNA targets" ;
-    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=target> .
+    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view> .
 
 kgr:snopy.statistics a schema1:DocumentationProduct ;
     rdfs:label "Statistics" ;
     dcterms:description "Database statistics showing organism coverage and entry counts" ;
-    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=statistics> .
+    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi> .
 
 kgr:snopy.target-rna a schema1:GraphicalInterface ;
     rdfs:label "Target RNA Viewer" ;
     dcterms:description "Target RNA viewer for exploring modification sites on rRNA and snRNA targets" ;
-    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=target> .
+    schema1:url <http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view> .
 
 kgr:snornadatabase.blast a schema1:ProgrammingInterface ;
     rdfs:label "snoRNABase BLAST" ;
@@ -52022,10 +52165,10 @@ kgr:ssurgo.websoilsurvey a schema1:Product ;
     dcterms:description "Web Soil Survey provides interactive access to SSURGO soil data, allowing users to define areas of interest and view, print, and download detailed soil maps and property reports." ;
     schema1:url <https://websoilsurvey.nrcs.usda.gov/> .
 
-kgr:startgeo.portal a schema1:GraphicalInterface ;
-    rdfs:label "STARGEO Web Application" ;
-    dcterms:description "Historical STARGEO web application for searching GEO datasets by differential expression signatures" ;
-    schema1:url <https://stargeo.org/> .
+kgr:startgeo.api-code a schema1:ProcessProduct ;
+    rdfs:label "STARGEO API Examples" ;
+    dcterms:description "Code and notebooks showing access to the STARGEO API. The API itself is no longer reachable." ;
+    schema1:url <https://github.com/iDrDex/star_api> .
 
 kgr:stato.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "STATO KGX graph (KG-Bioportal)" ;
@@ -52734,10 +52877,20 @@ kgr:tox21.data a schema1:Product ;
     dcterms:description "Tox21 data and resources, including quantitative high-throughput screening results for approximately 10,000 chemicals across nuclear-receptor and stress-response pathway assays, along with associated tools and documentation published by the Tox21 consortium." ;
     schema1:url <https://tox21.gov/resources/> .
 
+kgr:toxbai.app-macos a schema1:Product ;
+    rdfs:label "ToxBAI for macOS" ;
+    dcterms:description "ToxBAI desktop application for macOS on Apple silicon, version 1.0.4, as a disk image." ;
+    schema1:url <https://toxbai.com/downloads/mac/ToxBAI-1.0.4-arm64.dmg> .
+
+kgr:toxbai.app-windows a schema1:Product ;
+    rdfs:label "ToxBAI for Windows" ;
+    dcterms:description "ToxBAI desktop application for Windows, version 1.0.4, as a zipped installer." ;
+    schema1:url <https://toxbai.com/downloads/win/ToxBAI%20v1.0.4.zip> .
+
 kgr:toxbai.userguide a schema1:DocumentationProduct ;
     rdfs:label "ToxBAI User Guide" ;
     dcterms:description "ToxBAI user guide (beta, English), covering installation, sign-in, substance entry, model selection, and result review and export." ;
-    schema1:url <http://toxbai.com/downloads/manual/TOXBAI_Userguide_beta_EN.pdf> .
+    schema1:url <https://toxbai.com/downloads/manual/TOXBAI_Userguide_beta_EN.pdf> .
 
 kgr:toxcast.api a schema1:ProgrammingInterface ;
     rdfs:label "EPA CTX (Computational Toxicology and Exposure) API (ToxCast Bioactivity)" ;
@@ -54325,6 +54478,11 @@ kgr:amphx.owl a schema1:OntologyProduct ;
     dcterms:description "The Amphioxus Development and Anatomy Ontology in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/amphx.owl> .
 
+kgr:amypro.fasta a schema1:Product ;
+    rdfs:label "AmyPro Sequences (FASTA)" ;
+    dcterms:description "Sequences of the AmyPro proteins in FASTA format." ;
+    schema1:url <https://amypro.net/data/amypro.fasta> .
+
 kgr:annotator.code a schema1:ProcessProduct ;
     rdfs:label "Translator Annotator Service Source Code" ;
     dcterms:description "Source code for the Translator Annotator Service, built on the BioThings framework (Apache-2.0)." ;
@@ -54686,6 +54844,11 @@ kgr:cebs.web a schema1:GraphicalInterface ;
     dcterms:description "Web interface for searching and browsing CEBS toxicology data" ;
     schema1:url <https://cebs.niehs.nih.gov/cebs/search> .
 
+kgr:cellmarker.computational a schema1:Product ;
+    rdfs:label "Computational Cell Markers" ;
+    dcterms:description "CellMarker 3.0 markers computed from single-cell data by six algorithms (Spapros, Seurat FindAllMarkers, SEMITONES, Cepo, CelliD, and COSG), as a tab-delimited text file." ;
+    schema1:url <https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/method_cell_marker.zip> .
+
 kgr:cellminer.downloads a schema1:Product ;
     rdfs:label "CellMiner Data Downloads" ;
     dcterms:description "CellMiner download page listing processed NCI-60 datasets (drug activity z-scores, copy number, exome mutations, methylation, transcript expression, microRNA, proteomics and histone marks) and raw datasets, each as a ZIP archive containing Excel workbooks plus documentation." ;
@@ -54961,6 +55124,16 @@ kgr:ddbj.biosample a schema1:Product ;
     dcterms:description "BioSample XML records (all INSDC samples and the DDBJ-registered subset) with a summary file and XML schema." ;
     schema1:url <https://ddbj.nig.ac.jp/public/ddbj_database/biosample/> .
 
+kgr:diseases.knowledge-filtered a schema1:Product ;
+    rdfs:label "Knowledge Channel (Filtered)" ;
+    dcterms:description "Disease-gene associations from manually curated knowledge channel with evidence types and confidence scores (filtered non-redundant)" ;
+    schema1:url <https://download.jensenlab.org/human_disease_knowledge_filtered.tsv> .
+
+kgr:diseases.knowledge-full a schema1:Product ;
+    rdfs:label "Knowledge Channel (Full)" ;
+    dcterms:description "Disease-gene associations from manually curated knowledge channel with evidence types and confidence scores (full dataset)" ;
+    schema1:url <https://download.jensenlab.org/human_disease_knowledge_full.tsv> .
+
 kgr:drug-approvals-kp.code a schema1:ProcessProduct ;
     rdfs:label "Drug Approvals KP code" ;
     dcterms:description "Code for the Drug Approvals KP" ;
@@ -55113,6 +55286,16 @@ kgr:eva.rs-releases a schema1:Product ;
     rdfs:label "EVA RefSNP Releases" ;
     dcterms:description "EVA RefSNP (RS) releases, one directory per release, browsable by species and by assembly accession. Each assembly folder holds current, merged, deprecated and merged-deprecated RS ID files (VCF and text, gzip), and each species folder an unmapped IDs file. Release 9 (May 2026) covers 315 species. RS IDs for non-human species include variants imported from dbSNP." ;
     schema1:url <https://ftp.ebi.ac.uk/pub/databases/eva/rs_releases/> .
+
+kgr:everycure-kg.disease-list a schema1:Product ;
+    rdfs:label "Every Cure Disease List" ;
+    dcterms:description "List of 23,224 diseases used for repurposing predictions, built from the Mondo Disease Ontology and annotated with disease groupings and medical specialties." ;
+    schema1:url <https://huggingface.co/datasets/everycure/disease-list> .
+
+kgr:everycure-kg.matrix-scores a schema1:Product ;
+    rdfs:label "MATRIX Drug Repurposing Scores" ;
+    dcterms:description "Predicted treatment scores for 39,508,102 drug-disease pairs, produced by the MATRIX pipeline trained on the Every Cure Knowledge Graph." ;
+    schema1:url <https://huggingface.co/datasets/everycure/matrix-scores> .
 
 kgr:expressionatlas.baseline-summary a schema1:Product ;
     rdfs:label "Expression Atlas Baseline Summary" ;
@@ -55603,6 +55786,10 @@ kgr:lipro.owl a schema1:OntologyProduct ;
     rdfs:label "Lipid Ontology OWL product" ;
     dcterms:description "OWL-DL edition of the Lipid Ontology (LiPrO), representing the LIPIDMAPS nomenclature classification. Served as an archived mirror via AberOWL; the original OBO PURL no longer resolves." ;
     schema1:url <http://aber-owl.net/media/ontologies/LIPRO/4/lipro.owl> .
+
+kgr:lncrnadb.ucsc-integration a schema1:GraphicalInterface ;
+    rdfs:label "UCSC Genome Browser Integration" ;
+    dcterms:description "Former integration with UCSC Genome Browser for genomic context visualization" .
 
 kgr:lsdb-archive.fantom5 a schema1:Product ;
     rdfs:label "FANTOM5 (LSDB Archive)" ;
@@ -58572,6 +58759,11 @@ kgr:spoke-genelab.tpf a schema1:ProgrammingInterface ;
     dcterms:description "Triple Pattern Fragments endpoint for SPOKE GeneLab" ;
     schema1:url <https://apps.okn.us/ldf/spoke-genelab> .
 
+kgr:startgeo.portal a schema1:GraphicalInterface ;
+    rdfs:label "STARGEO Web Application" ;
+    dcterms:description "Former STARGEO web application for tagging GEO samples, browsing sample annotations, and running meta-analyses of tagged samples." ;
+    schema1:url <https://stargeo.org/> .
+
 kgr:sudokn.graph a schema1:GraphProduct ;
     rdfs:label "SUDOKN Manufacturing Capability Graph" ;
     dcterms:description "The SUDOKN manufacturing capability knowledge graph in RDF (Turtle), representing the capabilities of small and medium-sized U.S. manufacturers. Company profiles (manufacturing processes, materials, industries served, certifications, NAICS classification, and locations) are built by web-scraping raw text from manufacturer company websites and extracting triples with an LLM-based ETL pipeline, using terms from the SUDOKN application ontology (built on the Industrial Ontology Foundry and Basic Formal Ontology). Served through the SUDOKN SPARQL and Triple Pattern Fragments endpoints." ;
@@ -58771,10 +58963,6 @@ kgr:zwd.alignments a schema1:Product ;
     rdfs:label "Zasha Weinberg Data Repository Sequence Alignments" ;
     dcterms:description "Stockholm-format multiple sequence alignments of structured RNA and ssDNA motifs, organized in one subdirectory per publication, with consensus secondary structure (including pseudoknots) and, for riboswitch variants, annotation of the key ligand-binding nucleotides. Sequence names use RefSeq or environmental metagenomic accessions." ;
     schema1:url <https://bitbucket.org/zashaw/zashaweinbergdata/src/master/> .
-
-kgr:amyco.annotations a schema1:Product ;
-    rdfs:label "AmyCo Curated Annotations" ;
-    dcterms:description "Manually curated disease-gene associations and annotations for amyloidoses and amyloid deposition-related diseases extracted from biomedical literature." .
 
 kgr:automat.alliance-orthologs a schema1:GraphProduct ;
     rdfs:label "GenomeAllianceOrthologs_Automat" ;
@@ -59155,6 +59343,16 @@ kgr:europepmc.rest-api a schema1:ProgrammingInterface ;
     dcterms:description "REST API for searching Europe PMC and retrieving article metadata, abstracts, open access full text (XML), references, citations and database cross-references." ;
     schema1:url <https://www.ebi.ac.uk/europepmc/webservices/rest/> .
 
+kgr:everycure-kg.drug-list a schema1:Product ;
+    rdfs:label "Every Cure Drug List" ;
+    dcterms:description "Manually curated list of 1,935 drugs used for repurposing predictions, with approval status, drug class flags, therapeutic area, ATC classification, and DrugBank identifiers." ;
+    schema1:url <https://huggingface.co/datasets/everycure/drug-list> .
+
+kgr:everycure-kg.indications-list a schema1:Product ;
+    rdfs:label "Every Cure Indications List" ;
+    dcterms:description "Manually curated list of 2,780 on-label and off-label drug-disease indications. It covers interventional treatments and leaves out preventative use and symptomatic relief." ;
+    schema1:url <https://huggingface.co/datasets/everycure/indications-list> .
+
 kgr:excape-db.dataset a schema1:Product ;
     rdfs:label "ExCAPE Dataset" ;
     dcterms:description "The ExCAPE chemogenomics dataset (over 70 million SAR data points integrating ChEMBL and PubChem bioactivity annotations), distributed on Zenodo; version 2 fixed SMILES errors." ;
@@ -59305,6 +59503,11 @@ kgr:medgen.ordo-history a schema1:Product ;
     dcterms:description "History file tracking changes to Orphanet term mappings to CUIs" ;
     schema1:url <https://ftp.ncbi.nlm.nih.gov/pub/medgen/ORDO_CUI_history.txt> .
 
+kgr:medi.contraindication_list a schema1:Product ;
+    rdfs:label "MATRIX Contraindication List v1.4.1" ;
+    dcterms:description "Drug contraindications extracted from DailyMed product labels and mapped to Mondo disease terms, from the v1.4.1 release of the archived MATRIX Indication List repository." ;
+    schema1:url <https://github.com/everycure-org/matrix-indication-list/releases/download/v1.4.1/contraindicationList.xlsx> .
+
 kgr:medi.drug_list_flexible a schema1:Product ;
     rdfs:label "MeDI Flexible Drug List" ;
     dcterms:description "Flexible drug list CSV from the medic v1.0.1 release" ;
@@ -59317,7 +59520,7 @@ kgr:medi.drug_list_stringent a schema1:Product ;
 
 kgr:medi.github a schema1:ProcessProduct ;
     rdfs:label "medic GitHub Repository" ;
-    dcterms:description "Active GitHub repository for MeDI/medic medicines, diseases, indications, and contraindications data and processing code" ;
+    dcterms:description "Former GitHub repository for MeDI/medic medicines, diseases, indications, and contraindications data and processing code" ;
     schema1:url <https://github.com/marcello-deluca/medic> .
 
 kgr:medi.matrix_indication_list a schema1:Product ;
@@ -59771,132 +59974,137 @@ kgr:therasabdab.portal a schema1:GraphicalInterface ;
 kgr:toxbai.app a schema1:GraphicalInterface ;
     rdfs:label "ToxBAI Prediction Application" ;
     dcterms:description "ToxBAI desktop application (Windows and macOS) for predicting chemical toxicity. Users enter substances by CAS number or SMILES, or upload an Excel file, and run the AO prediction models (OECD Test Guideline data) and mechanism prediction models (ToxCast data); results are shown as a toxicity-category heatmap and per-substance detail with applicability-domain flags, with AOP-linked interpretation and Excel report export. Requires a Google sign-in. In version 1.0 the prediction toolbox is available; the AOP-based AI and NGRA 1.0 panels are coming-soon placeholders." ;
-    schema1:url <http://toxbai.com/> .
+    schema1:url <https://toxbai.com/> .
 
 kgr:translator.alliance.graph a schema1:GraphProduct ;
     rdfs:label "Translator Alliance KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for Alliance of Genome Resources distributed via the NCATS Translator release site (release 2026_03_06; build alliance_8.3.0_2023bb02_2025sep1_4.3.6; source version 8.3.0; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/alliance/latest/> .
+    dcterms:description "KGX JSONL graph package for Alliance of Genome Resources distributed via the NCATS Translator release site (release 1.0.2; source version 9.1.0; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/alliance/latest/> .
 
 kgr:translator.bgee.graph a schema1:GraphProduct ;
     rdfs:label "Translator Bgee KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for Bgee - Gene Expression Database distributed via the NCATS Translator release site (release 2026_03_06; build bgee_15.2_a4fc19df_2025sep1_4.3.6; source version 15.2; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/bgee/latest/> .
+    dcterms:description "KGX JSONL graph package for Bgee - Gene Expression Database distributed via the NCATS Translator release site (release 1.0.2; source version 15.2; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/bgee/latest/> .
 
 kgr:translator.bindingdb.graph a schema1:GraphProduct ;
     rdfs:label "Translator BindingDB KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for BindingDB distributed via the NCATS Translator release site (release 2026_03_06; build bindingdb_202603_2f3418c8_2025sep1_4.3.6; source version 202603; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/bindingdb/latest/> .
+    dcterms:description "KGX JSONL graph package for BindingDB distributed via the NCATS Translator release site (release 1.0.2; source version 202610; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/bindingdb/latest/> .
 
 kgr:translator.chembl.graph a schema1:GraphProduct ;
     rdfs:label "Translator ChEMBL KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for ChEMBL distributed via the NCATS Translator release site (release 2026_03_06; build chembl_36_76533eea_2025sep1_4.3.6; source version 36; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/chembl/latest/> .
+    dcterms:description "KGX JSONL graph package for ChEMBL distributed via the NCATS Translator release site (release 1.0.2; source version 36; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/chembl/latest/> .
 
 kgr:translator.cohd.graph a schema1:GraphProduct ;
     rdfs:label "Translator COHD KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for Columbia Open Health Data (COHD) distributed via the NCATS Translator release site (release 2026_03_12; build cohd_2024-11-25_75f200bb_2025sep1_4.3.6; source version 2024-11-25; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/cohd/latest/> .
+    dcterms:description "KGX JSONL graph package for Columbia Open Health Data (COHD) distributed via the NCATS Translator release site (release 1.0.2; source version 2024-11-25; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/cohd/latest/> .
 
 kgr:translator.ctd.graph a schema1:GraphProduct ;
     rdfs:label "Translator CTD KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for CTD distributed via the NCATS Translator release site (release 2026_03_27; build ctd_February_2026_b588520f_2025sep1_4.3.6; source version February_2026; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/ctd/latest/> .
+    dcterms:description "KGX JSONL graph package for CTD distributed via the NCATS Translator release site (release 1.0.2; source version September_2026; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/ctd/latest/> .
 
 kgr:translator.dgidb.graph a schema1:GraphProduct ;
     rdfs:label "Translator DGIdb KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for DGIdb distributed via the NCATS Translator release site (release 2026_03_06; build dgidb_2024_12_06_755e30d8_2025sep1_4.3.6; source version 2024_12_06; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/dgidb/latest/> .
+    dcterms:description "KGX JSONL graph package for DGIdb distributed via the NCATS Translator release site (release 1.0.3; source version 2026-10; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/dgidb/latest/> .
 
 kgr:translator.diseases.graph a schema1:GraphProduct ;
     rdfs:label "Translator DISEASES KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for DISEASES distributed via the NCATS Translator release site (release 2026_03_19; build diseases_2026_03_17_d92e2cc6_2025sep1_4.3.6; source version 2026_03_17; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/diseases/latest/> .
+    dcterms:description "KGX JSONL graph package for DISEASES distributed via the NCATS Translator release site (release 1.0.5; source version 2026_10_16; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/diseases/latest/> .
 
 kgr:translator.drug_rep_hub.graph a schema1:GraphProduct ;
     rdfs:label "Translator Drug Repurposing Hub KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for Drug Repurposing Hub distributed via the NCATS Translator release site (release 2026_03_06; build drug_rep_hub_2025-08-19_99c18ef1_2025sep1_4.3.6; source version 2025-08-19; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/drug_rep_hub/latest/> .
+    dcterms:description "KGX JSONL graph package for Drug Repurposing Hub distributed via the NCATS Translator release site (release 1.0.2; source version 2025-08-19; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/drug_rep_hub/latest/> .
 
 kgr:translator.drugcentral.graph a schema1:GraphProduct ;
     rdfs:label "Translator DrugCentral KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for DrugCentral distributed via the NCATS Translator release site (release 2026_03_19; build drugcentral_2023_11_01_82890f34_2025sep1_4.3.6; source version 2023_11_01; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/drugcentral/latest/> .
+    dcterms:description "KGX JSONL graph package for DrugCentral distributed via the NCATS Translator release site (release 1.0.2; source version 2023_11_01; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/drugcentral/latest/> .
 
 kgr:translator.gene2phenotype.graph a schema1:GraphProduct ;
     rdfs:label "Translator Gene2Phenotype KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for Gene2Phenotype distributed via the NCATS Translator release site (release 2026_03_27; build gene2phenotype_2026_03_27_4773272d_2025sep1_4.3.6; source version 2026_03_27; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/gene2phenotype/latest/> .
+    dcterms:description "KGX JSONL graph package for Gene2Phenotype distributed via the NCATS Translator release site (release 1.0.6; source version 2026_10_18; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/gene2phenotype/latest/> .
 
 kgr:translator.go_cam.graph a schema1:GraphProduct ;
     rdfs:label "Translator GO-CAM KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for GO-CAM distributed via the NCATS Translator release site (release 2026_03_06; build go_cam_2026-01-23_b6972b4a_2025sep1_4.3.6; source version 2026-01-23; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/go_cam/latest/> .
+    dcterms:description "KGX JSONL graph package for GO-CAM distributed via the NCATS Translator release site (release 1.0.2; source version 2026-08-05; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/go_cam/latest/> .
 
 kgr:translator.goa.graph a schema1:GraphProduct ;
     rdfs:label "Translator GOA KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for GOA distributed via the NCATS Translator release site (release 2026_03_06; build goa_2026-01-23_5fdd3125_2025sep1_4.3.6; source version 2026-01-23; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/goa/latest/> .
+    dcterms:description "KGX JSONL graph package for GOA distributed via the NCATS Translator release site (release 1.0.2; source version 2026-08-05; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/goa/latest/> .
 
 kgr:translator.gtopdb.graph a schema1:GraphProduct ;
     rdfs:label "Translator GToPdb KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for GToPdb distributed via the NCATS Translator release site (release 2026_03_19; build gtopdb_2026.1_4d453431_2025sep1_4.3.6; source version 2026.1; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/gtopdb/latest/> .
+    dcterms:description "KGX JSONL graph package for GToPdb distributed via the NCATS Translator release site (release 1.0.4; source version 2026.3.1; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/gtopdb/latest/> .
 
 kgr:translator.hpoa.graph a schema1:GraphProduct ;
     rdfs:label "Translator HPOA KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for HPOA distributed via the NCATS Translator release site (release 2026_03_06; build hpoa_2026-02-16_e80fcfa7_2025sep1_4.3.6; source version 2026-02-16; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/hpoa/latest/> .
+    dcterms:description "KGX JSONL graph package for HPOA distributed via the NCATS Translator release site (release 1.0.2; source version 2026-09-01; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/hpoa/latest/> .
 
 kgr:translator.icees.graph a schema1:GraphProduct ;
     rdfs:label "Translator ICEES KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for ICEES distributed via the NCATS Translator release site (release 2026_03_12; build icees_2024-08-20_3ebb9d85_2025sep1_4.3.6; source version 2024-08-20; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/icees/latest/> .
+    dcterms:description "KGX JSONL graph package for ICEES distributed via the NCATS Translator release site (release 1.0.2; source version 2024-08-20; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/icees/latest/> .
 
 kgr:translator.intact.graph a schema1:GraphProduct ;
     rdfs:label "Translator IntAct KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for IntAct distributed via the NCATS Translator release site (release 2026_03_06; build intact_2026_01_14_e14f80a8_2025sep1_4.3.6; source version 2026_01_14; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/intact/latest/> .
+    dcterms:description "KGX JSONL graph package for IntAct distributed via the NCATS Translator release site (release 1.0.2; source version 2026_01_14; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/intact/latest/> .
+
+kgr:translator.ncbi_gene.graph a schema1:GraphProduct ;
+    rdfs:label "Translator NCBI Gene KGX Graph" ;
+    dcterms:description "KGX JSONL graph package for NCBI Gene distributed via the NCATS Translator release site (release 1.0.5; source version 2026_10_17; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/ncbi_gene/latest/> .
 
 kgr:translator.panther.graph a schema1:GraphProduct ;
     rdfs:label "Translator PANTHER KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for PANTHER distributed via the NCATS Translator release site (release 2026_03_06; build panther_19.0_0b240030_2025sep1_4.3.6; source version 19.0; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/panther/latest/> .
+    dcterms:description "KGX JSONL graph package for PANTHER distributed via the NCATS Translator release site (release 1.0.2; source version 19.0; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/panther/latest/> .
 
 kgr:translator.pathbank.graph a schema1:GraphProduct ;
     rdfs:label "Translator PathBank KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for Pathbank distributed via the NCATS Translator release site (release 2026_03_27; build pathbank_2019-09-13_4589e2d2_2025sep1_4.3.6; source version 2019-09-13; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/pathbank/latest/> .
+    dcterms:description "KGX JSONL graph package for PathBank distributed via the NCATS Translator release site (release 1.0.2; source version 2019-09-13; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/pathbank/latest/> .
 
 kgr:translator.semmeddb.graph a schema1:GraphProduct ;
     rdfs:label "Translator SemMedDB KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for SemMedDB distributed via the NCATS Translator release site (release 2026_03_27; build semmeddb_semmeddb-2023-kg2.10.3_fe8e6340_2025sep1_4.3.6; source version semmeddb-2023-kg2.10.3; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/semmeddb/latest/> .
+    dcterms:description "KGX JSONL graph package for SemMedDB distributed via the NCATS Translator release site (release 1.0.3; source version semmeddb-2023-kg2.10.3; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/semmeddb/latest/> .
 
 kgr:translator.sider.graph a schema1:GraphProduct ;
     rdfs:label "Translator SIDER KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for SIDER distributed via the NCATS Translator release site (release 2026_03_06; build sider_4.1_56b9c307_2025sep1_4.3.6; source version 4.1; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/sider/latest/> .
+    dcterms:description "KGX JSONL graph package for SIDER distributed via the NCATS Translator release site (release 1.0.2; source version 4.1; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/sider/latest/> .
 
 kgr:translator.signor.graph a schema1:GraphProduct ;
     rdfs:label "Translator SIGNOR KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for SIGNOR distributed via the NCATS Translator release site (release 2026_03_06; build signor_2026_January_e2465db9_2025sep1_4.3.6; source version 2026_January; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/signor/latest/> .
+    dcterms:description "KGX JSONL graph package for SIGNOR distributed via the NCATS Translator release site (release 1.0.2; source version 2026_July; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/signor/latest/> .
 
 kgr:translator.tmkp.graph a schema1:GraphProduct ;
     rdfs:label "Translator TMKP KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for TMKP distributed via the NCATS Translator release site (release 2026_03_06; build tmkp_tmkp-2023-03-05_6dadae40_2025sep1_4.3.6; source version tmkp-2023-03-05; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/tmkp/latest/> .
+    dcterms:description "KGX JSONL graph package for TMKP distributed via the NCATS Translator release site (release 1.0.2; source version tmkp-2024-09-07; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/tmkp/latest/> .
 
 kgr:translator.ttd.graph a schema1:GraphProduct ;
     rdfs:label "Translator TTD KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for TTD distributed via the NCATS Translator release site (release 2026_03_06; build ttd_2024_03_30_0a11135d_2025sep1_4.3.6; source version 2024_03_30; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/ttd/latest/> .
+    dcterms:description "KGX JSONL graph package for TTD distributed via the NCATS Translator release site (release 1.0.2; source version 2024_03_30; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/ttd/latest/> .
 
 kgr:translator.ubergraph.graph a schema1:GraphProduct ;
     rdfs:label "Translator Ubergraph KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for Ubergraph distributed via the NCATS Translator release site (release 2026_03_27; build ubergraph_2026-03-08_0fef3756_2025sep1_4.3.6; source version 2026-03-08; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/ubergraph/latest/> .
+    dcterms:description "KGX JSONL graph package for Ubergraph distributed via the NCATS Translator release site (release 1.0.4; source version 2026-10-02; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/ubergraph/latest/> .
 
 kgr:ttd.biomarker-disease a schema1:Product ;
     rdfs:label "Biomarker-Disease Mapping" ;
@@ -59965,6 +60173,16 @@ kgr:aeolus.standardized_data a schema1:Product ;
     rdfs:label "AEOLUS Standardized FAERS Data" ;
     dcterms:description "Standardized and deduplicated version of FDA FAERS data with drug names mapped to RxNorm and adverse event outcomes mapped to SNOMED-CT, including pre-computed summary statistics for drug-outcome relationships." ;
     schema1:url <https://datadryad.org/dataset/doi:10.5061/dryad.8q0s4> .
+
+kgr:amypro.json a schema1:Product ;
+    rdfs:label "AmyPro Data (JSON)" ;
+    dcterms:description "All AmyPro entries in JSON format." ;
+    schema1:url <https://amypro.net/data/amypro.json> .
+
+kgr:amypro.txt a schema1:Product ;
+    rdfs:label "AmyPro Data (TXT)" ;
+    dcterms:description "All AmyPro entries as a tab-delimited text file, with protein, species, UniProt and PDB identifiers, PubMed references, category, prion status, mutations, amyloidogenic regions, and sequence." ;
+    schema1:url <https://amypro.net/data/amypro.txt> .
 
 kgr:archs4.human.gene_counts a schema1:Product ;
     rdfs:label "ARCHS4 Human Gene Counts" ;
@@ -60125,6 +60343,16 @@ kgr:epa-echo.air-emissions-download a schema1:Product ;
     rdfs:label "Combined Air Emissions Data Set" ;
     dcterms:description "Combined facility air emissions reported to the National Emissions Inventory, the Greenhouse Gas Reporting Program, the Toxics Release Inventory, and the Clean Air Markets Program." ;
     schema1:url <https://echo.epa.gov/files/echodownloads/POLL_RPT_COMBINED_EMISSIONS.zip> .
+
+kgr:everycure-kg.edges a schema1:GraphProduct ;
+    rdfs:label "Every Cure KG Edges" ;
+    dcterms:description "Edge table of the Every Cure Knowledge Graph, to be used with the matching node table." ;
+    schema1:url <https://huggingface.co/datasets/everycure/kg-edges> .
+
+kgr:everycure-kg.nodes a schema1:GraphProduct ;
+    rdfs:label "Every Cure KG Nodes" ;
+    dcterms:description "Node table of the Every Cure Knowledge Graph, with names, categories, descriptions, equivalent identifiers, and the upstream graph each node came from." ;
+    schema1:url <https://huggingface.co/datasets/everycure/kg-nodes> .
 
 kgr:fbbi.obo a schema1:OntologyProduct ;
     rdfs:label "fbbi.obo" ;
@@ -60518,8 +60746,8 @@ kgr:therasabdab.sequences-structures a schema1:Product ;
 
 kgr:translator.dakp.graph a schema1:GraphProduct ;
     rdfs:label "Translator DAKP KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for Drug Approvals KP distributed via the NCATS Translator release site (release 2026_03_19; build dakp_0.5.3_c3f74ab4_2025sep1_4.3.6; source version 0.5.3; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/dakp/latest/> .
+    dcterms:description "KGX JSONL graph package for Drug Approvals KP distributed via the NCATS Translator release site (release 1.0.3; source version 0.5.7; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/dakp/latest/> .
 
 kgr:uf-okn.graph a schema1:GraphProduct ;
     rdfs:label "UF-OKN Knowledge Graph" ;
@@ -60826,6 +61054,11 @@ kgr:linked-discoveries.site a schema1:GraphicalInterface ;
     dcterms:description "Interactive web interface for exploring the neighborhood of related publications around a PubMed citation as a graph or a timeline, with shared conditions (MedGen), genes (NCBI Gene), and chemicals (PubChem), NIH funding, citation links, retractions, and reviews." ;
     schema1:url <https://linkeddiscoveries.ncbi.nlm.nih.gov/> .
 
+kgr:medi.indication_list a schema1:Product ;
+    rdfs:label "MATRIX Indication List v1.4.1" ;
+    dcterms:description "Drug indications extracted from US, European, and Japanese regulatory sources and mapped to Mondo disease terms, from the v1.4.1 release of the archived MATRIX Indication List repository." ;
+    schema1:url <https://github.com/everycure-org/matrix-indication-list/releases/download/v1.4.1/indicationList.xlsx> .
+
 kgr:metatraits.traits a schema1:Product ;
     rdfs:label "metaTraits Trait List" ;
     dcterms:description "Trait data table listing all 140+ harmonized traits available in metaTraits, mapped to standardized ontologies." ;
@@ -60977,8 +61210,8 @@ kgr:tfacts.catalogues a schema1:Product ;
 
 kgr:translator.ctkp.graph a schema1:GraphProduct ;
     rdfs:label "Translator CTKP KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for CTKP distributed via the NCATS Translator release site (release 2026_03_27; build ctkp_3.1.37_a99268cc_2025sep1_4.3.6; source version 3.1.37; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/ctkp/latest/> .
+    dcterms:description "KGX JSONL graph package for CTKP distributed via the NCATS Translator release site (release 1.0.4; source version 4.2.2; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/ctkp/latest/> .
 
 kgr:unibiomap.disease_desc a schema1:GraphProduct ;
     rdfs:label "UniBioMap Disease Descriptions" ;
@@ -61246,6 +61479,11 @@ kgr:aism.owl a schema1:OntologyProduct ;
     dcterms:description "Ontology for the Anatomy of the Insect SkeletoMuscular system (AISM) in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/aism.owl> .
 
+kgr:amyco.annotations a schema1:Product ;
+    rdfs:label "AmyCo Curated Annotations" ;
+    dcterms:description "Manually curated disease-protein associations and annotations for amyloidoses and amyloid deposition-related diseases extracted from biomedical literature." ;
+    schema1:url <http://bioinformatics.biol.uoa.gr/amyco/> .
+
 kgr:aopwiki-rdf.ttl a schema1:GraphProduct ;
     rdfs:label "AOP-Wiki RDF Turtle Dataset" ;
     dcterms:description "The AOP-Wiki RDF dataset in RDF/Turtle, covering AOPs, key events, key event relationships, biological events, stressors and chemicals converted from the AOP-Wiki XML export, together with the gene mappings (HGNC approved symbols resolved to Ensembl, NCBI Gene, UniProt and Protein Ontology identifiers via BridgeDb) and the chemical and protein cross-reference enrichments. Distributed as Turtle files in the data/ directory of the conversion repository (AOPWikiRDF.ttl, AOPWikiRDF-Genes.ttl, AOPWikiRDF-Enriched.ttl); all of them are loaded together into the SPARQL endpoint and are meant to be used as one dataset. Regenerated weekly." ;
@@ -61265,6 +61503,26 @@ kgr:cdcdb.sqlite a schema1:Product ;
     rdfs:label "CDCDB SQLite Database" ;
     dcterms:description "Latest CDCDB release (version of 18 June 2024) as a SQLite database holding the same tables as the CSV release." ;
     schema1:url <https://icc.ise.bgu.ac.il/medical_ai/api/version/18.06.2024.sqlite.zip> .
+
+kgr:cellmarker.all a schema1:Product ;
+    rdfs:label "All Cell Markers" ;
+    dcterms:description "Combined CellMarker 3.0 markers for human and mouse, as a tab-delimited text file. Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed, and GEO." ;
+    schema1:url <https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/all_cell_marker.zip> .
+
+kgr:cellmarker.human a schema1:Product ;
+    rdfs:label "Human Cell Markers" ;
+    dcterms:description "CellMarker 3.0 markers for human tissues, as a tab-delimited text file. Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed, and GEO." ;
+    schema1:url <https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/human_cell_marker.zip> .
+
+kgr:cellmarker.mouse a schema1:Product ;
+    rdfs:label "Mouse Cell Markers" ;
+    dcterms:description "CellMarker 3.0 markers for mouse tissues, as a tab-delimited text file. Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed, and GEO." ;
+    schema1:url <https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/mouse_cell_marker.zip> .
+
+kgr:cellmarker.singlecell a schema1:Product ;
+    rdfs:label "Single Cell Markers" ;
+    dcterms:description "CellMarker 3.0 markers derived from single-cell sequencing studies in human and mouse, as a tab-delimited text file. Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed, and GEO." ;
+    schema1:url <https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/single_cell_marker.zip> .
 
 kgr:cellminer.cellminercdb a schema1:GraphicalInterface ;
     rdfs:label "CellMinerCDB" ;
@@ -61441,8 +61699,8 @@ kgr:tcrd.documentation a schema1:DocumentationProduct ;
 
 kgr:translator.geneticskp.graph a schema1:GraphProduct ;
     rdfs:label "Translator Genetics KP KGX Graph" ;
-    dcterms:description "KGX JSONL graph package for Genetics KP distributed via the NCATS Translator release site (release 2026_03_27; build geneticskp_2026-03-27_1f1ad62b_2025sep1_4.3.6; source version 2026-03-27; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/geneticskp/latest/> .
+    dcterms:description "KGX JSONL graph package for Genetics KP distributed via the NCATS Translator release site (release 1.0.6; source version 2026-10-18; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/geneticskp/latest/> .
 
 kgr:wildlifekn.graph a schema1:GraphProduct ;
     rdfs:label "Wildlife-KN Knowledge Graph" ;
@@ -62732,6 +62990,11 @@ kgr:rtx-kg2.neo4j a schema1:ProgrammingInterface ;
     dcterms:description "Neo4j distribution of the RTX-KG2 as a graph database" ;
     schema1:url <https://arax.ncats.io/> .
 
+kgr:translator.translator_kg_open.graph a schema1:GraphProduct ;
+    rdfs:label "Translator Open Aggregate KGX Graph" ;
+    dcterms:description "Aggregated KGX JSONL graph package combining 22 Translator release sources, leaving out sources with restrictive licenses (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/translator_kg_open/latest/> .
+
 kgr:mygene.api a schema1:ProgrammingInterface ;
     rdfs:label "MyGene.info API" ;
     dcterms:description "MyGene.info REST API (v3) for gene query and annotation retrieval by Entrez or Ensembl gene id, with batch POST queries and field filtering. Returns JSON documents merged from the integrated sources." ;
@@ -62812,8 +63075,8 @@ kgr:omicsdi.portal a schema1:GraphicalInterface ;
 
 kgr:translator.translator_kg.graph a schema1:GraphProduct ;
     rdfs:label "Translator Aggregate KGX Graph" ;
-    dcterms:description "Aggregated KGX JSONL graph package combining 29 Translator release sources (release 2026_03_27; build 423af7989cac; Biolink 4.3.6; Node Normalizer 2025sep1)." ;
-    schema1:url <https://kgx-storage.rtx.ai/releases/translator_kg/latest/> .
+    dcterms:description "Aggregated KGX JSONL graph package combining 29 Translator release sources (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1)." ;
+    schema1:url <https://kgx-storage.ci.transltr.io/releases/translator_kg/latest/> .
 
 kgr:scdo.obo a schema1:OntologyProduct ;
     rdfs:label "scdo.obo" ;

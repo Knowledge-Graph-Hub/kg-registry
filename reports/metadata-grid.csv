@@ -24,6 +24,7 @@ alphamissense,active,PASS
 alzkb,active,PASS
 aminode,active,PASS
 amphx,active,PASS
+amypro,active,PASS
 annotator,active,PASS
 aop-db,active,PASS
 aop-wiki,active,PASS
@@ -322,6 +323,7 @@ eupathdb,active,PASS
 eurio,active,PASS
 europepmc,active,PASS
 eva,active,PASS
+everycure-kg,active,PASS
 evlncrnas,active,PASS
 evoweb,active,PASS
 excape-db,active,PASS
@@ -570,7 +572,6 @@ mechreponet,active,PASS
 med-rt,active,PASS
 meddra,active,PASS
 medgen,active,PASS
-medi,active,PASS
 mediacloud,active,PASS
 mediadive,active,PASS
 medispan-gpi,active,PASS
@@ -1154,6 +1155,7 @@ mamo,orphaned,PASS
 mao,inactive,PASS
 mat,inactive,PASS
 matador,inactive,PASS
+medi,inactive,PASS
 mfmo,inactive,PASS
 mfo,inactive,PASS
 micro,inactive,PASS
