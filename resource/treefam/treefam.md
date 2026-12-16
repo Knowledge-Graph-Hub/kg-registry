@@ -1,47 +1,63 @@
 ---
-activity_status: active
+activity_status: inactive
 category: DataSource
 contacts:
 - category: Organization
   contact_details:
   - contact_type: url
-    value: http://www.treefam.org/
-  label: TreeFam
+    value: https://www.ebi.ac.uk/about/contact/support/
+  label: EMBL-EBI
 creation_date: '2026-06-17T00:00:00Z'
-description: TreeFam (Tree families database) is a database of phylogenetic trees
-  of animal gene families. It provides curated and automatically generated gene trees,
+description: TreeFam (Tree families database) was a database of phylogenetic trees
+  of animal gene families. It provided curated and automatically generated gene trees,
   inferred orthologs and paralogs, and gene family annotations across a wide range
-  of animal species.
+  of animal species. The last release was TreeFam 9 (March 2013). The website has
+  been shut down, and EMBL-EBI keeps the data files in an FTP archive.
 domains:
 - genomics
 - organisms
 - molecular evolution
-homepage_url: http://www.treefam.org/
+homepage_url: https://ftp.ebi.ac.uk/pub/archive/treefam/
 id: treefam
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 name: TreeFam
 products:
 - category: GraphicalInterface
-  description: Web interface for browsing and searching gene families and their phylogenetic
-    trees.
+  description: Former web interface for browsing and searching gene families and their
+    phylogenetic trees. The website has been shut down.
   format: http
   id: treefam.site
-  is_public: true
   name: TreeFam Website
   original_source:
   - relation_type: prov:hadPrimarySource
     source: treefam
   product_url: http://www.treefam.org/
+  warnings:
+  - The TreeFam website has been shut down. As checked on 2026-12-16, its address
+    shows only a notice pointing to the EMBL-EBI FTP archive.
 - category: Product
-  description: Bulk downloads of gene trees, alignments, and family annotations.
+  description: Archived TreeFam 9 data files, including gene trees, alignments, pairwise
+    homologies, OrthoXML, family HMMs, sequences, the species tree, family annotations,
+    and identifier mappings.
   format: mixed
   id: treefam.downloads
   name: TreeFam Downloads
   original_source:
   - relation_type: prov:hadPrimarySource
     source: treefam
-  product_url: http://www.treefam.org/download
+  product_url: https://ftp.ebi.ac.uk/pub/archive/treefam/download/
+- category: Product
+  description: Archived database dumps for TreeFam releases 4 through 9 (2007 to 2013).
+    Each release has an SQL schema file, one gzipped text file per table, and a checksum
+    file.
+  format: mysql
+  id: treefam.databases
+  name: TreeFam Database Dumps
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: treefam
+  product_url: https://ftp.ebi.ac.uk/pub/archive/treefam/databases/
 - category: GraphicalInterface
   description: Web-based interface for searching and browsing comprehensive gene-centric
     information integrating data from over 200 sources
@@ -544,19 +560,28 @@ publications:
   year: '2014'
 semantic_farm_prefixes:
 - treefam
+warnings:
+- The TreeFam website has been shut down. Data files remain available from the EMBL-EBI
+  FTP archive.
 ---
 # TreeFam
 
-TreeFam (Tree families database) is a resource of phylogenetic trees for animal gene
-families. It combines automated pipelines with manual curation to provide reliable gene
-trees, from which orthology and paralogy relationships, gene family memberships, and
-functional annotations are derived.
+TreeFam (Tree families database) was a resource of phylogenetic trees for animal gene
+families. It combined automated pipelines with manual curation to provide gene trees,
+from which orthology and paralogy relationships, gene family memberships, and functional
+annotations were derived.
 
-Content includes:
+The TreeFam website has been shut down. There were nine releases between 2005 and 2013,
+and EMBL-EBI keeps the remaining data in the
+[TreeFam FTP archive](https://ftp.ebi.ac.uk/pub/archive/treefam/):
 
-- Curated and automatically generated gene trees for animal gene families
-- Inferred orthologs and paralogs across species
-- Multiple sequence alignments and HMMs for gene families
-- Bulk downloads of trees, alignments, and annotations
+- Database dumps for releases 4 through 9
+- TreeFam 9 gene trees, alignments, and orthologs for each family
+- TreeFam 9 pairwise homologies, sequences, and family HMMs
+- TreeFam 9 family annotations and identifier mappings
+
+Questions about the archived data can go to
+[EMBL-EBI support](https://www.ebi.ac.uk/about/contact/support/), with TreeFam named in
+the request.
 
 GeneCards integrates gene family and phylogenetic information from TreeFam.
