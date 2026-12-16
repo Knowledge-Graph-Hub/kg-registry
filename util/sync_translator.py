@@ -4,7 +4,7 @@ Sync script for NCATS Translator KGX release metadata.
 
 This script updates the ``translator`` resource page based on the Translator
 release summary feed and per-release ``graph-metadata.json`` documents hosted at
-https://kgx-storage.rtx.ai/releases/.
+https://kgx-storage.ci.transltr.io/releases/.
 """
 
 from __future__ import annotations
@@ -14,6 +14,7 @@ import copy
 import json
 import logging
 import os
+import re
 import sys
 import time
 from datetime import datetime, timezone
@@ -44,12 +45,16 @@ logger = logging.getLogger(__name__)
 class TranslatorSync:
     """Synchronize Translator release products with the ``translator`` resource page."""
 
-    SUMMARY_URL = "https://kgx-storage.rtx.ai/releases/latest-release-summary.json"
-    RELEASES_BASE_URL = "https://kgx-storage.rtx.ai/releases"
+    SUMMARY_URL = "https://kgx-storage.ci.transltr.io/releases/latest-release-summary.json"
+    RELEASES_BASE_URL = "https://kgx-storage.ci.transltr.io/releases"
+
+    # Products this sync owns. Anything else on the page is left alone.
+    RELEASE_PRODUCT_ID = re.compile(r"translator\.[^.]+\.graph")
 
     SOURCE_ID_OVERRIDES = {
         "dakp": "drug-approvals-kp",
-        "drug_rep_hub": "drugrephub",
+        "drug_rep_hub": "repohub",
+        "geneticskp": "genetics-kp",
         "go_cam": "go-cam",
         "hpoa": "hp",
         "icees": "icees-kg",
@@ -62,6 +67,7 @@ class TranslatorSync:
         "drugcentral": "Translator DrugCentral KGX Graph",
         "pathbank": "Translator PathBank KGX Graph",
         "translator_kg": "Translator Aggregate KGX Graph",
+        "translator_kg_open": "Translator Open Aggregate KGX Graph",
     }
 
     LABEL_OVERRIDES = {
@@ -87,6 +93,13 @@ class TranslatorSync:
         "tmkp": "TMKP",
         "ttd": "TTD",
         "translator_kg": "Translator aggregate graph",
+        "translator_kg_open": "Translator open aggregate graph",
+    }
+
+    # What each multi-source graph covers, from graphs.yaml in NCATSTranslator/translator-ingests.
+    AGGREGATE_NOTES = {
+        "translator_kg": "",
+        "translator_kg_open": ", leaving out sources with restrictive licenses",
     }
 
     LICENSE_OVERRIDES = {
@@ -257,28 +270,32 @@ class TranslatorSync:
         mapped_sources: List[str],
     ) -> str:
         release_version = summary.get("release_version")
-        build_version = summary.get("build_version") or graph_metadata.get("version")
         source_version = summary.get("source_version")
-        biolink_version = summary.get("biolink_version") or graph_metadata.get("biolinkVersion")
-        node_norm_version = summary.get("node_norm_version") or graph_metadata.get("babelVersion")
+        biolink_version = self._biolink_version(summary, graph_metadata)
+        babel_version = (
+            summary.get("babel_version")
+            or summary.get("node_norm_version")
+            or graph_metadata.get("translator:babelVersion")
+            or graph_metadata.get("babelVersion")
+        )
 
+        # The build version is recorded in the product's versions, so it is not repeated here.
         detail_bits = []
         if release_version:
             detail_bits.append(f"release {release_version}")
-        if build_version:
-            detail_bits.append(f"build {build_version}")
         if source_version:
             detail_bits.append(f"source version {source_version}")
         if biolink_version:
             detail_bits.append(f"Biolink {biolink_version}")
-        if node_norm_version:
-            detail_bits.append(f"Node Normalizer {node_norm_version}")
+        if babel_version:
+            detail_bits.append(f"Node Normalizer data {babel_version}")
         detail_text = "; ".join(detail_bits)
 
-        if release_key == "translator_kg":
+        if release_key in self.AGGREGATE_NOTES:
             return (
                 "Aggregated KGX JSONL graph package combining "
                 f"{len(mapped_sources)} Translator release sources"
+                f"{self.AGGREGATE_NOTES[release_key]}"
                 + (f" ({detail_text})." if detail_text else ".")
             )
 
@@ -287,6 +304,14 @@ class TranslatorSync:
         return (
             f"KGX JSONL graph package for {label} distributed via the NCATS Translator release site"
             + (f" ({detail_text})." if detail_text else ".")
+        )
+
+    @staticmethod
+    def _biolink_version(summary: Dict[str, Any], graph_metadata: Dict[str, Any]) -> Optional[str]:
+        return (
+            summary.get("biolink_version")
+            or graph_metadata.get("translator:biolinkVersion")
+            or graph_metadata.get("biolinkVersion")
         )
 
     def _versions_for_product(
@@ -308,13 +333,42 @@ class TranslatorSync:
         return latest_version, versions
 
     def _license_for_product(self, graph_metadata: Dict[str, Any]) -> Optional[Dict[str, str]]:
+        """Return the graph's own license, or the license of its one source.
+
+        A source license is used only when the metadata gives both a name and a single URL.
+        Graphs built from several sources get none, because no one source license covers them.
+        """
         license_value = graph_metadata.get("license")
         if isinstance(license_value, str) and license_value in self.LICENSE_OVERRIDES:
             return copy.deepcopy(self.LICENSE_OVERRIDES[license_value])
-        return None
+
+        sources = graph_metadata.get("isBasedOn") or []
+        if len(sources) != 1 or not isinstance(sources[0], dict):
+            return None
+        source_license = sources[0].get("license")
+        if not isinstance(source_license, dict):
+            return None
+        name = source_license.get("license_name")
+        url = source_license.get("license_url")
+        if not isinstance(name, str) or not isinstance(url, str):
+            return None
+        name, url = name.strip(), url.strip()
+        if not name or not re.fullmatch(r"https?://[^\s,]+", url):
+            return None
+
+        if re.match(r"https?://creativecommons\.org/publicdomain/zero/1\.0", url):
+            return {"id": "https://creativecommons.org/publicdomain/zero/1.0/", "label": "CC0 1.0"}
+        match = re.match(r"https?://creativecommons\.org/licenses/([a-z-]+)/(\d\.\d)", url)
+        if match:
+            terms, version = match.groups()
+            return {
+                "id": f"https://creativecommons.org/licenses/{terms}/{version}/",
+                "label": f"CC {terms.upper()} {version}",
+            }
+        return {"id": url, "label": name}
 
     def _compatibility_for_product(self, summary: Dict[str, Any], graph_metadata: Dict[str, Any]) -> List[Dict[str, str]]:
-        biolink_version = summary.get("biolink_version") or graph_metadata.get("biolinkVersion")
+        biolink_version = self._biolink_version(summary, graph_metadata)
         if isinstance(biolink_version, str) and biolink_version.strip():
             return [{"standard": "biolink", "version": biolink_version}]
         return []
@@ -324,7 +378,7 @@ class TranslatorSync:
         for source in graph_metadata.get("isBasedOn", []) or []:
             if not isinstance(source, dict):
                 continue
-            source_id = source.get("id")
+            source_id = source.get("identifier") or source.get("id")
             if not isinstance(source_id, str) or not source_id.strip():
                 continue
             mapped_source = self._map_source_id(source_id.strip())
@@ -376,9 +430,11 @@ class TranslatorSync:
                 mapped_resource_id=mapped_primary_source,
                 existing_name=existing_name,
             ),
-            "original_source": make_original_source_associations(mapped_sources),
+            "original_source": [
+                *make_original_source_associations([*mapped_sources, "translator"]),
+                *make_secondary_source_associations(["node-normalizer"]),
+            ],
             "product_url": f"{self.RELEASES_BASE_URL}/{release_key}/latest/",
-            "secondary_source": make_secondary_source_associations(["translator"]),
         }
 
         if isinstance(latest_version, str) and latest_version.strip():
@@ -402,13 +458,26 @@ class TranslatorSync:
         if license_obj:
             product["license"] = license_obj
 
-        return product
+        # Match the key order the registry build writes, so a sync shows only real changes.
+        return {
+            key: (
+                [dict(sorted(item.items())) for item in value]
+                if key in ("compatibility", "original_source")
+                else value
+            )
+            for key, value in sorted(product.items())
+        }
 
     def build_products(
         self,
         records: List[Dict[str, Any]],
         existing_metadata: Dict[str, Any],
     ) -> List[Dict[str, Any]]:
+        """Rebuild the release graph products and keep every other product on the page.
+
+        Products owned by other resources are copied onto this page by the registry build,
+        so they are carried over unchanged after the release graphs.
+        """
         existing_names = self._existing_translator_product_names(existing_metadata)
         products = []
         for record in records:
@@ -421,6 +490,10 @@ class TranslatorSync:
                     existing_name=existing_names.get(f"translator.{release_key}.graph"),
                 )
             )
+        for product in existing_metadata.get("products", []) or []:
+            product_id = product.get("id", "") if isinstance(product, dict) else ""
+            if not self.RELEASE_PRODUCT_ID.fullmatch(product_id):
+                products.append(product)
         return products
 
     def _load_existing_post(self) -> Tuple[Dict[str, Any], str]:
