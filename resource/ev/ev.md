@@ -29,11 +29,11 @@ products:
     source: ev
   product_url: http://purl.obolibrary.org/obo/ev.owl
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+  - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
     when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
     to URL'
-  - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
     when accessing file'
 - category: OntologyProduct
   description: eVOC in OBO format
@@ -45,13 +45,13 @@ products:
     source: ev
   product_url: http://purl.obolibrary.org/obo/ev.obo
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-11-30: HTTP 404 error
+  - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
     when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
     to URL'
   - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
     when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-12-08: HTTP 404 error
+  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
     when accessing file'
 publications: []
 semantic_farm_prefixes:

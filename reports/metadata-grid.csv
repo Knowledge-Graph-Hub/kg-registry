@@ -998,7 +998,6 @@ toxvaldb,active,PASS
 trans,active,PASS
 translator,active,PASS
 treatkb,active,PASS
-treefam,active,PASS
 trnascan-se,active,PASS
 trrust,active,PASS
 try,active,PASS
@@ -1227,6 +1226,7 @@ tfacts,inactive,PASS
 tgma,inactive,PASS
 tmrnawebsite,inactive,PASS
 tred,inactive,PASS
+treefam,inactive,PASS
 trrd,inactive,PASS
 upa,inactive,PASS
 vario,orphaned,PASS
