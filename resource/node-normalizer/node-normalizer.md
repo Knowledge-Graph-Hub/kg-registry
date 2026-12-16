@@ -177,19 +177,19 @@ products:
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for Alliance of Genome Resources distributed
-    via the NCATS Translator release site (release 2026_03_06; build alliance_8.3.0_2023bb02_2025sep1_4.3.6;
-    source version 8.3.0; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 129701
+    via the NCATS Translator release site (release 1.0.2; source version 9.1.0; Biolink
+    4.4.4; Node Normalizer data 2025sep1).
+  edge_count: 131175
   format: kgx-jsonl
   id: translator.alliance.graph
-  latest_version: '2026_03_06'
+  latest_version: 1.0.2
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/publicdomain/zero/1.0/
+    label: CC0 1.0
   name: Translator Alliance KGX Graph
-  node_count: 16157
+  node_count: 16224
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -197,24 +197,24 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/alliance/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/alliance/latest/
   versions:
-  - '2026_03_06'
-  - alliance_8.3.0_2023bb02_2025sep1_4.3.6
+  - 1.0.2
+  - alliance_9.1.0_78d4b40c_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for Bgee - Gene Expression Database distributed
-    via the NCATS Translator release site (release 2026_03_06; build bgee_15.2_a4fc19df_2025sep1_4.3.6;
-    source version 15.2; Biolink 4.3.6; Node Normalizer 2025sep1).
+    via the NCATS Translator release site (release 1.0.2; source version 15.2; Biolink
+    4.4.4; Node Normalizer data 2025sep1).
   edge_count: 4654943
   format: kgx-jsonl
   id: translator.bgee.graph
-  latest_version: '2026_03_06'
+  latest_version: 1.0.2
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/publicdomain/zero/1.0/
+    label: CC0 1.0
   name: Translator Bgee KGX Graph
   node_count: 74689
   original_source:
@@ -224,26 +224,23 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/bgee/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/bgee/latest/
   versions:
-  - '2026_03_06'
-  - bgee_15.2_a4fc19df_2025sep1_4.3.6
+  - 1.0.2
+  - bgee_15.2_1909de18_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for BindingDB distributed via the NCATS Translator
-    release site (release 2026_03_06; build bindingdb_202603_2f3418c8_2025sep1_4.3.6;
-    source version 202603; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 1045781
+    release site (release 1.0.2; source version 202610; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 1202697
   format: kgx-jsonl
   id: translator.bindingdb.graph
-  latest_version: '2026_03_06'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.2
   name: Translator BindingDB KGX Graph
-  node_count: 736988
+  node_count: 850969
   original_source:
   - relation_type: prov:hadPrimarySource
     source: bindingdb
@@ -251,24 +248,24 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/bindingdb/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/bindingdb/latest/
   versions:
-  - '2026_03_06'
-  - bindingdb_202603_2f3418c8_2025sep1_4.3.6
+  - 1.0.2
+  - bindingdb_202610_f9e04bc2_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for ChEMBL distributed via the NCATS Translator
-    release site (release 2026_03_06; build chembl_36_76533eea_2025sep1_4.3.6; source
-    version 36; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 267871
+    release site (release 1.0.2; source version 36; Biolink 4.4.4; Node Normalizer data
+    2025sep1).
+  edge_count: 267873
   format: kgx-jsonl
   id: translator.chembl.graph
-  latest_version: '2026_03_06'
+  latest_version: 1.0.2
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/licenses/by-sa/3.0/
+    label: CC BY-SA 3.0
   name: Translator ChEMBL KGX Graph
   node_count: 153369
   original_source:
@@ -278,24 +275,21 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/chembl/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/chembl/latest/
   versions:
-  - '2026_03_06'
-  - chembl_36_76533eea_2025sep1_4.3.6
+  - 1.0.2
+  - chembl_36_10be5afc_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for Columbia Open Health Data (COHD) distributed
-    via the NCATS Translator release site (release 2026_03_12; build cohd_2024-11-25_75f200bb_2025sep1_4.3.6;
-    source version 2024-11-25; Biolink 4.3.6; Node Normalizer 2025sep1).
+    via the NCATS Translator release site (release 1.0.2; source version 2024-11-25;
+    Biolink 4.4.4; Node Normalizer data 2025sep1).
   edge_count: 84
   format: kgx-jsonl
   id: translator.cohd.graph
-  latest_version: '2026_03_12'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.2
   name: Translator COHD KGX Graph
   node_count: 86
   original_source:
@@ -305,26 +299,23 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/cohd/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/cohd/latest/
   versions:
-  - '2026_03_12'
-  - cohd_2024-11-25_75f200bb_2025sep1_4.3.6
+  - 1.0.2
+  - cohd_2024-11-25_18c67695_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for CTD distributed via the NCATS Translator
-    release site (release 2026_03_27; build ctd_February_2026_b588520f_2025sep1_4.3.6;
-    source version February_2026; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 4175538
+    release site (release 1.0.2; source version September_2026; Biolink 4.4.4; Node
+    Normalizer data 2025sep1).
+  edge_count: 4273880
   format: kgx-jsonl
   id: translator.ctd.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.2
   name: Translator CTD KGX Graph
-  node_count: 86425
+  node_count: 86866
   original_source:
   - relation_type: prov:hadPrimarySource
     source: ctd
@@ -332,26 +323,23 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/ctd/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/ctd/latest/
   versions:
-  - '2026_03_27'
-  - ctd_February_2026_b588520f_2025sep1_4.3.6
+  - 1.0.2
+  - ctd_September_2026_2070f993_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for CTKP distributed via the NCATS Translator
-    release site (release 2026_03_27; build ctkp_3.1.37_a99268cc_2025sep1_4.3.6; source
-    version 3.1.37; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 438575
+    release site (release 1.0.4; source version 4.2.2; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 803662
   format: kgx-jsonl
   id: translator.ctkp.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.4
   name: Translator CTKP KGX Graph
-  node_count: 41243
+  node_count: 51479
   original_source:
   - relation_type: prov:hadPrimarySource
     source: ctkp
@@ -359,26 +347,26 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/ctkp/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/ctkp/latest/
   versions:
-  - '2026_03_27'
-  - ctkp_3.1.37_a99268cc_2025sep1_4.3.6
+  - 1.0.4
+  - ctkp_4.2.2_9fe6e8f2_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for Drug Approvals KP distributed via the NCATS
-    Translator release site (release 2026_03_19; build dakp_0.5.3_c3f74ab4_2025sep1_4.3.6;
-    source version 0.5.3; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 73999
+    Translator release site (release 1.0.3; source version 0.5.7; Biolink 4.4.4; Node
+    Normalizer data 2025sep1).
+  edge_count: 74254
   format: kgx-jsonl
   id: translator.dakp.graph
-  latest_version: '2026_03_19'
+  latest_version: 1.0.3
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/licenses/by/4.0/
+    label: CC BY 4.0
   name: Translator DAKP KGX Graph
-  node_count: 3783
+  node_count: 3837
   original_source:
   - relation_type: prov:hadPrimarySource
     source: drug-approvals-kp
@@ -386,26 +374,23 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/dakp/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/dakp/latest/
   versions:
-  - '2026_03_19'
-  - dakp_0.5.3_c3f74ab4_2025sep1_4.3.6
+  - 1.0.3
+  - dakp_0.5.7_50378088_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for DGIdb distributed via the NCATS Translator
-    release site (release 2026_03_06; build dgidb_2024_12_06_755e30d8_2025sep1_4.3.6;
-    source version 2024_12_06; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 52065
+    release site (release 1.0.3; source version 2026-10; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 63297
   format: kgx-jsonl
   id: translator.dgidb.graph
-  latest_version: '2026_03_06'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.3
   name: Translator DGIdb KGX Graph
-  node_count: 11691
+  node_count: 14826
   original_source:
   - relation_type: prov:hadPrimarySource
     source: dgidb
@@ -413,26 +398,26 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/dgidb/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/dgidb/latest/
   versions:
-  - '2026_03_06'
-  - dgidb_2024_12_06_755e30d8_2025sep1_4.3.6
+  - 1.0.3
+  - dgidb_2026-10_356e7c26_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for DISEASES distributed via the NCATS Translator
-    release site (release 2026_03_19; build diseases_2026_03_17_d92e2cc6_2025sep1_4.3.6;
-    source version 2026_03_17; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 270546
+    release site (release 1.0.5; source version 2026_10_16; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 3912
   format: kgx-jsonl
   id: translator.diseases.graph
-  latest_version: '2026_03_19'
+  latest_version: 1.0.5
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/licenses/by/4.0/
+    label: CC BY 4.0
   name: Translator DISEASES KGX Graph
-  node_count: 22024
+  node_count: 3577
   original_source:
   - relation_type: prov:hadPrimarySource
     source: diseases
@@ -440,24 +425,24 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/diseases/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/diseases/latest/
   versions:
-  - '2026_03_19'
-  - diseases_2026_03_17_d92e2cc6_2025sep1_4.3.6
+  - 1.0.5
+  - diseases_2026_10_16_ff4356ff_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for Drug Repurposing Hub distributed via the
-    NCATS Translator release site (release 2026_03_06; build drug_rep_hub_2025-08-19_99c18ef1_2025sep1_4.3.6;
-    source version 2025-08-19; Biolink 4.3.6; Node Normalizer 2025sep1).
+    NCATS Translator release site (release 1.0.2; source version 2025-08-19; Biolink
+    4.4.4; Node Normalizer data 2025sep1).
   edge_count: 19389
   format: kgx-jsonl
   id: translator.drug_rep_hub.graph
-  latest_version: '2026_03_06'
+  latest_version: 1.0.2
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/licenses/by/4.0/
+    label: CC BY 4.0
   name: Translator Drug Repurposing Hub KGX Graph
   node_count: 8842
   original_source:
@@ -467,26 +452,26 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/drug_rep_hub/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/drug_rep_hub/latest/
   versions:
-  - '2026_03_06'
-  - drug_rep_hub_2025-08-19_99c18ef1_2025sep1_4.3.6
+  - 1.0.2
+  - drug_rep_hub_2025-08-19_0897977c_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for DrugCentral distributed via the NCATS Translator
-    release site (release 2026_03_19; build drugcentral_2023_11_01_82890f34_2025sep1_4.3.6;
-    source version 2023_11_01; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 36494
+    release site (release 1.0.2; source version 2023_11_01; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 33006
   format: kgx-jsonl
   id: translator.drugcentral.graph
-  latest_version: '2026_03_19'
+  latest_version: 1.0.2
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/licenses/by-sa/4.0/
+    label: CC BY-SA 4.0
   name: Translator DrugCentral KGX Graph
-  node_count: 5493
+  node_count: 5343
   original_source:
   - relation_type: prov:hadPrimarySource
     source: drugcentral
@@ -494,26 +479,23 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/drugcentral/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/drugcentral/latest/
   versions:
-  - '2026_03_19'
-  - drugcentral_2023_11_01_82890f34_2025sep1_4.3.6
+  - 1.0.2
+  - drugcentral_2023_11_01_2af89755_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for Gene2Phenotype distributed via the NCATS
-    Translator release site (release 2026_03_27; build gene2phenotype_2026_03_27_4773272d_2025sep1_4.3.6;
-    source version 2026_03_27; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 3022
+    Translator release site (release 1.0.6; source version 2026_10_18; Biolink 4.4.4;
+    Node Normalizer data 2025sep1).
+  edge_count: 3093
   format: kgx-jsonl
   id: translator.gene2phenotype.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.6
   name: Translator Gene2Phenotype KGX Graph
-  node_count: 5424
+  node_count: 5551
   original_source:
   - relation_type: prov:hadPrimarySource
     source: gene2phenotype
@@ -521,26 +503,23 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/gene2phenotype/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/gene2phenotype/latest/
   versions:
-  - '2026_03_27'
-  - gene2phenotype_2026_03_27_4773272d_2025sep1_4.3.6
+  - 1.0.6
+  - gene2phenotype_2026_10_18_59a29e90_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for Genetics KP distributed via the NCATS Translator
-    release site (release 2026_03_27; build geneticskp_2026-03-27_1f1ad62b_2025sep1_4.3.6;
-    source version 2026-03-27; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 653544
+    release site (release 1.0.6; source version 2026-10-18; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 703816
   format: kgx-jsonl
   id: translator.geneticskp.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.6
   name: Translator Genetics KP KGX Graph
-  node_count: 28023
+  node_count: 27899
   original_source:
   - relation_type: prov:hadPrimarySource
     source: genetics-kp
@@ -548,26 +527,23 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/geneticskp/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/geneticskp/latest/
   versions:
-  - '2026_03_27'
-  - geneticskp_2026-03-27_1f1ad62b_2025sep1_4.3.6
+  - 1.0.6
+  - geneticskp_2026-10-18_0232a516_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for GO-CAM distributed via the NCATS Translator
-    release site (release 2026_03_06; build go_cam_2026-01-23_b6972b4a_2025sep1_4.3.6;
-    source version 2026-01-23; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 4539
+    release site (release 1.0.2; source version 2026-08-05; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 5278
   format: kgx-jsonl
   id: translator.go_cam.graph
-  latest_version: '2026_03_06'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.2
   name: Translator GO-CAM KGX Graph
-  node_count: 3181
+  node_count: 3158
   original_source:
   - relation_type: prov:hadPrimarySource
     source: go-cam
@@ -575,26 +551,26 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/go_cam/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/go_cam/latest/
   versions:
-  - '2026_03_06'
-  - go_cam_2026-01-23_b6972b4a_2025sep1_4.3.6
+  - 1.0.2
+  - go_cam_2026-08-05_0820be48_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for GOA distributed via the NCATS Translator
-    release site (release 2026_03_06; build goa_2026-01-23_5fdd3125_2025sep1_4.3.6;
-    source version 2026-01-23; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 1132872
+    release site (release 1.0.2; source version 2026-08-05; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 1043681
   format: kgx-jsonl
   id: translator.goa.graph
-  latest_version: '2026_03_06'
+  latest_version: 1.0.2
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/licenses/by/4.0/
+    label: CC BY 4.0
   name: Translator GOA KGX Graph
-  node_count: 91993
+  node_count: 90954
   original_source:
   - relation_type: prov:hadPrimarySource
     source: goa
@@ -602,26 +578,26 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/goa/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/goa/latest/
   versions:
-  - '2026_03_06'
-  - goa_2026-01-23_5fdd3125_2025sep1_4.3.6
+  - 1.0.2
+  - goa_2026-08-05_fc988d22_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for GToPdb distributed via the NCATS Translator
-    release site (release 2026_03_19; build gtopdb_2026.1_4d453431_2025sep1_4.3.6;
-    source version 2026.1; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 18581
+    release site (release 1.0.4; source version 2026.3.1; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 35540
   format: kgx-jsonl
   id: translator.gtopdb.graph
-  latest_version: '2026_03_19'
+  latest_version: 1.0.4
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/licenses/by/4.0/
+    label: CC BY 4.0
   name: Translator GToPdb KGX Graph
-  node_count: 10644
+  node_count: 10870
   original_source:
   - relation_type: prov:hadPrimarySource
     source: gtopdb
@@ -629,26 +605,23 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/gtopdb/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/gtopdb/latest/
   versions:
-  - '2026_03_19'
-  - gtopdb_2026.1_4d453431_2025sep1_4.3.6
+  - 1.0.4
+  - gtopdb_2026.3.1_66675cbd_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for HPOA distributed via the NCATS Translator
-    release site (release 2026_03_06; build hpoa_2026-02-16_e80fcfa7_2025sep1_4.3.6;
-    source version 2026-02-16; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 590588
+    release site (release 1.0.2; source version 2026-09-01; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 596159
   format: kgx-jsonl
   id: translator.hpoa.graph
-  latest_version: '2026_03_06'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.2
   name: Translator HPOA KGX Graph
-  node_count: 27173
+  node_count: 27130
   original_source:
   - relation_type: prov:hadPrimarySource
     source: hp
@@ -656,24 +629,21 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/hpoa/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/hpoa/latest/
   versions:
-  - '2026_03_06'
-  - hpoa_2026-02-16_e80fcfa7_2025sep1_4.3.6
+  - 1.0.2
+  - hpoa_2026-09-01_08ab6c0c_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for ICEES distributed via the NCATS Translator
-    release site (release 2026_03_12; build icees_2024-08-20_3ebb9d85_2025sep1_4.3.6;
-    source version 2024-08-20; Biolink 4.3.6; Node Normalizer 2025sep1).
+    release site (release 1.0.2; source version 2024-08-20; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
   edge_count: 13972
   format: kgx-jsonl
   id: translator.icees.graph
-  latest_version: '2026_03_12'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.2
   name: Translator ICEES KGX Graph
   node_count: 224
   original_source:
@@ -683,24 +653,21 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/icees/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/icees/latest/
   versions:
-  - '2026_03_12'
-  - icees_2024-08-20_3ebb9d85_2025sep1_4.3.6
+  - 1.0.2
+  - icees_2024-08-20_8cf7649a_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for IntAct distributed via the NCATS Translator
-    release site (release 2026_03_06; build intact_2026_01_14_e14f80a8_2025sep1_4.3.6;
-    source version 2026_01_14; Biolink 4.3.6; Node Normalizer 2025sep1).
+    release site (release 1.0.2; source version 2026_01_14; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
   edge_count: 622361
   format: kgx-jsonl
   id: translator.intact.graph
-  latest_version: '2026_03_06'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.2
   name: Translator IntAct KGX Graph
   node_count: 27681
   original_source:
@@ -710,24 +677,21 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/intact/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/intact/latest/
   versions:
-  - '2026_03_06'
-  - intact_2026_01_14_e14f80a8_2025sep1_4.3.6
+  - 1.0.2
+  - intact_2026_01_14_b10af8dc_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for PANTHER distributed via the NCATS Translator
-    release site (release 2026_03_06; build panther_19.0_0b240030_2025sep1_4.3.6;
-    source version 19.0; Biolink 4.3.6; Node Normalizer 2025sep1).
+    release site (release 1.0.2; source version 19.0; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
   edge_count: 135318
   format: kgx-jsonl
   id: translator.panther.graph
-  latest_version: '2026_03_06'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.2
   name: Translator PANTHER KGX Graph
   node_count: 66728
   original_source:
@@ -737,24 +701,24 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/panther/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/panther/latest/
   versions:
-  - '2026_03_06'
-  - panther_19.0_0b240030_2025sep1_4.3.6
+  - 1.0.2
+  - panther_19.0_779a4211_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
-  description: KGX JSONL graph package for Pathbank distributed via the NCATS Translator
-    release site (release 2026_03_27; build pathbank_2019-09-13_4589e2d2_2025sep1_4.3.6;
-    source version 2019-09-13; Biolink 4.3.6; Node Normalizer 2025sep1).
+    version: 4.4.4
+  description: KGX JSONL graph package for PathBank distributed via the NCATS Translator
+    release site (release 1.0.2; source version 2019-09-13; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
   edge_count: 1465291
   format: kgx-jsonl
   id: translator.pathbank.graph
-  latest_version: '2026_03_27'
+  latest_version: 1.0.2
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://opendatacommons.org/licenses/odbl/
+    label: Open Database License (ODbL)
   name: Translator PathBank KGX Graph
   node_count: 33443
   original_source:
@@ -764,26 +728,23 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/pathbank/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/pathbank/latest/
   versions:
-  - '2026_03_27'
-  - pathbank_2019-09-13_4589e2d2_2025sep1_4.3.6
+  - 1.0.2
+  - pathbank_2019-09-13_61b2b8bc_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for SemMedDB distributed via the NCATS Translator
-    release site (release 2026_03_27; build semmeddb_semmeddb-2023-kg2.10.3_fe8e6340_2025sep1_4.3.6;
-    source version semmeddb-2023-kg2.10.3; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 1412108
+    release site (release 1.0.3; source version semmeddb-2023-kg2.10.3; Biolink 4.4.4;
+    Node Normalizer data 2025sep1).
+  edge_count: 1308300
   format: kgx-jsonl
   id: translator.semmeddb.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.3
   name: Translator SemMedDB KGX Graph
-  node_count: 69187
+  node_count: 61654
   original_source:
   - relation_type: prov:hadPrimarySource
     source: semmeddb
@@ -791,24 +752,24 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/semmeddb/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/semmeddb/latest/
   versions:
-  - '2026_03_27'
-  - semmeddb_semmeddb-2023-kg2.10.3_fe8e6340_2025sep1_4.3.6
+  - 1.0.3
+  - semmeddb_semmeddb-2023-kg2.10.3_1c2b77b2_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for SIDER distributed via the NCATS Translator
-    release site (release 2026_03_06; build sider_4.1_56b9c307_2025sep1_4.3.6; source
-    version 4.1; Biolink 4.3.6; Node Normalizer 2025sep1).
+    release site (release 1.0.2; source version 4.1; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
   edge_count: 139874
   format: kgx-jsonl
   id: translator.sider.graph
-  latest_version: '2026_03_06'
+  latest_version: 1.0.2
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    label: CC BY-NC-SA 4.0
   name: Translator SIDER KGX Graph
   node_count: 5533
   original_source:
@@ -818,26 +779,26 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/sider/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/sider/latest/
   versions:
-  - '2026_03_06'
-  - sider_4.1_56b9c307_2025sep1_4.3.6
+  - 1.0.2
+  - sider_4.1_b510edc4_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for SIGNOR distributed via the NCATS Translator
-    release site (release 2026_03_06; build signor_2026_January_e2465db9_2025sep1_4.3.6;
-    source version 2026_January; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 18341
+    release site (release 1.0.2; source version 2026_July; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 42174
   format: kgx-jsonl
   id: translator.signor.graph
-  latest_version: '2026_03_06'
+  latest_version: 1.0.2
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/licenses/by/4.0/
+    label: CC BY 4.0
   name: Translator SIGNOR KGX Graph
-  node_count: 6633
+  node_count: 7507
   original_source:
   - relation_type: prov:hadPrimarySource
     source: signor
@@ -845,26 +806,23 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/signor/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/signor/latest/
   versions:
-  - '2026_03_06'
-  - signor_2026_January_e2465db9_2025sep1_4.3.6
+  - 1.0.2
+  - signor_2026_July_329c942b_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for TMKP distributed via the NCATS Translator
-    release site (release 2026_03_06; build tmkp_tmkp-2023-03-05_6dadae40_2025sep1_4.3.6;
-    source version tmkp-2023-03-05; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 1861988
+    release site (release 1.0.2; source version tmkp-2024-09-07; Biolink 4.4.4; Node
+    Normalizer data 2025sep1).
+  edge_count: 1380821
   format: kgx-jsonl
   id: translator.tmkp.graph
-  latest_version: '2026_03_06'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.2
   name: Translator TMKP KGX Graph
-  node_count: 32276
+  node_count: 31884
   original_source:
   - relation_type: prov:hadPrimarySource
     source: text-mining-kp
@@ -872,26 +830,22 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/tmkp/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/tmkp/latest/
   versions:
-  - '2026_03_06'
-  - tmkp_tmkp-2023-03-05_6dadae40_2025sep1_4.3.6
+  - 1.0.2
+  - tmkp_tmkp-2024-09-07_debfa247_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
-  description: Aggregated KGX JSONL graph package combining 29 Translator release
-    sources (release 2026_03_27; build 423af7989cac; Biolink 4.3.6; Node Normalizer
-    2025sep1).
-  edge_count: 29243943
+    version: 4.4.4
+  description: Aggregated KGX JSONL graph package combining 29 Translator release sources
+    (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1).
+  edge_count: 28935121
   format: kgx-jsonl
   id: translator.translator_kg.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.4
   name: Translator Aggregate KGX Graph
-  node_count: 1696790
+  node_count: 1791278
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -908,15 +862,15 @@ products:
   - relation_type: prov:hadPrimarySource
     source: ctkp
   - relation_type: prov:hadPrimarySource
+    source: drug-approvals-kp
+  - relation_type: prov:hadPrimarySource
     source: dgidb
   - relation_type: prov:hadPrimarySource
     source: diseases
   - relation_type: prov:hadPrimarySource
-    source: drug-approvals-kp
+    source: repohub
   - relation_type: prov:hadPrimarySource
     source: drugcentral
-  - relation_type: prov:hadPrimarySource
-    source: repohub
   - relation_type: prov:hadPrimarySource
     source: gene2phenotype
   - relation_type: prov:hadPrimarySource
@@ -948,71 +902,68 @@ products:
   - relation_type: prov:hadPrimarySource
     source: text-mining-kp
   - relation_type: prov:hadPrimarySource
-    source: translator
-  - relation_type: prov:hadPrimarySource
     source: ttd
   - relation_type: prov:hadPrimarySource
     source: ubergraph
+  - relation_type: prov:hadPrimarySource
+    source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/translator_kg/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/translator_kg/latest/
   versions:
-  - '2026_03_27'
-  - 423af7989cac
+  - 1.0.4
+  - 1bc59421ea9c
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for TTD distributed via the NCATS Translator
-    release site (release 2026_03_06; build ttd_2024_03_30_0a11135d_2025sep1_4.3.6;
-    source version 2024_03_30; Biolink 4.3.6; Node Normalizer 2025sep1).
+    release site (release 1.0.2; source version 2024_03_30; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
   edge_count: 69317
   format: kgx-jsonl
   id: translator.ttd.graph
-  latest_version: '2026_03_06'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.2
   name: Translator TTD KGX Graph
   node_count: 25564
   original_source:
   - relation_type: prov:hadPrimarySource
-    source: translator
-  - relation_type: prov:hadPrimarySource
     source: ttd
+  - relation_type: prov:hadPrimarySource
+    source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/ttd/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/ttd/latest/
   versions:
-  - '2026_03_06'
-  - ttd_2024_03_30_0a11135d_2025sep1_4.3.6
+  - 1.0.2
+  - ttd_2024_03_30_abf5c36b_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for Ubergraph distributed via the NCATS Translator
-    release site (release 2026_03_27; build ubergraph_2026-03-08_0fef3756_2025sep1_4.3.6;
-    source version 2026-03-08; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 9937241
+    release site (release 1.0.4; source version 2026-10-02; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 9841954
   format: kgx-jsonl
   id: translator.ubergraph.graph
-  latest_version: '2026_03_27'
+  latest_version: 1.0.4
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://raw.githubusercontent.com/INCATools/ubergraph/master/LICENSE.txt
+    label: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
   name: Translator Ubergraph KGX Graph
-  node_count: 580326
+  node_count: 575977
   original_source:
   - relation_type: prov:hadPrimarySource
-    source: translator
-  - relation_type: prov:hadPrimarySource
     source: ubergraph
+  - relation_type: prov:hadPrimarySource
+    source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/ubergraph/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/ubergraph/latest/
   versions:
-  - '2026_03_27'
-  - ubergraph_2026-03-08_0fef3756_2025sep1_4.3.6
+  - 1.0.4
+  - ubergraph_2026-10-02_019a1575_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: ProgrammingInterface
   description: RENCI-hosted TRAPI endpoint (/query, /asyncquery) for the ARAGORN ARA,
     with Swagger documentation. Queries are answered by Strider over the knowledge
@@ -1098,6 +1049,143 @@ products:
   - relation_type: prov:hadPrimarySource
     source: strider
   product_url: https://aragorn.transltr.io/aragorn/docs
+- category: GraphProduct
+  compatibility:
+  - standard: biolink
+    version: 4.4.4
+  description: KGX JSONL graph package for NCBI Gene distributed via the NCATS Translator
+    release site (release 1.0.5; source version 2026_10_17; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  format: kgx-jsonl
+  id: translator.ncbi_gene.graph
+  latest_version: 1.0.5
+  license:
+    id: https://www.ncbi.nlm.nih.gov/home/about/policies/
+    label: NCBI Public Domain
+  name: Translator NCBI Gene KGX Graph
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ncbigene
+  - relation_type: prov:hadPrimarySource
+    source: translator
+  - relation_type: prov:wasInfluencedBy
+    source: node-normalizer
+  product_url: https://kgx-storage.ci.transltr.io/releases/ncbi_gene/latest/
+  versions:
+  - 1.0.5
+  - ncbi_gene_2026_10_17_fae0720e_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
+- category: GraphProduct
+  compatibility:
+  - standard: biolink
+    version: 4.4.4
+  description: Aggregated KGX JSONL graph package combining 22 Translator release sources,
+    leaving out sources with restrictive licenses (release 1.0.4; Biolink 4.4.4; Node
+    Normalizer data 2025sep1).
+  edge_count: 19778056
+  format: kgx-jsonl
+  id: translator.translator_kg_open.graph
+  latest_version: 1.0.4
+  name: Translator Open Aggregate KGX Graph
+  node_count: 1694033
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: alliance
+  - relation_type: prov:hadPrimarySource
+    source: bgee
+  - relation_type: prov:hadPrimarySource
+    source: bindingdb
+  - relation_type: prov:hadPrimarySource
+    source: chembl
+  - relation_type: prov:hadPrimarySource
+    source: cohd
+  - relation_type: prov:hadPrimarySource
+    source: ctkp
+  - relation_type: prov:hadPrimarySource
+    source: drug-approvals-kp
+  - relation_type: prov:hadPrimarySource
+    source: diseases
+  - relation_type: prov:hadPrimarySource
+    source: repohub
+  - relation_type: prov:hadPrimarySource
+    source: drugcentral
+  - relation_type: prov:hadPrimarySource
+    source: gene2phenotype
+  - relation_type: prov:hadPrimarySource
+    source: genetics-kp
+  - relation_type: prov:hadPrimarySource
+    source: go-cam
+  - relation_type: prov:hadPrimarySource
+    source: goa
+  - relation_type: prov:hadPrimarySource
+    source: gtopdb
+  - relation_type: prov:hadPrimarySource
+    source: icees-kg
+  - relation_type: prov:hadPrimarySource
+    source: intact
+  - relation_type: prov:hadPrimarySource
+    source: ncbigene
+  - relation_type: prov:hadPrimarySource
+    source: panther
+  - relation_type: prov:hadPrimarySource
+    source: sider
+  - relation_type: prov:hadPrimarySource
+    source: signor
+  - relation_type: prov:hadPrimarySource
+    source: ubergraph
+  - relation_type: prov:hadPrimarySource
+    source: translator
+  - relation_type: prov:wasInfluencedBy
+    source: node-normalizer
+  product_url: https://kgx-storage.ci.transltr.io/releases/translator_kg_open/latest/
+  versions:
+  - 1.0.4
+  - 102050731dd0
+- category: GraphProduct
+  description: Node table of the Every Cure Knowledge Graph, with names, categories,
+    descriptions, equivalent identifiers, and the upstream graph each node came from.
+  format: parquet
+  id: everycure-kg.nodes
+  latest_version: v0.15.0 + ARPA 5.5 proteomics edges
+  license:
+    id: https://huggingface.co/datasets/everycure/kg-nodes/blob/main/LICENSE.md
+    label: CC BY 4.0 for the integration (upstream source licenses still apply)
+  name: Every Cure KG Nodes
+  node_count: 9229096
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: everycure-kg
+  product_file_size: 806578009
+  product_url: https://huggingface.co/datasets/everycure/kg-nodes
+  secondary_source:
+  - relation_type: prov:wasDerivedFrom
+    source: robokop
+  - relation_type: prov:wasDerivedFrom
+    source: rtx-kg2
+  - relation_type: prov:wasInfluencedBy
+    source: node-normalizer
+- category: GraphProduct
+  description: Edge table of the Every Cure Knowledge Graph, to be used with the matching
+    node table.
+  edge_count: 77170363
+  format: parquet
+  id: everycure-kg.edges
+  latest_version: v0.15.0 + ARPA 5.5 proteomics edges
+  license:
+    id: https://huggingface.co/datasets/everycure/kg-nodes/blob/main/LICENSE.md
+    label: CC BY 4.0 for the integration (upstream source licenses still apply)
+  name: Every Cure KG Edges
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: everycure-kg
+  product_file_size: 2001244680
+  product_url: https://huggingface.co/datasets/everycure/kg-edges
+  secondary_source:
+  - relation_type: prov:wasDerivedFrom
+    source: robokop
+  - relation_type: prov:wasDerivedFrom
+    source: rtx-kg2
+  - relation_type: prov:wasInfluencedBy
+    source: node-normalizer
 publications:
 - authors:
   - Evan Morris

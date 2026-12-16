@@ -8,24 +8,58 @@ contacts:
         value: https://baderlab.org/
     label: Gary D. Bader
 creation_date: '2025-10-30T00:00:00Z'
-description: The Biomolecular Interaction Network Database (BIND) was a database designed to store full descriptions of interactions, molecular complexes, and pathways. It is no longer active as a standalone resource but its data has been incorporated into other databases like BOND and iRefIndex.
+description: The Biomolecular Interaction Network Database (BIND) was a database designed to store full descriptions of interactions, molecular complexes, and pathways. It is no longer active as a standalone resource. Its last data release, from 2005, was translated to PSI-MI 2.5 formats by the Bader Lab and can still be downloaded, and the data has been incorporated into other databases like BOND and iRefIndex.
 domains:
   - pathways
   - proteomics
   - protein interactions
-homepage_url: http://bind.ca
+homepage_url: https://download.baderlab.org/BINDTranslation/
 id: bind
-last_modified_date: '2026-12-08T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
+license:
+  id: https://download.baderlab.org/BINDTranslation/
+  label: public domain
 name: Biomolecular Interaction Network Database (BIND)
 products:
   - category: Product
-    description: Historical dataset of biomolecular interactions, complexes, and pathways.
+    compression: targz
+    description: BIND interactions for all species translated to PSI-MITAB 2.5, as a tar
+      archive with one tab-delimited file per species. Translated by the Bader Lab from
+      the last BIND release of 2005.
+    format: psi_mi_mitab
     id: bind.data
-    name: BIND Data
+    latest_version: '1.0'
+    name: BIND Data (PSI-MITAB)
     original_source:
-      - relation_type: prov:hadPrimarySource
-        source: bind
+    - relation_type: prov:hadPrimarySource
+      source: bind
+    product_file_size: 3704673
+    product_url: https://download.baderlab.org/BINDTranslation/release1_0/BINDTranslation_v1_mitab_AllSpecies.tar.gz
+  - category: Product
+    compression: targz
+    description: BIND interactions and complexes for all species translated to PSI-MI XML
+      2.5. Translated by the Bader Lab from the last BIND release of 2005.
+    format: psi_mi_xml
+    id: bind.psimi-xml
+    latest_version: '1.0'
+    name: BIND Data (PSI-MI XML)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: bind
+    product_file_size: 62614608
+    product_url: https://download.baderlab.org/BINDTranslation/release1_0/BINDTranslation_v1_xml_AllSpecies.tar.gz
+  - category: ProcessProduct
+    compression: targz
+    description: Source code used to translate BIND data to PSI-MI 2.5 formats.
+    format: mixed
+    id: bind.translation-code
+    name: BIND Translation Source Code
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: bind
+    product_file_size: 96251181
+    product_url: https://download.baderlab.org/BINDTranslation/release1_0/BindTranslation_src.tar.gz
   - category: Product
     description: Historical consolidated protein interaction index in PSI-MITAB 2.5 format aggregating data from BIND, BioGrid, DIP, HPRD, IntAct, MINT, MPact, MPPI and OPHID
     format: psi_mi_mitab
@@ -421,6 +455,16 @@ publications:
     journal: Nucleic Acids Research
     title: The Biomolecular Interaction Network Database and related tools 2005 update
     year: '2005'
+  - authors:
+      - Ruth Isserlin
+      - Rashad A. El-Badrawi
+      - Gary D. Bader
+    doi: 10.1093/database/baq037
+    id: https://doi.org/10.1093/database/baq037
+    journal: Database
+    title: The Biomolecular Interaction Network Database in PSI-MI 2.5
+    year: '2011'
+rrid: SCR_003576
 synonyms:
   - BIND
 ---
@@ -433,7 +477,13 @@ The Biomolecular Interaction Network Database (BIND) was a pioneering database d
 
 ## Status
 
-BIND is no longer active as a standalone public resource. In 2006, it was acquired by Unleashed Informatics and incorporated into the Biomolecular Object Network Databank (BOND). The original public website is no longer accessible. However, BIND data was widely disseminated and remains available through aggregator databases such as iRefIndex.
+BIND is no longer active as a standalone public resource. In 2006, it was acquired by Unleashed Informatics and incorporated into the Biomolecular Object Network Databank (BOND). The original website, `bind.ca`, no longer resolves, and the BOND address now redirects to a company home page.
+
+## Data Access
+
+The Bader Lab translated the last BIND release, from 2005, to PSI-MI XML 2.5 and PSI-MITAB 2.5. The files are on the [Bader Lab download site](https://download.baderlab.org/BINDTranslation/), which states that the translated data is in the public domain and can be used and redistributed without restriction. Smaller archives with only the top species are in the same folder.
+
+BIND data is also available through aggregator databases such as iRefIndex.
 
 ## Key Features
 
@@ -444,3 +494,4 @@ BIND is no longer active as a standalone public resource. In 2006, it was acquir
 ## References
 
 - Bader GD, Betel D, Hogue CW. BIND: the Biomolecular Interaction Network Database. Nucleic Acids Res. 2003 Jan 1;31(1):248-50. doi: 10.1093/nar/gkg056. PMID: 12519993.
+- Isserlin R, El-Badrawi RA, Bader GD. The Biomolecular Interaction Network Database in PSI-MI 2.5. Database. 2011;2011:baq037. doi: 10.1093/database/baq037.

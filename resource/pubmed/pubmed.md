@@ -362,18 +362,32 @@ products:
   - File was not able to be retrieved when checked on 2026-03-30_ HTTP 418 error when
     accessing file
 - category: Product
-  description: Manually curated disease-gene associations and annotations for amyloidoses
+  description: Manually curated disease-protein associations and annotations for amyloidoses
     and amyloid deposition-related diseases extracted from biomedical literature.
+  format: http
   id: amyco.annotations
+  latest_version: '1.1'
   name: AmyCo Curated Annotations
   original_source:
   - relation_type: prov:hadPrimarySource
     source: pubmed
   - relation_type: prov:hadPrimarySource
     source: amyco
+  product_url: http://bioinformatics.biol.uoa.gr/amyco/
   secondary_source:
-  - relation_type: prov:wasInfluencedBy
-    source: diseases
+  - relation_type: prov:used
+    source: icd10
+  - relation_type: prov:used
+    source: mesh
+  - relation_type: prov:used
+    source: omim
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:used
+    source: amypro
+  warnings:
+  - The home page loads, but the search, browse, manual, and download pages returned
+    HTTP 404 when checked on 2026-12-16.
 - category: Product
   compression: gzip
   description: Links between MedGen concepts and PubMed articles with gzip compression
@@ -3986,6 +4000,150 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: cellosaurus
   - relation_type: prov:wasInfluencedBy
+    source: pubmed
+- category: Product
+  compression: zip
+  description: CellMarker 3.0 markers for human tissues, as a tab-delimited text file.
+    Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed,
+    and GEO.
+  format: tsv
+  id: cellmarker.human
+  latest_version: '3.0'
+  name: Human Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 48740702
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/human_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  compression: zip
+  description: CellMarker 3.0 markers for mouse tissues, as a tab-delimited text file.
+    Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed,
+    and GEO.
+  format: tsv
+  id: cellmarker.mouse
+  latest_version: '3.0'
+  name: Mouse Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 23071482
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/mouse_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  compression: zip
+  description: CellMarker 3.0 markers derived from single-cell sequencing studies
+    in human and mouse, as a tab-delimited text file. Markers are cross-referenced
+    to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed, and GEO.
+  format: tsv
+  id: cellmarker.singlecell
+  latest_version: '3.0'
+  name: Single Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 12101501
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/single_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  compression: zip
+  description: Combined CellMarker 3.0 markers for human and mouse, as a tab-delimited
+    text file. Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt,
+    PubMed, and GEO.
+  format: tsv
+  id: cellmarker.all
+  latest_version: '3.0'
+  name: All Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 71844168
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/all_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  description: All AmyPro entries as a tab-delimited text file, with protein, species,
+    UniProt and PDB identifiers, PubMed references, category, prion status, mutations,
+    amyloidogenic regions, and sequence.
+  format: tsv
+  id: amypro.txt
+  name: AmyPro Data (TXT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: amypro
+  product_file_size: 52402
+  product_url: https://amypro.net/data/amypro.txt
+  secondary_source:
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:used
+    source: pdb
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+- category: Product
+  description: All AmyPro entries in JSON format.
+  format: json
+  id: amypro.json
+  name: AmyPro Data (JSON)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: amypro
+  product_file_size: 115711
+  product_url: https://amypro.net/data/amypro.json
+  secondary_source:
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:used
+    source: pdb
+  - relation_type: prov:wasDerivedFrom
     source: pubmed
 publications:
 - authors:

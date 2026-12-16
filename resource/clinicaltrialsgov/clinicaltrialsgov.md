@@ -534,19 +534,16 @@ products:
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for CTKP distributed via the NCATS Translator
-    release site (release 2026_03_27; build ctkp_3.1.37_a99268cc_2025sep1_4.3.6; source
-    version 3.1.37; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 438575
+    release site (release 1.0.4; source version 4.2.2; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  edge_count: 803662
   format: kgx-jsonl
   id: translator.ctkp.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.4
   name: Translator CTKP KGX Graph
-  node_count: 41243
+  node_count: 51479
   original_source:
   - relation_type: prov:hadPrimarySource
     source: ctkp
@@ -554,10 +551,10 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/ctkp/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/ctkp/latest/
   versions:
-  - '2026_03_27'
-  - ctkp_3.1.37_a99268cc_2025sep1_4.3.6
+  - 1.0.4
+  - ctkp_4.2.2_9fe6e8f2_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: Product
   compression: zip
   description: Pipe-delimited text exports of the AACT database for import into databases

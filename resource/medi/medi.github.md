@@ -1,6 +1,6 @@
 ---
 category: ProcessProduct
-description: Active GitHub repository for MeDI/medic medicines, diseases, indications,
+description: Former GitHub repository for MeDI/medic medicines, diseases, indications,
   and contraindications data and processing code
 format: http
 id: medi.github
@@ -14,5 +14,8 @@ secondary_source:
   source: dailymed
 - relation_type: prov:wasInformedBy
   source: mondo
+warnings:
+- The medic repository returned HTTP 404 when checked on 2026-12-16, so this link
+  no longer works.
 layout: product_detail
 ---

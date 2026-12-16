@@ -1333,19 +1333,19 @@ products:
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for Alliance of Genome Resources distributed
-    via the NCATS Translator release site (release 2026_03_06; build alliance_8.3.0_2023bb02_2025sep1_4.3.6;
-    source version 8.3.0; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 129701
+    via the NCATS Translator release site (release 1.0.2; source version 9.1.0; Biolink
+    4.4.4; Node Normalizer data 2025sep1).
+  edge_count: 131175
   format: kgx-jsonl
   id: translator.alliance.graph
-  latest_version: '2026_03_06'
+  latest_version: 1.0.2
   license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+    id: https://creativecommons.org/publicdomain/zero/1.0/
+    label: CC0 1.0
   name: Translator Alliance KGX Graph
-  node_count: 16157
+  node_count: 16224
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -1353,26 +1353,22 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/alliance/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/alliance/latest/
   versions:
-  - '2026_03_06'
-  - alliance_8.3.0_2023bb02_2025sep1_4.3.6
+  - 1.0.2
+  - alliance_9.1.0_78d4b40c_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
-  description: Aggregated KGX JSONL graph package combining 29 Translator release
-    sources (release 2026_03_27; build 423af7989cac; Biolink 4.3.6; Node Normalizer
-    2025sep1).
-  edge_count: 29243943
+    version: 4.4.4
+  description: Aggregated KGX JSONL graph package combining 29 Translator release sources
+    (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1).
+  edge_count: 28935121
   format: kgx-jsonl
   id: translator.translator_kg.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.4
   name: Translator Aggregate KGX Graph
-  node_count: 1696790
+  node_count: 1791278
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -1389,15 +1385,15 @@ products:
   - relation_type: prov:hadPrimarySource
     source: ctkp
   - relation_type: prov:hadPrimarySource
+    source: drug-approvals-kp
+  - relation_type: prov:hadPrimarySource
     source: dgidb
   - relation_type: prov:hadPrimarySource
     source: diseases
   - relation_type: prov:hadPrimarySource
-    source: drug-approvals-kp
+    source: repohub
   - relation_type: prov:hadPrimarySource
     source: drugcentral
-  - relation_type: prov:hadPrimarySource
-    source: repohub
   - relation_type: prov:hadPrimarySource
     source: gene2phenotype
   - relation_type: prov:hadPrimarySource
@@ -1429,17 +1425,17 @@ products:
   - relation_type: prov:hadPrimarySource
     source: text-mining-kp
   - relation_type: prov:hadPrimarySource
-    source: translator
-  - relation_type: prov:hadPrimarySource
     source: ttd
   - relation_type: prov:hadPrimarySource
     source: ubergraph
+  - relation_type: prov:hadPrimarySource
+    source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/translator_kg/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/translator_kg/latest/
   versions:
-  - '2026_03_27'
-  - 423af7989cac
+  - 1.0.4
+  - 1bc59421ea9c
 - category: GraphicalInterface
   description: Web-based interface for searching and browsing comprehensive gene-centric
     information integrating data from over 200 sources
@@ -2483,6 +2479,72 @@ products:
   - relation_type: prov:hadPrimarySource
     source: wikipathways
   product_url: https://sugi.bio/biobtree/api/
+- category: GraphProduct
+  compatibility:
+  - standard: biolink
+    version: 4.4.4
+  description: Aggregated KGX JSONL graph package combining 22 Translator release sources,
+    leaving out sources with restrictive licenses (release 1.0.4; Biolink 4.4.4; Node
+    Normalizer data 2025sep1).
+  edge_count: 19778056
+  format: kgx-jsonl
+  id: translator.translator_kg_open.graph
+  latest_version: 1.0.4
+  name: Translator Open Aggregate KGX Graph
+  node_count: 1694033
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: alliance
+  - relation_type: prov:hadPrimarySource
+    source: bgee
+  - relation_type: prov:hadPrimarySource
+    source: bindingdb
+  - relation_type: prov:hadPrimarySource
+    source: chembl
+  - relation_type: prov:hadPrimarySource
+    source: cohd
+  - relation_type: prov:hadPrimarySource
+    source: ctkp
+  - relation_type: prov:hadPrimarySource
+    source: drug-approvals-kp
+  - relation_type: prov:hadPrimarySource
+    source: diseases
+  - relation_type: prov:hadPrimarySource
+    source: repohub
+  - relation_type: prov:hadPrimarySource
+    source: drugcentral
+  - relation_type: prov:hadPrimarySource
+    source: gene2phenotype
+  - relation_type: prov:hadPrimarySource
+    source: genetics-kp
+  - relation_type: prov:hadPrimarySource
+    source: go-cam
+  - relation_type: prov:hadPrimarySource
+    source: goa
+  - relation_type: prov:hadPrimarySource
+    source: gtopdb
+  - relation_type: prov:hadPrimarySource
+    source: icees-kg
+  - relation_type: prov:hadPrimarySource
+    source: intact
+  - relation_type: prov:hadPrimarySource
+    source: ncbigene
+  - relation_type: prov:hadPrimarySource
+    source: panther
+  - relation_type: prov:hadPrimarySource
+    source: sider
+  - relation_type: prov:hadPrimarySource
+    source: signor
+  - relation_type: prov:hadPrimarySource
+    source: ubergraph
+  - relation_type: prov:hadPrimarySource
+    source: translator
+  - relation_type: prov:wasInfluencedBy
+    source: node-normalizer
+  product_url: https://kgx-storage.ci.transltr.io/releases/translator_kg_open/latest/
+  versions:
+  - 1.0.4
+  - 102050731dd0
 taxon:
 - NCBITaxon:6239
 - NCBITaxon:7227

@@ -2,19 +2,19 @@
 category: GraphProduct
 compatibility:
 - standard: biolink
-  version: 4.3.6
+  version: 4.4.4
 description: KGX JSONL graph package for Drug Approvals KP distributed via the NCATS
-  Translator release site (release 2026_03_19; build dakp_0.5.3_c3f74ab4_2025sep1_4.3.6;
-  source version 0.5.3; Biolink 4.3.6; Node Normalizer 2025sep1).
-edge_count: 73999
+  Translator release site (release 1.0.3; source version 0.5.7; Biolink 4.4.4; Node
+  Normalizer data 2025sep1).
+edge_count: 74254
 format: kgx-jsonl
 id: translator.dakp.graph
-latest_version: '2026_03_19'
+latest_version: 1.0.3
 license:
-  id: https://opensource.org/license/mit/
-  label: MIT
+  id: https://creativecommons.org/licenses/by/4.0/
+  label: CC BY 4.0
 name: Translator DAKP KGX Graph
-node_count: 3783
+node_count: 3837
 original_source:
 - relation_type: prov:hadPrimarySource
   source: drug-approvals-kp
@@ -22,9 +22,9 @@ original_source:
   source: translator
 - relation_type: prov:wasInfluencedBy
   source: node-normalizer
-product_url: https://kgx-storage.rtx.ai/releases/dakp/latest/
+product_url: https://kgx-storage.ci.transltr.io/releases/dakp/latest/
 versions:
-- '2026_03_19'
-- dakp_0.5.3_c3f74ab4_2025sep1_4.3.6
+- 1.0.3
+- dakp_0.5.7_50378088_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 layout: product_detail
 ---

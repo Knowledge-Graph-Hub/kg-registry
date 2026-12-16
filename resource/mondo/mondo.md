@@ -2023,7 +2023,7 @@ products:
   - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 502 error
     when accessing file'
 - category: ProcessProduct
-  description: Active GitHub repository for MeDI/medic medicines, diseases, indications,
+  description: Former GitHub repository for MeDI/medic medicines, diseases, indications,
     and contraindications data and processing code
   format: http
   id: medi.github
@@ -2037,6 +2037,9 @@ products:
     source: dailymed
   - relation_type: prov:wasInformedBy
     source: mondo
+  warnings:
+  - The medic repository returned HTTP 404 when checked on 2026-12-16, so this link
+    no longer works.
 - category: Product
   description: Matrix indication list spreadsheet from the medic v1.0.1 release
   format: xlsx
@@ -2053,6 +2056,9 @@ products:
     source: dailymed
   - relation_type: prov:used
     source: mondo
+  warnings:
+  - The medic repository returned HTTP 404 when checked on 2026-12-16, so this link
+    no longer works.
 - category: Product
   description: Orphanet scientific knowledge files for rare disease alignments, classifications,
     genes, phenotypes, functional consequences, epidemiology, and natural history
@@ -4499,6 +4505,101 @@ products:
     source: pubmed
   - relation_type: prov:wasDerivedFrom
     source: pmc
+- category: Product
+  description: Drug indications extracted from US, European, and Japanese regulatory
+    sources and mapped to Mondo disease terms, from the v1.4.1 release of the archived
+    MATRIX Indication List repository.
+  format: xlsx
+  id: medi.indication_list
+  latest_version: v1.4.1
+  name: MATRIX Indication List v1.4.1
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: medi
+  product_file_size: 2139846
+  product_url: https://github.com/everycure-org/matrix-indication-list/releases/download/v1.4.1/indicationList.xlsx
+  secondary_source:
+  - relation_type: prov:wasDerivedFrom
+    source: dailymed
+  - relation_type: prov:wasDerivedFrom
+    source: ema
+  - relation_type: prov:wasDerivedFrom
+    source: pmda
+  - relation_type: prov:used
+    source: mondo
+- category: Product
+  description: Drug contraindications extracted from DailyMed product labels and mapped
+    to Mondo disease terms, from the v1.4.1 release of the archived MATRIX Indication
+    List repository.
+  format: xlsx
+  id: medi.contraindication_list
+  latest_version: v1.4.1
+  name: MATRIX Contraindication List v1.4.1
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: medi
+  product_file_size: 759527
+  product_url: https://github.com/everycure-org/matrix-indication-list/releases/download/v1.4.1/contraindicationList.xlsx
+  secondary_source:
+  - relation_type: prov:wasDerivedFrom
+    source: dailymed
+  - relation_type: prov:used
+    source: mondo
+- category: Product
+  description: List of 23,224 diseases used for repurposing predictions, built from
+    the Mondo Disease Ontology and annotated with disease groupings and medical specialties.
+  format: parquet
+  id: everycure-kg.disease-list
+  license:
+    id: https://creativecommons.org/licenses/by/4.0/
+    label: CC BY 4.0
+  name: Every Cure Disease List
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: everycure-kg
+  product_file_size: 6201198
+  product_url: https://huggingface.co/datasets/everycure/disease-list
+  secondary_source:
+  - relation_type: prov:wasDerivedFrom
+    source: mondo
+- category: Product
+  description: Manually curated list of 2,780 on-label and off-label drug-disease
+    indications. It covers interventional treatments and leaves out preventative use
+    and symptomatic relief.
+  format: parquet
+  id: everycure-kg.indications-list
+  license:
+    id: https://creativecommons.org/licenses/by/4.0/
+    label: CC BY 4.0
+  name: Every Cure Indications List
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: everycure-kg
+  product_file_size: 105673
+  product_url: https://huggingface.co/datasets/everycure/indications-list
+  secondary_source:
+  - relation_type: prov:used
+    source: mondo
+  - relation_type: prov:used
+    source: drugbank
+- category: Product
+  description: Predicted treatment scores for 39,508,102 drug-disease pairs, produced
+    by the MATRIX pipeline trained on the Every Cure Knowledge Graph.
+  format: parquet
+  id: everycure-kg.matrix-scores
+  latest_version: v0.15.0 + ARPA 5.5 proteomics edges
+  name: MATRIX Drug Repurposing Scores
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: everycure-kg
+  product_file_size: 3654456039
+  product_url: https://huggingface.co/datasets/everycure/matrix-scores
+  secondary_source:
+  - relation_type: prov:used
+    source: mondo
+  warnings:
+  - Every Cure marks these scores as research use only and not medical advice. The
+    dataset card does not state a license.
 publications:
 - authors:
   - Nicole A Vasilevsky

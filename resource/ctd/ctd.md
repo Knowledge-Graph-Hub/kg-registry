@@ -2092,19 +2092,16 @@ products:
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
+    version: 4.4.4
   description: KGX JSONL graph package for CTD distributed via the NCATS Translator
-    release site (release 2026_03_27; build ctd_February_2026_b588520f_2025sep1_4.3.6;
-    source version February_2026; Biolink 4.3.6; Node Normalizer 2025sep1).
-  edge_count: 4175538
+    release site (release 1.0.2; source version September_2026; Biolink 4.4.4; Node
+    Normalizer data 2025sep1).
+  edge_count: 4273880
   format: kgx-jsonl
   id: translator.ctd.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.2
   name: Translator CTD KGX Graph
-  node_count: 86425
+  node_count: 86866
   original_source:
   - relation_type: prov:hadPrimarySource
     source: ctd
@@ -2112,10 +2109,10 @@ products:
     source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/ctd/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/ctd/latest/
   versions:
-  - '2026_03_27'
-  - ctd_February_2026_b588520f_2025sep1_4.3.6
+  - 1.0.2
+  - ctd_September_2026_2070f993_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 - category: GraphProduct
   description: Core UniBioMap graph edges file.
   format: csv
@@ -2415,19 +2412,15 @@ products:
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
-  description: Aggregated KGX JSONL graph package combining 29 Translator release
-    sources (release 2026_03_27; build 423af7989cac; Biolink 4.3.6; Node Normalizer
-    2025sep1).
-  edge_count: 29243943
+    version: 4.4.4
+  description: Aggregated KGX JSONL graph package combining 29 Translator release sources
+    (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1).
+  edge_count: 28935121
   format: kgx-jsonl
   id: translator.translator_kg.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.4
   name: Translator Aggregate KGX Graph
-  node_count: 1696790
+  node_count: 1791278
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -2444,15 +2437,15 @@ products:
   - relation_type: prov:hadPrimarySource
     source: ctkp
   - relation_type: prov:hadPrimarySource
+    source: drug-approvals-kp
+  - relation_type: prov:hadPrimarySource
     source: dgidb
   - relation_type: prov:hadPrimarySource
     source: diseases
   - relation_type: prov:hadPrimarySource
-    source: drug-approvals-kp
+    source: repohub
   - relation_type: prov:hadPrimarySource
     source: drugcentral
-  - relation_type: prov:hadPrimarySource
-    source: repohub
   - relation_type: prov:hadPrimarySource
     source: gene2phenotype
   - relation_type: prov:hadPrimarySource
@@ -2484,17 +2477,17 @@ products:
   - relation_type: prov:hadPrimarySource
     source: text-mining-kp
   - relation_type: prov:hadPrimarySource
-    source: translator
-  - relation_type: prov:hadPrimarySource
     source: ttd
   - relation_type: prov:hadPrimarySource
     source: ubergraph
+  - relation_type: prov:hadPrimarySource
+    source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/translator_kg/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/translator_kg/latest/
   versions:
-  - '2026_03_27'
-  - 423af7989cac
+  - 1.0.4
+  - 1bc59421ea9c
 - category: GraphProduct
   description: The OREGANO knowledge graph dataset integrating drug, protein, gene,
     and disease information for drug repositioning.

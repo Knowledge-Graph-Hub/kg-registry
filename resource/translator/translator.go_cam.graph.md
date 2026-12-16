@@ -2,19 +2,16 @@
 category: GraphProduct
 compatibility:
 - standard: biolink
-  version: 4.3.6
+  version: 4.4.4
 description: KGX JSONL graph package for GO-CAM distributed via the NCATS Translator
-  release site (release 2026_03_06; build go_cam_2026-01-23_b6972b4a_2025sep1_4.3.6;
-  source version 2026-01-23; Biolink 4.3.6; Node Normalizer 2025sep1).
-edge_count: 4539
+  release site (release 1.0.2; source version 2026-08-05; Biolink 4.4.4; Node Normalizer
+  data 2025sep1).
+edge_count: 5278
 format: kgx-jsonl
 id: translator.go_cam.graph
-latest_version: '2026_03_06'
-license:
-  id: https://opensource.org/license/mit/
-  label: MIT
+latest_version: 1.0.2
 name: Translator GO-CAM KGX Graph
-node_count: 3181
+node_count: 3158
 original_source:
 - relation_type: prov:hadPrimarySource
   source: go-cam
@@ -22,9 +19,9 @@ original_source:
   source: translator
 - relation_type: prov:wasInfluencedBy
   source: node-normalizer
-product_url: https://kgx-storage.rtx.ai/releases/go_cam/latest/
+product_url: https://kgx-storage.ci.transltr.io/releases/go_cam/latest/
 versions:
-- '2026_03_06'
-- go_cam_2026-01-23_b6972b4a_2025sep1_4.3.6
+- 1.0.2
+- go_cam_2026-08-05_0820be48_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
 layout: product_detail
 ---

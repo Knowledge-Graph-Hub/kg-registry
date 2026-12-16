@@ -269,6 +269,15 @@ entries:
     source_path: resource/amyco/amyco.md
     status: valid
     warnings: []
+  resource/amypro/amypro.md#publication[0]#DOI:10.1093/nar/gkx950:
+    checked_at: '2026-12-16T22:59:27Z'
+    errors: []
+    fingerprint: 6781b78865bf0052f31b1f02b60e3e1d4225d4d6851993633c5acae033a79db4
+    publication_index: 0
+    reference_id: DOI:10.1093/nar/gkx950
+    source_path: resource/amypro/amypro.md
+    status: valid
+    warnings: []
   resource/aop-db/aop-db.md#publication[0]#DOI:10.1038/s41597-021-00962-3:
     checked_at: '2026-06-12T20:32:32Z'
     errors: []
@@ -537,6 +546,15 @@ entries:
     fingerprint: a253d37ec2d7e563a60a63d579529426fae0e5ea41f541c81e8498be745e4bd9
     publication_index: 1
     reference_id: DOI:10.1093/nar/gki051
+    source_path: resource/bind/bind.md
+    status: valid
+    warnings: []
+  resource/bind/bind.md#publication[2]#DOI:10.1093/database/baq037:
+    checked_at: '2026-12-16T22:59:26Z'
+    errors: []
+    fingerprint: 45dd7fc1873ac44c8ba035c78c786b0662b6f2dbdee0aa8a1024e79d84c5e649
+    publication_index: 2
+    reference_id: DOI:10.1093/database/baq037
     source_path: resource/bind/bind.md
     status: valid
     warnings: []
@@ -1432,11 +1450,38 @@ entries:
     source_path: resource/cellmarker/cellmarker.md
     status: valid
     warnings: []
+  resource/cellmarker/cellmarker.md#publication[0]#DOI:10.1093/nar/gkag1040:
+    checked_at: '2026-12-16T22:59:22Z'
+    errors: []
+    fingerprint: b12d5975f966607ae314873c6090f4b35bfd4e173e2457a28d04a06e09de490e
+    publication_index: 0
+    reference_id: DOI:10.1093/nar/gkag1040
+    source_path: resource/cellmarker/cellmarker.md
+    status: valid
+    warnings: []
+  resource/cellmarker/cellmarker.md#publication[1]#DOI:10.1093/nar/gkac947:
+    checked_at: '2026-12-16T22:57:28Z'
+    errors: []
+    fingerprint: b05268502665767bf8ffaa77c580cab4bbceeb70f2c34e96e398dfbe67bb527e
+    publication_index: 1
+    reference_id: DOI:10.1093/nar/gkac947
+    source_path: resource/cellmarker/cellmarker.md
+    status: valid
+    warnings: []
   resource/cellmarker/cellmarker.md#publication[1]#DOI:10.1093/nar/gky900:
     checked_at: '2026-06-22T16:25:25Z'
     errors: []
     fingerprint: 284fd0b1b18363320e7fdb7d746ef15cc9660d64409a1d3e2356eea46843b8f4
     publication_index: 1
+    reference_id: DOI:10.1093/nar/gky900
+    source_path: resource/cellmarker/cellmarker.md
+    status: valid
+    warnings: []
+  resource/cellmarker/cellmarker.md#publication[2]#DOI:10.1093/nar/gky900:
+    checked_at: '2026-12-16T22:57:28Z'
+    errors: []
+    fingerprint: 284fd0b1b18363320e7fdb7d746ef15cc9660d64409a1d3e2356eea46843b8f4
+    publication_index: 2
     reference_id: DOI:10.1093/nar/gky900
     source_path: resource/cellmarker/cellmarker.md
     status: valid
@@ -6050,6 +6095,24 @@ entries:
     source_path: resource/lncrnadb/lncrnadb.md
     status: valid
     warnings: []
+  resource/lncrnadb/lncrnadb.md#publication[0]#DOI:10.1093/nar/gku988:
+    checked_at: '2026-12-16T22:59:27Z'
+    errors: []
+    fingerprint: d88827d44bce391b31d973b94e68072a5008e31447c968cf56f9df0535425ba0
+    publication_index: 0
+    reference_id: DOI:10.1093/nar/gku988
+    source_path: resource/lncrnadb/lncrnadb.md
+    status: valid
+    warnings: []
+  resource/lncrnadb/lncrnadb.md#publication[1]#DOI:10.1093/nar/gkq1138:
+    checked_at: '2026-12-16T22:58:34Z'
+    errors: []
+    fingerprint: 2e47110f18e8f903ebc64a5a24ce0b29a09b9aaad987c4ec00020c386dd45a88
+    publication_index: 1
+    reference_id: DOI:10.1093/nar/gkq1138
+    source_path: resource/lncrnadb/lncrnadb.md
+    status: valid
+    warnings: []
   resource/lncrnadisease/lncrnadisease.md#publication[0]#DOI:10.1093/nar/gky905:
     checked_at: '2026-06-17T14:07:40Z'
     errors: []
@@ -10371,9 +10434,9 @@ entries:
     status: valid
     warnings: []
   resource/snopy/snopy.md#publication[0]#DOI:10.1186/1756-0500-6-426:
-    checked_at: '2026-06-12T20:32:32Z'
+    checked_at: '2026-12-16T22:58:35Z'
     errors: []
-    fingerprint: 5d2c54acbd875a32e923fe189ca346b395ba104899660993b91cc9481abbc255
+    fingerprint: 551799a7625585434a6f0b972cf18e85a0b6e95f45392505e4fc893f12db8bd1
     publication_index: 0
     reference_id: DOI:10.1186/1756-0500-6-426
     source_path: resource/snopy/snopy.md
@@ -10548,6 +10611,15 @@ entries:
     publication_index: 0
     reference_id: PMID:19838050
     source_path: resource/srpdb/srpdb.md
+    status: valid
+    warnings: []
+  resource/startgeo/startgeo.md#publication[0]#DOI:10.1038/sdata.2017.125:
+    checked_at: '2026-12-16T22:59:23Z'
+    errors: []
+    fingerprint: 167802a74b26e1e05f850cb2dbf788858cca3a68da74202ac5461f94ef47700d
+    publication_index: 0
+    reference_id: DOI:10.1038/sdata.2017.125
+    source_path: resource/startgeo/startgeo.md
     status: valid
     warnings: []
   resource/stato/stato.md#publication[0]#PMID:31831744:
@@ -11041,6 +11113,15 @@ entries:
     source_path: resource/tox21/tox21.md
     status: valid
     warnings: []
+  resource/toxbai/toxbai.md#publication[0]#DOI:10.1016/j.envint.2026.110556:
+    checked_at: '2026-12-16T22:59:24Z'
+    errors: []
+    fingerprint: a41dd22fec62daa658caff6c91cabfce9f4e8e0228e44a36c7e4de2ed586c609
+    publication_index: 0
+    reference_id: DOI:10.1016/j.envint.2026.110556
+    source_path: resource/toxbai/toxbai.md
+    status: valid
+    warnings: []
   resource/toxcast/toxcast.md#publication[0]#PMID:16963515:
     checked_at: '2026-12-08T21:32:29Z'
     errors: []
@@ -11104,6 +11185,15 @@ entries:
     source_path: resource/trans/trans.md
     status: valid
     warnings: []
+  resource/translator/translator.md#publication[0]#DOI:10.1111/cts.70284:
+    checked_at: '2026-12-16T22:59:21Z'
+    errors: []
+    fingerprint: c457176b54d1135d264ac9e98ae0456f4ec5601640315564d7ac141c2dd1a94b
+    publication_index: 0
+    reference_id: DOI:10.1111/cts.70284
+    source_path: resource/translator/translator.md
+    status: valid
+    warnings: []
   resource/translator/translator.md#publication[0]#PMID:30412337:
     checked_at: '2026-10-04T12:18:05Z'
     errors: []
@@ -11117,11 +11207,37 @@ entries:
       Transl Sci' in references_cache/PMID_30412337.md
     - first author 'The Biomedical Data Translator Consortium' could not be confidently
       compared to cached first author 'Biomedical Data Translator Consortium' in references_cache/PMID_30412337.md
+  resource/translator/translator.md#publication[1]#PMID:30412337:
+    checked_at: '2026-12-16T22:48:40Z'
+    errors: []
+    fingerprint: 3badfc1854a293973b3947d21d063f49af9ad8c4dd631e715e9dd5cd7447f8ff
+    publication_index: 1
+    reference_id: PMID:30412337
+    source_path: resource/translator/translator.md
+    status: warning
+    warnings:
+    - journal 'Clinical and Translational Science' does not match cached journal 'Clin
+      Transl Sci' in references_cache/PMID_30412337.md
+    - first author 'The Biomedical Data Translator Consortium' could not be confidently
+      compared to cached first author 'Biomedical Data Translator Consortium' in references_cache/PMID_30412337.md
   resource/translator/translator.md#publication[1]#PMID:30412340:
     checked_at: '2026-10-04T12:18:05Z'
     errors: []
     fingerprint: db8ca4a7708c4e2aa0f9f5a5d3a3db12d77b15b7cd89b5e3ea21280e6b51638e
     publication_index: 1
+    reference_id: PMID:30412340
+    source_path: resource/translator/translator.md
+    status: warning
+    warnings:
+    - journal 'Clinical and Translational Science' does not match cached journal 'Clin
+      Transl Sci' in references_cache/PMID_30412340.md
+    - first author 'The Biomedical Data Translator Consortium' could not be confidently
+      compared to cached first author 'Biomedical Data Translator Consortium' in references_cache/PMID_30412340.md
+  resource/translator/translator.md#publication[2]#PMID:30412340:
+    checked_at: '2026-12-16T22:48:40Z'
+    errors: []
+    fingerprint: db8ca4a7708c4e2aa0f9f5a5d3a3db12d77b15b7cd89b5e3ea21280e6b51638e
+    publication_index: 2
     reference_id: PMID:30412340
     source_path: resource/translator/translator.md
     status: warning

@@ -1110,19 +1110,15 @@ products:
 - category: GraphProduct
   compatibility:
   - standard: biolink
-    version: 4.3.6
-  description: Aggregated KGX JSONL graph package combining 29 Translator release
-    sources (release 2026_03_27; build 423af7989cac; Biolink 4.3.6; Node Normalizer
-    2025sep1).
-  edge_count: 29243943
+    version: 4.4.4
+  description: Aggregated KGX JSONL graph package combining 29 Translator release sources
+    (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1).
+  edge_count: 28935121
   format: kgx-jsonl
   id: translator.translator_kg.graph
-  latest_version: '2026_03_27'
-  license:
-    id: https://opensource.org/license/mit/
-    label: MIT
+  latest_version: 1.0.4
   name: Translator Aggregate KGX Graph
-  node_count: 1696790
+  node_count: 1791278
   original_source:
   - relation_type: prov:hadPrimarySource
     source: alliance
@@ -1139,15 +1135,15 @@ products:
   - relation_type: prov:hadPrimarySource
     source: ctkp
   - relation_type: prov:hadPrimarySource
+    source: drug-approvals-kp
+  - relation_type: prov:hadPrimarySource
     source: dgidb
   - relation_type: prov:hadPrimarySource
     source: diseases
   - relation_type: prov:hadPrimarySource
-    source: drug-approvals-kp
+    source: repohub
   - relation_type: prov:hadPrimarySource
     source: drugcentral
-  - relation_type: prov:hadPrimarySource
-    source: repohub
   - relation_type: prov:hadPrimarySource
     source: gene2phenotype
   - relation_type: prov:hadPrimarySource
@@ -1179,17 +1175,17 @@ products:
   - relation_type: prov:hadPrimarySource
     source: text-mining-kp
   - relation_type: prov:hadPrimarySource
-    source: translator
-  - relation_type: prov:hadPrimarySource
     source: ttd
   - relation_type: prov:hadPrimarySource
     source: ubergraph
+  - relation_type: prov:hadPrimarySource
+    source: translator
   - relation_type: prov:wasInfluencedBy
     source: node-normalizer
-  product_url: https://kgx-storage.rtx.ai/releases/translator_kg/latest/
+  product_url: https://kgx-storage.ci.transltr.io/releases/translator_kg/latest/
   versions:
-  - '2026_03_27'
-  - 423af7989cac
+  - 1.0.4
+  - 1bc59421ea9c
 - category: MappingProduct
   compression: gzip
   description: Mapping of OMA identifiers to Entrez Gene identifiers
@@ -5724,6 +5720,205 @@ products:
     source: cellosaurus
   - relation_type: prov:wasInfluencedBy
     source: pubmed
+- category: GraphProduct
+  compatibility:
+  - standard: biolink
+    version: 4.4.4
+  description: KGX JSONL graph package for NCBI Gene distributed via the NCATS Translator
+    release site (release 1.0.5; source version 2026_10_17; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
+  format: kgx-jsonl
+  id: translator.ncbi_gene.graph
+  latest_version: 1.0.5
+  license:
+    id: https://www.ncbi.nlm.nih.gov/home/about/policies/
+    label: NCBI Public Domain
+  name: Translator NCBI Gene KGX Graph
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ncbigene
+  - relation_type: prov:hadPrimarySource
+    source: translator
+  - relation_type: prov:wasInfluencedBy
+    source: node-normalizer
+  product_url: https://kgx-storage.ci.transltr.io/releases/ncbi_gene/latest/
+  versions:
+  - 1.0.5
+  - ncbi_gene_2026_10_17_fae0720e_2025sep1_elasticsearch-1.0.0_1.4.0_conflated_strict_2.0.0_4.4.4
+- category: GraphProduct
+  compatibility:
+  - standard: biolink
+    version: 4.4.4
+  description: Aggregated KGX JSONL graph package combining 22 Translator release sources,
+    leaving out sources with restrictive licenses (release 1.0.4; Biolink 4.4.4; Node
+    Normalizer data 2025sep1).
+  edge_count: 19778056
+  format: kgx-jsonl
+  id: translator.translator_kg_open.graph
+  latest_version: 1.0.4
+  name: Translator Open Aggregate KGX Graph
+  node_count: 1694033
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: alliance
+  - relation_type: prov:hadPrimarySource
+    source: bgee
+  - relation_type: prov:hadPrimarySource
+    source: bindingdb
+  - relation_type: prov:hadPrimarySource
+    source: chembl
+  - relation_type: prov:hadPrimarySource
+    source: cohd
+  - relation_type: prov:hadPrimarySource
+    source: ctkp
+  - relation_type: prov:hadPrimarySource
+    source: drug-approvals-kp
+  - relation_type: prov:hadPrimarySource
+    source: diseases
+  - relation_type: prov:hadPrimarySource
+    source: repohub
+  - relation_type: prov:hadPrimarySource
+    source: drugcentral
+  - relation_type: prov:hadPrimarySource
+    source: gene2phenotype
+  - relation_type: prov:hadPrimarySource
+    source: genetics-kp
+  - relation_type: prov:hadPrimarySource
+    source: go-cam
+  - relation_type: prov:hadPrimarySource
+    source: goa
+  - relation_type: prov:hadPrimarySource
+    source: gtopdb
+  - relation_type: prov:hadPrimarySource
+    source: icees-kg
+  - relation_type: prov:hadPrimarySource
+    source: intact
+  - relation_type: prov:hadPrimarySource
+    source: ncbigene
+  - relation_type: prov:hadPrimarySource
+    source: panther
+  - relation_type: prov:hadPrimarySource
+    source: sider
+  - relation_type: prov:hadPrimarySource
+    source: signor
+  - relation_type: prov:hadPrimarySource
+    source: ubergraph
+  - relation_type: prov:hadPrimarySource
+    source: translator
+  - relation_type: prov:wasInfluencedBy
+    source: node-normalizer
+  product_url: https://kgx-storage.ci.transltr.io/releases/translator_kg_open/latest/
+  versions:
+  - 1.0.4
+  - 102050731dd0
+- category: Product
+  compression: zip
+  description: CellMarker 3.0 markers for human tissues, as a tab-delimited text file.
+    Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed,
+    and GEO.
+  format: tsv
+  id: cellmarker.human
+  latest_version: '3.0'
+  name: Human Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 48740702
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/human_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  compression: zip
+  description: CellMarker 3.0 markers for mouse tissues, as a tab-delimited text file.
+    Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed,
+    and GEO.
+  format: tsv
+  id: cellmarker.mouse
+  latest_version: '3.0'
+  name: Mouse Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 23071482
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/mouse_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  compression: zip
+  description: CellMarker 3.0 markers derived from single-cell sequencing studies
+    in human and mouse, as a tab-delimited text file. Markers are cross-referenced
+    to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed, and GEO.
+  format: tsv
+  id: cellmarker.singlecell
+  latest_version: '3.0'
+  name: Single Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 12101501
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/single_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  compression: zip
+  description: Combined CellMarker 3.0 markers for human and mouse, as a tab-delimited
+    text file. Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt,
+    PubMed, and GEO.
+  format: tsv
+  id: cellmarker.all
+  latest_version: '3.0'
+  name: All Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 71844168
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/all_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
 publications:
 - authors:
   - Donna Maglott

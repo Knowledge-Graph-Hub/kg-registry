@@ -15,5 +15,8 @@ secondary_source:
   source: dailymed
 - relation_type: prov:wasInformedBy
   source: rxnorm
+warnings:
+- The medic repository returned HTTP 404 when checked on 2026-12-16, so this link
+  no longer works.
 layout: product_detail
 ---

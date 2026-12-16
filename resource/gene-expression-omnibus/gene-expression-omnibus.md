@@ -1909,6 +1909,146 @@ products:
   - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
     to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
     without response''))'
+- category: Product
+  compression: zip
+  description: CellMarker 3.0 markers for human tissues, as a tab-delimited text file.
+    Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed,
+    and GEO.
+  format: tsv
+  id: cellmarker.human
+  latest_version: '3.0'
+  name: Human Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 48740702
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/human_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  compression: zip
+  description: CellMarker 3.0 markers for mouse tissues, as a tab-delimited text file.
+    Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed,
+    and GEO.
+  format: tsv
+  id: cellmarker.mouse
+  latest_version: '3.0'
+  name: Mouse Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 23071482
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/mouse_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  compression: zip
+  description: CellMarker 3.0 markers derived from single-cell sequencing studies
+    in human and mouse, as a tab-delimited text file. Markers are cross-referenced
+    to Uberon, Cell Ontology, NCBI Gene, UniProt, PubMed, and GEO.
+  format: tsv
+  id: cellmarker.singlecell
+  latest_version: '3.0'
+  name: Single Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 12101501
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/single_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  compression: zip
+  description: Combined CellMarker 3.0 markers for human and mouse, as a tab-delimited
+    text file. Markers are cross-referenced to Uberon, Cell Ontology, NCBI Gene, UniProt,
+    PubMed, and GEO.
+  format: tsv
+  id: cellmarker.all
+  latest_version: '3.0'
+  name: All Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 71844168
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/all_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:used
+    source: uberon
+  - relation_type: prov:used
+    source: cl
+  - relation_type: prov:used
+    source: ncbigene
+  - relation_type: prov:used
+    source: uniprot
+  - relation_type: prov:wasDerivedFrom
+    source: pubmed
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: Product
+  compression: zip
+  description: CellMarker 3.0 markers computed from single-cell data by six algorithms
+    (Spapros, Seurat FindAllMarkers, SEMITONES, Cepo, CelliD, and COSG), as a tab-delimited
+    text file.
+  format: tsv
+  id: cellmarker.computational
+  latest_version: '3.0'
+  name: Computational Cell Markers
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: cellmarker
+  product_file_size: 65182361
+  product_url: https://bio-bigdata.hrbmu.edu.cn/CellMarker/file/method_cell_marker.zip
+  secondary_source:
+  - relation_type: prov:wasDerivedFrom
+    source: gene-expression-omnibus
+- category: GraphicalInterface
+  description: Former STARGEO web application for tagging GEO samples, browsing sample
+    annotations, and running meta-analyses of tagged samples.
+  format: http
+  id: startgeo.portal
+  name: STARGEO Web Application
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: startgeo
+  - relation_type: prov:hadPrimarySource
+    source: gene-expression-omnibus
+  product_url: https://stargeo.org/
+  warnings:
+  - The site returned HTTP 522 when checked on 2026-12-16, which means its server
+    did not respond.
 rrid: SCR_005012
 semantic_farm_prefixes:
 - geo

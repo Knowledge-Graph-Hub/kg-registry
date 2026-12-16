@@ -361,7 +361,7 @@ products:
     source: toxcast
   - relation_type: prov:hadPrimarySource
     source: aop-wiki
-  product_url: http://toxbai.com/
+  product_url: https://toxbai.com/
 - category: GraphicalInterface
   description: CAMERA Explore NAMs interface for searching and filtering validated
     and qualified New Approach Methods by alternative method type, defined approach,

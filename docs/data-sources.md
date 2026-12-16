@@ -136,14 +136,15 @@ after changes reach `main`. "On demand" steps are run by a maintainer.
 ## NCATS Biomedical Data Translator
 
 - **Homepage:** <https://ncats.nih.gov/research/research-activities/translator>
-- **Maintained by:** the Translator data ingest working group; the release listings are served by [KGX Storage](https://github.com/RTXteam/kgx-storage)
-- **We read:** <https://kgx-storage.rtx.ai/releases/latest-release-summary.json>
+- **Maintained by:** the Translator data ingest working group; the release listings are served by [KGX Storage](https://github.com/NCATSTranslator/translator-ingests-ui)
+- **We read:** <https://kgx-storage.ci.transltr.io/releases/latest-release-summary.json>
   and the `graph-metadata.json` file of each release.
 - **What we take:** the current Translator KGX releases, as products on the
   [`translator`](../resource/translator/translator.html) page, each with the
   description, version and license given in its release metadata. This sync
-  owns that page's product list and rebuilds it on each run.
-- **License of this metadata:** none stated for the release listing. Each release's `graph-metadata.json` gives a license per upstream source, and we record those on the products.
+  owns the `translator.*.graph` products and rebuilds them on each run; products
+  that belong to other resources are kept as they are.
+- **License of this metadata:** none stated for the release listing. Each release's `graph-metadata.json` describes the terms of each upstream source. We record a license on a single-source product when the file gives both a name and a URL for it, and none on the aggregate graphs.
 - **How to cite:** none requested for the release feed. The program's public-release paper is Fecho et al. (2025), "Announcing the Biomedical Data Translator: Initial Public Release", *Clin Transl Sci*, [doi:10.1111/cts.70284](https://doi.org/10.1111/cts.70284).
 - **Maintainers:** `util/sync_translator.py`, `make sync-translator`.
 

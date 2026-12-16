@@ -20,7 +20,7 @@ domains:
 - systems biology
 homepage_url: https://proteininformationresource.org/
 id: pir
-last_modified_date: '2026-11-24T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 license:
   id: https://proteininformationresource.org/pirwww/about/linkpir.shtml
@@ -149,7 +149,7 @@ products:
     source: uniprot
   product_url: https://proteininformationresource.org/peptidematch/
   warnings:
-  - The service returned HTTP 503 when checked on 2026-11-24.
+  - The service returned HTTP 503 when checked on 2026-12-16.
 - category: GraphProduct
   description: PIR compound exact match edges
   format: csv
