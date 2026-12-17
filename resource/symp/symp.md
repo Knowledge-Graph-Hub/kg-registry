@@ -13,16 +13,17 @@ contacts:
   label: Lynn Schriml
   orcid: 0000-0001-8910-9851
 creation_date: '2025-09-29T00:00:00Z'
-description: An ontology of disease symptoms, with symptoms encompasing perceived
-  changes in function, sensations or appearance reported by a patient indicative of
-  a disease.
+description: The Symptom Ontology (SYMP) is an ontology of disease symptoms, where
+  a symptom is a perceived change in function, sensation or appearance reported by
+  a patient indicative of a disease. It also covers signs, the objective observations
+  of an illness, since the same term may be both a sign and a symptom.
 domains:
 - biomedical
 - clinical
 homepage_url: https://github.com/DiseaseOntology/SymptomOntology
 id: symp
 infores_id: symp
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -34,21 +35,23 @@ products:
   description: Symptom Ontology in OWL format
   format: owl
   id: symp.owl
-  name: symp.owl
+  latest_version: '2026-07-30'
+  name: SYMP OWL
   original_source:
   - relation_type: prov:hadPrimarySource
     source: symp
-  product_file_size: 73868
+  product_file_size: 832936
   product_url: http://purl.obolibrary.org/obo/symp.owl
 - category: OntologyProduct
   description: Symptom Ontology in OBO format
   format: obo
   id: symp.obo
-  name: symp.obo
+  latest_version: '2026-07-30'
+  name: SYMP OBO
   original_source:
   - relation_type: prov:hadPrimarySource
     source: symp
-  product_file_size: 49360
+  product_file_size: 231641
   product_url: http://purl.obolibrary.org/obo/symp.obo
 - category: GraphProduct
   compression: targz
@@ -65,6 +68,17 @@ products:
     source: symp
   product_file_size: 36741
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/SYMP.tar.gz
+- category: OntologyProduct
+  description: Symptom Ontology in OBO Graphs JSON format
+  format: json
+  id: symp.json
+  latest_version: '2026-07-30'
+  name: SYMP JSON
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: symp
+  product_file_size: 684615
+  product_url: http://purl.obolibrary.org/obo/symp.json
 - category: OntologyProduct
   description: Sickle Cell Disease Ontology in OWL format
   format: owl
@@ -251,46 +265,18 @@ publications:
   title: The Human Disease Ontology 2022 update
   year: '2022'
 repository: https://github.com/DiseaseOntology/SymptomOntology
+rrid: SCR_010388
 semantic_farm_prefixes:
 - symp
+synonyms:
+- SYMP
 taxon:
 - NCBITaxon:9606
 ---
-## Description
 
-An ontology of disease symptoms, with symptoms encompasing perceived changes in function, sensations or appearance reported by a patient indicative of a disease.
+# Symptom Ontology
 
-## Contacts
+The Symptom Ontology (SYMP) is an ontology of disease symptoms, where a symptom is a perceived change in function, sensation or appearance reported by a patient indicative of a disease. It also covers signs, the objective observations of an illness, since the same term may be both a sign and a symptom.
 
-- Lynn Schriml (lynn.schriml@gmail.com) [ORCID: 0000-0001-8910-9851](https://orcid.org/0000-0001-8910-9851)
-
-## Products
-
-### symp.owl
-
-Symptom Ontology in OWL format
-
-**URL**: [http://purl.obolibrary.org/obo/symp.owl](http://purl.obolibrary.org/obo/symp.owl)
-
-**Format**: owl
-
-### symp.obo
-
-Symptom Ontology in OBO format
-
-**URL**: [http://purl.obolibrary.org/obo/symp.obo](http://purl.obolibrary.org/obo/symp.obo)
-
-**Format**: obo
-
-## Publications
-
-- [GeMInA, Genomic Metadata for Infectious Agents, a geospatial surveillance pathogen database](https://www.ncbi.nlm.nih.gov/pubmed/19850722)
-- [The Human Disease Ontology 2022 update](https://www.ncbi.nlm.nih.gov/pubmed/34755882)
-
-**Domains**: biomedical
-
-**Taxon**: NCBITaxon:9606
-
----
-
-*This resource was automatically synchronized from the OBO Foundry registry.*
+SYMP is developed by the Human Disease Ontology team. The 2026-07-30 release has 1,020 terms, 125 of them obsolete.
+Releases are archived on Zenodo under [doi:10.5281/zenodo.10642160](https://doi.org/10.5281/zenodo.10642160).

@@ -4,6 +4,7 @@ description: The full SEMAPV vocabulary in OWL (RDF/XML) format, merged from its
   and properties modules.
 format: owl
 id: semapv.owl
+latest_version: '2026-06-10'
 name: SEMAPV OWL
 original_source:
 - relation_type: prov:hadPrimarySource

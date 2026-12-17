@@ -1425,6 +1425,11 @@ products:
   - relation_type: prov:hadPrimarySource
     source: genecards
   product_url: https://www.genecards.org/
+  secondary_source:
+  - relation_type: prov:wasInfluencedBy
+    source: malacards
+  - relation_type: prov:wasInfluencedBy
+    source: genehancer
   warnings:
   - genecards.org returns HTTP 403 to automated clients, so this URL was not confirmed
     by an automated check on 2026-11-24.

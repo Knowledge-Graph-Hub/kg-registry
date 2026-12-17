@@ -13,13 +13,19 @@ contacts:
   label: Colin Batchelor
   orcid: 0000-0001-5985-7429
 creation_date: '2025-09-29T00:00:00Z'
-description: CHMO, the chemical methods ontology, describes methods used to
+description: The Chemical Methods Ontology (CHMO) describes methods used to collect
+  data in chemical experiments, such as mass spectrometry and electron microscopy;
+  to prepare and separate material for further analysis, such as sample ionisation,
+  chromatography, and electrophoresis; and to synthesise materials, such as epitaxy
+  and continuous vapour deposition. It also describes the instruments used in these
+  experiments, such as mass spectrometers and chromatography columns. It is intended
+  to be complementary to the Ontology for Biomedical Investigations (OBI).
 domains:
 - chemistry and biochemistry
 - biomedical
-homepage_url: https://github.com/rsc-ontologies/rsc-cmo
+homepage_url: https://github.com/rsc-ontology/rsc-cmo
 id: chmo
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -28,14 +34,16 @@ license:
 name: Chemical Methods Ontology
 products:
 - category: OntologyProduct
-  description: Chemical Methods Ontology in OWL format
+  description: Chemical Methods Ontology in OWL format, with imported terms merged
+    in.
   format: owl
   id: chmo.owl
-  name: chmo.owl
+  latest_version: '2026-10-26'
+  name: CHMO OWL
   original_source:
   - relation_type: prov:hadPrimarySource
     source: chmo
-  product_file_size: 460248
+  product_file_size: 5630993
   product_url: http://purl.obolibrary.org/obo/chmo.owl
 - category: GraphProduct
   description: RDF knowledge graph materialized by the MetaBoKG workflow from public
@@ -140,6 +148,42 @@ products:
     source: chmo
   product_file_size: 219287
   product_url: https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/CHMO.tar.gz
+- category: OntologyProduct
+  description: Chemical Methods Ontology in OBO format, with imported terms merged
+    in.
+  format: obo
+  id: chmo.obo
+  latest_version: '2026-10-26'
+  name: CHMO OBO
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: chmo
+  product_file_size: 2003537
+  product_url: http://purl.obolibrary.org/obo/chmo.obo
+- category: OntologyProduct
+  description: Chemical Methods Ontology in OBO Graphs JSON format, with imported
+    terms merged in.
+  format: json
+  id: chmo.json
+  latest_version: '2026-10-26'
+  name: CHMO JSON
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: chmo
+  product_file_size: 4314752
+  product_url: http://purl.obolibrary.org/obo/chmo.json
+- category: OntologyProduct
+  description: Base release of the Chemical Methods Ontology in OWL format, holding
+    only the axioms that belong to CHMO.
+  format: owl
+  id: chmo.base.owl
+  latest_version: '2026-10-26'
+  name: CHMO base OWL
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: chmo
+  product_file_size: 4961835
+  product_url: http://purl.obolibrary.org/obo/chmo/chmo-base.owl
 - category: OntologyProduct
   description: PRIDE Controlled Vocabulary in OBO format (about 980 PRIDE terms),
     the source file that is edited directly in the repository.
@@ -366,30 +410,18 @@ products:
   product_file_size: 324416
   product_url: http://purl.obolibrary.org/obo/scdo.obo
 publications: []
-repository: https://github.com/rsc-ontologies/rsc-cmo
+repository: https://github.com/rsc-ontology/rsc-cmo
+rrid: SCR_003286
 semantic_farm_prefixes:
 - chmo
----
-## Description
-
-CHMO, the chemical methods ontology, describes methods used to
-
-## Contacts
-
-- Colin Batchelor (batchelorc@rsc.org) [ORCID: 0000-0001-5985-7429](https://orcid.org/0000-0001-5985-7429)
-
-## Products
-
-### chmo.owl
-
-Chemical Methods Ontology in OWL format
-
-**URL**: [http://purl.obolibrary.org/obo/chmo.owl](http://purl.obolibrary.org/obo/chmo.owl)
-
-**Format**: owl
-
-**Domains**: biomedical
-
+synonyms:
+- CHMO
 ---
 
-*This resource was automatically synchronized from the OBO Foundry registry.*
+# Chemical Methods Ontology
+
+The Chemical Methods Ontology (CHMO) describes methods used to collect data in chemical experiments, such as mass spectrometry and electron microscopy; to prepare and separate material for further analysis, such as sample ionisation, chromatography, and electrophoresis; and to synthesise materials, such as epitaxy and continuous vapour deposition. It also describes the instruments used in these experiments, such as mass spectrometers and chromatography columns. It is intended to be complementary to the Ontology for Biomedical Investigations (OBI).
+
+The 2026-10-26 release defines 2,932 CHMO terms, 8 of them obsolete. Releases are published on
+[GitHub](https://github.com/rsc-ontology/rsc-cmo/releases) by the Royal Society of Chemistry (RSC) ontologies project, in OWL, OBO and JSON,
+each as a main, base and full file.

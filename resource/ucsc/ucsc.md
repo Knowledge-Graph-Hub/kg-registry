@@ -4,6 +4,8 @@ category: DataSource
 contacts:
 - category: Organization
   contact_details:
+  - contact_type: email
+    value: genome@soe.ucsc.edu
   - contact_type: url
     value: https://genome.ucsc.edu/contacts.html
   label: UCSC Genome Browser Group
@@ -16,12 +18,12 @@ domains:
 - genomics
 homepage_url: https://genome.ucsc.edu/
 id: ucsc
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 license:
-  id: https://genome.ucsc.edu/license/
-  label: Free for academic, non-profit, and personal use; commercial use requires
-    a license
+  id: https://genome.ucsc.edu/conditions.html
+  label: Data free for any use, with restrictions on some genomes and tracks; browser
+    software free for non-commercial use, commercial installation requires a license
 name: UCSC Genome Browser
 products:
 - category: GraphicalInterface
@@ -54,7 +56,6 @@ products:
   - relation_type: prov:hadPrimarySource
     source: ucsc
   product_url: https://hgdownload.soe.ucsc.edu/downloads.html
-  warnings: []
 - category: ProgrammingInterface
   description: REST API for programmatic access to genome assemblies and annotation
     tracks.
@@ -66,6 +67,47 @@ products:
   - relation_type: prov:hadPrimarySource
     source: ucsc
   product_url: https://api.genome.ucsc.edu/
+- category: Product
+  description: Genome assembly hubs for NCBI GenBank and RefSeq assemblies, browsable
+    and downloadable by clade. The index listed 55,572 assembly hubs on 2026-12-16.
+  format: http
+  id: ucsc.genark
+  name: GenArk Genome Archive
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ucsc
+  product_url: https://hgdownload.soe.ucsc.edu/hubs/
+- category: Product
+  description: Text list of all GenArk genome assembly hubs.
+  format: txt
+  id: ucsc.genark-list
+  name: GenArk Assembly Hub List
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ucsc
+  product_file_size: 6128407
+  product_url: https://hgdownload.soe.ucsc.edu/hubs/UCSC_GI.assemblyHubList.txt
+- category: ProgrammingInterface
+  description: Public MySQL server for querying the annotation databases. The product
+    URL is the page with connection details.
+  format: http
+  id: ucsc.mysql
+  is_public: true
+  name: UCSC Public MySQL Server
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ucsc
+  product_url: https://genome.ucsc.edu/goldenPath/help/mysql.html
+- category: GraphicalInterface
+  description: Web tool for converting genome coordinates and annotations between
+    assemblies.
+  format: http
+  id: ucsc.liftover
+  name: UCSC LiftOver
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ucsc
+  product_url: https://genome.ucsc.edu/cgi-bin/hgLiftOver
 - category: GraphicalInterface
   description: Web-based interface for searching and browsing comprehensive gene-centric
     information integrating data from over 200 sources
@@ -799,23 +841,82 @@ products:
   - The lncRNAdb address now leads to an unrelated website. It was checked on 2026-12-16.
 publications:
 - authors:
+  - Jonathan Casper
+  - Matthew L Speir
+  - Brian J Raney
+  - Gerardo Perez
+  - Luis R Nassar
+  - Christopher M Lee
+  - Angie S Hinrichs
+  - Jairo Navarro Gonzalez
+  - Clay Fischer
+  - Mark Diekhans
+  - Hiram Clawson
+  - Anna Benet-Pages
+  - Galt P Barber
+  - Charles J Vaske
+  - Marijke J van Baren
+  - Karen Wang
+  - Yesenia Joanna Puga Rodriguez
+  - Jaidan Ashlyn Jenkins-Kiefer
+  - Megna Chalamala
+  - David Haussler
+  - William James Kent
+  - Maximilian Haeussler
+  doi: 10.1093/nar/gkaf1250
+  id: doi:10.1093/nar/gkaf1250
+  journal: Nucleic Acids Research
+  preferred: true
+  title: 'The UCSC Genome Browser database: 2026 update'
+  year: '2026'
+- authors:
   - W. James Kent
   - Charles W. Sugnet
   - Terrence S. Furey
   - Krishna M. Roskin
   - Tom H. Pringle
   - Alan M. Zahler
-  - and David Haussler
+  - David Haussler
   doi: 10.1101/gr.229102
   id: https://doi.org/10.1101/gr.229102
   journal: Genome Research
-  preferred: true
   title: The human genome browser at UCSC
   year: '2002'
+- authors:
+  - Hiram Clawson
+  - Brian T. Lee
+  - Brian J. Raney
+  - Galt P. Barber
+  - Jonathan Casper
+  - Mark Diekhans
+  - Clay Fischer
+  - Jairo Navarro Gonzalez
+  - Angie S. Hinrichs
+  - Christopher M. Lee
+  - Luis R. Nassar
+  - Gerardo Perez
+  - Brittney Wick
+  - Daniel Schmelter
+  - Matthew L. Speir
+  - Joel Armstrong
+  - Ann S. Zweig
+  - Robert M. Kuhn
+  - Bogdan M. Kirilenko
+  - Michael Hiller
+  - David Haussler
+  - W. James Kent
+  - Maximilian Haeussler
+  doi: 10.1186/s13059-023-03057-x
+  id: doi:10.1186/s13059-023-03057-x
+  journal: Genome Biology
+  title: 'GenArk: towards a million UCSC genome browsers'
+  year: '2023'
+repository: https://github.com/ucscGenomeBrowser/kent
 rrid: SCR_005780
 semantic_farm_prefixes:
 - ucsc
 ---
+
 # UCSC Genome Browser
 
 The UCSC Genome Browser, developed and maintained at the University of California, Santa
@@ -831,6 +932,16 @@ Key components include:
 - The Table Browser for retrieving and filtering underlying track data
 - Bulk downloads of assemblies and annotations via hgdownload
 - A REST API for programmatic access
+- GenArk, an archive of tens of thousands of genome assembly hubs built from NCBI assemblies
+- A public MySQL server for direct queries
+- LiftOver, for converting coordinates between assemblies
 
 GeneCards integrates genomic annotation and mapping information from the UCSC Genome
 Browser.
+
+## Terms of use
+
+The sequence and annotation data are free for any use, except where a genome or a contributed track states its
+own restrictions. The browser software is free for academic, nonprofit and personal use. Commercial
+installation of some programs, including BLAT and LiftOver, needs a license. Automated use
+of the website is limited to one hit every 15 seconds and 5,000 hits per day.

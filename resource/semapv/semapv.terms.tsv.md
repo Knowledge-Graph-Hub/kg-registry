@@ -8,7 +8,7 @@ name: SEMAPV Terms Template
 original_source:
 - relation_type: prov:hadPrimarySource
   source: semapv
-product_file_size: 17968
+product_file_size: 24801
 product_url: https://raw.githubusercontent.com/mapping-commons/semantic-mapping-vocabulary/main/semapv-terms.tsv
 layout: product_detail
 ---
