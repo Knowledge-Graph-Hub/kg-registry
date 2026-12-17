@@ -1,0 +1,242 @@
+# Once a week, choose resource pages at random, have Claude check and update
+# each one, and open a single pull request for a person to review. It never
+# merges. Design, settings and first-run steps: docs/automated-curation.md.
+#
+# The agent reads web pages nobody here controls, so the work is split:
+#   select    no model; chooses the pages and checks both credentials
+#   curate    one agent per page; cannot write to GitHub and holds no GitHub
+#             credential beyond a read-only checkout
+#   publish   no model; checks every page, then opens the pull request
+name: Weekly curation
+
+on:
+  schedule:
+    - cron: "23 12 * * 1" # Mondays 12:23 UTC
+  workflow_dispatch:
+    inputs:
+      count:
+        description: How many pages to choose at random (1 to 20)
+        type: string
+        default: "10"
+      ids:
+        description: Curate these resource IDs instead, separated by spaces
+        type: string
+        default: ""
+      model:
+        description: Claude model
+        type: string
+        default: opus
+      dry_run:
+        description: Stop before opening a pull request
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: weekly-curation
+  cancel-in-progress: false
+
+env:
+  MODEL: ${{ inputs.model || 'opus' }}
+  MAX_USD_PER_PAGE: "5"
+
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      targets: ${{ steps.pick.outputs.targets }}
+    steps:
+      # A dead credential should stop the run here, before any money is spent.
+      - name: Check credentials
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_TOKEN: ${{ secrets.PAT_FOR_PR }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          code=$(curl -sS -o /dev/null -w '%{http_code}' https://api.anthropic.com/v1/models \
+            -H "x-api-key: $ANTHROPIC_API_KEY" -H "anthropic-version: 2023-06-01")
+          if [ "$code" != 200 ]; then
+            echo "::error title=ANTHROPIC_API_KEY::The Anthropic API answered $code. Replace the repository secret."
+            exit 1
+          fi
+          if [ "$DRY_RUN" != true ] &&
+             [ "$(gh api "repos/$GITHUB_REPOSITORY" --jq .permissions.push)" != true ]; then
+            # Catches an expired token. One that only lacks a scope fails at the push.
+            echo "::error title=PAT_FOR_PR::This token is expired or its owner cannot push. Replace the repository secret."
+            exit 1
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Choose pages
+        id: pick
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COUNT: ${{ inputs.count || '10' }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          # Without this, a failed query would quietly drop the exclusions.
+          set -o pipefail
+          # Two small queries: GitHub times out when asked for the files of every pull request.
+          { gh pr list --state open --limit 50 --json state,headRefName,files
+            gh pr list --state all --limit 60 --search "head:automated-curation/" --json state,headRefName,files
+          } | jq -s 'add | unique' > "$RUNNER_TEMP/pulls.json"
+          waiting=$(jq '[.[] | select(.state == "OPEN" and (.headRefName | startswith("automated-curation/")))] | length' \
+            "$RUNNER_TEMP/pulls.json")
+          # Unreviewed batches should not pile up. A run started by hand goes ahead.
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$waiting" != 0 ]; then
+            echo "Skipped: an earlier weekly curation pull request is still open." | tee -a "$GITHUB_STEP_SUMMARY"
+            echo 'targets=[]' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          targets=$(uv run python util/weekly_curation.py select \
+            --count "$COUNT" --ids "$IDS" --seed "$(date -u +%F)-$GITHUB_RUN_ID" --pulls "$RUNNER_TEMP/pulls.json")
+          echo "targets=$targets" >> "$GITHUB_OUTPUT"
+          echo "Chosen: $targets" | tee -a "$GITHUB_STEP_SUMMARY"
+
+  curate:
+    needs: select
+    if: needs.select.outputs.targets != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        id: ${{ fromJson(needs.select.outputs.targets) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --dev
+      # CLAUDE_CODE_SUBPROCESS_ENV_SCRUB below needs bubblewrap, and Ubuntu 24.04
+      # blocks bubblewrap by default. Same steps as anthropics/claude-code-action.
+      - name: Set up isolation for the agent's commands
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends bubblewrap socat
+          if [ -f /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          fi
+      - name: Install Claude Code
+        run: |
+          set -o pipefail
+          curl -fsSL --retry 3 https://claude.ai/install.sh | bash -s -- latest
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Curate
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Keep the key out of the commands the agent runs.
+          CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: "1"
+          TARGET: ${{ matrix.id }}
+        # Nobody can approve a call here, so anything not in --allowedTools is
+        # refused. Reading inside the checkout needs no rule; a bare Read here
+        # would open the rest of the machine. Edit rules cover Write too.
+        run: |
+          mkdir -p .curation
+          status=0
+          { cat .github/prompts/weekly-curation.md
+            printf '\nRESOURCE: %s\nPAGE: resource/%s/%s.md\nTODAY: %s\n' "$TARGET" "$TARGET" "$TARGET" "$(date -u +%F)"
+          } | timeout 45m claude -p \
+              --model "$MODEL" \
+              --max-budget-usd "$MAX_USD_PER_PAGE" \
+              --setting-sources project \
+              --strict-mcp-config \
+              --no-session-persistence \
+              --output-format json \
+              --tools "Read,Glob,Grep,Edit,Write,WebSearch,WebFetch,Bash" \
+              --allowedTools "Edit(resource/**),Edit(.curation/**),WebSearch,WebFetch,Bash(uv run python util/curation_agent_tools.py *)" \
+              > "$RUNNER_TEMP/run.json" || status=$?
+          {
+            echo "### $TARGET"
+            echo '~~~~'
+            jq -r '"cost: $\(.total_cost_usd)  turns: \(.num_turns)  refused calls: \(.permission_denials | length)\n\n\(.result // .subtype)"' \
+              "$RUNNER_TEMP/run.json" || echo "No result was written."
+            echo '~~~~'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+      - name: Collect pages and report
+        if: always()
+        env:
+          TARGET: ${{ matrix.id }}
+        run: uv run python util/weekly_curation.py collect --out "$RUNNER_TEMP/out/curation-$TARGET"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: curation-${{ matrix.id }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: ignore
+
+  publish:
+    needs: [select, curate]
+    # One failed page must not lose the others.
+    if: ${{ !cancelled() && needs.select.result == 'success' && needs.select.outputs.targets != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --dev
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: curation-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/shards
+      - name: Check and assemble the pages
+        env:
+          TARGETS: ${{ needs.select.outputs.targets }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          uv run python util/weekly_curation.py assemble \
+            --shards "$RUNNER_TEMP/shards" --targets "$TARGETS" --run-url "$RUN_URL" --body "$RUNNER_TEMP/body.md"
+          cat "$RUNNER_TEMP/body.md" >> "$GITHUB_STEP_SUMMARY"
+      # Failing tests open a draft: the work is kept, and nobody merges it by accident.
+      - name: Run tests
+        id: tests
+        continue-on-error: true
+        run: uv run pytest tests/ -m "not network" -q
+      - name: Show the changes
+        run: |
+          git add -- resource references_cache cache/publication_reference_validation.yml reports/curation_problems.tsv
+          git diff --cached --stat | tee -a "$GITHUB_STEP_SUMMARY"
+      # A pull request opened with the built-in token would not start the QC
+      # workflow, so this uses PAT_FOR_PR.
+      - name: Open the pull request
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ secrets.PAT_FOR_PR }}
+          TESTS: ${{ steps.tests.outcome }}
+        run: |
+          # The cache file alone is not worth a pull request.
+          if git diff --cached --quiet -- resource reports; then
+            echo "No page needed a change, so no pull request was opened." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          day=$(date -u +%F)
+          branch="automated-curation/$day-$GITHUB_RUN_ID"
+          draft=()
+          if [ "$TESTS" != success ]; then
+            draft=(--draft)
+            printf '\n**The test suite failed on these changes, so this is a draft.**\n' >> "$RUNNER_TEMP/body.md"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
+          git switch -c "$branch"
+          git commit -q -m "Weekly automated curation, $day"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --label update-resource "${draft[@]}" \
+            --title "Weekly automated curation, $day" --body-file "$RUNNER_TEMP/body.md"
