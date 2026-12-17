@@ -17477,7 +17477,6 @@
                     ],
                     "product_url": "https://github.com/biobricks-ai/aopwikirdf-kg",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -19870,7 +19869,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -23404,9 +23402,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -23811,7 +23808,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -42905,7 +42901,6 @@
                     ],
                     "product_url": "https://github.com/biobricks-ai/aopwikirdf-kg",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 }
@@ -43114,7 +43109,6 @@
                     ],
                     "product_url": "https://github.com/biobricks-ai/mesh-kg",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 }
@@ -54813,7 +54807,6 @@
                     "warnings": [
                         "The HPIDB homepage failed to establish HTTP and HTTPS connections during curation on 2026-06-02.",
                         "The historical AgBase HPI downloads URL redirected and then returned HTTP 403 during curation on 2026-06-02.",
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: HTTPSConnectionPool(host='hpidb.igbb.msstate.edu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hpidb.igbb.msstate.edu', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
                         "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: HTTPSConnectionPool(host='hpidb.igbb.msstate.edu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hpidb.igbb.msstate.edu', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
                     ]
                 },
@@ -66087,7 +66080,6 @@
                     ],
                     "product_url": "https://biothings.io/specs/",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 204 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 204 error when accessing file"
                     ]
                 },
@@ -95481,7 +95473,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -95555,9 +95546,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -104272,7 +104262,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -104695,7 +104684,6 @@
                         }
                     ],
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error when accessing file"
                     ]
                 },
@@ -160083,7 +160071,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -177149,7 +177136,6 @@
                     ],
                     "product_url": "https://usf.box.com/shared/static/ffwlywsat3q5ijypvunno3rg6steqfs8",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -177796,10 +177782,9 @@
                         }
                     ],
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 500 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 500 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-27: HTTP 500 error when accessing file. The dbSNO 3.0 download page (download.php) renders its page shell but the server errors before emitting download links; the rest of the site (index.php, statistics.php) is live (200).",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 500 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -201431,7 +201416,6 @@
                     "warnings": [
                         "The HPIDB homepage failed to establish HTTP and HTTPS connections during curation on 2026-06-02.",
                         "The historical AgBase HPI downloads URL redirected and then returned HTTP 403 during curation on 2026-06-02.",
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: HTTPSConnectionPool(host='hpidb.igbb.msstate.edu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hpidb.igbb.msstate.edu', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
                         "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: HTTPSConnectionPool(host='hpidb.igbb.msstate.edu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hpidb.igbb.msstate.edu', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
                     ]
                 },
@@ -233417,7 +233401,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -237143,7 +237126,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -237217,9 +237199,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -239408,7 +239389,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -241990,7 +241970,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -242716,7 +242695,6 @@
                     ],
                     "product_url": "https://clowder.edap-cluster.com/files/6616d945e4b063812d70fcb5?dataset=61147fefe4b0856fdc65639b&space=&folder=6616d85ce4b063812d70fc8f",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -264978,7 +264956,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 }
@@ -277936,7 +277913,6 @@
                     ],
                     "product_url": "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_US/csv",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 500 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 500 error when accessing file"
                     ]
                 },
@@ -296102,7 +296078,6 @@
                     ],
                     "product_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -296120,7 +296095,6 @@
                     ],
                     "product_url": "https://www.fda.gov/drugs/development-approval-process-drugs/orange-book-preface",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -296474,7 +296448,6 @@
                     ],
                     "product_url": "https://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/designating-orphan-product-drugs-and-biological-products",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -323292,9 +323265,8 @@
                     ],
                     "product_url": "http://bigdata.ibp.ac.cn/npinter5/download/file/dna_interactions.npinter5.txt.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -328543,7 +328515,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -340369,7 +340340,6 @@
                         }
                     ],
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error when accessing file"
                     ]
                 },
@@ -352415,7 +352385,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -352489,9 +352458,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -357049,7 +357017,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -377019,7 +376986,6 @@
                     ],
                     "warnings": [
                         "The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html, returned HTTP 404 during curation on 2026-06-02.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 502 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 502 error when accessing file"
                     ]
                 },
@@ -377340,9 +377306,8 @@
                     ],
                     "product_url": "http://bio-annotation.cn/gutMDisorder/public/res/2.0-literature-associations.xlsx",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: HTTPConnectionPool(host='bio-annotation.cn', port=80): Max retries exceeded with url: /gutMDisorder/public/res/2.0-literature-associations.xlsx (Caused by NewConnectionError(\"HTTPConnection(host='bio-annotation.cn', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-                        "File was not able to be retrieved when checked on 2026-11-24: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: HTTPConnectionPool(host='bio-annotation.cn', port=80): Max retries exceeded with url: /gutMDisorder/public/res/2.0-literature-associations.xlsx (Caused by NewConnectionError(\"HTTPConnection(host='bio-annotation.cn', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: HTTPConnectionPool(host='bio-annotation.cn', port=80): Max retries exceeded with url: /gutMDisorder/public/res/2.0-literature-associations.xlsx (Caused by NewConnectionError(\"HTTPConnection(host='bio-annotation.cn', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+                        "File was not able to be retrieved when checked on 2026-11-24: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -377359,9 +377324,8 @@
                     ],
                     "product_url": "http://bio-annotation.cn/gutMDisorder/public/res/2.0-raw%20data-associations.xlsx",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: HTTPConnectionPool(host='bio-annotation.cn', port=80): Max retries exceeded with url: /gutMDisorder/public/res/2.0-raw%20data-associations.xlsx (Caused by NewConnectionError(\"HTTPConnection(host='bio-annotation.cn', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-                        "File was not able to be retrieved when checked on 2026-11-24: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: HTTPConnectionPool(host='bio-annotation.cn', port=80): Max retries exceeded with url: /gutMDisorder/public/res/2.0-raw%20data-associations.xlsx (Caused by NewConnectionError(\"HTTPConnection(host='bio-annotation.cn', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: HTTPConnectionPool(host='bio-annotation.cn', port=80): Max retries exceeded with url: /gutMDisorder/public/res/2.0-raw%20data-associations.xlsx (Caused by NewConnectionError(\"HTTPConnection(host='bio-annotation.cn', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+                        "File was not able to be retrieved when checked on 2026-11-24: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -417614,7 +417578,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -417688,9 +417651,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -424732,9 +424694,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -446621,8 +446582,8 @@
                     "product_url": "https://developer.imohealth.com/",
                     "warnings": [
                         "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-11-12: HTTP 406 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -456791,7 +456752,6 @@
                     "warnings": [
                         "The HPIDB homepage failed to establish HTTP and HTTPS connections during curation on 2026-06-02.",
                         "The historical AgBase HPI downloads URL redirected and then returned HTTP 403 during curation on 2026-06-02.",
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: HTTPSConnectionPool(host='hpidb.igbb.msstate.edu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hpidb.igbb.msstate.edu', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
                         "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: HTTPSConnectionPool(host='hpidb.igbb.msstate.edu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hpidb.igbb.msstate.edu', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
                     ]
                 },
@@ -459047,7 +459007,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -479298,7 +479257,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -480719,7 +480677,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -481218,7 +481175,6 @@
                         }
                     ],
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error when accessing file"
                     ]
                 },
@@ -481574,9 +481530,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 }
             ],
@@ -482361,7 +482316,7 @@
             "evaluation_page": "resource/kg-monarch/kg-monarch_eval.html",
             "homepage_url": "https://monarchinitiative.org/kg/downloads",
             "id": "kg-monarch",
-            "last_modified_date": "2026-12-17T16:22:52Z",
+            "last_modified_date": "2026-12-17T21:45:30Z",
             "layout": "resource_detail",
             "license": {
                 "id": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -487220,7 +487175,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -488493,7 +488447,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 }
@@ -491990,7 +491943,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -500012,7 +499964,6 @@
                         }
                     ],
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error when accessing file"
                     ]
                 }
@@ -520103,7 +520054,6 @@
                     ],
                     "product_url": "https://github.com/biobricks-ai/mesh-kg",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -534127,7 +534077,6 @@
                     "warnings": [
                         "The HPIDB homepage failed to establish HTTP and HTTPS connections during curation on 2026-06-02.",
                         "The historical AgBase HPI downloads URL redirected and then returned HTTP 403 during curation on 2026-06-02.",
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: HTTPSConnectionPool(host='hpidb.igbb.msstate.edu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hpidb.igbb.msstate.edu', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
                         "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: HTTPSConnectionPool(host='hpidb.igbb.msstate.edu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hpidb.igbb.msstate.edu', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
                     ]
                 },
@@ -541145,13 +541094,12 @@
                         "File was not able to be retrieved when checked on 2026-03-30_ HTTP 403 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-03-08_ Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-01-15_ Error connecting to URL_ HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443)_ Max retries exceeded with url_ /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL_ SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c_1017)')))",
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
                         "File was not able to be retrieved when checked on 2026-10-10: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-07-10: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-27: HTTP 412 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-16: HTTP 403 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-06-12: Error connecting to URL: HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443): Max retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1028)')))",
-                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+                        "File was not able to be retrieved when checked on 2026-06-12: Error connecting to URL: HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443): Max retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1028)')))"
                     ]
                 },
                 {
@@ -541172,13 +541120,12 @@
                         "File was not able to be retrieved when checked on 2026-03-30_ HTTP 403 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-03-30_ Error connecting to URL_ HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443)_ Max retries exceeded with url_ /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL_ SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c_1028)')))",
                         "File was not able to be retrieved when checked on 2026-01-15_ Error connecting to URL_ HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443)_ Max retries exceeded with url_ /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL_ SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c_1017)')))",
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
                         "File was not able to be retrieved when checked on 2026-10-10: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-07-10: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-27: HTTP 412 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-16: HTTP 403 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-06-12: Error connecting to URL: HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443): Max retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1028)')))",
-                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+                        "File was not able to be retrieved when checked on 2026-06-12: Error connecting to URL: HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443): Max retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1028)')))"
                     ]
                 },
                 {
@@ -541199,13 +541146,12 @@
                         "File was not able to be retrieved when checked on 2026-03-30_ HTTP 403 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-02-04_ Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-01-15_ Error connecting to URL_ HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443)_ Max retries exceeded with url_ /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL_ SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c_1017)')))",
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
                         "File was not able to be retrieved when checked on 2026-10-10: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-07-10: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-27: HTTP 412 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-16: HTTP 403 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-06-12: Error connecting to URL: HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443): Max retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1028)')))",
-                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+                        "File was not able to be retrieved when checked on 2026-06-12: Error connecting to URL: HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443): Max retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1028)')))"
                     ]
                 },
                 {
@@ -541226,13 +541172,12 @@
                         "File was not able to be retrieved when checked on 2026-03-30_ HTTP 403 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-02-25_ Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-01-15_ Error connecting to URL_ HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443)_ Max retries exceeded with url_ /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL_ SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c_1017)')))",
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
                         "File was not able to be retrieved when checked on 2026-10-10: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-07-10: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-27: HTTP 412 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-16: HTTP 403 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-06-12: Error connecting to URL: HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443): Max retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1028)')))",
-                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+                        "File was not able to be retrieved when checked on 2026-06-12: Error connecting to URL: HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443): Max retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1028)')))"
                     ]
                 },
                 {
@@ -541253,13 +541198,12 @@
                         "File was not able to be retrieved when checked on 2026-03-30_ HTTP 403 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-02-13_ Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-01-15_ Error connecting to URL_ HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443)_ Max retries exceeded with url_ /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL_ SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c_1017)')))",
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
                         "File was not able to be retrieved when checked on 2026-10-10: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-07-10: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-27: HTTP 412 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-16: HTTP 403 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-06-12: Error connecting to URL: HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443): Max retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1028)')))",
-                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+                        "File was not able to be retrieved when checked on 2026-06-12: Error connecting to URL: HTTPSConnectionPool(host='mirtarbase.cuhk.edu.cn', port=443): Max retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1028)')))"
                     ]
                 },
                 {
@@ -552029,7 +551973,6 @@
                     ],
                     "warnings": [
                         "The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html, returned HTTP 404 during curation on 2026-06-02.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 502 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 502 error when accessing file"
                     ]
                 },
@@ -553542,7 +553485,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -553616,9 +553558,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -581739,7 +581680,6 @@
                     ],
                     "warnings": [
                         "The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html, returned HTTP 404 during curation on 2026-06-02.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 502 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 502 error when accessing file"
                     ]
                 },
@@ -583109,7 +583049,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -585583,7 +585522,6 @@
                     ],
                     "warnings": [
                         "Site did not respond (connection timed out) when checked on 2026-10-19; the last Internet Archive snapshot is from 2022-08-17.",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
                     ]
                 },
@@ -606208,9 +606146,8 @@
                     ],
                     "product_url": "https://www.ncei.noaa.gov/products/international-best-track-archive",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-                        "File was not able to be retrieved when checked on 2026-10-28: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+                        "File was not able to be retrieved when checked on 2026-10-28: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -608313,7 +608250,6 @@
                     "product_url": "sftp://fms.biosino.org",
                     "warnings": [
                         "The SFTP service requires a NODE account and was not tested when checked on 2026-10-04. Host and ports are taken from the NODE help pages.",
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: No connection adapters were found for 'sftp://fms.biosino.org'",
                         "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: No connection adapters were found for 'sftp://fms.biosino.org'"
                     ]
                 },
@@ -610961,9 +610897,8 @@
                     ],
                     "product_url": "http://bigdata.ibp.ac.cn/npinter5/download/file/bindingsite_NPInterv5.txt.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -610986,9 +610921,8 @@
                     ],
                     "product_url": "http://bigdata.ibp.ac.cn/npinter5/download/file/dna_interactions.npinter5.txt.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+                        "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -626261,7 +626195,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -626927,9 +626860,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -635846,9 +635778,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -642526,7 +642457,7 @@
             ],
             "homepage_url": "http://microbialphenotypes.org",
             "id": "omp",
-            "last_modified_date": "2026-12-03T00:00:00Z",
+            "last_modified_date": "2026-12-17T00:00:00Z",
             "layout": "resource_detail",
             "license": {
                 "id": "http://creativecommons.org/licenses/by/3.0/",
@@ -642540,6 +642471,7 @@
                     "description": "Ontology of Microbial Phenotypes in OWL format",
                     "format": "owl",
                     "id": "omp.owl",
+                    "latest_version": "2024-03-25",
                     "name": "omp.owl",
                     "original_source": [
                         {
@@ -642547,7 +642479,7 @@
                             "source": "omp"
                         }
                     ],
-                    "product_file_size": 222487,
+                    "product_file_size": 4511122,
                     "product_url": "http://purl.obolibrary.org/obo/omp.owl"
                 },
                 {
@@ -642555,6 +642487,7 @@
                     "description": "Ontology of Microbial Phenotypes in OBO format",
                     "format": "obo",
                     "id": "omp.obo",
+                    "latest_version": "2024-03-25",
                     "name": "omp.obo",
                     "original_source": [
                         {
@@ -642562,7 +642495,7 @@
                             "source": "omp"
                         }
                     ],
-                    "product_file_size": 124064,
+                    "product_file_size": 956565,
                     "product_url": "http://purl.obolibrary.org/obo/omp.obo"
                 },
                 {
@@ -644847,7 +644780,6 @@
                         }
                     ],
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error when accessing file"
                     ]
                 }
@@ -649891,7 +649823,6 @@
                     ],
                     "product_url": "https://doi.org/10.7910/DVN/IYNGEV",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error when accessing file"
                     ]
                 },
@@ -654600,9 +654531,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -693818,9 +693748,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -720627,7 +720556,6 @@
                     ],
                     "product_url": "https://doi.org/10.7910/DVN/IXA7BM",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error when accessing file"
                     ]
                 },
@@ -729370,7 +729298,6 @@
                     "product_url": "https://groups.google.com/forum/feed/proteomexchange/msgs/rss_v2_0.xml",
                     "warnings": [
                         "Feed was not able to be retrieved when checked on 2026-10-04. The URL listed on the ProteomeXchange subscription page returned HTTP 404.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -735759,7 +735686,6 @@
                     ],
                     "warnings": [
                         "The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html, returned HTTP 404 during curation on 2026-06-02.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 502 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 502 error when accessing file"
                     ]
                 },
@@ -739279,7 +739205,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -742466,10 +742391,9 @@
                         }
                     ],
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 500 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 500 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-27: HTTP 500 error when accessing file. The dbSNO 3.0 download page (download.php) renders its page shell but the server errors before emitting download links; the rest of the site (index.php, statistics.php) is live (200).",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 500 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -745612,7 +745536,6 @@
                     ],
                     "warnings": [
                         "Site did not respond (connection timed out) when checked on 2026-10-19; the last Internet Archive snapshot is from 2022-08-17.",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
                     ]
                 },
@@ -764104,9 +764027,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -779281,7 +779203,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -810210,7 +810131,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 }
@@ -831713,7 +831633,6 @@
                     ],
                     "product_url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
                     ]
                 },
@@ -831731,7 +831650,6 @@
                     ],
                     "product_url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=all_target_view",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
                     ]
                 },
@@ -831749,7 +831667,6 @@
                     ],
                     "product_url": "http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=ortho_table",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
                     ]
                 },
@@ -841057,7 +840974,6 @@
                     ],
                     "product_url": "https://nrcs.app.box.com/v/soils",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -849585,7 +849501,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -849659,9 +849574,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -861925,10 +861839,9 @@
                     "product_url": "https://www.tcdb.org/cgi-bin/substrates/getSubstrates.py",
                     "warnings": [
                         "File was not able to be retrieved when checked on 2026-03-30_ Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
+                        "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-09-08: HTTP 500 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-08-12: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
+                        "File was not able to be retrieved when checked on 2026-08-12: HTTP 404 error when accessing file"
                     ]
                 },
                 {
@@ -864103,9 +864016,8 @@
                     ],
                     "product_url": "https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available.",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending relocation to a new home; no live download is currently available."
                     ]
                 },
                 {
@@ -867601,7 +867513,6 @@
                     ],
                     "product_url": "https://www.tga.gov.au/publication/tga-approved-terminology-therapeutic-goods",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
                     ]
                 },
@@ -867619,7 +867530,6 @@
                     ],
                     "product_url": "https://www.tga.gov.au/sites/default/files/2024-10/tga-approved-terminology-therapeutic-goods.pdf",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
                     ]
                 },
@@ -881908,7 +881818,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -913457,10 +913366,9 @@
                         }
                     ],
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 500 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 500 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-06-27: HTTP 500 error when accessing file. The dbSNO 3.0 download page (download.php) renders its page shell but the server errors before emitting download links; the rest of the site (index.php, statistics.php) is live (200).",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 500 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -915436,7 +915344,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -932423,7 +932330,6 @@
                         }
                     ],
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error when accessing file"
                     ]
                 },
@@ -960781,10 +960687,9 @@
                     ],
                     "product_url": "http://purl.obolibrary.org/obo/aao.owl",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error when accessing file"
                     ]
                 }
             ],
@@ -960989,9 +960894,8 @@
                     ],
                     "product_url": "http://purl.obolibrary.org/obo/adw.owl",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -963760,9 +963664,8 @@
                     "product_url": "https://biosemantics.org/biosearch",
                     "warnings": [
                         "File was not able to be retrieved when checked on 2026-03-30_ Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-07-10: Error connecting to URL: HTTPSConnectionPool(host='biosemantics.org', port=443): Max retries exceeded with url: /biosearch (Caused by NewConnectionError(\"HTTPSConnection(host='biosemantics.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-                        "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
+                        "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL",
+                        "File was not able to be retrieved when checked on 2026-07-10: Error connecting to URL: HTTPSConnectionPool(host='biosemantics.org', port=443): Max retries exceeded with url: /biosearch (Caused by NewConnectionError(\"HTTPSConnection(host='biosemantics.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
                     ]
                 },
                 {
@@ -964443,9 +964346,8 @@
                     ],
                     "product_url": "http://purl.obolibrary.org/obo/bootstrep.owl",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL"
                     ]
                 }
             ],
@@ -965208,7 +965110,6 @@
                     ],
                     "warnings": [
                         "ICEWS was discontinued on 11 April 2023; no further event data will be added.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error when accessing file"
                     ]
                 },
@@ -965232,7 +965133,6 @@
                         }
                     ],
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error when accessing file"
                     ]
                 },
@@ -967143,9 +967043,8 @@
                     ],
                     "product_url": "http://purl.obolibrary.org/obo/cmf.owl",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL"
                     ]
                 }
             ],
@@ -967282,7 +967181,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -967667,10 +967565,9 @@
                     ],
                     "product_url": "http://purl.obolibrary.org/obo/dc_cl.owl",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error when accessing file"
                     ]
                 }
             ],
@@ -969175,9 +969072,8 @@
                     ],
                     "product_url": "http://purl.obolibrary.org/obo/epo.owl",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL"
                     ]
                 }
             ],
@@ -969691,9 +969587,8 @@
                     ],
                     "product_url": "http://purl.obolibrary.org/obo/ev.owl",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -969710,10 +969605,9 @@
                     ],
                     "product_url": "http://purl.obolibrary.org/obo/ev.obo",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error when accessing file"
                     ]
                 }
             ],
@@ -973742,7 +973636,6 @@
                     ],
                     "warnings": [
                         "Site did not respond (connection timed out) when checked on 2026-10-19; the last Internet Archive snapshot is from 2022-08-17.",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
                     ]
                 },
@@ -975917,7 +975810,6 @@
                     "warnings": [
                         "The HPIDB homepage failed to establish HTTP and HTTPS connections during curation on 2026-06-02.",
                         "The historical AgBase HPI downloads URL redirected and then returned HTTP 403 during curation on 2026-06-02.",
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: HTTPSConnectionPool(host='hpidb.igbb.msstate.edu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hpidb.igbb.msstate.edu', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
                         "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: HTTPSConnectionPool(host='hpidb.igbb.msstate.edu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hpidb.igbb.msstate.edu', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
                     ]
                 },
@@ -976203,7 +976095,6 @@
                     "warnings": [
                         "File was not able to be retrieved when checked on 2026-03-30_ HTTP 503 error when accessing file",
                         "Original HPRD website is no longer accessible. Data has been archived in iRefIndex and other interaction databases.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 503 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 503 error when accessing file"
                     ]
                 },
@@ -976223,7 +976114,6 @@
                     "warnings": [
                         "File was not able to be retrieved when checked on 2026-03-30_ HTTP 503 error when accessing file",
                         "Original HPRD website is no longer accessible. Data may be available through archive.org or integrated databases.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 503 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 503 error when accessing file"
                     ]
                 },
@@ -976243,7 +976133,6 @@
                     "warnings": [
                         "File was not able to be retrieved when checked on 2026-03-30_ HTTP 503 error when accessing file",
                         "Original HPRD website is no longer accessible. Data may be available through archive.org or integrated databases.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 503 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 503 error when accessing file"
                     ]
                 },
@@ -979300,7 +979189,6 @@
                     ],
                     "warnings": [
                         "Site did not respond (connection timed out) when checked on 2026-10-19; the last Internet Archive snapshot is from 2022-08-17.",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
                     ]
                 },
@@ -980990,7 +980878,6 @@
                     ],
                     "warnings": [
                         "ICEWS was discontinued on 11 April 2023; no further event data will be added.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error when accessing file"
                     ]
                 },
@@ -981008,7 +980895,6 @@
                     ],
                     "product_url": "https://doi.org/10.7910/DVN/28118",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error when accessing file"
                     ]
                 },
@@ -981032,7 +980918,6 @@
                         }
                     ],
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 202 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error when accessing file"
                     ]
                 },
@@ -981727,7 +981612,6 @@
                     ],
                     "product_url": "http://www.inoh.org/",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: Error connecting to URL: HTTPConnectionPool(host='www.inoh.org', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='www.inoh.org', port=80): Failed to resolve 'www.inoh.org' ([Errno -3] Temporary failure in name resolution)\"))",
                         "File was not able to be retrieved when checked on 2026-12-17: Error connecting to URL: HTTPConnectionPool(host='www.inoh.org', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='www.inoh.org', port=80): Failed to resolve 'www.inoh.org' ([Errno -3] Temporary failure in name resolution)\"))"
                     ]
                 },
@@ -987116,7 +987000,6 @@
                     ],
                     "product_url": "http://purl.obolibrary.org/obo/mirnao.owl",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -987585,10 +987468,9 @@
                     "product_url": "http://purl.obolibrary.org/obo/mo.owl",
                     "warnings": [
                         "The original OBO PURL (http://purl.obolibrary.org/obo/mo.owl) no longer resolves (HTTP 404); product_url now points to a Wayback Machine archived snapshot of the MGED Ontology OWL.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error when accessing file"
                     ]
                 },
                 {
@@ -988174,7 +988056,6 @@
                     ],
                     "product_url": "http://www.netpath.org/",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 503 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 503 error when accessing file"
                     ]
                 },
@@ -989291,10 +989172,9 @@
                     ],
                     "product_url": "http://purl.obolibrary.org/obo/nmr.owl",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error when accessing file"
                     ]
                 },
                 {
@@ -989681,7 +989561,6 @@
                     ],
                     "product_url": "http://purl.obolibrary.org/obo/ogi.owl",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -989843,9 +989722,8 @@
                     "product_url": "http://purl.obolibrary.org/obo/oio.owl",
                     "warnings": [
                         "OIO is deprecated and retained for legacy compatibility; use OMO for current ontology metadata.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
-                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
+                        "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file",
+                        "File was not able to be retrieved when checked on 2026-12-03: Timeout connecting to URL"
                     ]
                 },
                 {
@@ -997039,7 +996917,6 @@
                     "product_url": "https://kghub.io/kg-covid-19/",
                     "warnings": [
                         "Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP 403. No replacement public download URL is available.",
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -998359,7 +998236,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 }
@@ -1010376,7 +1010252,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },
@@ -1010741,7 +1010616,6 @@
                     "product_url": "http://mips.helmholtz-muenchen.de/simap/",
                     "warnings": [
                         "File was not able to be retrieved when checked on 2026-03-30_ Timeout connecting to URL",
-                        "File was not able to be retrieved when checked on 2026-12-16: Timeout connecting to URL",
                         "File was not able to be retrieved when checked on 2026-12-17: Timeout connecting to URL"
                     ]
                 },
@@ -1015862,7 +1015736,6 @@
                     ],
                     "product_url": "https://maayanlab.cloud/drugmonizome/metadata-api/libraries",
                     "warnings": [
-                        "File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when accessing file",
                         "File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when accessing file"
                     ]
                 },

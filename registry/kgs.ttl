@@ -17092,7 +17092,7 @@ kgr:kg-monarch a schema1:KnowledgeGraph ;
     dcterms:description "The Monarch Initiative is an international consortium that leads key global standards and semantic data integration technologies. To maximize utility and impact, the Monarch platform is composed of multiple open-source, open-access components." ;
     dcterms:identifier "kg-monarch" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-17T16:22:52+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-17T21:45:30+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cpathkg.code,
         kgr:epigraphdb.graph,
         kgr:genecards.web.interface,
@@ -23579,7 +23579,7 @@ kgr:omp a schema1:Ontology ;
     dcterms:identifier "omp" ;
     dcterms:isReferencedBy <https://doi.org/10.1186/s12866-014-0294-3> ;
     dcterms:license <http://creativecommons.org/licenses/by/3.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:mco.obo,
         kgr:mco.owl,
         kgr:omp.kg-bioportal,

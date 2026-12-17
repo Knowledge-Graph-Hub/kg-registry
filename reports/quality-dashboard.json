@@ -20344,7 +20344,7 @@
     ],
     "unchecked_link_page_ids": []
   },
-  "generated_at": "2026-12-17T16:31:05Z",
+  "generated_at": "2026-12-17T21:57:25Z",
   "knowledge_graph_evaluations": {
     "knowledge_graph_total": 170,
     "with_evaluation_page": 125,
@@ -20352,10 +20352,10 @@
   },
   "links": {
     "broken_urls": 301,
-    "cache_hits": 6097,
+    "cache_hits": 6141,
     "cache_path": "cache/quality_url_status_cache.yml",
     "healthy_urls": 5840,
-    "live_checked_urls": 44,
+    "live_checked_urls": 0,
     "mode": "live",
     "total_unique_urls": 6141,
     "unchecked_urls": 0

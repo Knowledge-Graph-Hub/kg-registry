@@ -11,7 +11,7 @@ product_url: http://purl.obolibrary.org/obo/oio.owl
 warnings:
 - OIO is deprecated and retained for legacy compatibility; use OMO for current ontology
   metadata.
-- File was not able to be retrieved when checked on 2026-12-16_ HTTP 404 error when
+- File was not able to be retrieved when checked on 2026-12-17_ HTTP 404 error when
   accessing file
 - File was not able to be retrieved when checked on 2026-12-03_ Timeout connecting
   to URL
