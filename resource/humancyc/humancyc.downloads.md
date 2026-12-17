@@ -1,8 +1,8 @@
 ---
 category: Product
-description: Downloadable HumanCyc Pathway/Genome Database (PGDB) data, including
-  pathways, reactions, enzymes, and compounds, available through the BioCyc download
-  services.
+description: HumanCyc Pathway/Genome Database (PGDB) data files, including pathways,
+  reactions, enzymes, and compounds, through the BioCyc download services. Access
+  requires a paid BioCyc subscription.
 format: mixed
 id: humancyc.downloads
 name: HumanCyc Data Downloads

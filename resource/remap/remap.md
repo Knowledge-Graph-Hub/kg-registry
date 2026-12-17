@@ -4,6 +4,8 @@ category: DataSource
 contacts:
 - category: Organization
   contact_details:
+  - contact_type: email
+    value: benoit.ballester@inserm.fr
   - contact_type: url
     value: https://remap.univ-amu.fr/contact_page
   label: ReMap Team
@@ -17,7 +19,7 @@ domains:
 - gene regulation
 homepage_url: https://remap.univ-amu.fr/
 id: remap
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-nc/4.0/
@@ -46,14 +48,192 @@ products:
   product_url: https://remap.univ-amu.fr/rest_page
 - category: Product
   description: ReMap download page for binding region catalogs, track hubs, and associated
-    release files.
+    release files, built from ChIP-seq, ChIP-exo and DAP-seq datasets in GEO and ENCODE.
+    The 2015, 2018, 2020, and 2022 releases are available.
   format: http
   id: remap.downloads
+  latest_version: '2022'
   name: ReMap Downloads
   original_source:
   - relation_type: prov:hadPrimarySource
     source: remap
+  - relation_type: prov:hadPrimarySource
+    source: gene-expression-omnibus
+  - relation_type: prov:hadPrimarySource
+    source: encode
   product_url: https://remap.univ-amu.fr/download_page
+- category: Product
+  compression: gzip
+  description: All transcriptional regulator binding peaks for human on the hg38 assembly,
+    in BED format, from ReMap 2022.
+  format: txt
+  id: remap.hg38.all
+  latest_version: '2022'
+  name: ReMap 2022 All Peaks (hg38)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 4521201346
+  product_url: https://remap.univ-amu.fr/storage/remap2022/hg38/MACS2/remap2022_all_macs2_hg38_v1_0.bed.gz
+- category: Product
+  compression: gzip
+  description: Merged, non-redundant transcriptional regulator binding peaks for human
+    on the hg38 assembly, in BED format, from ReMap 2022.
+  format: txt
+  id: remap.hg38.nr
+  latest_version: '2022'
+  name: ReMap 2022 Merged Peaks (hg38)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 1456682065
+  product_url: https://remap.univ-amu.fr/storage/remap2022/hg38/MACS2/remap2022_nr_macs2_hg38_v1_0.bed.gz
+- category: Product
+  compression: gzip
+  description: Cis-regulatory modules (CRMs), regions bound by several transcriptional
+    regulators, for human on the hg38 assembly, in BED format, from ReMap 2022.
+  format: txt
+  id: remap.hg38.crm
+  latest_version: '2022'
+  name: ReMap 2022 CRMs (hg38)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 199805648
+  product_url: https://remap.univ-amu.fr/storage/remap2022/hg38/MACS2/remap2022_crm_macs2_hg38_v1_0.bed.gz
+- category: Product
+  compression: gzip
+  description: All transcriptional regulator binding peaks for mouse on the mm10 assembly,
+    in BED format, from ReMap 2022.
+  format: txt
+  id: remap.mm10.all
+  latest_version: '2022'
+  name: ReMap 2022 All Peaks (mm10)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 3175644472
+  product_url: https://remap.univ-amu.fr/storage/remap2022/mm10/MACS2/remap2022_all_macs2_mm10_v1_0.bed.gz
+- category: Product
+  compression: gzip
+  description: Merged, non-redundant transcriptional regulator binding peaks for mouse
+    on the mm10 assembly, in BED format, from ReMap 2022.
+  format: txt
+  id: remap.mm10.nr
+  latest_version: '2022'
+  name: ReMap 2022 Merged Peaks (mm10)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 893789609
+  product_url: https://remap.univ-amu.fr/storage/remap2022/mm10/MACS2/remap2022_nr_macs2_mm10_v1_0.bed.gz
+- category: Product
+  compression: gzip
+  description: Cis-regulatory modules (CRMs), regions bound by several transcriptional
+    regulators, for mouse on the mm10 assembly, in BED format, from ReMap 2022.
+  format: txt
+  id: remap.mm10.crm
+  latest_version: '2022'
+  name: ReMap 2022 CRMs (mm10)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 127391287
+  product_url: https://remap.univ-amu.fr/storage/remap2022/mm10/MACS2/remap2022_crm_macs2_mm10_v1_0.bed.gz
+- category: Product
+  compression: gzip
+  description: All transcriptional regulator binding peaks for Drosophila melanogaster
+    on the dm6 assembly, in BED format, from ReMap 2022.
+  format: txt
+  id: remap.dm6.all
+  latest_version: '2022'
+  name: ReMap 2022 All Peaks (dm6)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 528525581
+  product_url: https://remap.univ-amu.fr/storage/remap2022/dm6/MACS2/remap2022_all_macs2_dm6_v1_0.bed.gz
+- category: Product
+  compression: gzip
+  description: Merged, non-redundant transcriptional regulator binding peaks for Drosophila
+    melanogaster on the dm6 assembly, in BED format, from ReMap 2022.
+  format: txt
+  id: remap.dm6.nr
+  latest_version: '2022'
+  name: ReMap 2022 Merged Peaks (dm6)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 228031644
+  product_url: https://remap.univ-amu.fr/storage/remap2022/dm6/MACS2/remap2022_nr_macs2_dm6_v1_0.bed.gz
+- category: Product
+  compression: gzip
+  description: Cis-regulatory modules (CRMs), regions bound by several transcriptional
+    regulators, for Drosophila melanogaster on the dm6 assembly, in BED format, from
+    ReMap 2022.
+  format: txt
+  id: remap.dm6.crm
+  latest_version: '2022'
+  name: ReMap 2022 CRMs (dm6)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 37046824
+  product_url: https://remap.univ-amu.fr/storage/remap2022/dm6/MACS2/remap2022_crm_macs2_dm6_v1_0.bed.gz
+- category: Product
+  compression: gzip
+  description: All transcriptional regulator binding peaks for Arabidopsis thaliana
+    on the TAIR10 assembly, in BED format, from ReMap 2022.
+  format: txt
+  id: remap.tair10.all
+  latest_version: '2022'
+  name: ReMap 2022 All Peaks (TAIR10)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 116236933
+  product_url: https://remap.univ-amu.fr/storage/remap2022/tair10/tf/MACS2/remap2022_all_macs2_TAIR10_v1_0.bed.gz
+- category: Product
+  compression: gzip
+  description: Merged, non-redundant transcriptional regulator binding peaks for Arabidopsis
+    thaliana on the TAIR10 assembly, in BED format, from ReMap 2022.
+  format: txt
+  id: remap.tair10.nr
+  latest_version: '2022'
+  name: ReMap 2022 Merged Peaks (TAIR10)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 56023086
+  product_url: https://remap.univ-amu.fr/storage/remap2022/tair10/tf/MACS2/remap2022_nr_macs2_TAIR10_v1_0.bed.gz
+- category: Product
+  compression: gzip
+  description: Cis-regulatory modules (CRMs), regions bound by several transcriptional
+    regulators, for Arabidopsis thaliana on the TAIR10 assembly, in BED format, from
+    ReMap 2022.
+  format: txt
+  id: remap.tair10.crm
+  latest_version: '2022'
+  name: ReMap 2022 CRMs (TAIR10)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_file_size: 9575440
+  product_url: https://remap.univ-amu.fr/storage/remap2022/tair10/tf/MACS2/remap2022_crm_macs2_TAIR10_v1_0.bed.gz
+- category: ProcessProduct
+  description: R package for testing genomic regions for enrichment of ReMap transcriptional
+    regulator binding peaks.
+  format: r
+  id: remap.enrich
+  license:
+    id: https://www.gnu.org/licenses/gpl-3.0.html
+    label: GPL-3.0
+  name: ReMapEnrich
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: remap
+  product_url: https://github.com/remap-cisreg/ReMapEnrich
+  repository: https://github.com/remap-cisreg/ReMapEnrich
 - category: GraphProduct
   description: Neo4j knowledge graph integrating transcription factor target libraries,
     coexpression networks, and benchmark datasets used by the ChEA3 resource
@@ -587,18 +767,68 @@ publications:
   title: 'ReMap 2022: a database of Human, Mouse, Drosophila and Arabidopsis regulatory
     regions from an integrative analysis of DNA-binding sequencing experiments'
   year: '2022'
+- authors:
+  - Jeanne Chèneby
+  - Zacharie Ménétrier
+  - Martin Mestdagh
+  - Thomas Rosnet
+  - Allyssa Douida
+  - Wassim Rhalloussi
+  - Aurélie Bergon
+  - Fabrice Lopez
+  - Benoit Ballester
+  doi: 10.1093/nar/gkz945
+  id: doi:10.1093/nar/gkz945
+  journal: Nucleic Acids Research
+  title: 'ReMap 2020: a database of regulatory regions from an integrative analysis
+    of Human and Arabidopsis DNA-binding sequencing experiments'
+  year: '2019'
+- authors:
+  - Jeanne Chèneby
+  - Marius Gheorghe
+  - Marie Artufel
+  - Anthony Mathelier
+  - Benoit Ballester
+  doi: 10.1093/nar/gkx1092
+  id: doi:10.1093/nar/gkx1092
+  journal: Nucleic Acids Research
+  title: 'ReMap 2018: an updated atlas of regulatory regions from an integrative analysis
+    of DNA-binding ChIP-seq experiments'
+  year: '2018'
+- authors:
+  - Aurélien Griffon
+  - Quentin Barbier
+  - Jordi Dalino
+  - Jacques van Helden
+  - Salvatore Spicuglia
+  - Benoit Ballester
+  doi: 10.1093/nar/gku1280
+  id: doi:10.1093/nar/gku1280
+  journal: Nucleic Acids Research
+  title: Integrative analysis of public ChIP-seq experiments reveals a complex multi-cell
+    regulatory landscape
+  year: '2015'
+repository: https://github.com/remap-cisreg/remap-pipeline
+synonyms:
+- ReMap 2022
 taxon:
 - NCBITaxon:9606
 - NCBITaxon:10090
 - NCBITaxon:7227
 - NCBITaxon:3702
 ---
+
 # ReMap
 
 ReMap curates and reprocesses public ChIP-seq, ChIP-exo, and DAP-seq experiments to
 produce species-specific catalogs of transcriptional regulator binding regions. The
 current public site supports search, download, track hubs, and API-style access for
 human, mouse, Drosophila, and Arabidopsis regulatory atlases.
+
+ReMap 2022 is the fourth and current release. Each species has three main files: all peaks, merged (non-redundant)
+peaks, and cis-regulatory modules. The download page also has mouse files lifted to mm39, Arabidopsis
+histone catalogs, files for single regulators, and the 2015, 2018 and 2020 releases. The
+catalogs are under CC BY-NC 4.0; the ReMapEnrich and remap-pipeline software is under GPL version 3.
 
 This resource is also an upstream source for ChEA-family transcription factor target
 libraries in KG-Registry, so those downstream products remain attached here with explicit

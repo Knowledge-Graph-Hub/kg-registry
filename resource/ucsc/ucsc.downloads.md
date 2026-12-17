@@ -8,6 +8,5 @@ original_source:
 - relation_type: prov:hadPrimarySource
   source: ucsc
 product_url: https://hgdownload.soe.ucsc.edu/downloads.html
-warnings: []
 layout: product_detail
 ---

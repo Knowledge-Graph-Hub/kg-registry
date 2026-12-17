@@ -7397,6 +7397,36 @@ products:
   secondary_source:
   - relation_type: prov:used
     source: uniprot
+- category: GraphicalInterface
+  description: PhosPhAt 4.0 web portal for searching Arabidopsis phosphorylation sites,
+    kinase-target relationships, phosphopeptide records, mass spectra, and plant-specific
+    phosphorylation-site predictions. It includes some phosphorylation sites imported
+    from UniProt.
+  format: http
+  id: phosphat.portal
+  name: PhosPhAt Web Portal
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: phosphat
+  product_url: https://phosphat.uni-hohenheim.de/
+  secondary_source:
+  - relation_type: prov:wasInformedBy
+    source: uniprot
+- category: Product
+  description: Download page with CSV files of all PTM data, as 8 files by species
+    and 33 files by PTM type. The resources page names PhosPhAt and UniProtKB as sources
+    of PTM sites and protein annotation.
+  format: http
+  id: plant-ptm-viewer.downloads
+  name: Plant PTM Viewer Downloads
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: plant-ptm-viewer
+  - relation_type: prov:hadPrimarySource
+    source: phosphat
+  - relation_type: prov:hadPrimarySource
+    source: uniprot
+  product_url: https://www.psb.ugent.be/webtools/ptm-viewer/download.php
 publications:
 - authors:
   - Alex Bateman

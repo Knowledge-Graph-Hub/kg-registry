@@ -21,10 +21,10 @@ domains:
 - metabolism
 homepage_url: https://humancyc.org/
 id: humancyc
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-16T00:00:00Z'
 layout: resource_detail
 license:
-  id: https://biocyc.org/subscriptions/
+  id: https://biocyc.org/Product-summary.shtml
   label: Subscription (tiered academic/commercial licensing)
 name: HumanCyc
 products:
@@ -42,9 +42,9 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: biocyc
 - category: Product
-  description: Downloadable HumanCyc Pathway/Genome Database (PGDB) data, including
-    pathways, reactions, enzymes, and compounds, available through the BioCyc download
-    services.
+  description: HumanCyc Pathway/Genome Database (PGDB) data files, including pathways,
+    reactions, enzymes, and compounds, through the BioCyc download services. Access
+    requires a paid BioCyc subscription.
   format: mixed
   id: humancyc.downloads
   name: HumanCyc Data Downloads
@@ -782,10 +782,11 @@ publications:
   year: '2004'
 rrid: SCR_007050
 synonyms:
-- HumanCyc
+- Encyclopedia of Human Genes and Metabolism
 taxon:
 - NCBITaxon:9606
 ---
+
 # HumanCyc
 
 ## Overview
@@ -808,13 +809,15 @@ SRI International.
 ## Access
 
 - Web portal at [humancyc.org](https://humancyc.org/)
-- Data downloads via the BioCyc download services
+- Data downloads via the BioCyc download services (paid subscription required)
 - Part of the BioCyc collection maintained by SRI International
 
 ## Licensing
 
 HumanCyc is distributed under the BioCyc subscription model, which offers tiered access
 including free trials, classroom use, academic licenses, and commercial licensing.
+Of the BioCyc databases, only EcoCyc data files are free; HumanCyc data files and API access need a
+paid subscription.
 
 ## Citation
 

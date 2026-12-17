@@ -1378,6 +1378,15 @@ entries:
     source_path: resource/cdc-places/cdc-places.md
     status: valid
     warnings: []
+  resource/cdc-svi/cdc-svi.md#publication[0]#DOI:10.2202/1547-7355.1792:
+    checked_at: '2026-12-17T04:10:41Z'
+    errors: []
+    fingerprint: 3c49c9e6d4b5bed1dfd2f1fa69094017d416408ae69d3cc62f594bba02bd2523
+    publication_index: 0
+    reference_id: DOI:10.2202/1547-7355.1792
+    source_path: resource/cdc-svi/cdc-svi.md
+    status: valid
+    warnings: []
   resource/cdcdb/cdcdb.md#publication[0]#DOI:10.1038/s41597-022-01360-z:
     checked_at: '2026-11-12T20:57:36Z'
     errors: []
@@ -4127,6 +4136,15 @@ entries:
     fingerprint: 470292d48c3b1e80be4945e3c6c7e019bc12bf4cc5d1b30769bfdf964fdc90f8
     publication_index: 0
     reference_id: DOI:10.1016/j.jmb.2021.166913
+    source_path: resource/genecarna/genecarna.md
+    status: valid
+    warnings: []
+  resource/genecarna/genecarna.md#publication[1]#DOI:10.3390/biomedicines12061305:
+    checked_at: '2026-12-17T04:09:33Z'
+    errors: []
+    fingerprint: 7a6569ab896d79e5e381bfa791816bffa2244b2765a3d78e7b22ab67f83df1e1
+    publication_index: 1
+    reference_id: DOI:10.3390/biomedicines12061305
     source_path: resource/genecarna/genecarna.md
     status: valid
     warnings: []
@@ -8865,6 +8883,15 @@ entries:
     source_path: resource/phosphat/phosphat.md
     status: valid
     warnings: []
+  resource/phosphat/phosphat.md#publication[1]#DOI:10.1007/978-1-0716-1625-3_14:
+    checked_at: '2026-12-17T04:09:32Z'
+    errors: []
+    fingerprint: 7dd9ad57098a3c7ac2dab81db6b8d00da37957b95601a684c5d3a7469560b819
+    publication_index: 1
+    reference_id: DOI:10.1007/978-1-0716-1625-3_14
+    source_path: resource/phosphat/phosphat.md
+    status: valid
+    warnings: []
   resource/phosphat/phosphat.md#publication[1]#DOI:10.1093/nar/gkp810:
     checked_at: '2026-06-12T20:32:32Z'
     errors: []
@@ -8879,6 +8906,24 @@ entries:
     errors: []
     fingerprint: ddf6bdeb1958672c95335f1f33b3d79b1574b0ba9c3cffa23f4ed5b542d182b8
     publication_index: 2
+    reference_id: DOI:10.1093/nar/gkm812
+    source_path: resource/phosphat/phosphat.md
+    status: valid
+    warnings: []
+  resource/phosphat/phosphat.md#publication[2]#DOI:10.1093/nar/gkp810:
+    checked_at: '2026-12-17T04:09:00Z'
+    errors: []
+    fingerprint: edf5e60e07f901a7ef51c7c3d2a0efd84974aacb6b92595560798033d42bbaa3
+    publication_index: 2
+    reference_id: DOI:10.1093/nar/gkp810
+    source_path: resource/phosphat/phosphat.md
+    status: valid
+    warnings: []
+  resource/phosphat/phosphat.md#publication[3]#DOI:10.1093/nar/gkm812:
+    checked_at: '2026-12-17T04:09:00Z'
+    errors: []
+    fingerprint: ddf6bdeb1958672c95335f1f33b3d79b1574b0ba9c3cffa23f4ed5b542d182b8
+    publication_index: 3
     reference_id: DOI:10.1093/nar/gkm812
     source_path: resource/phosphat/phosphat.md
     status: valid
@@ -9065,6 +9110,24 @@ entries:
     publication_index: 0
     reference_id: PMID:34318308
     source_path: resource/plana/plana.md
+    status: valid
+    warnings: []
+  resource/plant-ptm-viewer/plant-ptm-viewer.md#publication[0]#DOI:10.1093/jxb/erae270:
+    checked_at: '2026-12-17T04:10:43Z'
+    errors: []
+    fingerprint: 8d539dee01b2263f04a4c7a1753adc5b16d156bc49b56b41bc03ed54c92f7057
+    publication_index: 0
+    reference_id: DOI:10.1093/jxb/erae270
+    source_path: resource/plant-ptm-viewer/plant-ptm-viewer.md
+    status: valid
+    warnings: []
+  resource/plant-ptm-viewer/plant-ptm-viewer.md#publication[1]#DOI:10.1111/tpj.14345:
+    checked_at: '2026-12-17T04:10:44Z'
+    errors: []
+    fingerprint: 59ad8116ebe8408e70f211aa291413a2d9333c6079148df85c7f8c5c731c64da
+    publication_index: 1
+    reference_id: DOI:10.1111/tpj.14345
+    source_path: resource/plant-ptm-viewer/plant-ptm-viewer.md
     status: valid
     warnings: []
   resource/plant-reactome/plant-reactome.md#publication[0]#DOI:10.1093/nar/gkad1052:
@@ -9769,6 +9832,33 @@ entries:
     fingerprint: 120ce7abc5ea46344a54b483241f71854935f828626d322cec555f78545e2606
     publication_index: 0
     reference_id: DOI:10.1093/nar/gkab996
+    source_path: resource/remap/remap.md
+    status: valid
+    warnings: []
+  resource/remap/remap.md#publication[1]#DOI:10.1093/nar/gkz945:
+    checked_at: '2026-12-17T04:12:13Z'
+    errors: []
+    fingerprint: 194a01d5af7be2293ba0dcc7b215d7a28b9f7b9d36a9adcf01fe811ef389a6a5
+    publication_index: 1
+    reference_id: DOI:10.1093/nar/gkz945
+    source_path: resource/remap/remap.md
+    status: valid
+    warnings: []
+  resource/remap/remap.md#publication[2]#DOI:10.1093/nar/gkx1092:
+    checked_at: '2026-12-17T04:10:40Z'
+    errors: []
+    fingerprint: 0697d31e272c135fbf32006fdf830954a689615a014a6eb919ad44b8f3480408
+    publication_index: 2
+    reference_id: DOI:10.1093/nar/gkx1092
+    source_path: resource/remap/remap.md
+    status: valid
+    warnings: []
+  resource/remap/remap.md#publication[3]#DOI:10.1093/nar/gku1280:
+    checked_at: '2026-12-17T04:10:40Z'
+    errors: []
+    fingerprint: 1ffcdac899e9673a2a7cec624a3ef0f2dd7babfd5310d2f8d0f352fb119adcf7
+    publication_index: 3
+    reference_id: DOI:10.1093/nar/gku1280
     source_path: resource/remap/remap.md
     status: valid
     warnings: []
@@ -10613,6 +10703,15 @@ entries:
     source_path: resource/srpdb/srpdb.md
     status: valid
     warnings: []
+  resource/sssom/sssom.md#publication[0]#DOI:10.1093/database/baac035:
+    checked_at: '2026-12-17T04:10:42Z'
+    errors: []
+    fingerprint: cfc92e273ff3caf6e3d8a5d5b90a651e0610ef8f1cdc48b6a0d2b5fc8e7f6fba
+    publication_index: 0
+    reference_id: DOI:10.1093/database/baac035
+    source_path: resource/sssom/sssom.md
+    status: valid
+    warnings: []
   resource/startgeo/startgeo.md#publication[0]#DOI:10.1038/sdata.2017.125:
     checked_at: '2026-12-16T22:59:23Z'
     errors: []
@@ -11446,12 +11545,39 @@ entries:
     source_path: resource/ucnebase/ucnebase.md
     status: valid
     warnings: []
+  resource/ucsc/ucsc.md#publication[0]#DOI:10.1093/nar/gkaf1250:
+    checked_at: '2026-12-17T04:10:05Z'
+    errors: []
+    fingerprint: 5879985bf66c587b6301fef74bee6d45d873d723919dad49fe18db1ddb0bdf9f
+    publication_index: 0
+    reference_id: DOI:10.1093/nar/gkaf1250
+    source_path: resource/ucsc/ucsc.md
+    status: valid
+    warnings: []
   resource/ucsc/ucsc.md#publication[0]#DOI:10.1101/gr.229102:
     checked_at: '2026-06-17T13:40:13Z'
     errors: []
     fingerprint: 20ba5f8c952f63ed22ee502060255f2caeca40a8cf471e9fe4d9ffe62147d564
     publication_index: 0
     reference_id: DOI:10.1101/gr.229102
+    source_path: resource/ucsc/ucsc.md
+    status: valid
+    warnings: []
+  resource/ucsc/ucsc.md#publication[1]#DOI:10.1101/gr.229102:
+    checked_at: '2026-12-17T04:09:05Z'
+    errors: []
+    fingerprint: 8aacfb716ece15a4d2df2742317eebf9d3aff9a1cb83a6a90236f3d377152e3b
+    publication_index: 1
+    reference_id: DOI:10.1101/gr.229102
+    source_path: resource/ucsc/ucsc.md
+    status: valid
+    warnings: []
+  resource/ucsc/ucsc.md#publication[2]#DOI:10.1186/s13059-023-03057-x:
+    checked_at: '2026-12-17T04:10:06Z'
+    errors: []
+    fingerprint: ae5549d10f0abf2f0c85474d88fcf86ea3cf504684f68033fbddcc18e18cbf70
+    publication_index: 2
+    reference_id: DOI:10.1186/s13059-023-03057-x
     source_path: resource/ucsc/ucsc.md
     status: valid
     warnings: []

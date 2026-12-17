@@ -9,6 +9,5 @@ original_source:
 - relation_type: prov:hadPrimarySource
   source: phosphat
 product_url: https://phosphat.uni-hohenheim.de/phosphat.html
-warnings: []
 layout: product_detail
 ---
