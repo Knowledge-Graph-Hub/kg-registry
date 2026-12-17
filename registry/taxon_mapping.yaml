@@ -94,6 +94,8 @@ taxon_hierarchy:
   - NCBITaxon:4555
   NCBITaxon:4558:
   - NCBITaxon:4558
+  NCBITaxon:4565:
+  - NCBITaxon:4565
   NCBITaxon:4575:
   - NCBITaxon:4575
   NCBITaxon:4577:

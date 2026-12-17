@@ -135,7 +135,7 @@ cheminf	Chemical Information Ontology	Ontology	https://github.com/semanticchemis
 chemont	ChemOnt	Ontology	http://classyfire.wishartlab.com/	resource/chemont/chemont.md
 chip-atlas	ChIP-Atlas	DataSource	https://chip-atlas.org/	resource/chip-atlas/chip-atlas.md
 chiro	CHEBI Integrated Role Ontology	Ontology	https://github.com/obophenotype/chiro	resource/chiro/chiro.md
-chmo	Chemical Methods Ontology	Ontology	https://github.com/rsc-ontologies/rsc-cmo	resource/chmo/chmo.md
+chmo	Chemical Methods Ontology	Ontology	https://github.com/rsc-ontology/rsc-cmo	resource/chmo/chmo.md
 chr	Monochrom Ontology	Ontology	https://monarch-initiative.github.io/monochrom/	resource/chr/chr.md
 cido	Coronavirus Infectious Disease Ontology	Ontology	https://github.com/cido-ontology/cido	resource/cido/cido.md
 ciel	CIEL	Aggregator	https://openconceptlab.org/project/ciel/	resource/ciel/ciel.md
@@ -742,6 +742,7 @@ pirsf	PIRSF	DataSource	https://proteininformationresource.org/pirsf/	resource/pi
 pistoia-pgo	Pistoia Alliance Pharma General Ontology	Ontology	https://pistoia-alliance-inc.github.io/Pistoia-Alliance-PGO/	resource/pistoia-pgo/pistoia-pgo.md
 plana	planaria-ontology	Ontology	https://github.com/obophenotype/planaria-ontology	resource/plana/plana.md
 planp	Planarian Phenotype Ontology	Ontology	https://github.com/obophenotype/planarian-phenotype-ontology	resource/planp/planp.md
+plant-ptm-viewer	Plant PTM Viewer	DataSource	https://www.psb.ugent.be/webtools/ptm-viewer/	resource/plant-ptm-viewer/plant-ptm-viewer.md
 plant-reactome	Plant Reactome	DataSource	https://plantreactome.gramene.org/	resource/plant-reactome/plant-reactome.md
 planteome	Planteome	Aggregator	https://planteome.org	resource/planteome/planteome.md
 plncdb	PLncDB	DataSource	http://plncdb.tobaccodb.org/	resource/plncdb/plncdb.md
@@ -867,6 +868,7 @@ spoke-genelab	SPOKE GeneLab	KnowledgeGraph	https://github.com/BaranziniLab/spoke
 spoke-okn	SPOKE-OKN	KnowledgeGraph	https://spoke.ucsf.edu	resource/spoke-okn/spoke-okn.md
 sra	Sequence Read Archive	DataSource	https://www.ncbi.nlm.nih.gov/sra	resource/sra/sra.md
 srpdb	SRPDB	DataSource	https://rth.dk/resources/rnp/SRPDB/	resource/srpdb/srpdb.md
+sssom	Simple Standard for Sharing Ontological Mappings	DataModel	https://mapping-commons.github.io/sssom/	resource/sssom/sssom.md
 ssurgo	Soil Survey Geographic Database (SSURGO)	DataSource	https://websoilsurvey.nrcs.usda.gov/	resource/ssurgo/ssurgo.md
 stato	The Statistical Methods Ontology	Ontology	http://stato-ontology.org/	resource/stato/stato.md
 stellar	STELLAR	Resource	https://snap.stanford.edu/stellar/	resource/stellar/stellar.md

@@ -522,8 +522,8 @@ products:
   compatibility:
   - standard: biolink
     version: 4.4.4
-  description: Aggregated KGX JSONL graph package combining 29 Translator release sources
-    (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1).
+  description: Aggregated KGX JSONL graph package combining 29 Translator release
+    sources (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1).
   edge_count: 28935121
   format: kgx-jsonl
   id: translator.translator_kg.graph
@@ -873,15 +873,17 @@ products:
     source: sep-l1000
   product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when
-    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+    when accessing file'
 - category: GraphProduct
   compatibility:
   - standard: biolink
     version: 4.4.4
-  description: Aggregated KGX JSONL graph package combining 22 Translator release sources,
-    leaving out sources with restrictive licenses (release 1.0.4; Biolink 4.4.4; Node
-    Normalizer data 2025sep1).
+  description: Aggregated KGX JSONL graph package combining 22 Translator release
+    sources, leaving out sources with restrictive licenses (release 1.0.4; Biolink
+    4.4.4; Node Normalizer data 2025sep1).
   edge_count: 19778056
   format: kgx-jsonl
   id: translator.translator_kg_open.graph

@@ -32,10 +32,12 @@ products:
     source: cmf
   product_url: http://purl.obolibrary.org/obo/cmf.owl
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when
-    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
+    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
     to URL'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+    when accessing file'
 publications: []
 ---
 ## Description

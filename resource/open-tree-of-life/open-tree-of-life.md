@@ -120,8 +120,10 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: chembl
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error when
-    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error
+    when accessing file'
 publications:
 - authors:
   - Hinchliff CE

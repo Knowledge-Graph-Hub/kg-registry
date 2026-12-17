@@ -51,8 +51,10 @@ products:
     source: epa-tri
   product_url: https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_US/csv
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 500 error when
-    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 500 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 500 error
+    when accessing file'
 - category: GraphicalInterface
   description: Envirofacts web tool for generating TRI release reports by chemical,
     facility, geography, and industry.

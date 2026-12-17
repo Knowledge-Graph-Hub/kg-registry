@@ -3607,6 +3607,8 @@ products:
     (index.php, statistics.php) is live (200).'
   - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
     to URL'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 500 error
+    when accessing file'
 - category: GraphicalInterface
   description: neXtProt web platform for searching and browsing curated human protein
     entries, proteomics evidence, variants, expression, interactions, localization,
@@ -4691,6 +4693,8 @@ products:
     kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects
     return HTTP 403. No replacement public download URL is available.'
   - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
     when accessing file'
 - category: GraphProduct
   description: KGX nodes file for JensenLab DISEASES KG

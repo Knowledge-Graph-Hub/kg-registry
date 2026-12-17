@@ -586,8 +586,8 @@ products:
   - standard: biolink
     version: 4.4.4
   description: KGX JSONL graph package for ChEMBL distributed via the NCATS Translator
-    release site (release 1.0.2; source version 36; Biolink 4.4.4; Node Normalizer data
-    2025sep1).
+    release site (release 1.0.2; source version 36; Biolink 4.4.4; Node Normalizer
+    data 2025sep1).
   edge_count: 267873
   format: kgx-jsonl
   id: translator.chembl.graph
@@ -938,8 +938,8 @@ products:
   compatibility:
   - standard: biolink
     version: 4.4.4
-  description: Aggregated KGX JSONL graph package combining 29 Translator release sources
-    (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1).
+  description: Aggregated KGX JSONL graph package combining 29 Translator release
+    sources (release 1.0.4; Biolink 4.4.4; Node Normalizer data 2025sep1).
   edge_count: 28935121
   format: kgx-jsonl
   id: translator.translator_kg.graph
@@ -1767,11 +1767,13 @@ products:
   product_url: https://kghub.io/kg-covid-19/
   warnings:
   - 'Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file
-    offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19
-    artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP
-    403. No replacement public download URL is available.'
-  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error when
-    accessing file'
+    offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all
+    kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects
+    return HTTP 403. No replacement public download URL is available.'
+  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 404 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+    when accessing file'
 - category: GraphProduct
   description: KGX nodes for Molecular Data KP
   format: kgx
@@ -1996,8 +1998,10 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: chembl
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error when
-    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-16: HTTP 406 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error
+    when accessing file'
 - category: GraphProduct
   description: Integrated rare-disease knowledge graph produced by the RD-Clust workflow,
     connecting rare diseases to genes, phenotypes, Gene Ontology terms, drugs/ligands,
@@ -3652,9 +3656,9 @@ products:
   compatibility:
   - standard: biolink
     version: 4.4.4
-  description: Aggregated KGX JSONL graph package combining 22 Translator release sources,
-    leaving out sources with restrictive licenses (release 1.0.4; Biolink 4.4.4; Node
-    Normalizer data 2025sep1).
+  description: Aggregated KGX JSONL graph package combining 22 Translator release
+    sources, leaving out sources with restrictive licenses (release 1.0.4; Biolink
+    4.4.4; Node Normalizer data 2025sep1).
   edge_count: 19778056
   format: kgx-jsonl
   id: translator.translator_kg_open.graph

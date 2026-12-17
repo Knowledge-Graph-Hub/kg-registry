@@ -242,7 +242,7 @@ redu	Aggregator	no-upstream
 reprotox-kg	KnowledgeGraph	inferred			https://hpo.jax.org/app/license	no derivatives	hp	faers|lincs-l1000|sigcom-lincs
 retriever	Aggregator	declared	https://www.apache.org/licenses/LICENSE-2.0	permissive	https://opensource.org/license/mit/	permissive	translator	
 rna-kg	KnowledgeGraph	conflict	https://www.apache.org/licenses/LICENSE-2.0	permissive	https://cancer.sanger.ac.uk/cosmic/license	custom	circbase|cosmic	
-rnacentral	Aggregator	conflict	https://creativecommons.org/publicdomain/zero/1.0/	public domain	https://genome.ucsc.edu/license/	non-commercial	genecards|gtrnadb|lncipedia|lncrnadb|noncode	5srrnadb|crd|dictybase|ena|evlncrnas|greengenes|lncbase|lncbook|malacards|mgnify|mirgenedb|modomics|pirbase|plncdb|rediportal|rgd|silva|snodb|snopy|snornadatabase|srpdb|tair|tarbase
+rnacentral	Aggregator	conflict	https://creativecommons.org/publicdomain/zero/1.0/	public domain	https://genome.ucsc.edu/conditions.html	non-commercial	genecards|gtrnadb|lncipedia|lncrnadb|noncode	5srrnadb|crd|dictybase|ena|evlncrnas|greengenes|lncbase|lncbook|malacards|mgnify|mirgenedb|modomics|pirbase|plncdb|rediportal|rgd|silva|snodb|snopy|snornadatabase|srpdb|tair|tarbase
 robokop	KnowledgeGraph	no-upstream	https://opensource.org/licenses/MIT	permissive				
 rtx-kg2	KnowledgeGraph	conflict	https://creativecommons.org/licenses/by/4.0/	permissive	https://www.disgenet.com/Legal	custom	disgenet|kegg|semmeddb|umls	smpdb
 ruralkg	KnowledgeGraph	inferred			https://www.usa.gov/government-works	public domain	national-directory-mental-health-facilities|nibrs|nsduh|rural-urban-continuum-codes	

@@ -814,6 +814,7 @@ pirsf,active,PASS
 pistoia-pgo,active,PASS
 plana,active,PASS
 planp,active,PASS
+plant-ptm-viewer,active,PASS
 plant-reactome,active,PASS
 planteome,active,PASS
 plncdb,active,PASS
@@ -953,6 +954,7 @@ spoke-okn,active,PASS
 sra,active,PASS
 sri-reference-kg,active,PASS
 srpdb,active,PASS
+sssom,active,PASS
 ssurgo,active,PASS
 stato,active,PASS
 stellar,active,PASS

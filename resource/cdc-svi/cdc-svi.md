@@ -79,6 +79,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: cdc-svi
+  product_file_size: 542662
   product_url: https://www.atsdr.cdc.gov/place-health/media/pdfs/2024/10/SVI2022Documentation.pdf
 - category: GraphProduct
   description: KnowWhereGraph knowledge graph with 29+ billion RDF triples integrating
@@ -150,7 +151,6 @@ synonyms:
 - CDC SVI
 - CDC/ATSDR SVI
 ---
-
 # CDC/ATSDR Social Vulnerability Index
 
 ## Overview

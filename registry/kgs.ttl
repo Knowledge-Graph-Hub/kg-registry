@@ -3540,14 +3540,20 @@ kgr:cdc-places a schema1:DataSource ;
 kgr:cdc-svi a schema1:DataSource ;
     rdfs:label "CDC/ATSDR Social Vulnerability Index" ;
     dcterms:created "2026-06-18T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "The CDC/ATSDR Social Vulnerability Index (SVI) measures the relative social vulnerability of U.S. communities to disasters and public-health emergencies at the census-tract and county level. It combines 16 U.S. Census variables, grouped into four themes (socioeconomic status, household characteristics, racial and ethnic minority status, and housing type and transportation), into ranked vulnerability scores. Maintained by the CDC and the Agency for Toxic Substances and Disease Registry (ATSDR) through their Geospatial Research, Analysis, and Services Program (GRASP), the SVI helps public-health officials and emergency planners prepare for and respond to hazardous events. It serves as an upstream source for the KnowWhereGraph." ;
+    dcterms:description "The CDC/ATSDR Social Vulnerability Index (SVI) measures the relative social vulnerability of U.S. communities to disasters and public-health emergencies at the census-tract, county, and (from 2022) ZIP Code Tabulation Area level. It combines 16 U.S. Census variables, grouped into four themes (socioeconomic status, household characteristics, racial and ethnic minority status, and housing type and transportation), into ranked vulnerability scores. Maintained by the CDC and the Agency for Toxic Substances and Disease Registry (ATSDR) through their Geospatial Research, Analysis, and Services Program (GRASP), the SVI helps public-health officials and emergency planners prepare for and respond to hazardous events. It serves as an upstream source for the KnowWhereGraph." ;
     dcterms:identifier "cdc-svi" ;
-    dcterms:license "U.S. federal government public domain" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:cdc-svi.data,
+    dcterms:isReferencedBy <doi:10.2202/1547-7355.1792> ;
+    dcterms:license <https://www.usa.gov/government-works> ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:cdc-svi.arcgis,
+        kgr:cdc-svi.data,
+        kgr:cdc-svi.documentation,
         kgr:cdc-svi.map,
         kgr:knowwheregraph.graph ;
     schema1:name "CDC/ATSDR Social Vulnerability Index" ;
+    skos:altLabel "CDC SVI",
+        "CDC/ATSDR SVI",
+        "SVI" ;
     skos:inScheme "disasters",
         "environment",
         "public health",
@@ -4522,11 +4528,14 @@ kgr:chiro a schema1:Ontology ;
 kgr:chmo a schema1:Ontology ;
     rdfs:label "Chemical Methods Ontology" ;
     dcterms:created "2025-09-29T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "CHMO, the chemical methods ontology, describes methods used to" ;
+    dcterms:description "The Chemical Methods Ontology (CHMO) describes methods used to collect data in chemical experiments, such as mass spectrometry and electron microscopy; to prepare and separate material for further analysis, such as sample ionisation, chromatography, and electrophoresis; and to synthesise materials, such as epitaxy and continuous vapour deposition. It also describes the instruments used in these experiments, such as mass spectrometers and chromatography columns. It is intended to be complementary to the Ontology for Biomedical Investigations (OBI)." ;
     dcterms:identifier "chmo" ;
     dcterms:license <http://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:chmo.kg-bioportal,
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:chmo.base.owl,
+        kgr:chmo.json,
+        kgr:chmo.kg-bioportal,
+        kgr:chmo.obo,
         kgr:chmo.owl,
         kgr:metabokg.graph,
         kgr:metabokg.schema,
@@ -4536,13 +4545,15 @@ kgr:chmo a schema1:Ontology ;
         kgr:rbo.owl,
         kgr:scdo.obo,
         kgr:scdo.owl ;
+    schema1:identifier "RRID:SCR_003286" ;
     schema1:name "Chemical Methods Ontology" ;
-    doap:repository <https://github.com/rsc-ontologies/rsc-cmo> ;
+    doap:repository <https://github.com/rsc-ontology/rsc-cmo> ;
     rdfs:seeAlso <https://semantic.farm/registry/chmo> ;
+    skos:altLabel "CHMO" ;
     skos:inScheme "biomedical",
         "chemistry and biochemistry" ;
     adms:status "Active" ;
-    foaf:homepage <https://github.com/rsc-ontologies/rsc-cmo> .
+    foaf:homepage <https://github.com/rsc-ontology/rsc-cmo> .
 
 kgr:chr a schema1:Ontology ;
     rdfs:label "Monochrom Ontology" ;
@@ -9219,7 +9230,8 @@ kgr:encode a schema1:DataSource ;
         kgr:gtrd.downloads,
         kgr:harmonizome.downloads,
         kgr:harmonizome.kg-neo4j,
-        kgr:lncrnalyzr.graph ;
+        kgr:lncrnalyzr.graph,
+        kgr:remap.downloads ;
     schema1:identifier "RRID:SCR_006793" ;
     schema1:name "ENCODE" ;
     doap:repository <https://github.com/ENCODE-DCC/encoded> ;
@@ -9546,17 +9558,18 @@ kgr:envthes a schema1:Ontology ;
 kgr:eo a schema1:Ontology ;
     rdfs:label "Plant Environment Ontology" ;
     dcterms:created "2025-09-29T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "A structured, controlled vocabulary which describes the treatments, growing conditions, and/or study types used in plant biology experiments." ;
+    dcterms:description "A structured, controlled vocabulary which describes the treatments, growing conditions, and/or study types used in plant biology experiments. It is obsolete and has been replaced by the Plant Experimental Conditions Ontology (PECO)." ;
     dcterms:identifier "eo" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/22847540> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:eo.obo,
         kgr:eo.owl,
         kgr:foodon.owl ;
     schema1:name "Plant Environment Ontology" ;
-    doap:repository <https://github.com/Planteome/plant-environment-ontology> ;
+    doap:repository <https://github.com/Planteome/plant-experimental-conditions-ontology> ;
     rdfs:seeAlso <https://semantic.farm/registry/eo> ;
+    skos:altLabel "EO" ;
     skos:inScheme "environment",
         "organisms",
         "plants" ;
@@ -11810,6 +11823,7 @@ kgr:gene-expression-omnibus a schema1:Aggregator ;
         kgr:organoiddb.general-samples,
         kgr:organoiddb.organoid-specificity-samples,
         kgr:pankgraph.graph,
+        kgr:remap.downloads,
         kgr:sigcom-lincs.human-geo-signatures,
         kgr:startgeo.portal,
         kgr:string.cog.links,
@@ -11929,11 +11943,12 @@ kgr:genecards a schema1:Aggregator ;
 kgr:genecarna a schema1:Aggregator ;
     rdfs:label "GeneCaRNA" ;
     dcterms:created "2026-11-24T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "GeneCaRNA is a gene-centric database of human non-coding RNA genes in the GeneCards Suite. It integrates RNAcentral with the non-coding RNA entries of HGNC, Ensembl, and NCBI Gene. The 2021 publication describes 219,587 gene pages." ;
+    dcterms:description "GeneCaRNA is a gene-centric database of human non-coding RNA genes in the GeneCards Suite. It integrates RNAcentral with the non-coding RNA entries of HGNC, Ensembl, and NCBI Gene, and adds disease associations from MalaCards and regulatory elements from GeneHancer. The 2024 publication describes about 280,000 genes, including about 120,000 long non-coding RNA genes." ;
     dcterms:identifier "genecarna" ;
-    dcterms:isReferencedBy <doi:10.1016/j.jmb.2021.166913> ;
+    dcterms:isReferencedBy <doi:10.1016/j.jmb.2021.166913>,
+        <doi:10.3390/biomedicines12061305> ;
     dcterms:license <https://www.lifemapsc.com/genecards-suite-terms-of-use/> ;
-    dcterms:modified "2026-11-24T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:genecarna.portal ;
     schema1:name "GeneCaRNA" ;
@@ -11951,7 +11966,8 @@ kgr:genehancer a schema1:Aggregator ;
     dcterms:license <https://www.lifemapsc.com/genecards-suite-terms-of-use/> ;
     dcterms:modified "2026-11-24T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
-    schema1:hasPart kgr:genehancer.portal ;
+    schema1:hasPart kgr:genecarna.portal,
+        kgr:genehancer.portal ;
     schema1:identifier "RRID:SCR_023953" ;
     schema1:name "GeneHancer" ;
     skos:inScheme "gene regulation",
@@ -15030,8 +15046,8 @@ kgr:humancyc a schema1:DataSource ;
     dcterms:description "HumanCyc is an encyclopedic reference on human metabolic pathways, the human genome, and human metabolites. It is a Pathway/Genome Database (PGDB) within the BioCyc collection maintained by SRI International, computationally predicting the metabolic network of Homo sapiens and integrating genes, enzymes, reactions, compounds, and pathways with tools for omics analysis." ;
     dcterms:identifier "humancyc" ;
     dcterms:isReferencedBy <https://doi.org/10.1186/gb-2004-6-1-r2> ;
-    dcterms:license <https://biocyc.org/subscriptions/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:license <https://biocyc.org/Product-summary.shtml> ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:enrichr.libraries,
         kgr:genecards.web.interface,
@@ -15044,7 +15060,7 @@ kgr:humancyc a schema1:DataSource ;
         kgr:pathwaycommons.txt ;
     schema1:identifier "RRID:SCR_007050" ;
     schema1:name "HumanCyc" ;
-    skos:altLabel "HumanCyc" ;
+    skos:altLabel "Encyclopedia of Human Genes and Metabolism" ;
     skos:inScheme "chemistry and biochemistry",
         "genomics",
         "metabolism",
@@ -17076,7 +17092,7 @@ kgr:kg-monarch a schema1:KnowledgeGraph ;
     dcterms:description "The Monarch Initiative is an international consortium that leads key global standards and semantic data integration technologies. To maximize utility and impact, the Monarch platform is composed of multiple open-source, open-access components." ;
     dcterms:identifier "kg-monarch" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-16T23:36:47+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-17T16:22:52+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cpathkg.code,
         kgr:epigraphdb.graph,
         kgr:genecards.web.interface,
@@ -18042,6 +18058,7 @@ kgr:malacards a schema1:Aggregator ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:genecards.disease.associations,
         kgr:genecards.web.interface,
+        kgr:genecarna.portal,
         kgr:malacards.archive,
         kgr:malacards.categories,
         kgr:malacards.portal,
@@ -26125,16 +26142,20 @@ kgr:phosphat a schema1:DataSource ;
     dcterms:created "2026-06-02T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "PhosPhAt is the Arabidopsis Protein Phosphorylation Site Database, collecting experimentally identified Arabidopsis phosphorylation sites, peptide annotations, kinase-target relationships, and plant-specific phosphorylation-site prediction tools." ;
     dcterms:identifier "phosphat" ;
-    dcterms:isReferencedBy <doi:10.1093/nar/gkm812>,
+    dcterms:isReferencedBy <doi:10.1007/978-1-0716-1625-3_14>,
+        <doi:10.1093/nar/gkm812>,
         <doi:10.1093/nar/gkp810>,
         <doi:10.1093/nar/gks1081> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:3702> ;
     schema1:hasPart kgr:iptmnet.ptm,
         kgr:phosphat.experimental-sites,
+        kgr:phosphat.hotspot-scores,
+        kgr:phosphat.hotspots,
         kgr:phosphat.portal,
         kgr:phosphat.predictor,
-        kgr:phosphat.protein-motif ;
+        kgr:phosphat.protein-motif,
+        kgr:plant-ptm-viewer.downloads ;
     schema1:identifier "RRID:SCR_003332" ;
     schema1:name "PhosPhAt" ;
     skos:altLabel "Arabidopsis Protein Phosphorylation Site Database" ;
@@ -26481,6 +26502,36 @@ kgr:planp a schema1:Ontology ;
     skos:inScheme "phenotype" ;
     adms:status "Active" ;
     foaf:homepage <https://github.com/obophenotype/planarian-phenotype-ontology> .
+
+kgr:plant-ptm-viewer a schema1:DataSource ;
+    rdfs:label "Plant PTM Viewer" ;
+    dcterms:created "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "Plant PTM Viewer is a database of plant protein post-translational modifications (PTMs) collected from published studies. It covers eight plant and algal species and more than 30 modification types, with tools to search proteins and sequence motifs, compare modified sites across species, and analyze protein lists." ;
+    dcterms:identifier "plant-ptm-viewer" ;
+    dcterms:isReferencedBy <doi:10.1093/jxb/erae270>,
+        <doi:10.1111/tpj.14345> ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:about <NCBITaxon:3055>,
+        <NCBITaxon:3218>,
+        <NCBITaxon:3702>,
+        <NCBITaxon:3847>,
+        <NCBITaxon:4081>,
+        <NCBITaxon:4530>,
+        <NCBITaxon:4565>,
+        <NCBITaxon:4577> ;
+    schema1:hasPart kgr:plant-ptm-viewer.arabidopsis,
+        kgr:plant-ptm-viewer.downloads,
+        kgr:plant-ptm-viewer.phosphorylation,
+        kgr:plant-ptm-viewer.portal ;
+    schema1:name "Plant PTM Viewer" ;
+    skos:altLabel "PTM Viewer" ;
+    skos:inScheme "agriculture",
+        "organisms",
+        "plants",
+        "post-translational modification",
+        "proteomics" ;
+    adms:status "Active" ;
+    foaf:homepage <https://www.psb.ugent.be/webtools/ptm-viewer/> .
 
 kgr:plant-reactome a schema1:DataSource ;
     rdfs:label "Plant Reactome" ;
@@ -28670,9 +28721,12 @@ kgr:remap a schema1:DataSource ;
     dcterms:created "2026-05-21T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "ReMap is a curated regulatory genomics resource that integrates public DNA-binding sequencing experiments to produce high-quality catalogs of transcriptional regulator binding regions across human, mouse, Drosophila, and Arabidopsis." ;
     dcterms:identifier "remap" ;
-    dcterms:isReferencedBy <https://doi.org/10.1093/nar/gkab996> ;
+    dcterms:isReferencedBy <doi:10.1093/nar/gku1280>,
+        <doi:10.1093/nar/gkx1092>,
+        <doi:10.1093/nar/gkz945>,
+        <https://doi.org/10.1093/nar/gkab996> ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:10090>,
         <NCBITaxon:3702>,
         <NCBITaxon:7227>,
@@ -28682,8 +28736,21 @@ kgr:remap a schema1:DataSource ;
         kgr:chea.libraries,
         kgr:dorothea.graph,
         kgr:remap.api,
+        kgr:remap.dm6.all,
+        kgr:remap.dm6.crm,
+        kgr:remap.dm6.nr,
         kgr:remap.downloads,
+        kgr:remap.enrich,
+        kgr:remap.hg38.all,
+        kgr:remap.hg38.crm,
+        kgr:remap.hg38.nr,
+        kgr:remap.mm10.all,
+        kgr:remap.mm10.crm,
+        kgr:remap.mm10.nr,
         kgr:remap.portal,
+        kgr:remap.tair10.all,
+        kgr:remap.tair10.crm,
+        kgr:remap.tair10.nr,
         kgr:tflink.binding-sites.human,
         kgr:tflink.binding-sites.human.fasta,
         kgr:tflink.binding-sites.human.gff3,
@@ -28698,6 +28765,8 @@ kgr:remap a schema1:DataSource ;
         kgr:tflink.interactions.yeast,
         kgr:tflink.interactions.zebrafish ;
     schema1:name "ReMap" ;
+    doap:repository <https://github.com/remap-cisreg/remap-pipeline> ;
+    skos:altLabel "ReMap 2022" ;
     skos:inScheme "gene regulation",
         "genomics",
         "systems biology" ;
@@ -29797,22 +29866,26 @@ kgr:semantic-scholar a schema1:DataSource ;
 kgr:semapv a schema1:Ontology ;
     rdfs:label "Semantic Mapping Vocabulary" ;
     dcterms:created "2025-12-03T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "The Semantic Mapping Vocabulary (SEMAPV) is a vocabulary for describing the processes, entities, and agents involved in the curation of semantic mappings between ontologies and terminologies. SEMAPV is developed in conjunction with the Simple Standard for Sharing Ontology Mappings (SSSOM), providing detailed vocabulary to describe different kinds of matching processes (lexical, logical, etc.) as well as pre- and post-processing techniques employed in mapping workflows." ;
+    dcterms:description "The Semantic Mapping Vocabulary (SEMAPV) is a vocabulary for describing the processes, entities, and agents involved in the curation of semantic mappings between ontologies and terminologies. SEMAPV is developed in conjunction with the Simple Standard for Sharing Ontological Mappings (SSSOM), providing detailed vocabulary to describe different kinds of matching processes (lexical, logical, etc.) as well as pre- and post-processing techniques employed in mapping workflows." ;
     dcterms:identifier "semapv" ;
     dcterms:isReferencedBy <doi:10.5281/zenodo.7672104> ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:efo.obo,
         kgr:efo.owl,
+        kgr:semapv.context,
         kgr:semapv.docs,
         kgr:semapv.owl,
         kgr:semapv.properties.tsv,
-        kgr:semapv.terms.tsv ;
+        kgr:semapv.terms.tsv,
+        kgr:sssom.schema ;
     schema1:name "Semantic Mapping Vocabulary" ;
     doap:repository <https://github.com/mapping-commons/semantic-mapping-vocabulary> ;
     rdfs:seeAlso <https://semantic.farm/registry/semapv> ;
     skos:altLabel "SEMAPV" ;
-    skos:inScheme "general" ;
+    skos:inScheme "general",
+        "information technology",
+        "metadata" ;
     adms:status "Active" ;
     foaf:homepage <https://mapping-commons.github.io/semantic-mapping-vocabulary/> .
 
@@ -31225,6 +31298,32 @@ kgr:srpdb a schema1:DataSource ;
     adms:status "Active" ;
     foaf:homepage <https://rth.dk/resources/rnp/SRPDB/> .
 
+kgr:sssom a schema1:DataModel ;
+    rdfs:label "Simple Standard for Sharing Ontological Mappings" ;
+    dcterms:created "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "The Simple Standard for Sharing Ontological Mappings (SSSOM) is a data model and exchange format for mappings between entities in ontologies, terminologies, and databases. It defines a tab-separated format, a set of metadata elements for the provenance and justification of each mapping, and a standard translation to OWL." ;
+    dcterms:hasVersion "1.0.0" ;
+    dcterms:identifier "sssom" ;
+    dcterms:isReferencedBy <doi:10.1093/database/baac035> ;
+    dcterms:license <https://opensource.org/licenses/BSD-3-Clause> ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:sssom.context,
+        kgr:sssom.docs,
+        kgr:sssom.jsonschema,
+        kgr:sssom.owl,
+        kgr:sssom.schema,
+        kgr:sssom.shacl,
+        kgr:sssom.sssom-py ;
+    schema1:name "Simple Standard for Sharing Ontological Mappings" ;
+    doap:repository <https://github.com/mapping-commons/sssom> ;
+    rdfs:seeAlso <https://semantic.farm/registry/sssom> ;
+    skos:altLabel "SSSOM" ;
+    skos:inScheme "general",
+        "information technology",
+        "metadata" ;
+    adms:status "Active" ;
+    foaf:homepage <https://mapping-commons.github.io/sssom/> .
+
 kgr:ssurgo a schema1:DataSource ;
     rdfs:label "Soil Survey Geographic Database (SSURGO)" ;
     dcterms:created "2026-06-18T00:00:00+00:00"^^xsd:dateTime ;
@@ -31689,22 +31788,25 @@ kgr:swo a schema1:Ontology ;
 kgr:symp a schema1:Ontology ;
     rdfs:label "Symptom Ontology" ;
     dcterms:created "2025-09-29T00:00:00+00:00"^^xsd:dateTime ;
-    dcterms:description "An ontology of disease symptoms, with symptoms encompasing perceived changes in function, sensations or appearance reported by a patient indicative of a disease." ;
+    dcterms:description "The Symptom Ontology (SYMP) is an ontology of disease symptoms, where a symptom is a perceived change in function, sensation or appearance reported by a patient indicative of a disease. It also covers signs, the objective observations of an illness, since the same term may be both a sign and a symptom." ;
     dcterms:identifier "symp" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/19850722>,
         <https://www.ncbi.nlm.nih.gov/pubmed/34755882> ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:scdo.obo,
         kgr:scdo.owl,
+        kgr:symp.json,
         kgr:symp.kg-bioportal,
         kgr:symp.obo,
         kgr:symp.owl ;
-    schema1:identifier "symp" ;
+    schema1:identifier "RRID:SCR_010388",
+        "symp" ;
     schema1:name "Symptom Ontology" ;
     doap:repository <https://github.com/DiseaseOntology/SymptomOntology> ;
     rdfs:seeAlso <https://semantic.farm/registry/symp> ;
+    skos:altLabel "SYMP" ;
     skos:inScheme "biomedical",
         "clinical" ;
     adms:status "Active" ;
@@ -33239,9 +33341,11 @@ kgr:ucsc a schema1:DataSource ;
     dcterms:created "2026-06-17T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "The UCSC Genome Browser is a web-based tool and data resource providing access to reference genome assemblies and an extensive collection of aligned annotation tracks for human and many other organisms. It supports interactive visualization, bulk data download, and programmatic access to genomic annotations." ;
     dcterms:identifier "ucsc" ;
-    dcterms:isReferencedBy <https://doi.org/10.1101/gr.229102> ;
-    dcterms:license <https://genome.ucsc.edu/license/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:isReferencedBy <doi:10.1093/nar/gkaf1250>,
+        <doi:10.1186/s13059-023-03057-x>,
+        <https://doi.org/10.1101/gr.229102> ;
+    dcterms:license <https://genome.ucsc.edu/conditions.html> ;
+    dcterms:modified "2026-12-16T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cadd.snvs.grch37,
         kgr:cadd.snvs.grch38,
         kgr:dbnsfp.academic,
@@ -33258,9 +33362,14 @@ kgr:ucsc a schema1:DataSource ;
         kgr:ucsc.api,
         kgr:ucsc.browser,
         kgr:ucsc.downloads,
+        kgr:ucsc.genark,
+        kgr:ucsc.genark-list,
+        kgr:ucsc.liftover,
+        kgr:ucsc.mysql,
         kgr:ucsc.tablebrowser ;
     schema1:identifier "RRID:SCR_005780" ;
     schema1:name "UCSC Genome Browser" ;
+    doap:repository <https://github.com/ucscGenomeBrowser/kent> ;
     rdfs:seeAlso <https://semantic.farm/registry/ucsc> ;
     skos:inScheme "genomics" ;
     adms:status "Active" ;
@@ -33678,12 +33787,14 @@ kgr:uniprot a schema1:DataSource ;
         kgr:pharos.portal,
         kgr:pharos.tcrd.download,
         kgr:pheknowlator.graph,
+        kgr:phosphat.portal,
         kgr:phosphoelm.dataset,
         kgr:pir.idmapping,
         kgr:pir.peptide-match,
         kgr:pir.reference-proteomes,
         kgr:pistoia-pgo.core_concepts_csv,
         kgr:pistoia-pgo.core_concepts_xlsx,
+        kgr:plant-ptm-viewer.downloads,
         kgr:pombase.genes-products,
         kgr:pombase.to-uniprot,
         kgr:preppi.download,
@@ -33865,6 +33976,7 @@ kgr:us-census a schema1:DataSource ;
     dcterms:license "U.S. Government Work (public domain)" ;
     dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cancer-registry-kg.cdi,
+        kgr:cdc-svi.data,
         kgr:geoconnex.graph,
         kgr:knowwheregraph.graph,
         kgr:nikg.graph,
@@ -37168,10 +37280,15 @@ kgr:cdc-places.portal a schema1:GraphicalInterface ;
     dcterms:description "CDC PLACES portal providing interactive maps, data visualizations, and access to model-based small-area estimates of health measures for US counties, places, census tracts, and ZIP Code Tabulation Areas." ;
     schema1:url <https://www.cdc.gov/places/> .
 
-kgr:cdc-svi.data a schema1:Product ;
-    rdfs:label "SVI Data and Documentation Download" ;
-    dcterms:description "Download page for SVI datasets and documentation, providing census-tract and county social vulnerability data (CSV and geospatial formats) for multiple years including 2000, 2010, 2014, 2016, 2018, 2020, and 2022." ;
-    schema1:url <https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html> .
+kgr:cdc-svi.arcgis a schema1:ProgrammingInterface ;
+    rdfs:label "SVI ArcGIS REST Services" ;
+    dcterms:description "ArcGIS REST map and feature services for querying SVI layers, including the 2022 layers for U.S. counties and tracts and for Puerto Rico." ;
+    schema1:url <https://onemap.cdc.gov/onemapservices/rest/services/SVI> .
+
+kgr:cdc-svi.documentation a schema1:DocumentationProduct ;
+    rdfs:label "SVI 2022 Documentation" ;
+    dcterms:description "Methods and data dictionary for the 2022 SVI, which uses 2018-2022 five-year American Community Survey data." ;
+    schema1:url <https://www.atsdr.cdc.gov/place-health/media/pdfs/2024/10/SVI2022Documentation.pdf> .
 
 kgr:cdc-svi.map a schema1:GraphicalInterface ;
     rdfs:label "SVI Interactive Map" ;
@@ -37691,14 +37808,29 @@ kgr:chiro.kg-bioportal a schema1:GraphProduct ;
     dcterms:description "KGX TSV transform of CHEBI Integrated Role Ontology (CHIRO), produced by KG-Bioportal from the BioPortal submission. The archive contains CHIRO_nodes.tsv and CHIRO_edges.tsv." ;
     schema1:url <https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/CHIRO.tar.gz> .
 
+kgr:chmo.base.owl a schema1:OntologyProduct ;
+    rdfs:label "CHMO base OWL" ;
+    dcterms:description "Base release of the Chemical Methods Ontology in OWL format, holding only the axioms that belong to CHMO." ;
+    schema1:url <http://purl.obolibrary.org/obo/chmo/chmo-base.owl> .
+
+kgr:chmo.json a schema1:OntologyProduct ;
+    rdfs:label "CHMO JSON" ;
+    dcterms:description "Chemical Methods Ontology in OBO Graphs JSON format, with imported terms merged in." ;
+    schema1:url <http://purl.obolibrary.org/obo/chmo.json> .
+
 kgr:chmo.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "CHMO KGX graph (KG-Bioportal)" ;
     dcterms:description "KGX TSV transform of Chemical Methods Ontology (CHMO), produced by KG-Bioportal from the BioPortal submission. The archive contains CHMO_nodes.tsv and CHMO_edges.tsv." ;
     schema1:url <https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/CHMO.tar.gz> .
 
+kgr:chmo.obo a schema1:OntologyProduct ;
+    rdfs:label "CHMO OBO" ;
+    dcterms:description "Chemical Methods Ontology in OBO format, with imported terms merged in." ;
+    schema1:url <http://purl.obolibrary.org/obo/chmo.obo> .
+
 kgr:chmo.owl a schema1:OntologyProduct ;
-    rdfs:label "chmo.owl" ;
-    dcterms:description "Chemical Methods Ontology in OWL format" ;
+    rdfs:label "CHMO OWL" ;
+    dcterms:description "Chemical Methods Ontology in OWL format, with imported terms merged in." ;
     schema1:url <http://purl.obolibrary.org/obo/chmo.owl> .
 
 kgr:chr.kg-bioportal a schema1:GraphProduct ;
@@ -40283,14 +40415,14 @@ kgr:envthes.xlsx a schema1:Product ;
     schema1:url <https://raw.githubusercontent.com/LTER-Europe/EnvThes/main/EnvThes.xlsx> .
 
 kgr:eo.obo a schema1:OntologyProduct ;
-    rdfs:label "eo.obo" ;
-    dcterms:description "Plant Environment Ontology in OBO format" ;
-    schema1:url <http://purl.obolibrary.org/obo/eo.obo> .
+    rdfs:label "EO OBO (archived)" ;
+    dcterms:description "Archived copy of the Plant Environment Ontology in OBO format, from the last OBO edit committed before the move to PECO (2017-08-31). It is slightly newer than the archived OWL file. The original OBO PURL no longer resolves." ;
+    schema1:url <https://raw.githubusercontent.com/Planteome/plant-experimental-conditions-ontology/8a25de6c702f8b199b108874f72dc074d81b272f/plant-environment-ontology.obo> .
 
 kgr:eo.owl a schema1:OntologyProduct ;
-    rdfs:label "eo.owl" ;
-    dcterms:description "Plant Environment Ontology in OWL format" ;
-    schema1:url <http://purl.obolibrary.org/obo/eo.owl> .
+    rdfs:label "EO OWL (archived)" ;
+    dcterms:description "Archived copy of the Plant Environment Ontology in OWL format, from the last OWL file committed before the move to PECO (2017-06-06). The original OBO PURL no longer resolves." ;
+    schema1:url <https://raw.githubusercontent.com/Planteome/plant-experimental-conditions-ontology/5216fb0be03b6e578aaae7e3d84b95df99166ccd/plant-environment-ontology.obo.owl> .
 
 kgr:eol-traitbank.api a schema1:ProgrammingInterface ;
     rdfs:label "EOL API" ;
@@ -49443,10 +49575,15 @@ kgr:phosphat.experimental-sites a schema1:Product ;
     dcterms:description "Bulk CSV dataset of experimentally identified Arabidopsis phosphorylation sites from PhosPhAt 4.0." ;
     schema1:url <https://phosphat.uni-hohenheim.de/Phosphat_20221017.csv> .
 
-kgr:phosphat.portal a schema1:GraphicalInterface ;
-    rdfs:label "PhosPhAt Web Portal" ;
-    dcterms:description "PhosPhAt 4.0 web portal for searching Arabidopsis phosphorylation sites, kinase-target relationships, phosphopeptide records, mass spectra, and plant-specific phosphorylation-site predictions." ;
-    schema1:url <https://phosphat.uni-hohenheim.de/> .
+kgr:phosphat.hotspot-scores a schema1:Product ;
+    rdfs:label "PhosPhAt Hotspot Prediction Scores" ;
+    dcterms:description "Tab-delimited hotspot prediction scores for all 12,866,960 sequence windows in the Arabidopsis proteome, dated 2012-07-04." ;
+    schema1:url <https://phosphat.uni-hohenheim.de/hotspots/2012-07-04-precision-proteom-predicted-on-007.tab> .
+
+kgr:phosphat.hotspots a schema1:Product ;
+    rdfs:label "PhosPhAt Phosphorylation Hotspots" ;
+    dcterms:description "Download page for phosphorylation hotspots in the Arabidopsis proteome, with experimentally determined hotspots, training and test sets, and predicted hotspots." ;
+    schema1:url <https://phosphat.uni-hohenheim.de/hotspots.html> .
 
 kgr:phosphat.predictor a schema1:ProcessProduct ;
     rdfs:label "PhosPhAt Phosphorylation Site Predictor" ;
@@ -49662,6 +49799,21 @@ kgr:planp.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "PLANP KGX graph (KG-Bioportal)" ;
     dcterms:description "KGX TSV transform of Planarian Phenotype Ontology (PLANP), produced by KG-Bioportal from the BioPortal submission. The archive contains PLANP_nodes.tsv and PLANP_edges.tsv." ;
     schema1:url <https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/PLANP.tar.gz> .
+
+kgr:plant-ptm-viewer.arabidopsis a schema1:Product ;
+    rdfs:label "Plant PTM Viewer Arabidopsis Proteins" ;
+    dcterms:description "Arabidopsis thaliana proteins, each with the number and types of PTMs recorded. File dated 2023-07-17." ;
+    schema1:url <https://www.psb.ugent.be/webtools/ptm-viewer/downloads/species/ath_allPTM.csv> .
+
+kgr:plant-ptm-viewer.phosphorylation a schema1:Product ;
+    rdfs:label "Plant PTM Viewer Phosphorylation Sites" ;
+    dcterms:description "Phosphorylation sites for all species, with protein, position, modified residue, source experiment, and peptide sequence. File dated 2023-07-17." ;
+    schema1:url <https://www.psb.ugent.be/webtools/ptm-viewer/downloads/type/ph_allSPECIES.csv> .
+
+kgr:plant-ptm-viewer.portal a schema1:GraphicalInterface ;
+    rdfs:label "Plant PTM Viewer Web Portal" ;
+    dcterms:description "Web interface for searching proteins, PTM types, and sequence motifs, comparing PTM sites across species with PTM BLAST, and testing protein lists for PTM enrichment." ;
+    schema1:url <https://www.psb.ugent.be/webtools/ptm-viewer/> .
 
 kgr:plant-reactome.api a schema1:ProgrammingInterface ;
     rdfs:label "Plant Reactome REST API" ;
@@ -50541,15 +50693,75 @@ kgr:remap.api a schema1:ProgrammingInterface ;
     dcterms:description "ReMap REST interface for programmatic access to search, annotation, and regulatory region endpoints." ;
     schema1:url <https://remap.univ-amu.fr/rest_page> .
 
-kgr:remap.downloads a schema1:Product ;
-    rdfs:label "ReMap Downloads" ;
-    dcterms:description "ReMap download page for binding region catalogs, track hubs, and associated release files." ;
-    schema1:url <https://remap.univ-amu.fr/download_page> .
+kgr:remap.dm6.all a schema1:Product ;
+    rdfs:label "ReMap 2022 All Peaks (dm6)" ;
+    dcterms:description "All transcriptional regulator binding peaks for Drosophila melanogaster on the dm6 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/dm6/MACS2/remap2022_all_macs2_dm6_v1_0.bed.gz> .
+
+kgr:remap.dm6.crm a schema1:Product ;
+    rdfs:label "ReMap 2022 CRMs (dm6)" ;
+    dcterms:description "Cis-regulatory modules (CRMs), regions bound by several transcriptional regulators, for Drosophila melanogaster on the dm6 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/dm6/MACS2/remap2022_crm_macs2_dm6_v1_0.bed.gz> .
+
+kgr:remap.dm6.nr a schema1:Product ;
+    rdfs:label "ReMap 2022 Merged Peaks (dm6)" ;
+    dcterms:description "Merged, non-redundant transcriptional regulator binding peaks for Drosophila melanogaster on the dm6 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/dm6/MACS2/remap2022_nr_macs2_dm6_v1_0.bed.gz> .
+
+kgr:remap.enrich a schema1:ProcessProduct ;
+    rdfs:label "ReMapEnrich" ;
+    dcterms:description "R package for testing genomic regions for enrichment of ReMap transcriptional regulator binding peaks." ;
+    schema1:url <https://github.com/remap-cisreg/ReMapEnrich> .
+
+kgr:remap.hg38.all a schema1:Product ;
+    rdfs:label "ReMap 2022 All Peaks (hg38)" ;
+    dcterms:description "All transcriptional regulator binding peaks for human on the hg38 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/hg38/MACS2/remap2022_all_macs2_hg38_v1_0.bed.gz> .
+
+kgr:remap.hg38.crm a schema1:Product ;
+    rdfs:label "ReMap 2022 CRMs (hg38)" ;
+    dcterms:description "Cis-regulatory modules (CRMs), regions bound by several transcriptional regulators, for human on the hg38 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/hg38/MACS2/remap2022_crm_macs2_hg38_v1_0.bed.gz> .
+
+kgr:remap.hg38.nr a schema1:Product ;
+    rdfs:label "ReMap 2022 Merged Peaks (hg38)" ;
+    dcterms:description "Merged, non-redundant transcriptional regulator binding peaks for human on the hg38 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/hg38/MACS2/remap2022_nr_macs2_hg38_v1_0.bed.gz> .
+
+kgr:remap.mm10.all a schema1:Product ;
+    rdfs:label "ReMap 2022 All Peaks (mm10)" ;
+    dcterms:description "All transcriptional regulator binding peaks for mouse on the mm10 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/mm10/MACS2/remap2022_all_macs2_mm10_v1_0.bed.gz> .
+
+kgr:remap.mm10.crm a schema1:Product ;
+    rdfs:label "ReMap 2022 CRMs (mm10)" ;
+    dcterms:description "Cis-regulatory modules (CRMs), regions bound by several transcriptional regulators, for mouse on the mm10 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/mm10/MACS2/remap2022_crm_macs2_mm10_v1_0.bed.gz> .
+
+kgr:remap.mm10.nr a schema1:Product ;
+    rdfs:label "ReMap 2022 Merged Peaks (mm10)" ;
+    dcterms:description "Merged, non-redundant transcriptional regulator binding peaks for mouse on the mm10 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/mm10/MACS2/remap2022_nr_macs2_mm10_v1_0.bed.gz> .
 
 kgr:remap.portal a schema1:GraphicalInterface ;
     rdfs:label "ReMap Portal" ;
     dcterms:description "Main ReMap portal for searching transcriptional regulators, tissues, and DNA-binding datasets." ;
     schema1:url <https://remap.univ-amu.fr/> .
+
+kgr:remap.tair10.all a schema1:Product ;
+    rdfs:label "ReMap 2022 All Peaks (TAIR10)" ;
+    dcterms:description "All transcriptional regulator binding peaks for Arabidopsis thaliana on the TAIR10 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/tair10/tf/MACS2/remap2022_all_macs2_TAIR10_v1_0.bed.gz> .
+
+kgr:remap.tair10.crm a schema1:Product ;
+    rdfs:label "ReMap 2022 CRMs (TAIR10)" ;
+    dcterms:description "Cis-regulatory modules (CRMs), regions bound by several transcriptional regulators, for Arabidopsis thaliana on the TAIR10 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/tair10/tf/MACS2/remap2022_crm_macs2_TAIR10_v1_0.bed.gz> .
+
+kgr:remap.tair10.nr a schema1:Product ;
+    rdfs:label "ReMap 2022 Merged Peaks (TAIR10)" ;
+    dcterms:description "Merged, non-redundant transcriptional regulator binding peaks for Arabidopsis thaliana on the TAIR10 assembly, in BED format, from ReMap 2022." ;
+    schema1:url <https://remap.univ-amu.fr/storage/remap2022/tair10/tf/MACS2/remap2022_nr_macs2_TAIR10_v1_0.bed.gz> .
 
 kgr:renci a "Organization" ;
     rdfs:label "RENCI (Renaissance Computing Institute)" .
@@ -51130,6 +51342,11 @@ kgr:semantic-scholar.website a schema1:GraphicalInterface ;
     rdfs:label "Semantic Scholar Search" ;
     dcterms:description "Web interface for searching and browsing the Semantic Scholar corpus of papers, authors, and citations." ;
     schema1:url <https://www.semanticscholar.org/> .
+
+kgr:semapv.context a schema1:Product ;
+    rdfs:label "SEMAPV JSON-LD Context" ;
+    dcterms:description "JSON-LD context giving the prefixes used by SEMAPV." ;
+    schema1:url <https://raw.githubusercontent.com/mapping-commons/semantic-mapping-vocabulary/main/context.jsonld> .
 
 kgr:semapv.docs a schema1:DocumentationProduct ;
     rdfs:label "SEMAPV Documentation" ;
@@ -52155,6 +52372,36 @@ kgr:srpdb.structures a schema1:GraphicalInterface ;
     dcterms:description "Gallery of SRP structures from experimental determinations" ;
     schema1:url <https://rth.dk/resources/rnp/SRPDB/srpstructures.html> .
 
+kgr:sssom.context a schema1:DataModelProduct ;
+    rdfs:label "SSSOM JSON-LD Context" ;
+    dcterms:description "JSON-LD context for SSSOM, release 1.0.0." ;
+    schema1:url <https://raw.githubusercontent.com/mapping-commons/sssom/v1.0.0/project/jsonld/sssom_schema.context.jsonld> .
+
+kgr:sssom.docs a schema1:DocumentationProduct ;
+    rdfs:label "SSSOM Documentation" ;
+    dcterms:description "SSSOM specification and user documentation, with a 1.0 version and a development version." ;
+    schema1:url <https://mapping-commons.github.io/sssom/> .
+
+kgr:sssom.jsonschema a schema1:DataModelProduct ;
+    rdfs:label "SSSOM JSON Schema" ;
+    dcterms:description "SSSOM data model as a JSON Schema, release 1.0.0." ;
+    schema1:url <https://raw.githubusercontent.com/mapping-commons/sssom/v1.0.0/project/jsonschema/sssom_schema.schema.json> .
+
+kgr:sssom.owl a schema1:DataModelProduct ;
+    rdfs:label "SSSOM OWL Schema" ;
+    dcterms:description "SSSOM data model in OWL (Turtle), release 1.0.0." ;
+    schema1:url <https://raw.githubusercontent.com/mapping-commons/sssom/v1.0.0/project/owl/sssom_schema.owl.ttl> .
+
+kgr:sssom.shacl a schema1:DataModelProduct ;
+    rdfs:label "SSSOM SHACL Shapes" ;
+    dcterms:description "SHACL shapes for validating SSSOM data, release 1.0.0." ;
+    schema1:url <https://raw.githubusercontent.com/mapping-commons/sssom/v1.0.0/project/shacl/sssom_schema.shacl.ttl> .
+
+kgr:sssom.sssom-py a schema1:ProcessProduct ;
+    rdfs:label "sssom-py" ;
+    dcterms:description "Python library and command-line toolkit for reading, validating, converting, and merging SSSOM mapping files." ;
+    schema1:url <https://pypi.org/project/sssom/> .
+
 kgr:ssurgo.download a schema1:Product ;
     rdfs:label "NRCS Soils Data Download Portal" ;
     dcterms:description "Official NRCS Box-hosted distribution portal for downloading SSURGO soil survey spatial and tabular data by survey area." ;
@@ -52418,18 +52665,23 @@ kgr:swo.owl a schema1:OntologyProduct ;
     dcterms:description "Software ontology in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/swo.owl> .
 
+kgr:symp.json a schema1:OntologyProduct ;
+    rdfs:label "SYMP JSON" ;
+    dcterms:description "Symptom Ontology in OBO Graphs JSON format" ;
+    schema1:url <http://purl.obolibrary.org/obo/symp.json> .
+
 kgr:symp.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "SYMP KGX graph (KG-Bioportal)" ;
     dcterms:description "KGX TSV transform of Symptom Ontology (SYMP), produced by KG-Bioportal from the BioPortal submission. The archive contains SYMP_nodes.tsv and SYMP_edges.tsv." ;
     schema1:url <https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/SYMP.tar.gz> .
 
 kgr:symp.obo a schema1:OntologyProduct ;
-    rdfs:label "symp.obo" ;
+    rdfs:label "SYMP OBO" ;
     dcterms:description "Symptom Ontology in OBO format" ;
     schema1:url <http://purl.obolibrary.org/obo/symp.obo> .
 
 kgr:symp.owl a schema1:OntologyProduct ;
-    rdfs:label "symp.owl" ;
+    rdfs:label "SYMP OWL" ;
     dcterms:description "Symptom Ontology in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/symp.owl> .
 
@@ -53179,6 +53431,26 @@ kgr:ucsc.downloads a schema1:Product ;
     rdfs:label "UCSC Genome Browser Downloads" ;
     dcterms:description "Bulk downloads of genome assemblies and annotation tracks." ;
     schema1:url <https://hgdownload.soe.ucsc.edu/downloads.html> .
+
+kgr:ucsc.genark a schema1:Product ;
+    rdfs:label "GenArk Genome Archive" ;
+    dcterms:description "Genome assembly hubs for NCBI GenBank and RefSeq assemblies, browsable and downloadable by clade. The index listed 55,572 assembly hubs on 2026-12-16." ;
+    schema1:url <https://hgdownload.soe.ucsc.edu/hubs/> .
+
+kgr:ucsc.genark-list a schema1:Product ;
+    rdfs:label "GenArk Assembly Hub List" ;
+    dcterms:description "Text list of all GenArk genome assembly hubs." ;
+    schema1:url <https://hgdownload.soe.ucsc.edu/hubs/UCSC_GI.assemblyHubList.txt> .
+
+kgr:ucsc.liftover a schema1:GraphicalInterface ;
+    rdfs:label "UCSC LiftOver" ;
+    dcterms:description "Web tool for converting genome coordinates and annotations between assemblies." ;
+    schema1:url <https://genome.ucsc.edu/cgi-bin/hgLiftOver> .
+
+kgr:ucsc.mysql a schema1:ProgrammingInterface ;
+    rdfs:label "UCSC Public MySQL Server" ;
+    dcterms:description "Public MySQL server for querying the annotation databases. The product URL is the page with connection details." ;
+    schema1:url <https://genome.ucsc.edu/goldenPath/help/mysql.html> .
 
 kgr:ucsc.tablebrowser a schema1:GraphicalInterface ;
     rdfs:label "UCSC Table Browser" ;
@@ -54829,6 +55101,11 @@ kgr:cardiokg.data a schema1:Product ;
     dcterms:description "CardioKG supporting data tables for anatomy and cardiac magnetic resonance anatomy mappings. The GitHub repository is no longer available; these files are inside the archived Zenodo snapshot." ;
     schema1:url <https://doi.org/10.5281/zenodo.16025953> .
 
+kgr:cdc-svi.data a schema1:Product ;
+    rdfs:label "SVI Data and Documentation Download" ;
+    dcterms:description "Download page for SVI datasets and documentation, providing census-tract and county social vulnerability data as CSV and geodatabase files for 2000, 2010, 2014, 2016, 2018, 2020, and 2022. The 2022 release also covers ZIP Code Tabulation Areas." ;
+    schema1:url <https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html> .
+
 kgr:cebs.api a schema1:ProgrammingInterface ;
     rdfs:label "CEBS API" ;
     dcterms:description "Programmatic API access to CEBS data, documented by the CEBS API user help. Note that as of October 2026 the documented base URL (https://manticore.niehs.nih.gov/cebsapi/v1) and example requests returned HTTP 404." ;
@@ -55589,7 +55866,7 @@ kgr:human-proteome-map.raw-data a schema1:Product ;
 
 kgr:humancyc.downloads a schema1:Product ;
     rdfs:label "HumanCyc Data Downloads" ;
-    dcterms:description "Downloadable HumanCyc Pathway/Genome Database (PGDB) data, including pathways, reactions, enzymes, and compounds, available through the BioCyc download services." ;
+    dcterms:description "HumanCyc Pathway/Genome Database (PGDB) data files, including pathways, reactions, enzymes, and compounds, through the BioCyc download services. Access requires a paid BioCyc subscription." ;
     schema1:url <https://biocyc.org/download.shtml> .
 
 kgr:humancyc.portal a schema1:GraphicalInterface ;
@@ -57853,6 +58130,11 @@ kgr:phipo.owl a schema1:OntologyProduct ;
     dcterms:description "Pathogen Host Interaction Phenotype Ontology in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/phipo.owl> .
 
+kgr:phosphat.portal a schema1:GraphicalInterface ;
+    rdfs:label "PhosPhAt Web Portal" ;
+    dcterms:description "PhosPhAt 4.0 web portal for searching Arabidopsis phosphorylation sites, kinase-target relationships, phosphopeptide records, mass spectra, and plant-specific phosphorylation-site predictions. It includes some phosphorylation sites imported from UniProt." ;
+    schema1:url <https://phosphat.uni-hohenheim.de/> .
+
 kgr:phosphoelm.phosphoblast a schema1:ProcessProduct ;
     rdfs:label "Phospho.ELM PhosphoBLAST" ;
     dcterms:description "Phospho.ELM PhosphoBLAST search tool for comparing protein queries against the curated phosphorylated-peptide dataset." ;
@@ -58758,6 +59040,11 @@ kgr:spoke-genelab.tpf a schema1:ProgrammingInterface ;
     rdfs:label "SPOKE GeneLab TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for SPOKE GeneLab" ;
     schema1:url <https://apps.okn.us/ldf/spoke-genelab> .
+
+kgr:sssom.schema a schema1:DataModelProduct ;
+    rdfs:label "SSSOM LinkML Schema" ;
+    dcterms:description "SSSOM data model as a LinkML schema, release 1.0.0. Mapping justifications use terms from the Semantic Mapping Vocabulary (SEMAPV)." ;
+    schema1:url <https://raw.githubusercontent.com/mapping-commons/sssom/v1.0.0/src/sssom_schema/schema/sssom_schema.yaml> .
 
 kgr:startgeo.portal a schema1:GraphicalInterface ;
     rdfs:label "STARGEO Web Application" ;
@@ -59787,6 +60074,11 @@ kgr:plana.owl a schema1:OntologyProduct ;
     dcterms:description "planaria-ontology in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/plana.owl> .
 
+kgr:plant-ptm-viewer.downloads a schema1:Product ;
+    rdfs:label "Plant PTM Viewer Downloads" ;
+    dcterms:description "Download page with CSV files of all PTM data, as 8 files by species and 33 files by PTM type. The resources page names PhosPhAt and UniProtKB as sources of PTM sites and protein annotation." ;
+    schema1:url <https://www.psb.ugent.be/webtools/ptm-viewer/download.php> .
+
 kgr:plant-reactome.mappings a schema1:MappingProduct ;
     rdfs:label "Plant Reactome Identifier Mappings" ;
     dcterms:description "Tab-delimited identifier mapping file linking pathway identifiers with associated genes across plant species" ;
@@ -59856,6 +60148,11 @@ kgr:redu.dashboard a schema1:GraphicalInterface ;
     rdfs:label "Pan-ReDU Dashboard" ;
     dcterms:description "Pan-ReDU dashboard and file-selection interface for exploring daily updated public metabolomics metadata and selecting public data for GNPS reanalysis." ;
     schema1:url <https://redu.gnps2.org/selection/> .
+
+kgr:remap.downloads a schema1:Product ;
+    rdfs:label "ReMap Downloads" ;
+    dcterms:description "ReMap download page for binding region catalogs, track hubs, and associated release files, built from ChIP-seq, ChIP-exo and DAP-seq datasets in GEO and ENCODE. The 2015, 2018, 2020, and 2022 releases are available." ;
+    schema1:url <https://remap.univ-amu.fr/download_page> .
 
 kgr:repodb.full_dataset a schema1:Product ;
     rdfs:label "RepoDB Full Dataset" ;
@@ -61258,11 +61555,6 @@ kgr:genecards.disease.associations a schema1:Product ;
     dcterms:description "Disease association data integrated from OMIM, MalaCards, ClinVar, Orphanet, DisGeNET and other disease databases" ;
     schema1:url <https://www.genecards.org/> .
 
-kgr:genecarna.portal a schema1:GraphicalInterface ;
-    rdfs:label "GeneCaRNA in GeneCards" ;
-    dcterms:description "Human non-coding RNA gene pages in the GeneCards web interface." ;
-    schema1:url <https://www.genecards.org/> .
-
 kgr:genehancer.portal a schema1:GraphicalInterface ;
     rdfs:label "GeneHancer in GeneCards" ;
     dcterms:description "GeneHancer enhancers and gene associations, shown on GeneCards gene pages." ;
@@ -61815,6 +62107,11 @@ kgr:gencode.human.metadata.hgnc a schema1:MappingProduct ;
     rdfs:label "GENCODE Human HGNC Metadata" ;
     dcterms:description "Mapping of GENCODE human transcripts to HGNC approved gene symbols, from the Ensembl xref pipeline. Companion metadata files in the same release map transcripts to NCBI Gene (Entrez) IDs, RefSeq, UniProtKB/Swiss-Prot and TrEMBL, PDB, and PubMed IDs." ;
     schema1:url <https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_50/gencode.v50.metadata.HGNC.gz> .
+
+kgr:genecarna.portal a schema1:GraphicalInterface ;
+    rdfs:label "GeneCaRNA in GeneCards" ;
+    dcterms:description "Human non-coding RNA gene pages in the GeneCards web interface." ;
+    schema1:url <https://www.genecards.org/> .
 
 kgr:genemania.networks a schema1:GraphProduct ;
     rdfs:label "GeneMANIA Interaction Network Archive" ;

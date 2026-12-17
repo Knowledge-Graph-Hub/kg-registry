@@ -122,6 +122,8 @@ products:
   warnings:
   - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
     to URL'
+  - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
+    to URL'
 - category: Product
   description: Mapped modification sites on snRNA targets
   format: http
@@ -134,6 +136,8 @@ products:
   warnings:
   - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
     to URL'
+  - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
+    to URL'
 - category: Product
   description: Orthologous snoRNA relationships identified through target RNA conservation
   format: http
@@ -145,6 +149,8 @@ products:
   product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=ortho_table
   warnings:
   - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
+    to URL'
+  - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
     to URL'
 - category: DocumentationProduct
   description: About page with database description, methods, and citation information

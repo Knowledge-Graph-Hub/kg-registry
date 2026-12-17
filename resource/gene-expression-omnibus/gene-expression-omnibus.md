@@ -1908,6 +1908,9 @@ products:
     without response''))'
   - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
     to URL'
+  - 'File was not able to be retrieved when checked on 2026-12-17: Error connecting
+    to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+    without response''))'
 - category: Product
   compression: zip
   description: CellMarker 3.0 markers for human tissues, as a tab-delimited text file.

@@ -66,6 +66,8 @@ products:
     Host and ports are taken from the NODE help pages.
   - 'File was not able to be retrieved when checked on 2026-12-16: Error connecting
     to URL: No connection adapters were found for ''sftp://fms.biosino.org'''
+  - 'File was not able to be retrieved when checked on 2026-12-17: Error connecting
+    to URL: No connection adapters were found for ''sftp://fms.biosino.org'''
 - category: GraphicalInterface
   description: NODE statistics pages summarizing data volume, data flow, popular datasets
     and linked publications.

@@ -57,6 +57,8 @@ products:
     (index.php, statistics.php) is live (200).'
   - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
     to URL'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 500 error
+    when accessing file'
 - category: GraphProduct
   description: Current iPTMnet PTM record table with PTM type, source, UniProt protein,
     organism, site, enzyme, relation identifiers, and publication evidence.
