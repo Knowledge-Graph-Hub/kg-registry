@@ -19,7 +19,7 @@ domains:
 - microbiology
 homepage_url: http://microbialphenotypes.org
 id: omp
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-17T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -31,21 +31,23 @@ products:
   description: Ontology of Microbial Phenotypes in OWL format
   format: owl
   id: omp.owl
+  latest_version: '2024-03-25'
   name: omp.owl
   original_source:
   - relation_type: prov:hadPrimarySource
     source: omp
-  product_file_size: 222487
+  product_file_size: 4511122
   product_url: http://purl.obolibrary.org/obo/omp.owl
 - category: OntologyProduct
   description: Ontology of Microbial Phenotypes in OBO format
   format: obo
   id: omp.obo
+  latest_version: '2024-03-25'
   name: omp.obo
   original_source:
   - relation_type: prov:hadPrimarySource
     source: omp
-  product_file_size: 124064
+  product_file_size: 956565
   product_url: http://purl.obolibrary.org/obo/omp.obo
 - category: GraphProduct
   compression: targz
