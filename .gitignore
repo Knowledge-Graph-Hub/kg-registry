@@ -137,3 +137,6 @@ dmypy.json
 # DuckDB database files
 *.duckdb.wal
 registry/kg_registry.duckdb
+
+# Weekly curation agent scratch space
+.curation/

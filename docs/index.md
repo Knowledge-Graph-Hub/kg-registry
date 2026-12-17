@@ -18,6 +18,7 @@ Use these guides to navigate KG-Registry as a registry, as a data model, and as 
 
 - [Parquet Backend](parquet_backend.html)
 - [Data Sources](data-sources.html): the registries and feeds we draw metadata from, and how to credit them
+- [Weekly Automated Curation](automated-curation.html): how pages are chosen, updated by Claude, and reviewed each week
 - [Reference Validation](reference-validation.html)
 - [Schema Reference](schema/)
 
