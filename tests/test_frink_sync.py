@@ -237,6 +237,39 @@ def test_default_homepage_only_when_page_has_none(tmp_path, frink_entry_example)
     assert syncer.conflicts == []
 
 
+def test_old_fallback_homepage_is_replaced(tmp_path, frink_entry_example):
+    """The dead frink.renci.org fallback gives way to the default or to FRINK's homepage."""
+    import frontmatter
+
+    from util.sync_frink import FRINKSync
+
+    registry_root = tmp_path / "resource"
+    registry_root.mkdir()
+    old_fallback = "https://frink.renci.org/registry/kgs/prokn/"
+    _write_page(
+        registry_root,
+        "prokn",
+        {"id": "prokn", "name": "Protein Knowledge Network", "homepage_url": old_fallback},
+    )
+    entry = copy.deepcopy(frink_entry_example)
+    entry.pop("homepage")
+    syncer = FRINKSync(registry_root=str(registry_root), state_path=str(tmp_path / "state.yml"))
+    syncer.save_state()
+
+    # No FRINK homepage: the page gets the OKN registry page.
+    syncer.sync_kg(entry)
+    page_file = registry_root / "prokn" / "prokn.md"
+    assert (
+        frontmatter.load(page_file)["homepage_url"] == "https://registry.okn.us/registry/kgs/prokn/"
+    )
+
+    # FRINK later adds a homepage: it replaces the default without a conflict.
+    syncer = FRINKSync(registry_root=str(registry_root), state_path=str(tmp_path / "state.yml"))
+    syncer.sync_kg(frink_entry_example)
+    assert frontmatter.load(page_file)["homepage_url"] == "https://example.org/prokn"
+    assert [c for c in syncer.conflicts if c["field"] == "homepage_url"] == []
+
+
 def test_seeded_state_then_sync_keeps_local_edits(tmp_path, frink_entry_example):
     import frontmatter
 

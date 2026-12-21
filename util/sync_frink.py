@@ -54,6 +54,9 @@ SHORTNAME_ALIASES = {
 # nor the page gives one (the old frink.renci.org pages now redirect to the
 # registry's front page).
 OKN_REGISTRY_KG_PAGE = "https://registry.okn.us/registry/kgs/{path}/"
+# The fallback this script used before; frink.renci.org now redirects to the
+# OKN registry's front page. A page holding it has no curated homepage.
+LEGACY_FRINK_KG_PAGE = "https://frink.renci.org/registry/kgs/{path}/"
 
 
 class FRINKSync:
@@ -381,10 +384,18 @@ class FRINKSync:
 
     def default_homepage(self, frink_kg: Dict[str, Any], resource_id: str) -> str:
         """The graph's OKN registry page, for pages without any homepage."""
-        documentation_path = (
-            frink_kg.get("frink-options", {}) or {}
-        ).get("documentation-path") or resource_id
-        return OKN_REGISTRY_KG_PAGE.format(path=documentation_path)
+        return OKN_REGISTRY_KG_PAGE.format(path=self._documentation_path(frink_kg, resource_id))
+
+    def _documentation_path(self, frink_kg: Dict[str, Any], resource_id: str) -> str:
+        return (frink_kg.get("frink-options", {}) or {}).get("documentation-path") or resource_id
+
+    def is_fallback_homepage(self, url: Any, frink_kg: Dict[str, Any], resource_id: str) -> bool:
+        """Whether a homepage is one this script filled in, not a curated one."""
+        path = self._documentation_path(frink_kg, resource_id)
+        return url in (
+            OKN_REGISTRY_KG_PAGE.format(path=path),
+            LEGACY_FRINK_KG_PAGE.format(path=path),
+        )
 
     def _transform_contacts(self, contact_data: Any) -> List[Dict[str, Any]]:
         if not isinstance(contact_data, dict):
@@ -685,8 +696,13 @@ class FRINKSync:
 
         existing_metadata, existing_content = self._load_existing_post(resource_file)
         baseline = self.state["kgs"].get(resource_id)
+        # A homepage this script filled in is not curation: drop it so FRINK's
+        # homepage (or the current default) takes its place.
+        to_merge = existing_metadata
+        if self.is_fallback_homepage(existing_metadata.get("homepage_url"), frink_kg, resource_id):
+            to_merge = {k: v for k, v in existing_metadata.items() if k != "homepage_url"}
         merged_metadata = self.merge_resource_metadata(
-            existing_metadata, synced_metadata, preserve_identity=is_alias, baseline=baseline
+            to_merge, synced_metadata, preserve_identity=is_alias, baseline=baseline
         )
         if not merged_metadata.get("homepage_url"):
             merged_metadata["homepage_url"] = self.default_homepage(frink_kg, resource_id)
