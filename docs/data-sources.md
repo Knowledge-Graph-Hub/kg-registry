@@ -79,7 +79,7 @@ after changes reach `main`. "On demand" steps are run by a maintainer.
   name or email) are kept as they are. A graph with no homepage in FRINK gets
   its OKN registry page (`https://registry.okn.us/registry/kgs/<FRINK shortname>/`), which
   also replaces the old `frink.renci.org` fallback the sync used to write.
-- **License of this metadata:** none stated for the registry. Each graph entry carries its own license, which we copy to its page.
+- **License of this metadata:** none stated for the registry. Each graph entry carries its own `license` URL. The sync does not copy it yet; curators add it to the page's `license` block.
 - **How to cite:** none requested. Cite the individual graphs as their pages describe.
 - **Maintainers:** `util/sync_frink.py`, `make sync-frink` (`make sync-frink-seed-state` to reset the baseline).
 
