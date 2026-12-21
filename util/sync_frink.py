@@ -13,9 +13,7 @@ from __future__ import annotations
 import argparse
 import copy
 import logging
-import os
 import sys
-import time
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -275,44 +273,73 @@ class FRINKSync:
     def _today_iso(self) -> str:
         return datetime.now(timezone.utc).strftime("%Y-%m-%dT00:00:00Z")
 
-    def _is_cache_valid(self) -> bool:
+    def _read_cache(self) -> Tuple[Optional[List[Dict[str, Any]]], Optional[datetime]]:
+        """Return the cached entries and when they were fetched.
+
+        The fetch time is stored in the file, not taken from its mtime: a fresh
+        git checkout gives the committed cache a new mtime, which made it look
+        fresh on every CI build so FRINK was never fetched again. A cache in the
+        old format (a bare list) has no fetch time and counts as expired.
+        """
         if not self.cache_file.exists():
-            return False
-
-        cache_age_hours = (time.time() - os.path.getmtime(self.cache_file)) / 3600
-        is_valid = cache_age_hours < self.cache_ttl_hours
-
-        if is_valid:
-            logger.info(
-                "FRINK cache is valid (age: %.1f hours, TTL: %s hours)",
-                cache_age_hours,
-                self.cache_ttl_hours,
-            )
-        else:
-            logger.info(
-                "FRINK cache expired (age: %.1f hours, TTL: %s hours)",
-                cache_age_hours,
-                self.cache_ttl_hours,
-            )
-
-        return is_valid
-
-    def _load_from_cache(self) -> Optional[List[Dict[str, Any]]]:
+            return None, None
         try:
             data = yaml.safe_load(self.cache_file.read_text(encoding="utf-8"))
         except Exception as exc:
             logger.warning("Failed to load FRINK cache: %s", exc)
-            return None
+            return None, None
 
         if isinstance(data, list):
-            logger.info("Loaded %s FRINK registry entries from cache", len(data))
-            return data
-        return None
+            return data, None
+        if isinstance(data, dict) and isinstance(data.get("kgs"), list):
+            fetched_at = data.get("fetched_at")
+            try:
+                when = (
+                    datetime.fromisoformat(str(fetched_at).replace("Z", "+00:00"))
+                    if fetched_at
+                    else None
+                )
+            except ValueError:
+                when = None
+            if when is not None and when.tzinfo is None:
+                when = when.replace(tzinfo=timezone.utc)
+            return data["kgs"], when
+        return None, None
+
+    def _is_cache_valid(self) -> bool:
+        entries, fetched_at = self._read_cache()
+        if entries is None:
+            return False
+        if fetched_at is None:
+            logger.info("FRINK cache has no fetch time; treating it as expired")
+            return False
+
+        cache_age_hours = (datetime.now(timezone.utc) - fetched_at).total_seconds() / 3600
+        is_valid = cache_age_hours < self.cache_ttl_hours
+        logger.info(
+            "FRINK cache %s (fetched %s, age: %.1f hours, TTL: %s hours)",
+            "is valid" if is_valid else "expired",
+            fetched_at.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            cache_age_hours,
+            self.cache_ttl_hours,
+        )
+        return is_valid
+
+    def _load_from_cache(self) -> Optional[List[Dict[str, Any]]]:
+        entries, _ = self._read_cache()
+        if entries is not None:
+            logger.info("Loaded %s FRINK registry entries from cache", len(entries))
+        return entries
 
     def _save_to_cache(self, data: List[Dict[str, Any]]) -> None:
         try:
+            payload = {
+                "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "source": self.frink_registry_url,
+                "kgs": data,
+            }
             self.cache_file.write_text(
-                yaml.safe_dump(data, default_flow_style=False, sort_keys=False),
+                yaml.safe_dump(payload, default_flow_style=False, sort_keys=False),
                 encoding="utf-8",
             )
             logger.info("Cached %s FRINK registry entries to %s", len(data), self.cache_file)

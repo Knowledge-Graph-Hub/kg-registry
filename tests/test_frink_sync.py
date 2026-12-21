@@ -427,3 +427,60 @@ def test_merge_without_preserve_identity_takes_frink_changes(
     assert merged["name"] == "New Name"
     assert merged["description"] == "New description."
     assert merged["homepage_url"] == "https://new.example.org"
+
+
+def _syncer_with_cache(tmp_path, ttl_hours=24):
+    from util.sync_frink import FRINKSync
+
+    syncer = FRINKSync(cache_ttl_hours=ttl_hours, state_path=str(tmp_path / "state.yml"))
+    syncer.cache_file = tmp_path / "frink_registry_cache.yaml"
+    return syncer
+
+
+def test_cache_in_old_list_format_counts_as_expired(tmp_path):
+    """A bare-list cache has no fetch time; a fresh file mtime must not make it valid."""
+    import yaml
+
+    syncer = _syncer_with_cache(tmp_path)
+    syncer.cache_file.write_text(yaml.safe_dump([{"shortname": "prokn"}]))
+
+    assert not syncer._is_cache_valid()
+    # Still usable as the fallback when a fetch fails.
+    assert syncer._load_from_cache() == [{"shortname": "prokn"}]
+
+
+def test_cache_freshness_uses_recorded_fetch_time_not_mtime(tmp_path):
+    import yaml
+
+    syncer = _syncer_with_cache(tmp_path)
+    syncer.cache_file.write_text(
+        yaml.safe_dump({"fetched_at": "2026-06-01T00:00:00Z", "kgs": [{"shortname": "prokn"}]})
+    )
+    # The file was just written, so its mtime is now; the recorded time is old.
+    assert not syncer._is_cache_valid()
+
+    syncer._save_to_cache([{"shortname": "prokn"}])
+    saved = yaml.safe_load(syncer.cache_file.read_text())
+    assert saved["kgs"] == [{"shortname": "prokn"}]
+    assert saved["fetched_at"].endswith("Z")
+    assert syncer._is_cache_valid()
+    assert syncer._load_from_cache() == [{"shortname": "prokn"}]
+
+
+def test_fetch_falls_back_to_expired_cache_when_offline(tmp_path, monkeypatch):
+    from urllib.error import URLError
+
+    import yaml
+
+    import util.sync_frink as sync_frink
+
+    syncer = _syncer_with_cache(tmp_path)
+    syncer.cache_file.write_text(
+        yaml.safe_dump({"fetched_at": "2026-06-01T00:00:00Z", "kgs": [{"shortname": "prokn"}]})
+    )
+
+    def offline(*args, **kwargs):
+        raise URLError("offline")
+
+    monkeypatch.setattr(sync_frink, "urlopen", offline)
+    assert syncer.fetch_frink_data() == [{"shortname": "prokn"}]
