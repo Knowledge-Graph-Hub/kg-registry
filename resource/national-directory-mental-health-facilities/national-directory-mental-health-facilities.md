@@ -22,7 +22,7 @@ domains:
 - mental disorders
 homepage_url: https://www.samhsa.gov/data/report/national-directory-mental-health-treatment-facilities
 id: national-directory-mental-health-facilities
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.usa.gov/government-works
@@ -43,13 +43,14 @@ products:
   product_url: https://www.samhsa.gov/data/report/national-directory-mental-health-treatment-facilities
 - category: GraphProduct
   description: The Rural Resilience KG graph, a cross-domain RDF knowledge graph integrating
-    health and justice data for rural resilience. It integrates justice/crime data
-    from the National Incident-Based Reporting System (NIBRS), substance-use survey
-    data from the National Survey on Drug Use and Health (NSDUH), mental health treatment
+    health and justice data for rural resilience. It integrates justice/crime data from
+    the National Incident-Based Reporting System (NIBRS), substance-use survey data
+    from the National Survey on Drug Use and Health (NSDUH), mental health treatment
     providers from the National Directory of Mental Health Treatment Facilities, county
     rurality classifications from the USDA Rural-Urban Continuum Codes, and US administrative-area
-    geography, served via the FRINK/Proto-OKN infrastructure.
-  format: ttl
+    geography, served via the FRINK/Proto-OKN infrastructure. Distributed by the Proto-OKN
+    FRINK platform as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: ruralkg.graph
   name: Rural Resilience KG graph
   original_source:
@@ -63,7 +64,7 @@ products:
     source: national-directory-mental-health-facilities
   - relation_type: prov:hadPrimarySource
     source: rural-urban-continuum-codes
-  product_url: https://frink.renci.org/registry/kgs/rural-kg/
+  product_url: https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: us-census

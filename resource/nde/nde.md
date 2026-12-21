@@ -49,19 +49,20 @@ products:
   description: Triple Pattern Fragments endpoint for NIAID Data Ecosystem KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/nde
+  product_url: https://apps.okn.us/kgf/nde/latest/tpf
   original_source:
   - source: nde
     relation_type: prov:hadPrimarySource
 - category: GraphProduct
-  description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-    dataset and computational-tool metadata harvested from NIAID-funded and
-    globally-relevant infectious and immune-mediated disease repositories. Served
-    through the Proto-OKN FRINK federated SPARQL platform.
-  format: ttl
+  description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+    and computational-tool metadata harvested from NIAID-funded and globally-relevant
+    infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+    FRINK platform as an HDT file; the product URL always resolves to the latest
+    release.
+  format: hdt
   id: nde.graph
   name: NIAID Data Ecosystem KG (graph)
-  product_url: https://frink.apps.renci.org/nde
+  product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
   original_source:
   - relation_type: prov:hadPrimarySource
     source: nde
@@ -118,7 +119,7 @@ repository: https://github.com/NIAID-Data-Ecosystem/nde-crawlers
 taxon:
 - NCBITaxon:9606
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 NIAID Data Ecosystem KG
 

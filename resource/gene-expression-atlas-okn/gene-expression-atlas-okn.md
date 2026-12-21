@@ -33,10 +33,11 @@ products:
 - id: gene-expression-atlas-okn.graph
   name: Gene Expression Atlas OKN Graph
   description: RDF graph of the Gene Expression Atlas OKN knowledge graph, served
-    via the FRINK federated knowledge network.
+    via the FRINK federated knowledge network. Distributed by the Proto-OKN FRINK
+    platform as an HDT file; the product URL always resolves to the latest release.
   category: GraphProduct
-  format: ttl
-  product_url: https://frink.apps.renci.org/gene-expression-atlas-okn
+  format: hdt
+  product_url: https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/export/data.hdt
   original_source:
   - source: gene-expression-atlas-okn
     relation_type: prov:hadPrimarySource
@@ -56,7 +57,7 @@ products:
   description: Triple Pattern Fragments endpoint for Gene Expression Atlas
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/gene-expression-atlas-okn
+  product_url: https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/tpf
   original_source:
   - source: gene-expression-atlas-okn
     relation_type: prov:hadPrimarySource
@@ -65,7 +66,7 @@ collection:
 layout: resource_detail
 category: KnowledgeGraph
 creation_date: '2026-03-30T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 domains:
 - biomedical
 - genomics

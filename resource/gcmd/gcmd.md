@@ -18,7 +18,7 @@ domains:
 - information technology
 homepage_url: https://gcmd.earthdata.nasa.gov/
 id: gcmd
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 name: NASA Global Change Master Directory (GCMD) Keywords
 products:
@@ -35,11 +35,12 @@ products:
   product_url: https://gcmd.earthdata.nasa.gov/KeywordViewer/
   warnings: []
 - category: GraphProduct
-  description: RDF/Turtle knowledge graph integrating climate model and dataset metadata
-    (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword taxonomy)
-    with entities and relationships extracted from climate-science publications. Served
-    through the FRINK federation and the SPARQL and TPF endpoints.
-  format: ttl
+  description: RDF knowledge graph integrating climate model and dataset metadata (from
+    ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword taxonomy) with entities
+    and relationships extracted from climate-science publications. Also served through
+    the FRINK SPARQL and TPF endpoints. Distributed by the Proto-OKN FRINK platform
+    as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: climatemodelskg.graph
   name: Climate Models KG Graph
   original_source:
@@ -51,7 +52,7 @@ products:
     source: cmip
   - relation_type: prov:hadPrimarySource
     source: gcmd
-  product_url: https://frink.renci.org/registry/kgs/climatepub4-kg/
+  product_url: https://apps.okn.us/kgf/climatemodelskg/latest/export/data.hdt
 - category: GraphProduct
   description: The NASA Knowledge Graph Dataset (NASA-GESDISC-KG), an RDF knowledge
     graph integrating NASA satellite datasets, scientific publications, instruments,

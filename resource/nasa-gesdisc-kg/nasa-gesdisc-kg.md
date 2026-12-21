@@ -62,7 +62,7 @@ products:
   description: Triple Pattern Fragments endpoint for NASA-GESDISC-KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/nasa-gesdisc-kg
+  product_url: https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/tpf
   original_source:
   - source: nasa-gesdisc-kg
     relation_type: prov:hadPrimarySource
@@ -163,7 +163,7 @@ publications:
     Research Publications'
   year: '2024'
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-11-30T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 NASA-GESDISC-KG
 

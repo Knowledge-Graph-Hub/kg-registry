@@ -7,6 +7,6 @@ name: NCI-PID 2.0 KG TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: ncipidkg
-product_url: https://apps.okn.us/ldf/ncipidkg
+product_url: https://apps.okn.us/kgf/ncipidkg/latest/tpf
 layout: product_detail
 ---

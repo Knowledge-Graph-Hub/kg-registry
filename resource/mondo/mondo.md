@@ -20,7 +20,7 @@ domains:
 homepage_url: https://monarch-initiative.github.io/mondo
 id: mondo
 infores_id: mondo
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -3282,7 +3282,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: oard-kg
-  product_url: https://apps.okn.us/ldf/oard-kg
+  product_url: https://apps.okn.us/kgf/oard-kg/latest/tpf
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: hp

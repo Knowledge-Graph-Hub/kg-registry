@@ -18,7 +18,7 @@ domains:
 - climate
 homepage_url: https://www.worldclim.org/
 id: worldclim
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 name: WorldClim
 products:
@@ -65,7 +65,7 @@ products:
     source: iucn-red-list
   - relation_type: prov:hadPrimarySource
     source: cabi-isc
-  product_url: https://apps.okn.us/ldf/wildlifekn
+  product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
 rrid: SCR_010244
 ---
 # WorldClim

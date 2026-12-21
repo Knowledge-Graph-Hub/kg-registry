@@ -9,6 +9,6 @@ name: KnowWhereGraph SPARQL Endpoint
 original_source:
 - relation_type: prov:hadPrimarySource
   source: knowwheregraph
-product_url: https://frink.apps.renci.org/spatialkg/sparql
+product_url: https://apps.okn.us/spatialkg/sparql
 layout: product_detail
 ---

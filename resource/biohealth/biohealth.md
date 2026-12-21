@@ -34,12 +34,12 @@ products:
   description: Triple Pattern Fragments endpoint for Bio-Health KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/biohealth
+  product_url: https://apps.okn.us/kgf/biohealth/latest/tpf
   original_source:
   - source: biohealth
     relation_type: prov:hadPrimarySource
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 Bio-Health KG
 

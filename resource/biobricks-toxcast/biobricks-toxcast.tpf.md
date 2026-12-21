@@ -7,6 +7,6 @@ name: BioBricks ToxCast TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: biobricks-toxcast
-product_url: https://apps.okn.us/ldf/biobricks-toxcast
+product_url: https://apps.okn.us/kgf/biobricks-toxcast/latest/tpf
 layout: product_detail
 ---

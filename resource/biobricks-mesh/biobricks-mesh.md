@@ -24,7 +24,7 @@ domains:
 - literature
 homepage_url: https://github.com/biobricks-ai/mesh-kg
 id: biobricks-mesh
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   display_note: 'No license is declared for this resource. This is the most restrictive
@@ -56,7 +56,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: biobricks-mesh
-  product_url: https://apps.okn.us/ldf/biobricks-mesh
+  product_url: https://apps.okn.us/kgf/biobricks-mesh/latest/tpf
 - category: GraphProduct
   description: RDF knowledge graph (Turtle) repackaging the MeSH biomedical vocabulary
     as an open knowledge graph

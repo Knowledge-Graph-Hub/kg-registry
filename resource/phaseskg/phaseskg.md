@@ -13,7 +13,7 @@ domains:
 layout: resource_detail
 category: KnowledgeGraph
 creation_date: '2026-04-02T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 contacts:
 - category: Individual
   label: John Beverley
@@ -44,7 +44,7 @@ products:
   description: Triple Pattern Fragments endpoint for PHASES KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/phaseskg
+  product_url: https://apps.okn.us/kgf/phaseskg/latest/tpf
   original_source:
   - source: phaseskg
     relation_type: prov:hadPrimarySource

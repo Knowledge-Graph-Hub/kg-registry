@@ -39,7 +39,7 @@ products:
   description: Triple Pattern Fragments endpoint for GEOCONNEX
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/geoconnex
+  product_url: https://apps.okn.us/kgf/geoconnex/latest/tpf
   original_source:
   - source: geoconnex
     relation_type: prov:hadPrimarySource
@@ -67,7 +67,7 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: us-census
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 GEOCONNEX
 

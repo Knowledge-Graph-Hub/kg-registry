@@ -26,7 +26,7 @@ domains:
 homepage_url: https://github.com/INCATools/ubergraph/
 id: ubergraph
 infores_id: ubergraph
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -117,7 +117,7 @@ products:
   original_source:
   - source: ubergraph
     relation_type: prov:hadPrimarySource
-  product_url: https://apps.okn.us/ldf/ubergraph
+  product_url: https://apps.okn.us/kgf/ubergraph/latest/tpf
 - category: GraphProduct
   compatibility:
   - standard: biolink

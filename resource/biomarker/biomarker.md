@@ -34,7 +34,7 @@ domains:
 - biological systems
 homepage_url: https://biomarkerkb.org/
 id: biomarker
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -282,7 +282,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: biomarker
-  product_url: https://apps.okn.us/ldf/biomarkerkg
+  product_url: https://apps.okn.us/kgf/biomarkerkg/latest/tpf
 - category: GraphProduct
   description: Turnkey neo4j distributions that deploy fully-indexed, standalone UBKG
     instances as neo4j graph databases, running in a Docker container. Requires UMLS

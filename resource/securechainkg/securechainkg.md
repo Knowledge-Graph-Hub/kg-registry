@@ -37,7 +37,7 @@ products:
   description: Triple Pattern Fragments endpoint for SecureChain KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/securechainkg
+  product_url: https://apps.okn.us/kgf/securechainkg/latest/tpf
   original_source:
   - source: securechainkg
     relation_type: prov:hadPrimarySource
@@ -67,7 +67,7 @@ products:
   - source: osv
     relation_type: prov:hadPrimarySource
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 SecureChain KG
 

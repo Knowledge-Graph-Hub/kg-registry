@@ -7,6 +7,6 @@ name: Climate Models KG TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: climatemodelskg
-product_url: https://apps.okn.us/ldf/climatemodelskg
+product_url: https://apps.okn.us/kgf/climatemodelskg/latest/tpf
 layout: product_detail
 ---

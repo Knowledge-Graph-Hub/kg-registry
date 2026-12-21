@@ -7,6 +7,6 @@ name: BioBricks ICE TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: biobricks-ice
-product_url: https://apps.okn.us/ldf/biobricks-ice
+product_url: https://apps.okn.us/kgf/biobricks-ice/latest/tpf
 layout: product_detail
 ---

@@ -70,12 +70,12 @@ products:
   description: Triple Pattern Fragments endpoint for SAWGraph Spatial KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/spatialkg
+  product_url: https://apps.okn.us/kgf/spatialkg/latest/tpf
   original_source:
   - source: spatialkg
     relation_type: prov:hadPrimarySource
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 SAWGraph Spatial KG
 

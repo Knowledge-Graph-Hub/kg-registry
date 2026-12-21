@@ -27,7 +27,7 @@ domains:
 - water resources
 homepage_url: https://ufokn.com
 id: uf-okn
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   display_note: 'No license is declared for this resource. This is the most restrictive
@@ -97,7 +97,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: uf-okn
-  product_url: https://apps.okn.us/ldf/ufokn
+  product_url: https://apps.okn.us/kgf/ufokn/latest/tpf
 repository: https://github.com/UFOKN/Knowledge-Graph
 ---
 UF-OKN

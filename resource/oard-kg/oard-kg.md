@@ -27,7 +27,7 @@ products:
   description: Triple Pattern Fragments endpoint for Open Annotations for Rare Diseases
     (OARD) Knowledge Graph
   category: ProgrammingInterface
-  product_url: https://apps.okn.us/ldf/oard-kg
+  product_url: https://apps.okn.us/kgf/oard-kg/latest/tpf
   original_source:
   - source: oard-kg
     relation_type: prov:hadPrimarySource
@@ -41,7 +41,7 @@ collection:
 layout: resource_detail
 category: KnowledgeGraph
 creation_date: '2026-03-30T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 contacts:
 - category: Individual
   label: Casey Ta

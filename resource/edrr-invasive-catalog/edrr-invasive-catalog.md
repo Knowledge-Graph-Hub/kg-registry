@@ -18,7 +18,7 @@ domains:
 - biodiversity
 homepage_url: https://www.sciencebase.gov/catalog/item/5bf87027e4b045bfcae2ece6
 id: edrr-invasive-catalog
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 name: Catalog of U.S. Federal Early Detection/Rapid Response Invasive Species Databases
   and Tools
@@ -58,7 +58,7 @@ products:
     source: iucn-red-list
   - relation_type: prov:hadPrimarySource
     source: cabi-isc
-  product_url: https://apps.okn.us/ldf/wildlifekn
+  product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
 publications:
 - authors:
   - Simpson A
