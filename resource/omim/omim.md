@@ -19,7 +19,7 @@ domains:
 homepage_url: https://www.omim.org/
 id: omim
 infores_id: omim
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.omim.org/help/agreement
@@ -1410,7 +1410,7 @@ products:
     source: omim
   - relation_type: prov:hadPrimarySource
     source: umls
-  product_url: https://apps.okn.us/ldf/rdkg
+  product_url: https://apps.okn.us/kgf/rdkg/latest/tpf
 - category: GraphProduct
   compression: zip
   description: PharMeBINet V3 JSON release (Zenodo version published July 9, 2026;

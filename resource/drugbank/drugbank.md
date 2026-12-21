@@ -23,7 +23,7 @@ domains:
 homepage_url: https://www.drugbank.com/
 id: drugbank
 infores_id: drugbank
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://go.drugbank.com/legal/terms_of_use

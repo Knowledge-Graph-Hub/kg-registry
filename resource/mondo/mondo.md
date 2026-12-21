@@ -20,7 +20,7 @@ domains:
 homepage_url: https://monarch-initiative.github.io/mondo
 id: mondo
 infores_id: mondo
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/4.0/
@@ -1415,7 +1415,7 @@ products:
     source: omim
   - relation_type: prov:hadPrimarySource
     source: umls
-  product_url: https://apps.okn.us/ldf/rdkg
+  product_url: https://apps.okn.us/kgf/rdkg/latest/tpf
 - category: GraphProduct
   compression: zip
   description: PharMeBINet V3 JSON release (Zenodo version published July 9, 2026;

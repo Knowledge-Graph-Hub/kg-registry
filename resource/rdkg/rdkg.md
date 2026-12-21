@@ -55,7 +55,7 @@ products:
     source: omim
   - relation_type: prov:hadPrimarySource
     source: umls
-  product_url: https://apps.okn.us/ldf/rdkg
+  product_url: https://apps.okn.us/kgf/rdkg/latest/tpf
 - category: GraphProduct
   description: RDF export of RDKG in HDT format, as hosted by the Proto-OKN FRINK
     platform. The graph integrates rare disease data from MONDO, ORDO, HPO annotations,
