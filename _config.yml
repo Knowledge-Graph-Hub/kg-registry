@@ -10647,6 +10647,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: ProgrammingInterface
     connection_url: https://aopwiki.rdf.bigcat-bioinformatics.org/sparql
     description: Public SPARQL 1.1 endpoint (Virtuoso 7.2.11) serving the AOP-Wiki
@@ -12243,6 +12245,8 @@ resources:
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: Product
     description: Downloadable Enrichr gene set libraries (more than 200 libraries
@@ -14262,6 +14266,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     compression: targz
     description: KGX TSV transform of Anatomical Therapeutic Chemical Classification
@@ -14491,6 +14497,8 @@ resources:
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: ProgrammingInterface
     connection_url: https://annotator.transltr.io
@@ -25633,13 +25641,20 @@ resources:
     - contact_type: url
       value: https://www.ai.sri.com/
     label: SRI International, Artificial Intelligence Center
+  - category: Individual
+    contact_details:
+    - contact_type: email
+      value: vchaudhri@acm.org
+    - contact_type: github
+      value: vchaudhri
+    label: Vinay Chaudhri
   creation_date: '2026-06-12T00:00:00Z'
   description: A knowledge base created from an introductory biology textbook
   domains:
   - biological systems
   homepage_url: https://www.ai.sri.com/~halo/public/exported-kb/biokb.html
   id: bio101
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/licenses/by-nc-sa/3.0/
@@ -25721,7 +25736,7 @@ resources:
   evaluation_page: resource/biobricks-aopwiki/biobricks-aopwiki_eval_automated.html
   homepage_url: https://github.com/biobricks-ai/aopwikirdf-kg
   id: biobricks-aopwiki
-  last_modified_date: '2026-10-19T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -25752,7 +25767,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: biobricks-aopwiki
-    product_url: https://apps.okn.us/ldf/biobricks-aopwiki
+    product_url: https://apps.okn.us/kgf/biobricks-aopwiki/latest/tpf
   - category: GraphProduct
     description: RDF knowledge graph (Turtle) repackaging AOP-Wiki data as an open
       knowledge graph
@@ -25767,6 +25782,8 @@ resources:
     product_url: https://github.com/biobricks-ai/aopwikirdf-kg
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   repository: https://github.com/biobricks-ai/aopwikirdf-kg
 - activity_status: active
@@ -25797,7 +25814,7 @@ resources:
   evaluation_page: resource/biobricks-ice/biobricks-ice_eval_automated.html
   homepage_url: https://github.com/biobricks-ai/biobricks-okg
   id: biobricks-ice
-  last_modified_date: '2026-10-19T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://opensource.org/licenses/MIT
@@ -25821,7 +25838,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: biobricks-ice
-    product_url: https://apps.okn.us/ldf/biobricks-ice
+    product_url: https://apps.okn.us/kgf/biobricks-ice/latest/tpf
   - category: GraphProduct
     description: RDF knowledge graph repackaging ICE (Integrated Chemical Environment)
       cheminformatics and chemical safety data, built and published from the biobricks-okg
@@ -25862,7 +25879,7 @@ resources:
   evaluation_page: resource/biobricks-mesh/biobricks-mesh_eval_automated.html
   homepage_url: https://github.com/biobricks-ai/mesh-kg
   id: biobricks-mesh
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -25894,7 +25911,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: biobricks-mesh
-    product_url: https://apps.okn.us/ldf/biobricks-mesh
+    product_url: https://apps.okn.us/kgf/biobricks-mesh/latest/tpf
   - category: GraphProduct
     description: RDF knowledge graph (Turtle) repackaging the MeSH biomedical vocabulary
       as an open knowledge graph
@@ -25909,6 +25926,8 @@ resources:
     product_url: https://github.com/biobricks-ai/mesh-kg
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   repository: https://github.com/biobricks-ai/mesh-kg
 - activity_status: active
@@ -25936,7 +25955,7 @@ resources:
   evaluation_page: resource/biobricks-pubchem-annotations/biobricks-pubchem-annotations_eval_automated.html
   homepage_url: https://github.com/biobricks-ai/pubchem-annotations-kg
   id: biobricks-pubchem-annotations
-  last_modified_date: '2026-09-16T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -25967,7 +25986,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: biobricks-pubchem-annotations
-    product_url: https://apps.okn.us/ldf/biobricks-pubchem-annotations
+    product_url: https://apps.okn.us/kgf/biobricks-pubchem-annotations/latest/tpf
   - category: GraphProduct
     description: RDF knowledge graph (Turtle) repackaging PubChem chemical annotations
       as an open knowledge graph
@@ -26009,7 +26028,7 @@ resources:
   evaluation_page: resource/biobricks-tox21/biobricks-tox21_eval_automated.html
   homepage_url: https://github.com/biobricks-ai/biobricks-okg
   id: biobricks-tox21
-  last_modified_date: '2026-10-19T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -26040,7 +26059,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: biobricks-tox21
-    product_url: https://apps.okn.us/ldf/biobricks-tox21
+    product_url: https://apps.okn.us/kgf/biobricks-tox21/latest/tpf
   - category: GraphProduct
     description: RDF knowledge graph repackaging EPA/NIH Tox21 high-throughput toxicology
       screening data, distributed via the biobricks-okg repository.
@@ -26082,7 +26101,7 @@ resources:
   evaluation_page: resource/biobricks-toxcast/biobricks-toxcast_eval_automated.html
   homepage_url: https://github.com/biobricks-ai/biobricks-okg
   id: biobricks-toxcast
-  last_modified_date: '2026-10-19T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -26113,7 +26132,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: biobricks-toxcast
-    product_url: https://apps.okn.us/ldf/biobricks-toxcast
+    product_url: https://apps.okn.us/kgf/biobricks-toxcast/latest/tpf
   - category: GraphProduct
     description: RDF knowledge graph (Turtle) repackaging EPA ToxCast high-throughput
       screening data as an open knowledge graph
@@ -32854,6 +32873,10 @@ resources:
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
+      retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
+      port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
   - category: GraphProduct
     compression: gzip
     description: HumanNet-XC v3 functional gene network extended by co-citation, distributed
@@ -34417,9 +34440,9 @@ resources:
   - public health
   - social determinants of health
   evaluation_page: resource/biohealth/biohealth_eval_automated.html
-  homepage_url: https://frink.renci.org/registry/kgs/biohealth/
+  homepage_url: https://registry.okn.us/registry/kgs/biohealth/
   id: biohealth
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: Bio-Health KG
   products:
@@ -34440,7 +34463,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: biohealth
-    product_url: https://apps.okn.us/ldf/biohealth
+    product_url: https://apps.okn.us/kgf/biohealth/latest/tpf
 - activity_status: active
   category: DataSource
   contacts:
@@ -35528,7 +35551,7 @@ resources:
   evaluation_page: resource/biomarker/biomarker_eval_automated.html
   homepage_url: https://biomarkerkb.org/
   id: biomarker
-  last_modified_date: '2026-09-16T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/licenses/by/4.0/
@@ -35777,7 +35800,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: biomarker
-    product_url: https://apps.okn.us/ldf/biomarkerkg
+    product_url: https://apps.okn.us/kgf/biomarkerkg/latest/tpf
   - category: GraphProduct
     description: Turnkey neo4j distributions that deploy fully-indexed, standalone
       UBKG instances as neo4j graph databases, running in a Docker container. Requires
@@ -39761,6 +39784,8 @@ resources:
     product_url: https://biothings.io/specs/
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 204 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 204 error
       when accessing file'
   - category: ProgrammingInterface
     connection_url: https://biothings.ncats.io/gtrx/query
@@ -44111,7 +44136,7 @@ resources:
   - biodiversity
   homepage_url: https://www.cabidigitallibrary.org/product/qi
   id: cabi-isc
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://www.cabidigitallibrary.org/terms-and-conditions
@@ -44152,7 +44177,7 @@ resources:
       source: iucn-red-list
     - relation_type: prov:hadPrimarySource
       source: cabi-isc
-    product_url: https://apps.okn.us/ldf/wildlifekn
+    product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
 - activity_status: active
   category: DataSource
   contacts:
@@ -57383,6 +57408,8 @@ resources:
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
     format: kgx
@@ -57426,6 +57453,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
     format: kgx
@@ -62205,6 +62234,8 @@ resources:
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
     format: kgx
@@ -62430,6 +62461,8 @@ resources:
       source: chembl
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 406 error
       when accessing file'
   - category: GraphProduct
     description: Integrated rare-disease knowledge graph produced by the RD-Clust
@@ -71974,9 +72007,9 @@ resources:
   - information technology
   - climate
   evaluation_page: resource/climatemodelskg/climatemodelskg_eval_automated.html
-  homepage_url: https://frink.renci.org/registry/kgs/climatepub4-kg/
+  homepage_url: https://registry.okn.us/registry/kgs/climatemodelskg/
   id: climatemodelskg
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: Climate Models KG
   products:
@@ -71997,13 +72030,15 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: climatemodelskg
-    product_url: https://apps.okn.us/ldf/climatemodelskg
+    product_url: https://apps.okn.us/kgf/climatemodelskg/latest/tpf
   - category: GraphProduct
-    description: RDF/Turtle knowledge graph integrating climate model and dataset
-      metadata (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword
-      taxonomy) with entities and relationships extracted from climate-science publications.
-      Served through the FRINK federation and the SPARQL and TPF endpoints.
-    format: ttl
+    description: RDF knowledge graph integrating climate model and dataset metadata
+      (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword taxonomy)
+      with entities and relationships extracted from climate-science publications.
+      Also served through the FRINK SPARQL and TPF endpoints. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: climatemodelskg.graph
     name: Climate Models KG Graph
     original_source:
@@ -72015,7 +72050,8 @@ resources:
       source: cmip
     - relation_type: prov:hadPrimarySource
       source: gcmd
-    product_url: https://frink.renci.org/registry/kgs/climatepub4-kg/
+    product_file_size: 77018329
+    product_url: https://apps.okn.us/kgf/climatemodelskg/latest/export/data.hdt
 - activity_status: active
   category: DataSource
   contacts:
@@ -76603,7 +76639,7 @@ resources:
   homepage_url: https://www.ncbi.nlm.nih.gov/clinvar/
   id: clinvar
   infores_id: clinvar
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://www.ncbi.nlm.nih.gov/home/about/policies/
@@ -81448,6 +81484,30 @@ resources:
     - relation_type: prov:hadPrimarySource
       source: pubtator
     product_url: https://pharos.nih.gov/graphql
+  - category: GraphProduct
+    description: RDF export of RDKG in HDT format, as hosted by the Proto-OKN FRINK
+      platform. The graph integrates rare disease data from MONDO, ORDO, HPO annotations,
+      ClinVar, MAxO annotations, and DrugBank.
+    format: hdt
+    id: rdkg.graph
+    name: RDKG Graph (HDT)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: rdkg
+    - relation_type: prov:hadPrimarySource
+      source: mondo
+    - relation_type: prov:hadPrimarySource
+      source: ordo
+    - relation_type: prov:hadPrimarySource
+      source: hp
+    - relation_type: prov:hadPrimarySource
+      source: clinvar
+    - relation_type: prov:hadPrimarySource
+      source: maxo
+    - relation_type: prov:hadPrimarySource
+      source: drugbank
+    product_file_size: 5952386
+    product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
   publications:
   - authors:
     - Landrum MJ
@@ -84003,7 +84063,7 @@ resources:
   - climate
   homepage_url: https://github.com/WCRP-CMIP/CMIP6_CVs
   id: cmip
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: Coupled Model Intercomparison Project (CMIP)
   products:
@@ -84019,11 +84079,13 @@ resources:
       source: cmip
     product_url: https://github.com/WCRP-CMIP/CMIP6_CVs
   - category: GraphProduct
-    description: RDF/Turtle knowledge graph integrating climate model and dataset
-      metadata (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword
-      taxonomy) with entities and relationships extracted from climate-science publications.
-      Served through the FRINK federation and the SPARQL and TPF endpoints.
-    format: ttl
+    description: RDF knowledge graph integrating climate model and dataset metadata
+      (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword taxonomy)
+      with entities and relationships extracted from climate-science publications.
+      Also served through the FRINK SPARQL and TPF endpoints. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: climatemodelskg.graph
     name: Climate Models KG Graph
     original_source:
@@ -84035,7 +84097,8 @@ resources:
       source: cmip
     - relation_type: prov:hadPrimarySource
       source: gcmd
-    product_url: https://frink.renci.org/registry/kgs/climatepub4-kg/
+    product_file_size: 77018329
+    product_url: https://apps.okn.us/kgf/climatemodelskg/latest/export/data.hdt
 - activity_status: active
   category: Ontology
   collection:
@@ -94864,6 +94927,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphicalInterface
     description: Interactive fireworks and t-SNE maps of drug-induced L1000 signatures
       for all cell lines and individual cell lines, with signature similarity search
@@ -105118,6 +105183,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: ProgrammingInterface
     description: MyVariant.info REST API (v1) for variant query and annotation retrieval
       by HGVS id or rsid, with batch POST queries and field filtering. Returns JSON
@@ -105586,6 +105653,8 @@ resources:
       the site (index.php, statistics.php) is live (200).'
     - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 500 error
+      when accessing file'
   - category: GraphProduct
     description: Current iPTMnet PTM record table with PTM type, source, UniProt protein,
       organism, site, enzyme, relation identifiers, and publication evidence.
@@ -119123,6 +119192,10 @@ resources:
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
+      retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
+      port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
   - category: GraphProduct
     compression: gzip
     description: IID annotated human protein-protein interaction download.
@@ -131718,7 +131791,7 @@ resources:
   evaluation_page: resource/dreamkg/dreamkg_eval_automated.html
   homepage_url: https://dreamkg.com/
   id: dreamkg
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: DREAM-KG
   products:
@@ -131739,7 +131812,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: dreamkg
-    product_url: https://apps.okn.us/ldf/dreamkg
+    product_url: https://apps.okn.us/kgf/dreamkg/latest/tpf
   - category: GraphProduct
     description: DREAM-KG homelessness and social-services knowledge graph for the
       Philadelphia region, integrating social service directory records and provider
@@ -132394,7 +132467,7 @@ resources:
   homepage_url: https://www.drugbank.com/
   id: drugbank
   infores_id: drugbank
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://go.drugbank.com/legal/terms_of_use
@@ -136749,6 +136822,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphicalInterface
     description: Web portal for browsing and searching predicted and known drug-side
       effect connections by drug or side effect, with side effect-GO term and side
@@ -137136,6 +137211,30 @@ resources:
       source: mondo
     - relation_type: prov:used
       source: drugbank
+  - category: GraphProduct
+    description: RDF export of RDKG in HDT format, as hosted by the Proto-OKN FRINK
+      platform. The graph integrates rare disease data from MONDO, ORDO, HPO annotations,
+      ClinVar, MAxO annotations, and DrugBank.
+    format: hdt
+    id: rdkg.graph
+    name: RDKG Graph (HDT)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: rdkg
+    - relation_type: prov:hadPrimarySource
+      source: mondo
+    - relation_type: prov:hadPrimarySource
+      source: ordo
+    - relation_type: prov:hadPrimarySource
+      source: hp
+    - relation_type: prov:hadPrimarySource
+      source: clinvar
+    - relation_type: prov:hadPrimarySource
+      source: maxo
+    - relation_type: prov:hadPrimarySource
+      source: drugbank
+    product_file_size: 5952386
+    product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
   publications:
   - authors:
     - Craig Knox
@@ -138866,6 +138965,8 @@ resources:
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
     format: kgx
@@ -138909,6 +139010,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
     format: kgx
@@ -140091,6 +140194,8 @@ resources:
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: Product
     description: Downloadable Enrichr gene set libraries (more than 200 libraries
@@ -141598,6 +141703,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphicalInterface
     description: Drugmonizome-ML Appyter, a Jupyter-notebook-based web app that builds
       customized machine learning pipelines from selected Drugmonizome drug set libraries
@@ -142139,6 +142246,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
+      to URL'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
     format: kgx
@@ -146949,7 +147058,7 @@ resources:
   - biodiversity
   homepage_url: https://www.sciencebase.gov/catalog/item/5bf87027e4b045bfcae2ece6
   id: edrr-invasive-catalog
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: Catalog of U.S. Federal Early Detection/Rapid Response Invasive Species Databases
     and Tools
@@ -146989,7 +147098,7 @@ resources:
       source: iucn-red-list
     - relation_type: prov:hadPrimarySource
       source: cabi-isc
-    product_url: https://apps.okn.us/ldf/wildlifekn
+    product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
   publications:
   - authors:
     - Simpson A
@@ -155090,6 +155199,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   publications:
   - authors:
     - Chen EY
@@ -162776,6 +162887,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 500 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 500 error
+      when accessing file'
   - category: GraphicalInterface
     description: Envirofacts web tool for generating TRI release reports by chemical,
       facility, geography, and industry.
@@ -165215,7 +165328,7 @@ resources:
   - climate
   homepage_url: https://esgf.llnl.gov/
   id: esgf
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: Earth System Grid Federation (ESGF)
   products:
@@ -165231,11 +165344,13 @@ resources:
       source: esgf
     product_url: https://metagrid.esgf-west.org/search
   - category: GraphProduct
-    description: RDF/Turtle knowledge graph integrating climate model and dataset
-      metadata (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword
-      taxonomy) with entities and relationships extracted from climate-science publications.
-      Served through the FRINK federation and the SPARQL and TPF endpoints.
-    format: ttl
+    description: RDF knowledge graph integrating climate model and dataset metadata
+      (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword taxonomy)
+      with entities and relationships extracted from climate-science publications.
+      Also served through the FRINK SPARQL and TPF endpoints. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: climatemodelskg.graph
     name: Climate Models KG Graph
     original_source:
@@ -165247,7 +165362,8 @@ resources:
       source: cmip
     - relation_type: prov:hadPrimarySource
       source: gcmd
-    product_url: https://frink.renci.org/registry/kgs/climatepub4-kg/
+    product_file_size: 77018329
+    product_url: https://apps.okn.us/kgf/climatemodelskg/latest/export/data.hdt
 - activity_status: active
   category: DataSource
   contacts:
@@ -167239,7 +167355,7 @@ resources:
   evaluation_page: resource/evoweb/evoweb_eval_automated.html
   homepage_url: https://data.niaid.nih.gov/
   id: evoweb
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: EvoWeb
   products:
@@ -167260,7 +167376,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: evoweb
-    product_url: https://apps.okn.us/ldf/evoweb
+    product_url: https://apps.okn.us/kgf/evoweb/latest/tpf
   publications:
   - authors:
     - Aidan H Lakshman
@@ -167839,7 +167955,7 @@ resources:
   - biomedical
   homepage_url: https://www.ebi.ac.uk/gxa/home
   id: expressionatlas
-  last_modified_date: '2026-10-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/licenses/by/4.0/
@@ -168750,8 +168866,9 @@ resources:
     product_url: https://github.com/Knowledge-Graph-Hub/eco-kg
   - category: GraphProduct
     description: RDF graph of the Gene Expression Atlas OKN knowledge graph, served
-      via the FRINK federated knowledge network.
-    format: ttl
+      via the FRINK federated knowledge network. Distributed by the Proto-OKN FRINK
+      platform as an HDT file; the product URL always resolves to the latest release.
+    format: hdt
     id: gene-expression-atlas-okn.graph
     name: Gene Expression Atlas OKN Graph
     original_source:
@@ -168759,7 +168876,8 @@ resources:
       source: gene-expression-atlas-okn
     - relation_type: prov:wasDerivedFrom
       source: expressionatlas
-    product_url: https://frink.apps.renci.org/gene-expression-atlas-okn
+    product_file_size: 772281387
+    product_url: https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/export/data.hdt
   - category: GraphicalInterface
     description: Web portal for searching and browsing integrated omics dataset metadata
       across repositories.
@@ -173703,6 +173821,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: DocumentationProduct
     description: FDA Orange Book preface describing publication structure, therapeutic
       equivalence codes, and interpretation of Orange Book listings.
@@ -173715,6 +173835,8 @@ resources:
     product_url: https://www.fda.gov/drugs/development-approval-process-drugs/orange-book-preface
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: Product
     description: FDA Orange Book regulatory source extract from the medic v1.0.1 release
@@ -173965,6 +174087,8 @@ resources:
     product_url: https://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/designating-orphan-product-drugs-and-biological-products
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: ProgrammingInterface
     description: MyChem.info REST API (v1) for querying chemical and drug annotation
@@ -175248,6 +175372,13 @@ resources:
     - contact_type: email
       value: torsten.hahmann@maine.edu
     label: Torsten Hahmann
+  - category: Individual
+    contact_details:
+    - contact_type: email
+      value: katrina.schweikert@maine.edu
+    - contact_type: github
+      value: kschweikert
+    label: Katrina Schweikert
   creation_date: '2025-12-08T00:00:00Z'
   description: The FRS (Facility Registry Service) KG is the part of the SAWGraph
     project that stores data about facilities from EPA's Facility Registry service
@@ -175258,7 +175389,7 @@ resources:
   evaluation_page: resource/fiokg/fiokg_eval_automated.html
   homepage_url: https://sawgraph.github.io/
   id: fiokg
-  last_modified_date: '2026-09-16T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -175290,7 +175421,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: fiokg
-    product_url: https://apps.okn.us/ldf/fiokg
+    product_url: https://apps.okn.us/kgf/fiokg/latest/tpf
   - category: GraphProduct
     description: The SAWGraph Facilities and Industries Ontology (FIO) / Facility
       Registry Service (FRS) knowledge graph, an RDF (Turtle) graph representing US
@@ -182447,7 +182578,7 @@ resources:
   homepage_url: https://www.gbif.org/
   id: gbif
   infores_id: gbif
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -182698,7 +182829,7 @@ resources:
       source: iucn-red-list
     - relation_type: prov:hadPrimarySource
       source: cabi-isc
-    product_url: https://apps.okn.us/ldf/wildlifekn
+    product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
   publications:
   - authors:
     - Robertson T
@@ -182741,7 +182872,7 @@ resources:
   - information technology
   homepage_url: https://gcmd.earthdata.nasa.gov/
   id: gcmd
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: NASA Global Change Master Directory (GCMD) Keywords
   products:
@@ -182758,11 +182889,13 @@ resources:
     product_url: https://gcmd.earthdata.nasa.gov/KeywordViewer/
     warnings: []
   - category: GraphProduct
-    description: RDF/Turtle knowledge graph integrating climate model and dataset
-      metadata (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword
-      taxonomy) with entities and relationships extracted from climate-science publications.
-      Served through the FRINK federation and the SPARQL and TPF endpoints.
-    format: ttl
+    description: RDF knowledge graph integrating climate model and dataset metadata
+      (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword taxonomy)
+      with entities and relationships extracted from climate-science publications.
+      Also served through the FRINK SPARQL and TPF endpoints. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: climatemodelskg.graph
     name: Climate Models KG Graph
     original_source:
@@ -182774,7 +182907,8 @@ resources:
       source: cmip
     - relation_type: prov:hadPrimarySource
       source: gcmd
-    product_url: https://frink.renci.org/registry/kgs/climatepub4-kg/
+    product_file_size: 77018329
+    product_url: https://apps.okn.us/kgf/climatemodelskg/latest/export/data.hdt
   - category: GraphProduct
     description: The NASA Knowledge Graph Dataset (NASA-GESDISC-KG), an RDF knowledge
       graph integrating NASA satellite datasets, scientific publications, instruments,
@@ -187503,7 +187637,7 @@ resources:
   evaluation_page: resource/gene-expression-atlas-okn/gene-expression-atlas-okn_eval_automated.html
   homepage_url: https://www.ebi.ac.uk/gxa/home
   id: gene-expression-atlas-okn
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -187520,8 +187654,9 @@ resources:
   products:
   - category: GraphProduct
     description: RDF graph of the Gene Expression Atlas OKN knowledge graph, served
-      via the FRINK federated knowledge network.
-    format: ttl
+      via the FRINK federated knowledge network. Distributed by the Proto-OKN FRINK
+      platform as an HDT file; the product URL always resolves to the latest release.
+    format: hdt
     id: gene-expression-atlas-okn.graph
     name: Gene Expression Atlas OKN Graph
     original_source:
@@ -187529,7 +187664,8 @@ resources:
       source: gene-expression-atlas-okn
     - relation_type: prov:wasDerivedFrom
       source: expressionatlas
-    product_url: https://frink.apps.renci.org/gene-expression-atlas-okn
+    product_file_size: 772281387
+    product_url: https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/export/data.hdt
   - category: ProgrammingInterface
     description: SPARQL endpoint for Gene Expression Atlas
     format: http
@@ -187547,7 +187683,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: gene-expression-atlas-okn
-    product_url: https://apps.okn.us/ldf/gene-expression-atlas-okn
+    product_url: https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/tpf
   rrid: SCR_007989
 - activity_status: active
   category: Aggregator
@@ -187571,7 +187707,7 @@ resources:
   - gene expression profiling
   homepage_url: https://www.ncbi.nlm.nih.gov/geo/
   id: gene-expression-omnibus
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: Gene Expression Omnibus (GEO)
   products:
@@ -187607,11 +187743,12 @@ resources:
     - relation_type: prov:wasInfluencedBy
       source: gene-expression-omnibus
   - category: GraphProduct
-    description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-      dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-      infectious and immune-mediated disease repositories. Served through the Proto-OKN
-      FRINK federated SPARQL platform.
-    format: ttl
+    description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+      and computational-tool metadata harvested from NIAID-funded and globally-relevant
+      infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: nde.graph
     name: NIAID Data Ecosystem KG (graph)
     original_source:
@@ -187621,7 +187758,8 @@ resources:
       source: immport
     - relation_type: prov:hadPrimarySource
       source: vdjserver
-    product_url: https://frink.apps.renci.org/nde
+    product_file_size: 267862665
+    product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: gene-expression-omnibus
@@ -189460,6 +189598,9 @@ resources:
       without response''))'
     - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+      without response''))'
   - category: Product
     compression: zip
     description: CellMarker 3.0 markers for human tissues, as a tab-delimited text
@@ -192667,6 +192808,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: Product
     description: Downloadable Enrichr gene set libraries (more than 200 libraries
       across transcription, pathways, ontologies, diseases/drugs, cell types, crowd-contributed,
@@ -194075,7 +194218,7 @@ resources:
   evaluation_page: resource/geoconnex/geoconnex_eval_automated.html
   homepage_url: https://docs.geoconnex.us/about/intro
   id: geoconnex
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -194100,7 +194243,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: geoconnex
-    product_url: https://apps.okn.us/ldf/geoconnex
+    product_url: https://apps.okn.us/kgf/geoconnex/latest/tpf
   - category: GraphProduct
     description: The Geoconnex knowledge graph, an open community-contributed RDF
       graph linking U.S. hydrologic features via persistent identifiers. It integrates
@@ -199890,6 +200033,8 @@ resources:
       source: chembl
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 406 error
       when accessing file'
   - category: GraphicalInterface
     description: Web portal for searching and browsing integrated omics dataset metadata
@@ -206826,6 +206971,8 @@ resources:
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
     format: kgx
@@ -206869,6 +207016,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: Merged KG with ontology-grounded KG and literature-based graph as
       TSV file
@@ -209389,6 +209538,8 @@ resources:
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: GraphicalInterface
     description: Web portal for browsing and searching predicted and known drug-side
@@ -220886,6 +221037,8 @@ resources:
       returned HTTP 404 during curation on 2026-06-02.
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 502 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 502 error
+      when accessing file'
   - category: ProgrammingInterface
     description: TRAPI endpoint for the Service Provider team, served by BioThings
       Explorer, querying the BioThings and other APIs registered to the team in SmartAPI.
@@ -221085,6 +221238,11 @@ resources:
       Failed to establish a new connection: [Errno 111] Connection refused"))'
     - 'File was not able to be retrieved when checked on 2026-11-24: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: HTTPConnectionPool(host=''bio-annotation.cn'', port=80): Max retries
+      exceeded with url: /gutMDisorder/public/res/2.0-literature-associations.xlsx
+      (Caused by NewConnectionError("HTTPConnection(host=''bio-annotation.cn'', port=80):
+      Failed to establish a new connection: [Errno 111] Connection refused"))'
   - category: Product
     description: Gut microbe associations with disorders and interventions derived
       from re-annotated raw sequencing data in gutMDisorder v2.0, as an Excel workbook
@@ -221103,6 +221261,11 @@ resources:
       Failed to establish a new connection: [Errno 111] Connection refused"))'
     - 'File was not able to be retrieved when checked on 2026-11-24: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: HTTPConnectionPool(host=''bio-annotation.cn'', port=80): Max retries
+      exceeded with url: /gutMDisorder/public/res/2.0-raw%20data-associations.xlsx
+      (Caused by NewConnectionError("HTTPConnection(host=''bio-annotation.cn'', port=80):
+      Failed to establish a new connection: [Errno 111] Connection refused"))'
   - category: ProgrammingInterface
     description: REST API and MCP server over the production MicroMap Neo4j graph,
       with endpoints for taxa, diseases, metabolites, drugs, genes, proteins, pathways,
@@ -238377,7 +238540,7 @@ resources:
   homepage_url: http://www.human-phenotype-ontology.org/
   id: hp
   infores_id: hpo
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://hpo.jax.org/app/license
@@ -243601,6 +243764,8 @@ resources:
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
     format: kgx
@@ -243644,6 +243809,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: Merged KG with ontology-grounded KG and literature-based graph as
       TSV file
@@ -244016,7 +244183,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: oard-kg
-    product_url: https://apps.okn.us/ldf/oard-kg
+    product_url: https://apps.okn.us/kgf/oard-kg/latest/tpf
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: hp
@@ -245966,6 +246133,30 @@ resources:
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: biothings
+  - category: GraphProduct
+    description: RDF export of RDKG in HDT format, as hosted by the Proto-OKN FRINK
+      platform. The graph integrates rare disease data from MONDO, ORDO, HPO annotations,
+      ClinVar, MAxO annotations, and DrugBank.
+    format: hdt
+    id: rdkg.graph
+    name: RDKG Graph (HDT)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: rdkg
+    - relation_type: prov:hadPrimarySource
+      source: mondo
+    - relation_type: prov:hadPrimarySource
+      source: ordo
+    - relation_type: prov:hadPrimarySource
+      source: hp
+    - relation_type: prov:hadPrimarySource
+      source: clinvar
+    - relation_type: prov:hadPrimarySource
+      source: maxo
+    - relation_type: prov:hadPrimarySource
+      source: drugbank
+    product_file_size: 5952386
+    product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
   publications:
   - authors:
     - Robinson PN
@@ -247590,6 +247781,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: The SPOKE-OKN knowledge graph, an OKN-hosted RDF publication of the
       SPOKE biomedical and environmental health knowledge graph, served through FRINK
@@ -250522,7 +250715,7 @@ resources:
   - single-cell analysis
   homepage_url: https://hubmapconsortium.org/
   id: hubmap
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/licenses/by/4.0/
@@ -251294,11 +251487,12 @@ resources:
     - relation_type: prov:wasInfluencedBy
       source: msigdb
   - category: GraphProduct
-    description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-      dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-      infectious and immune-mediated disease repositories. Served through the Proto-OKN
-      FRINK federated SPARQL platform.
-    format: ttl
+    description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+      and computational-tool metadata harvested from NIAID-funded and globally-relevant
+      infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: nde.graph
     name: NIAID Data Ecosystem KG (graph)
     original_source:
@@ -251308,7 +251502,8 @@ resources:
       source: immport
     - relation_type: prov:hadPrimarySource
       source: vdjserver
-    product_url: https://frink.apps.renci.org/nde
+    product_file_size: 267862665
+    product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: gene-expression-omnibus
@@ -252756,6 +252951,13 @@ resources:
     - contact_type: email
       value: torsten.hahmann@maine.edu
     label: Torsten Hahmann
+  - category: Individual
+    contact_details:
+    - contact_type: email
+      value: david.kedrowski@maine.edu
+    - contact_type: github
+      value: dkedrowski
+    label: David Kedrowski
   creation_date: '2025-12-08T00:00:00Z'
   description: The Hydrology KG is the part of the SAWGraph project that describes
     streams, waterbodies and wells and their locations.
@@ -252765,7 +252967,7 @@ resources:
   evaluation_page: resource/hydrologykg/hydrologykg_eval_automated.html
   homepage_url: https://sawgraph.github.io/
   id: hydrologykg
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -252797,7 +252999,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: hydrologykg
-    product_url: https://apps.okn.us/ldf/hydrologykg
+    product_url: https://apps.okn.us/kgf/hydrologykg/latest/tpf
   - category: GraphProduct
     description: The SAWGraph Hydrology knowledge graph, describing surface water
       bodies (lakes, rivers, wetlands), the flowlines that connect them, and groundwater
@@ -257245,7 +257447,7 @@ resources:
   evaluation_page: resource/identifier-mappings/identifier-mappings_eval_automated.html
   homepage_url: https://www.wikidata.org/
   id: identifier-mappings
-  last_modified_date: '2026-11-30T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -257286,7 +257488,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: identifier-mappings
-    product_url: https://apps.okn.us/ldf/identifier-mappings
+    product_url: https://apps.okn.us/kgf/identifier-mappings/latest/tpf
 - activity_status: active
   category: Aggregator
   contacts:
@@ -260284,7 +260486,7 @@ resources:
   - immunology
   homepage_url: https://immport.niaid.nih.gov/home
   id: immport
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://docs.immport.org/home/agreement/
@@ -260349,11 +260551,12 @@ resources:
     product_file_size: 0
     product_url: https://downloads.immport.org/immport-download-client/
   - category: GraphProduct
-    description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-      dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-      infectious and immune-mediated disease repositories. Served through the Proto-OKN
-      FRINK federated SPARQL platform.
-    format: ttl
+    description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+      and computational-tool metadata harvested from NIAID-funded and globally-relevant
+      infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: nde.graph
     name: NIAID Data Ecosystem KG (graph)
     original_source:
@@ -260363,7 +260566,8 @@ resources:
       source: immport
     - relation_type: prov:hadPrimarySource
       source: vdjserver
-    product_url: https://frink.apps.renci.org/nde
+    product_file_size: 267862665
+    product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: gene-expression-omnibus
@@ -260595,11 +260799,11 @@ resources:
       source: imo-knowledge-graph
     product_url: https://developer.imohealth.com/
     warnings:
-    - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
+    - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error
       when accessing file'
-    - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
       to URL'
   - category: DocumentationProduct
     description: Product page describing the IMO Health Knowledge Graph, its clinical
@@ -266348,6 +266552,10 @@ resources:
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
+      retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
+      port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
   - category: GraphProduct
     compression: gzip
     description: HumanNet-XC v3 functional gene network extended by co-citation, distributed
@@ -267608,6 +267816,8 @@ resources:
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: Robokop KG (Automat)
@@ -273524,7 +273734,7 @@ resources:
   - biodiversity
   homepage_url: https://www.iucnredlist.org/
   id: iucn-red-list
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: IUCN Red List of Threatened Species
   products:
@@ -273572,7 +273782,7 @@ resources:
       source: iucn-red-list
     - relation_type: prov:hadPrimarySource
       source: cabi-isc
-    product_url: https://apps.okn.us/ldf/wildlifekn
+    product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
   rrid: SCR_012758
 - activity_status: active
   category: DataSource
@@ -279233,6 +279443,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: Product
     description: Downloadable Enrichr gene set libraries (more than 200 libraries
       across transcription, pathways, ontologies, diseases/drugs, cell types, crowd-contributed,
@@ -280071,6 +280283,8 @@ resources:
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: OntologyProduct
     description: OWL release of neo
     format: owl
@@ -280395,6 +280609,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 406 error
+      when accessing file'
   - category: ProcessProduct
     description: Full ENPKG workflow repository for generating experimental natural
       products knowledge graphs from metabolomics datasets.
@@ -280657,6 +280873,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   repository: https://github.com/Knowledge-Graph-Hub/kg-idg
 - activity_status: active
   category: KnowledgeGraph
@@ -281111,7 +281329,7 @@ resources:
   evaluation_page: resource/kg-monarch/kg-monarch_eval.html
   homepage_url: https://monarchinitiative.org/kg/downloads
   id: kg-monarch
-  last_modified_date: '2026-12-17T21:45:30Z'
+  last_modified_date: '2026-12-21T18:22:19Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -284294,6 +284512,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: Product
     description: Downloadable Enrichr gene set libraries (more than 200 libraries
       across transcription, pathways, ontologies, diseases/drugs, cell types, crowd-contributed,
@@ -284680,7 +284900,7 @@ resources:
   homepage_url: https://knowwheregraph.org/
   id: knowwheregraph
   infores_id: knowwheregraph
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/licenses/by/4.0/
@@ -284750,7 +284970,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: knowwheregraph
-    product_url: https://frink.apps.renci.org/spatialkg/sparql
+    product_url: https://apps.okn.us/spatialkg/sparql
   - category: GraphicalInterface
     description: Faceted search interface providing table and map-based views for
       browsing and discovering KnowWhereGraph data with automatic SPARQL query generation
@@ -285151,6 +285371,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   publications:
   - authors:
     - Wang Z
@@ -285379,7 +285601,7 @@ resources:
   homepage_url: https://lincsportal.ccs.miami.edu/signatures/home
   id: lincs
   infores_id: lincs
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: LINCS
   products:
@@ -286028,11 +286250,12 @@ resources:
     - relation_type: prov:wasInfluencedBy
       source: msigdb
   - category: GraphProduct
-    description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-      dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-      infectious and immune-mediated disease repositories. Served through the Proto-OKN
-      FRINK federated SPARQL platform.
-    format: ttl
+    description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+      and computational-tool metadata harvested from NIAID-funded and globally-relevant
+      infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: nde.graph
     name: NIAID Data Ecosystem KG (graph)
     original_source:
@@ -286042,7 +286265,8 @@ resources:
       source: immport
     - relation_type: prov:hadPrimarySource
       source: vdjserver
-    product_url: https://frink.apps.renci.org/nde
+    product_file_size: 267862665
+    product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: gene-expression-omnibus
@@ -287257,6 +287481,8 @@ resources:
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: GraphicalInterface
     description: Interactive fireworks and t-SNE maps of drug-induced L1000 signatures
@@ -291908,6 +292134,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 406 error
+      when accessing file'
   publications:
   - authors:
     - Adriano Rutz
@@ -294586,7 +294814,7 @@ resources:
   - proteomics
   homepage_url: https://massive.ucsd.edu/ProteoSAFe/static/massive.jsp
   id: massive
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: MassIVE
   products:
@@ -294698,11 +294926,12 @@ resources:
     - relation_type: prov:wasInformedBy
       source: massive
   - category: GraphProduct
-    description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-      dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-      infectious and immune-mediated disease repositories. Served through the Proto-OKN
-      FRINK federated SPARQL platform.
-    format: ttl
+    description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+      and computational-tool metadata harvested from NIAID-funded and globally-relevant
+      infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: nde.graph
     name: NIAID Data Ecosystem KG (graph)
     original_source:
@@ -294712,7 +294941,8 @@ resources:
       source: immport
     - relation_type: prov:hadPrimarySource
       source: vdjserver
-    product_url: https://frink.apps.renci.org/nde
+    product_file_size: 267862665
+    product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: gene-expression-omnibus
@@ -295598,7 +295828,7 @@ resources:
   homepage_url: https://github.com/monarch-initiative/MAxO
   id: maxo
   infores_id: maxo
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: http://creativecommons.org/licenses/by/4.0/
@@ -297209,6 +297439,30 @@ resources:
       source: xco
     product_file_size: 1646990
     product_url: http://purl.obolibrary.org/obo/ecto.json
+  - category: GraphProduct
+    description: RDF export of RDKG in HDT format, as hosted by the Proto-OKN FRINK
+      platform. The graph integrates rare disease data from MONDO, ORDO, HPO annotations,
+      ClinVar, MAxO annotations, and DrugBank.
+    format: hdt
+    id: rdkg.graph
+    name: RDKG Graph (HDT)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: rdkg
+    - relation_type: prov:hadPrimarySource
+      source: mondo
+    - relation_type: prov:hadPrimarySource
+      source: ordo
+    - relation_type: prov:hadPrimarySource
+      source: hp
+    - relation_type: prov:hadPrimarySource
+      source: clinvar
+    - relation_type: prov:hadPrimarySource
+      source: maxo
+    - relation_type: prov:hadPrimarySource
+      source: drugbank
+    product_file_size: 5952386
+    product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
   publications:
   - authors:
     - Leigh C Carmody
@@ -303955,6 +304209,8 @@ resources:
     product_url: https://github.com/biobricks-ai/mesh-kg
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: The SPOKE-OKN knowledge graph, an OKN-hosted RDF publication of the
@@ -312240,6 +312496,10 @@ resources:
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
+      retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
+      port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
   - category: GraphProduct
     compression: gzip
     description: IID annotated human protein-protein interaction download.
@@ -316149,6 +316409,9 @@ resources:
       retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused
       by SSLError(SSLError(1, ''[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c:1028)'')))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+      without response''))'
   - category: Product
     description: Dataset of microRNA target sites with detailed binding site information
       in CSV format.
@@ -316190,6 +316453,9 @@ resources:
       retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused
       by SSLError(SSLError(1, ''[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c:1028)'')))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+      without response''))'
   - category: Product
     description: Species-specific microRNA-target interaction datasets in CSV format
       for human, mouse, rat, and 25+ other species.
@@ -316231,6 +316497,9 @@ resources:
       retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused
       by SSLError(SSLError(1, ''[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c:1028)'')))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+      without response''))'
   - category: Product
     description: Curated datasets filtered for strong experimental evidence including
       reporter assays, western blot, qPCR, and CLIP-Seq data.
@@ -316272,6 +316541,9 @@ resources:
       retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused
       by SSLError(SSLError(1, ''[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c:1028)'')))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+      without response''))'
   - category: Product
     description: Archive of previous miRTarBase releases for reproducibility and historical
       comparisons.
@@ -316313,6 +316585,9 @@ resources:
       retries exceeded with url: /~miRTarBase/miRTarBase_2025/php/download.php (Caused
       by SSLError(SSLError(1, ''[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake
       failure (_ssl.c:1028)'')))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+      without response''))'
   - description: The MechRepoNet knowledge graph in its original format
     format: mixed
     id: mechreponet.kg
@@ -320245,7 +320520,7 @@ resources:
   homepage_url: https://monarch-initiative.github.io/mondo
   id: mondo
   infores_id: mondo
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: http://creativecommons.org/licenses/by/4.0/
@@ -321640,7 +321915,7 @@ resources:
       source: omim
     - relation_type: prov:hadPrimarySource
       source: umls
-    product_url: https://apps.okn.us/ldf/rdkg
+    product_url: https://apps.okn.us/kgf/rdkg/latest/tpf
   - category: GraphProduct
     compression: zip
     description: PharMeBINet V3 JSON release (Zenodo version published July 9, 2026;
@@ -322244,6 +322519,8 @@ resources:
     - The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html,
       returned HTTP 404 during curation on 2026-06-02.
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 502 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 502 error
       when accessing file'
   - category: ProcessProduct
     description: Former GitHub repository for MeDI/medic medicines, diseases, indications,
@@ -323079,6 +323356,8 @@ resources:
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
     format: kgx
@@ -323122,6 +323401,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: Merged KG with ontology-grounded KG and literature-based graph as
       TSV file
@@ -323510,7 +323791,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: oard-kg
-    product_url: https://apps.okn.us/ldf/oard-kg
+    product_url: https://apps.okn.us/kgf/oard-kg/latest/tpf
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: hp
@@ -324825,6 +325106,30 @@ resources:
     warnings:
     - Every Cure marks these scores as research use only and not medical advice. The
       dataset card does not state a license.
+  - category: GraphProduct
+    description: RDF export of RDKG in HDT format, as hosted by the Proto-OKN FRINK
+      platform. The graph integrates rare disease data from MONDO, ORDO, HPO annotations,
+      ClinVar, MAxO annotations, and DrugBank.
+    format: hdt
+    id: rdkg.graph
+    name: RDKG Graph (HDT)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: rdkg
+    - relation_type: prov:hadPrimarySource
+      source: mondo
+    - relation_type: prov:hadPrimarySource
+      source: ordo
+    - relation_type: prov:hadPrimarySource
+      source: hp
+    - relation_type: prov:hadPrimarySource
+      source: clinvar
+    - relation_type: prov:hadPrimarySource
+      source: maxo
+    - relation_type: prov:hadPrimarySource
+      source: drugbank
+    product_file_size: 5952386
+    product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
   publications:
   - authors:
     - Nicole A Vasilevsky
@@ -335086,7 +335391,7 @@ resources:
   evaluation_page: resource/nasa-gesdisc-kg/nasa-gesdisc-kg_eval_automated.html
   homepage_url: https://disc.gsfc.nasa.gov
   id: nasa-gesdisc-kg
-  last_modified_date: '2026-11-30T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://opensource.org/licenses/Apache-2.0
@@ -335110,7 +335415,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: nasa-gesdisc-kg
-    product_url: https://apps.okn.us/ldf/nasa-gesdisc-kg
+    product_url: https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/tpf
   - category: GraphProduct
     description: The NASA Knowledge Graph Dataset (NASA-GESDISC-KG), an RDF knowledge
       graph integrating NASA satellite datasets, scientific publications, instruments,
@@ -335292,7 +335597,7 @@ resources:
   - mental disorders
   homepage_url: https://www.samhsa.gov/data/report/national-directory-mental-health-treatment-facilities
   id: national-directory-mental-health-facilities
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://www.usa.gov/government-works
@@ -335319,8 +335624,9 @@ resources:
       health treatment providers from the National Directory of Mental Health Treatment
       Facilities, county rurality classifications from the USDA Rural-Urban Continuum
       Codes, and US administrative-area geography, served via the FRINK/Proto-OKN
-      infrastructure.
-    format: ttl
+      infrastructure. Distributed by the Proto-OKN FRINK platform as an HDT file;
+      the product URL always resolves to the latest release.
+    format: hdt
     id: ruralkg.graph
     name: Rural Resilience KG graph
     original_source:
@@ -335334,7 +335640,8 @@ resources:
       source: national-directory-mental-health-facilities
     - relation_type: prov:hadPrimarySource
       source: rural-urban-continuum-codes
-    product_url: https://frink.renci.org/registry/kgs/rural-kg/
+    product_file_size: 9374918
+    product_url: https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: us-census
@@ -339503,6 +339810,8 @@ resources:
       returned HTTP 404 during curation on 2026-06-02.
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 502 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 502 error
+      when accessing file'
   - category: ProgrammingInterface
     description: REST API for searching identifiers and special keywords, mapping
       between data sources with a chain-query syntax, and retrieving entries across
@@ -340247,6 +340556,8 @@ resources:
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: Integrated pharmacological knowledge graph (PharmDB-K) of drugs,
@@ -341626,6 +341937,8 @@ resources:
     - Site did not respond (connection timed out) when checked on 2026-10-19; the
       last Internet Archive snapshot is from 2022-08-17.
     - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
       to URL'
   - category: GraphicalInterface
     description: Interactive web interface for exploring the neighborhood of related
@@ -347370,7 +347683,7 @@ resources:
   - signal transduction
   homepage_url: https://www.ndexbio.org/index.html#/networkset/7bc65b82-2a2f-11ed-ac45-0ac135e8bacf
   id: ncipidkg
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: NCI-PID 2.0 KG
   products:
@@ -347406,7 +347719,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: ncipidkg
-    product_url: https://apps.okn.us/ldf/ncipidkg
+    product_url: https://apps.okn.us/kgf/ncipidkg/latest/tpf
   - category: Product
     description: Downloadable Enrichr gene set libraries (more than 200 libraries
       across transcription, pathways, ontologies, diseases/drugs, cell types, crowd-contributed,
@@ -350093,7 +350406,7 @@ resources:
   evaluation_page: resource/nde/nde_eval_automated.html
   homepage_url: https://data.niaid.nih.gov/
   id: nde
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://opensource.org/licenses/Apache-2.0
@@ -350117,13 +350430,14 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: nde
-    product_url: https://apps.okn.us/ldf/nde
+    product_url: https://apps.okn.us/kgf/nde/latest/tpf
   - category: GraphProduct
-    description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-      dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-      infectious and immune-mediated disease repositories. Served through the Proto-OKN
-      FRINK federated SPARQL platform.
-    format: ttl
+    description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+      and computational-tool metadata harvested from NIAID-funded and globally-relevant
+      infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: nde.graph
     name: NIAID Data Ecosystem KG (graph)
     original_source:
@@ -350133,7 +350447,8 @@ resources:
       source: immport
     - relation_type: prov:hadPrimarySource
       source: vdjserver
-    product_url: https://frink.apps.renci.org/nde
+    product_file_size: 267862665
+    product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: gene-expression-omnibus
@@ -351987,7 +352302,7 @@ resources:
   - criminal justice
   homepage_url: https://cde.ucr.cjis.gov/
   id: nibrs
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://www.usa.gov/government-works
@@ -352014,8 +352329,9 @@ resources:
       health treatment providers from the National Directory of Mental Health Treatment
       Facilities, county rurality classifications from the USDA Rural-Urban Continuum
       Codes, and US administrative-area geography, served via the FRINK/Proto-OKN
-      infrastructure.
-    format: ttl
+      infrastructure. Distributed by the Proto-OKN FRINK platform as an HDT file;
+      the product URL always resolves to the latest release.
+    format: hdt
     id: ruralkg.graph
     name: Rural Resilience KG graph
     original_source:
@@ -352029,7 +352345,8 @@ resources:
       source: national-directory-mental-health-facilities
     - relation_type: prov:hadPrimarySource
       source: rural-urban-continuum-codes
-    product_url: https://frink.renci.org/registry/kgs/rural-kg/
+    product_file_size: 9374918
+    product_url: https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: us-census
@@ -353062,7 +353379,7 @@ resources:
   - criminal justice
   homepage_url: https://nij.ojp.gov/
   id: nij
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: ''
@@ -353084,10 +353401,11 @@ resources:
     description: The Neighborhood Information KG (NIKG) RDF graph, a knowledge graph
       warehouse integrating neighborhood-level information such as demographics, land
       use, local incidents and injuries, and proximity to trauma centers. Built from
-      census data and other neighborhood-level records, the graph is served in RDF
-      (Turtle) through the NIKG SPARQL and Triple Pattern Fragments endpoints hosted
-      on the FRINK / Proto-OKN infrastructure.
-    format: ttl
+      census data and other neighborhood-level records, the graph is served through
+      the NIKG SPARQL and Triple Pattern Fragments endpoints hosted on the FRINK /
+      Proto-OKN infrastructure. Distributed by the Proto-OKN FRINK platform as an
+      HDT file; the product URL always resolves to the latest release.
+    format: hdt
     id: nikg.graph
     is_public: true
     name: Neighborhood Information KG RDF Graph
@@ -353096,7 +353414,8 @@ resources:
       source: nikg
     - relation_type: prov:hadPrimarySource
       source: us-census
-    product_url: https://frink.renci.org/registry/kgs/neighborhood-kg/
+    product_file_size: 5958541
+    product_url: https://apps.okn.us/kgf/nikg/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: nij
@@ -353110,6 +353429,20 @@ resources:
     - contact_type: email
       value: jinggao@purdue.edu
     label: Jing Gao
+  - category: Individual
+    contact_details:
+    - contact_type: email
+      value: wenc056@ucsd.edu
+    - contact_type: github
+      value: John-Steve-C
+    label: Wentao Chen
+  - category: Individual
+    contact_details:
+    - contact_type: email
+      value: jshang@ucsd.edu
+    - contact_type: github
+      value: shangjingbo1226
+    label: Jingbo Shang
   creation_date: '2025-12-08T00:00:00Z'
   description: Neighborhood Information KG (NIKG) is a knowledge graph warehouse for
     neighborhood information.
@@ -353117,9 +353450,9 @@ resources:
   - public health
   - social determinants of health
   evaluation_page: resource/nikg/nikg_eval_automated.html
-  homepage_url: https://frink.renci.org/registry/kgs/neighborhood-kg/
+  homepage_url: https://registry.okn.us/registry/kgs/nikg/
   id: nikg
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -353150,15 +353483,16 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: nikg
-    product_url: https://apps.okn.us/ldf/nikg
+    product_url: https://apps.okn.us/kgf/nikg/latest/tpf
   - category: GraphProduct
     description: The Neighborhood Information KG (NIKG) RDF graph, a knowledge graph
       warehouse integrating neighborhood-level information such as demographics, land
       use, local incidents and injuries, and proximity to trauma centers. Built from
-      census data and other neighborhood-level records, the graph is served in RDF
-      (Turtle) through the NIKG SPARQL and Triple Pattern Fragments endpoints hosted
-      on the FRINK / Proto-OKN infrastructure.
-    format: ttl
+      census data and other neighborhood-level records, the graph is served through
+      the NIKG SPARQL and Triple Pattern Fragments endpoints hosted on the FRINK /
+      Proto-OKN infrastructure. Distributed by the Proto-OKN FRINK platform as an
+      HDT file; the product URL always resolves to the latest release.
+    format: hdt
     id: nikg.graph
     is_public: true
     name: Neighborhood Information KG RDF Graph
@@ -353167,7 +353501,8 @@ resources:
       source: nikg
     - relation_type: prov:hadPrimarySource
       source: us-census
-    product_url: https://frink.renci.org/registry/kgs/neighborhood-kg/
+    product_file_size: 5958541
+    product_url: https://apps.okn.us/kgf/nikg/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: nij
@@ -353823,6 +354158,9 @@ resources:
       without response''))'
     - 'File was not able to be retrieved when checked on 2026-10-28: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+      without response''))'
   - category: GraphProduct
     description: KnowWhereGraph knowledge graph with 29+ billion RDF triples integrating
       30+ environmental and geospatial data layers accessible through SPARQL endpoint
@@ -355215,6 +355553,8 @@ resources:
     - The SFTP service requires a NODE account and was not tested when checked on
       2026-10-04. Host and ports are taken from the NODE help pages.
     - 'File was not able to be retrieved when checked on 2026-12-17: Error connecting
+      to URL: No connection adapters were found for ''sftp://fms.biosino.org'''
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
       to URL: No connection adapters were found for ''sftp://fms.biosino.org'''
   - category: GraphicalInterface
     description: NODE statistics pages summarizing data volume, data flow, popular
@@ -356755,6 +357095,9 @@ resources:
       without response''))'
     - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+      without response''))'
   - category: GraphProduct
     compression: gzip
     description: Genome-wide RNA-DNA interactions collected by NPInter v5.0 from iMARGI,
@@ -356775,6 +357118,9 @@ resources:
       without response''))'
     - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+      without response''))'
   - category: ProgrammingInterface
     description: REST API for searching identifiers and special keywords, mapping
       between data sources with a chain-query syntax, and retrieving entries across
@@ -357371,7 +357717,7 @@ resources:
   - mental disorders
   homepage_url: https://www.samhsa.gov/data/data-we-collect/nsduh-national-survey-drug-use-and-health
   id: nsduh
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://www.usa.gov/government-works
@@ -357397,8 +357743,9 @@ resources:
       health treatment providers from the National Directory of Mental Health Treatment
       Facilities, county rurality classifications from the USDA Rural-Urban Continuum
       Codes, and US administrative-area geography, served via the FRINK/Proto-OKN
-      infrastructure.
-    format: ttl
+      infrastructure. Distributed by the Proto-OKN FRINK platform as an HDT file;
+      the product URL always resolves to the latest release.
+    format: hdt
     id: ruralkg.graph
     name: Rural Resilience KG graph
     original_source:
@@ -357412,7 +357759,8 @@ resources:
       source: national-directory-mental-health-facilities
     - relation_type: prov:hadPrimarySource
       source: rural-urban-continuum-codes
-    product_url: https://frink.renci.org/registry/kgs/rural-kg/
+    product_file_size: 9374918
+    product_url: https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: us-census
@@ -358526,7 +358874,7 @@ resources:
   - electronic health records
   homepage_url: https://github.com/WengLab-InformaticsResearch/oard-react
   id: oard-kg
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: Open Annotations for Rare Diseases (OARD) Knowledge Graph
   products:
@@ -358554,7 +358902,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: oard-kg
-    product_url: https://apps.okn.us/ldf/oard-kg
+    product_url: https://apps.okn.us/kgf/oard-kg/latest/tpf
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: hp
@@ -366432,6 +366780,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphicalInterface
     description: Web portal for browsing and searching predicted and known drug-side
       effect connections by drug or side effect, with side effect-GO term and side
@@ -366815,6 +367165,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     compression: targz
     description: KGX TSV transform of Ontology for General Medical Science (OGMS),
@@ -368815,7 +369167,7 @@ resources:
   homepage_url: https://www.omicsdi.org/
   id: omicsdi
   infores_id: omicsdi
-  last_modified_date: '2026-10-04T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://www.ebi.ac.uk/about/terms-of-use/
@@ -368953,11 +369305,12 @@ resources:
       source: proteomexchange
     product_url: https://www.omicsdi.org/ws/swagger-ui/index.html
   - category: GraphProduct
-    description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-      dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-      infectious and immune-mediated disease repositories. Served through the Proto-OKN
-      FRINK federated SPARQL platform.
-    format: ttl
+    description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+      and computational-tool metadata harvested from NIAID-funded and globally-relevant
+      infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: nde.graph
     name: NIAID Data Ecosystem KG (graph)
     original_source:
@@ -368967,7 +369320,8 @@ resources:
       source: immport
     - relation_type: prov:hadPrimarySource
       source: vdjserver
-    product_url: https://frink.apps.renci.org/nde
+    product_file_size: 267862665
+    product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: gene-expression-omnibus
@@ -369081,7 +369435,7 @@ resources:
   homepage_url: https://www.omim.org/
   id: omim
   infores_id: omim
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://www.omim.org/help/agreement
@@ -370472,7 +370826,7 @@ resources:
       source: omim
     - relation_type: prov:hadPrimarySource
       source: umls
-    product_url: https://apps.okn.us/ldf/rdkg
+    product_url: https://apps.okn.us/kgf/rdkg/latest/tpf
   - category: GraphProduct
     compression: zip
     description: PharMeBINet V3 JSON release (Zenodo version published July 9, 2026;
@@ -371989,6 +372343,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: Integrated pharmacological knowledge graph (PharmDB-K) of drugs,
       targets, diseases, and associations
@@ -377402,6 +377758,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 406 error
+      when accessing file'
   publications:
   - authors:
     - Hinchliff CE
@@ -380562,6 +380920,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 202 error
+      when accessing file'
   - category: ProgrammingInterface
     description: Python package for downloading OptimusKG files and loading the graph
       as Polars data frames or a NetworkX graph.
@@ -380734,7 +381094,7 @@ resources:
   homepage_url: https://www.orphadata.com/ordo/
   id: ordo
   infores_id: ordo
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/licenses/by/4.0/
@@ -381195,7 +381555,7 @@ resources:
       source: omim
     - relation_type: prov:hadPrimarySource
       source: umls
-    product_url: https://apps.okn.us/ldf/rdkg
+    product_url: https://apps.okn.us/kgf/rdkg/latest/tpf
   - category: DocumentationProduct
     description: Current Orphadata Science page for the Orphanet Rare Disease Ontology
       release, including ORDO 4.8 OWL downloads and release notes
@@ -381673,6 +382033,30 @@ resources:
       source: uberon
     product_file_size: 179606962
     product_url: https://dataverse.harvard.edu/api/access/datafile/14220909
+  - category: GraphProduct
+    description: RDF export of RDKG in HDT format, as hosted by the Proto-OKN FRINK
+      platform. The graph integrates rare disease data from MONDO, ORDO, HPO annotations,
+      ClinVar, MAxO annotations, and DrugBank.
+    format: hdt
+    id: rdkg.graph
+    name: RDKG Graph (HDT)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: rdkg
+    - relation_type: prov:hadPrimarySource
+      source: mondo
+    - relation_type: prov:hadPrimarySource
+      source: ordo
+    - relation_type: prov:hadPrimarySource
+      source: hp
+    - relation_type: prov:hadPrimarySource
+      source: clinvar
+    - relation_type: prov:hadPrimarySource
+      source: maxo
+    - relation_type: prov:hadPrimarySource
+      source: drugbank
+    product_file_size: 5952386
+    product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
   publications:
   - authors:
     - Vasant D
@@ -383334,6 +383718,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX distribution of the SRI-Reference KG
     format: kgx
@@ -386138,7 +386524,7 @@ resources:
   - diabetes mellitus
   homepage_url: https://pankbase.org/
   id: pankgraph
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -386204,7 +386590,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: pankgraph
-    product_url: https://apps.okn.us/ldf/pankgraph
+    product_url: https://apps.okn.us/kgf/pankgraph/latest/tpf
 - activity_status: active
   category: DataSource
   contacts:
@@ -397356,7 +397742,7 @@ resources:
   - protein structure
   homepage_url: https://www.rcsb.org/
   id: pdb
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: Protein Data Bank (PDB)
   products:
@@ -398749,11 +399135,12 @@ resources:
     - biolink:treats_or_applied_or_studied_to_treat
     product_url: https://doi.org/10.5281/zenodo.20816741
   - category: GraphProduct
-    description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-      dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-      infectious and immune-mediated disease repositories. Served through the Proto-OKN
-      FRINK federated SPARQL platform.
-    format: ttl
+    description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+      and computational-tool metadata harvested from NIAID-funded and globally-relevant
+      infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: nde.graph
     name: NIAID Data Ecosystem KG (graph)
     original_source:
@@ -398763,7 +399150,8 @@ resources:
       source: immport
     - relation_type: prov:hadPrimarySource
       source: vdjserver
-    product_url: https://frink.apps.renci.org/nde
+    product_file_size: 267862665
+    product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: gene-expression-omnibus
@@ -406094,6 +406482,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
     format: kgx
@@ -406751,7 +407141,7 @@ resources:
   - aging
   homepage_url: https://healthyphases.org/
   id: phaseskg
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: PHASES KG
   products:
@@ -406772,7 +407162,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: phaseskg
-    product_url: https://apps.okn.us/ldf/phaseskg
+    product_url: https://apps.okn.us/kgf/phaseskg/latest/tpf
   - category: DocumentationProduct
     description: Documentation page describing the HealthyPhases knowledge graph,
       technical implementation, and provenance-oriented access patterns.
@@ -422382,6 +422772,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 202 error
+      when accessing file'
   - category: ProcessProduct
     description: Scripts and notebooks for building PrimeKG, with updates in July
       and December 2023 for newer source releases and fuller OMIM coverage.
@@ -424619,7 +425011,7 @@ resources:
   evaluation_page: resource/prokn/prokn_eval_automated.html
   homepage_url: https://research.bioinformatics.udel.edu/ProKN/
   id: prokn
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -425903,7 +426295,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: prokn
-    product_url: https://apps.okn.us/ldf/prokn
+    product_url: https://apps.okn.us/kgf/prokn/latest/tpf
   - category: ProgrammingInterface
     description: SPARQL endpoint for Protein Knowledge Network
     format: http
@@ -427544,6 +427936,8 @@ resources:
     - Feed was not able to be retrieved when checked on 2026-10-04. The URL listed
       on the ProteomeXchange subscription page returned HTTP 404.
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: DocumentationProduct
     description: ProteomeXchange data submission and dissemination guidelines for
@@ -431114,6 +431508,8 @@ resources:
       returned HTTP 404 during curation on 2026-06-02.
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 502 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 502 error
+      when accessing file'
   - category: ProgrammingInterface
     description: MarkerDB API documentation and endpoint examples for condition, chemical,
       genetic, protein, and karyotype biomarker records. Requests require an API key,
@@ -433059,6 +433455,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: Product
     description: Metadata for the profiled drugs and small molecules indexed by pert_id,
       including LINCS small molecule IDs, names, SMILES, InChIKeys, molecular formulas,
@@ -435000,6 +435398,8 @@ resources:
       the site (index.php, statistics.php) is live (200).'
     - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 500 error
+      when accessing file'
   - category: Product
     description: Phospho.ELM version 9.0 dataset request page for phosphorylation
       instances with accessions, sequences, residue positions, phosphorylated residues,
@@ -436779,6 +437179,8 @@ resources:
     - Site did not respond (connection timed out) when checked on 2026-10-19; the
       last Internet Archive snapshot is from 2022-08-17.
     - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
       to URL'
   - category: GraphicalInterface
     description: REDfly search interface for querying CRMs, CRM segments, predicted
@@ -440874,7 +441276,7 @@ resources:
     - contact_type: email
       value: jinlian.wang@uth.tmc.edu
     - contact_type: github
-      value: wnagjl99
+      value: wangjl99
     label: Jinlian Wang
   creation_date: '2026-03-30T00:00:00Z'
   description: RDKG is an open knowledge graph for rare diseases that integrates standardized
@@ -440883,9 +441285,9 @@ resources:
   - biomedical
   - clinical
   - rare disease
-  homepage_url: https://frink.renci.org/registry/kgs/rdkg/
+  homepage_url: https://registry.okn.us/registry/kgs/rdkg/
   id: rdkg
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -440899,6 +441301,15 @@ resources:
     unresolved_sources: []
   name: Rare Disease Knowledge Graph
   products:
+  - category: ProgrammingInterface
+    description: SPARQL endpoint for RDKG
+    format: http
+    id: rdkg.sparql
+    name: RDKG SPARQL
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: rdkg
+    product_url: https://apps.okn.us/rdkg/sparql
   - category: ProgrammingInterface
     description: Triple Pattern Fragments endpoint for RDKG
     format: http
@@ -440915,7 +441326,60 @@ resources:
       source: omim
     - relation_type: prov:hadPrimarySource
       source: umls
-    product_url: https://apps.okn.us/ldf/rdkg
+    product_url: https://apps.okn.us/kgf/rdkg/latest/tpf
+  - category: GraphProduct
+    description: RDF export of RDKG in HDT format, as hosted by the Proto-OKN FRINK
+      platform. The graph integrates rare disease data from MONDO, ORDO, HPO annotations,
+      ClinVar, MAxO annotations, and DrugBank.
+    format: hdt
+    id: rdkg.graph
+    name: RDKG Graph (HDT)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: rdkg
+    - relation_type: prov:hadPrimarySource
+      source: mondo
+    - relation_type: prov:hadPrimarySource
+      source: ordo
+    - relation_type: prov:hadPrimarySource
+      source: hp
+    - relation_type: prov:hadPrimarySource
+      source: clinvar
+    - relation_type: prov:hadPrimarySource
+      source: maxo
+    - relation_type: prov:hadPrimarySource
+      source: drugbank
+    product_file_size: 5952386
+    product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
+  - category: ProcessProduct
+    description: Source code for building and deploying RDKG, including the integration
+      pipeline, node and edge CSV releases, Docker Compose deployment (Neo4j, REST
+      API, and Apache Jena Fuseki), a Model Context Protocol (MCP) server, and scripts
+      that reproduce the published use cases.
+    format: mixed
+    id: rdkg.code
+    license:
+      id: https://github.com/wangjl99/RDKG/blob/main/LICENSE
+      label: MIT
+    name: RDKG Source Code
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: rdkg
+    product_url: https://github.com/wangjl99/RDKG
+  publications:
+  - authors:
+    - Wang J
+    - Li X
+    - Wang L
+    - Li H
+    - Liu H
+    doi: doi:10.1093/database/baag075
+    id: https://doi.org/10.1093/database/baag075
+    journal: Database
+    preferred: true
+    title: 'RDKG: an ontology-based rare disease knowledge graph for federated querying
+      and AI-assisted discovery'
+    year: '2026'
 - activity_status: active
   category: Aggregator
   contacts:
@@ -447600,6 +448064,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
     format: kgx
@@ -456205,6 +456671,8 @@ resources:
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     compatibility:
@@ -468907,7 +469375,7 @@ resources:
   - social determinants of health
   homepage_url: https://www.ers.usda.gov/data-products/rural-urban-continuum-codes
   id: rural-urban-continuum-codes
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://www.usa.gov/government-works
@@ -468952,8 +469420,9 @@ resources:
       health treatment providers from the National Directory of Mental Health Treatment
       Facilities, county rurality classifications from the USDA Rural-Urban Continuum
       Codes, and US administrative-area geography, served via the FRINK/Proto-OKN
-      infrastructure.
-    format: ttl
+      infrastructure. Distributed by the Proto-OKN FRINK platform as an HDT file;
+      the product URL always resolves to the latest release.
+    format: hdt
     id: ruralkg.graph
     name: Rural Resilience KG graph
     original_source:
@@ -468967,7 +469436,8 @@ resources:
       source: national-directory-mental-health-facilities
     - relation_type: prov:hadPrimarySource
       source: rural-urban-continuum-codes
-    product_url: https://frink.renci.org/registry/kgs/rural-kg/
+    product_file_size: 9374918
+    product_url: https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: us-census
@@ -468998,9 +469468,9 @@ resources:
   - social determinants of health
   - criminal justice
   evaluation_page: resource/ruralkg/ruralkg_eval_automated.html
-  homepage_url: https://frink.renci.org/registry/kgs/rural-kg/
+  homepage_url: https://registry.okn.us/registry/kgs/ruralkg/
   id: ruralkg
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -469035,7 +469505,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: ruralkg
-    product_url: https://apps.okn.us/ldf/ruralkg
+    product_url: https://apps.okn.us/kgf/ruralkg/latest/tpf
   - category: GraphProduct
     description: The Rural Resilience KG graph, a cross-domain RDF knowledge graph
       integrating health and justice data for rural resilience. It integrates justice/crime
@@ -469044,8 +469514,9 @@ resources:
       health treatment providers from the National Directory of Mental Health Treatment
       Facilities, county rurality classifications from the USDA Rural-Urban Continuum
       Codes, and US administrative-area geography, served via the FRINK/Proto-OKN
-      infrastructure.
-    format: ttl
+      infrastructure. Distributed by the Proto-OKN FRINK platform as an HDT file;
+      the product URL always resolves to the latest release.
+    format: hdt
     id: ruralkg.graph
     name: Rural Resilience KG graph
     original_source:
@@ -469059,7 +469530,8 @@ resources:
       source: national-directory-mental-health-facilities
     - relation_type: prov:hadPrimarySource
       source: rural-urban-continuum-codes
-    product_url: https://frink.renci.org/registry/kgs/rural-kg/
+    product_file_size: 9374918
+    product_url: https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: us-census
@@ -470691,6 +471163,13 @@ resources:
     - contact_type: github
       value: kschweikert
     label: Katrina Schweikert
+  - category: Individual
+    contact_details:
+    - contact_type: email
+      value: torsten.hahmann@maine.edu
+    - contact_type: github
+      value: thahmann
+    label: Torsten Hahmann
   creation_date: '2025-12-08T00:00:00Z'
   description: The Safe Agricultural Products and Water Graph (SAWGraph) PFAS KG stores
     data on PFAS observations and releases, describing the samples, the geospatial
@@ -470705,7 +471184,7 @@ resources:
   evaluation_page: resource/sawgraph/sawgraph_eval_automated.html
   homepage_url: https://sawgraph.github.io/
   id: sawgraph
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -470742,7 +471221,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: sawgraph
-    product_url: https://apps.okn.us/ldf/sawgraph
+    product_url: https://apps.okn.us/kgf/sawgraph/latest/tpf
   - category: GraphProduct
     description: The SAWGraph PFAS knowledge graph, integrating PFAS observations
       and releases with the samples, geospatial features, environmental media, and
@@ -471361,7 +471840,7 @@ resources:
   evaluation_page: resource/scales/scales_eval_automated.html
   homepage_url: https://scales-okn.org/
   id: scales
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -471393,7 +471872,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: scales
-    product_url: https://apps.okn.us/ldf/scales
+    product_url: https://apps.okn.us/kgf/scales/latest/tpf
   - category: GraphProduct
     description: SCALES knowledge graph of U.S. federal court records, derived from
       PACER data and served via the SCALES SPARQL and Triple Pattern Fragments endpoints.
@@ -472454,6 +472933,13 @@ resources:
     - contact_type: email
       value: tianyi@purdue.edu
     label: Tianyi Zhang
+  - category: Individual
+    contact_details:
+    - contact_type: email
+      value: di5@purdue.edu
+    - contact_type: github
+      value: NecoraNyaru
+    label: Yifeng Di
   creation_date: '2025-12-08T00:00:00Z'
   description: SecureChain is a knowledge graph for resilient, trustworthy, and secure
     software supply chains.
@@ -472463,7 +472949,7 @@ resources:
   evaluation_page: resource/securechainkg/securechainkg_eval_automated.html
   homepage_url: https://purdue-hcss.github.io/nsf-software-supply-chain_security/
   id: securechainkg
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://opensource.org/licenses/Apache-2.0
@@ -472487,7 +472973,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: securechainkg
-    product_url: https://apps.okn.us/ldf/securechainkg
+    product_url: https://apps.okn.us/kgf/securechainkg/latest/tpf
   - category: GraphProduct
     description: SecureChain knowledge graph of software supply-chain components,
       versions, dependencies, and vulnerabilities, served as RDF/Turtle via the project's
@@ -473978,6 +474464,8 @@ resources:
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   publications:
   - authors:
@@ -486148,6 +486636,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
+      to URL'
   - category: Product
     description: Mapped modification sites on snRNA targets
     format: http
@@ -486160,6 +486650,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
+      to URL'
   - category: Product
     description: Orthologous snoRNA relationships identified through target RNA conservation
     format: http
@@ -486171,6 +486663,8 @@ resources:
     product_url: http://snoopy.med.miyazaki-u.ac.jp/snorna_db.cgi?mode=ortho_table
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
       to URL'
   - category: DocumentationProduct
     description: About page with database description, methods, and citation information
@@ -488443,7 +488937,7 @@ resources:
   evaluation_page: resource/sockg/sockg_eval_automated.html
   homepage_url: https://idir.sockg.org/
   id: sockg
-  last_modified_date: '2026-09-16T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -488474,7 +488968,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: sockg
-    product_url: https://apps.okn.us/ldf/sockg
+    product_url: https://apps.okn.us/kgf/sockg/latest/tpf
   - category: GraphProduct
     description: The Soil Organic Carbon Knowledge Graph (SOCKG), an RDF knowledge
       graph integrating and mapping agricultural experimental data (soil properties,
@@ -488714,6 +489208,13 @@ resources:
     - contact_type: github
       value: dkedrowski
     label: David Kedrowski
+  - category: Individual
+    contact_details:
+    - contact_type: email
+      value: torsten.hahmann@maine.edu
+    - contact_type: github
+      value: thahmann
+    label: Torsten Hahmann
   creation_date: '2025-12-08T00:00:00Z'
   description: The SAWGraph Spatial KG is part of the Safe Agricultural Products and
     Water Graph (SAWGraph) project. It contains all the Level 13 grid cells from the
@@ -488726,7 +489227,7 @@ resources:
   evaluation_page: resource/spatialkg/spatialkg_eval_automated.html
   homepage_url: https://sawgraph.github.io/
   id: spatialkg
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -488779,7 +489280,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: spatialkg
-    product_url: https://apps.okn.us/ldf/spatialkg
+    product_url: https://apps.okn.us/kgf/spatialkg/latest/tpf
 - activity_status: active
   category: Ontology
   collection:
@@ -489378,7 +489879,7 @@ resources:
   evaluation_page: resource/spoke-genelab/spoke-genelab_eval_automated.html
   homepage_url: https://github.com/BaranziniLab/spoke_genelab
   id: spoke-genelab
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: SPOKE GeneLab
   products:
@@ -489402,7 +489903,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: spoke-genelab
-    product_url: https://apps.okn.us/ldf/spoke-genelab
+    product_url: https://apps.okn.us/kgf/spoke-genelab/latest/tpf
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: spoke-okn
@@ -489432,7 +489933,7 @@ resources:
   evaluation_page: resource/spoke-okn/spoke-okn_eval_automated.html
   homepage_url: https://spoke.ucsf.edu
   id: spoke-okn
-  last_modified_date: '2026-09-16T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://spoke.rbvi.ucsf.edu/docs/licenses.html
@@ -489456,7 +489957,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: spoke-okn
-    product_url: https://apps.okn.us/ldf/spoke-okn
+    product_url: https://apps.okn.us/kgf/spoke-okn/latest/tpf
   - category: GraphProduct
     description: The SPOKE-OKN knowledge graph, an OKN-hosted RDF publication of the
       SPOKE biomedical and environmental health knowledge graph, served through FRINK
@@ -489561,7 +490062,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: spoke-genelab
-    product_url: https://apps.okn.us/ldf/spoke-genelab
+    product_url: https://apps.okn.us/kgf/spoke-genelab/latest/tpf
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: spoke-okn
@@ -489639,7 +490140,7 @@ resources:
   - organisms
   homepage_url: https://www.ncbi.nlm.nih.gov/sra
   id: sra
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: Sequence Read Archive
   products:
@@ -489808,11 +490309,12 @@ resources:
     - relation_type: prov:wasInformedBy
       source: string
   - category: GraphProduct
-    description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-      dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-      infectious and immune-mediated disease repositories. Served through the Proto-OKN
-      FRINK federated SPARQL platform.
-    format: ttl
+    description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+      and computational-tool metadata harvested from NIAID-funded and globally-relevant
+      infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: nde.graph
     name: NIAID Data Ecosystem KG (graph)
     original_source:
@@ -489822,7 +490324,8 @@ resources:
       source: immport
     - relation_type: prov:hadPrimarySource
       source: vdjserver
-    product_url: https://frink.apps.renci.org/nde
+    product_file_size: 267862665
+    product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: gene-expression-omnibus
@@ -491675,6 +492178,8 @@ resources:
     product_url: https://nrcs.app.box.com/v/soils
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KnowWhereGraph knowledge graph with 29+ billion RDF triples integrating
@@ -496744,6 +497249,8 @@ resources:
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX Distribution of KG-IDG
     format: kgx
@@ -496787,6 +497294,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX nodes file for JensenLab DISEASES KG
     format: kgx-jsonl
@@ -498544,7 +499053,7 @@ resources:
   evaluation_page: resource/sudokn/sudokn_eval_automated.html
   homepage_url: https://projects.engineering.asu.edu/sudokn/
   id: sudokn
-  last_modified_date: '2026-07-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: SUDOKN
   products:
@@ -498584,7 +499093,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: sudokn
-    product_url: https://apps.okn.us/ldf/sudokn
+    product_url: https://apps.okn.us/kgf/sudokn/latest/tpf
   publications:
   - authors:
     - Farhad Ameri
@@ -503931,6 +504440,8 @@ resources:
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-08-12: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
+      to URL'
   - category: Product
     description: Tab-delimited table with TC family definitions. The URL ends in .py,
       but this endpoint serves data, not Python source code.
@@ -505279,6 +505790,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
       The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are
       pending relocation to a new home; no live download is currently available.'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
     format: kgx
@@ -507369,6 +507882,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
+      to URL'
   - category: DocumentationProduct
     description: Downloadable guidance document describing approved ingredient naming
       and presentation terminology.
@@ -507381,6 +507896,8 @@ resources:
     product_url: https://www.tga.gov.au/sites/default/files/2024-10/tga-approved-terminology-therapeutic-goods.pdf
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
       to URL'
   - category: GraphicalInterface
     description: TGA page directing users to the Ingredients Table and Code Tables
@@ -516108,6 +516625,8 @@ resources:
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: Integrated pharmacological knowledge graph (PharmDB-K) of drugs,
       targets, diseases, and associations
@@ -516691,7 +517210,7 @@ resources:
   homepage_url: https://github.com/INCATools/ubergraph/
   id: ubergraph
   infores_id: ubergraph
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/licenses/by/4.0/
@@ -516783,7 +517302,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: ubergraph
-    product_url: https://apps.okn.us/ldf/ubergraph
+    product_url: https://apps.okn.us/kgf/ubergraph/latest/tpf
   - category: GraphProduct
     compatibility:
     - standard: biolink
@@ -524978,7 +525497,7 @@ resources:
   evaluation_page: resource/uf-okn/uf-okn_eval_automated.html
   homepage_url: https://ufokn.com
   id: uf-okn
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -525049,7 +525568,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: uf-okn
-    product_url: https://apps.okn.us/ldf/ufokn
+    product_url: https://apps.okn.us/kgf/ufokn/latest/tpf
   repository: https://github.com/UFOKN/Knowledge-Graph
 - activity_status: active
   category: DataSource
@@ -525550,7 +526069,7 @@ resources:
   homepage_url: https://www.nlm.nih.gov/research/umls/index.html
   id: umls
   infores_id: umls
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://uts.nlm.nih.gov/uts/
@@ -526669,7 +527188,7 @@ resources:
       source: omim
     - relation_type: prov:hadPrimarySource
       source: umls
-    product_url: https://apps.okn.us/ldf/rdkg
+    product_url: https://apps.okn.us/kgf/rdkg/latest/tpf
   - category: GraphProduct
     description: Nodes for KGX distribution of the RTX-KG2 (RTX-KG2.10.1c)
     format: kgx-jsonl
@@ -533783,6 +534302,8 @@ resources:
       the site (index.php, statistics.php) is live (200).'
     - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 500 error
+      when accessing file'
   - category: GraphicalInterface
     description: neXtProt web platform for searching and browsing curated human protein
       entries, proteomics evidence, variants, expression, interactions, localization,
@@ -534871,6 +535392,8 @@ resources:
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: KGX nodes file for JensenLab DISEASES KG
@@ -539565,7 +540088,7 @@ resources:
   - social determinants of health
   homepage_url: https://www.census.gov/
   id: us-census
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: ''
@@ -539733,10 +540256,11 @@ resources:
     description: The Neighborhood Information KG (NIKG) RDF graph, a knowledge graph
       warehouse integrating neighborhood-level information such as demographics, land
       use, local incidents and injuries, and proximity to trauma centers. Built from
-      census data and other neighborhood-level records, the graph is served in RDF
-      (Turtle) through the NIKG SPARQL and Triple Pattern Fragments endpoints hosted
-      on the FRINK / Proto-OKN infrastructure.
-    format: ttl
+      census data and other neighborhood-level records, the graph is served through
+      the NIKG SPARQL and Triple Pattern Fragments endpoints hosted on the FRINK /
+      Proto-OKN infrastructure. Distributed by the Proto-OKN FRINK platform as an
+      HDT file; the product URL always resolves to the latest release.
+    format: hdt
     id: nikg.graph
     is_public: true
     name: Neighborhood Information KG RDF Graph
@@ -539745,7 +540269,8 @@ resources:
       source: nikg
     - relation_type: prov:hadPrimarySource
       source: us-census
-    product_url: https://frink.renci.org/registry/kgs/neighborhood-kg/
+    product_file_size: 5958541
+    product_url: https://apps.okn.us/kgf/nikg/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: nij
@@ -539757,8 +540282,9 @@ resources:
       health treatment providers from the National Directory of Mental Health Treatment
       Facilities, county rurality classifications from the USDA Rural-Urban Continuum
       Codes, and US administrative-area geography, served via the FRINK/Proto-OKN
-      infrastructure.
-    format: ttl
+      infrastructure. Distributed by the Proto-OKN FRINK platform as an HDT file;
+      the product URL always resolves to the latest release.
+    format: hdt
     id: ruralkg.graph
     name: Rural Resilience KG graph
     original_source:
@@ -539772,7 +540298,8 @@ resources:
       source: national-directory-mental-health-facilities
     - relation_type: prov:hadPrimarySource
       source: rural-urban-continuum-codes
-    product_url: https://frink.renci.org/registry/kgs/rural-kg/
+    product_file_size: 9374918
+    product_url: https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: us-census
@@ -539952,7 +540479,7 @@ resources:
   - general
   homepage_url: https://www.usgs.gov/
   id: usgs
-  last_modified_date: '2026-07-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://www.usa.gov/government-works
@@ -540003,7 +540530,7 @@ resources:
       source: iucn-red-list
     - relation_type: prov:hadPrimarySource
       source: cabi-isc
-    product_url: https://apps.okn.us/ldf/wildlifekn
+    product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
   rrid: SCR_010168
 - activity_status: active
   category: DataSource
@@ -540694,7 +541221,7 @@ resources:
   - genomics
   homepage_url: https://vdjserver.org/
   id: vdjserver
-  last_modified_date: '2026-11-30T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: VDJServer
   products:
@@ -540768,11 +541295,12 @@ resources:
       source: vdjserver
     product_url: https://vdjserver.readthedocs.io/en/latest/
   - category: GraphProduct
-    description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-      dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-      infectious and immune-mediated disease repositories. Served through the Proto-OKN
-      FRINK federated SPARQL platform.
-    format: ttl
+    description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+      and computational-tool metadata harvested from NIAID-funded and globally-relevant
+      infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+      FRINK platform as an HDT file; the product URL always resolves to the latest
+      release.
+    format: hdt
     id: nde.graph
     name: NIAID Data Ecosystem KG (graph)
     original_source:
@@ -540782,7 +541310,8 @@ resources:
       source: immport
     - relation_type: prov:hadPrimarySource
       source: vdjserver
-    product_url: https://frink.apps.renci.org/nde
+    product_file_size: 267862665
+    product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
     secondary_source:
     - relation_type: prov:wasInfluencedBy
       source: gene-expression-omnibus
@@ -544605,7 +545134,7 @@ resources:
   homepage_url: https://www.wikidata.org/
   id: wikidata
   infores_id: wikidata
-  last_modified_date: '2026-12-03T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -544631,7 +545160,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: wikidata
-    product_url: https://frink.apps.renci.org/wikidata/sparql
+    product_url: https://qlever.dev/api/wikidata
   - category: GraphicalInterface
     description: Interactive web-based SPARQL query editor with example queries, visualization
       tools, and query assistance for exploring Wikidata
@@ -544817,7 +545346,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: wikidata
-    product_url: https://frink.apps.renci.org/ldf/wikidata
+    product_url: https://frink-kgf.apps.renci.org/wikidata/latest/tpf
   - category: GraphicalInterface
     description: Main Raras portal for searching rare diseases, symptoms, genes, and
       patient communities
@@ -544962,6 +545491,8 @@ resources:
       source: chembl
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 406 error
       when accessing file'
   - category: Product
     compression: gzip
@@ -550593,7 +551124,7 @@ resources:
   evaluation_page: resource/wildlifekn/wildlifekn_eval_automated.html
   homepage_url: https://sites.nd.edu/kn-wildlife/
   id: wildlifekn
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   license:
     display_note: 'No license is declared for this resource. This is the most restrictive
@@ -550638,7 +551169,7 @@ resources:
     original_source:
     - relation_type: prov:hadPrimarySource
       source: wildlifekn
-    product_url: https://apps.okn.us/ldf/wildlifekn
+    product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
   - category: GraphProduct
     description: The Wildlife-KN knowledge graph, an integrative RDF network of managed
       species and their habitats, environmental factors, and climate context, built
@@ -550662,7 +551193,7 @@ resources:
       source: iucn-red-list
     - relation_type: prov:hadPrimarySource
       source: cabi-isc
-    product_url: https://apps.okn.us/ldf/wildlifekn
+    product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
   taxon:
   - NCBITaxon:131567
 - activity_status: active
@@ -550766,7 +551297,7 @@ resources:
   - climate
   homepage_url: https://www.worldclim.org/
   id: worldclim
-  last_modified_date: '2026-09-23T00:00:00Z'
+  last_modified_date: '2026-12-21T00:00:00Z'
   layout: resource_detail
   name: WorldClim
   products:
@@ -550813,7 +551344,7 @@ resources:
       source: iucn-red-list
     - relation_type: prov:hadPrimarySource
       source: cabi-isc
-    product_url: https://apps.okn.us/ldf/wildlifekn
+    product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
   rrid: SCR_010244
 - activity_status: active
   category: DataSource
@@ -561629,6 +562160,8 @@ resources:
       to URL'
     - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   publications: []
   semantic_farm_prefixes:
   - aao
@@ -561775,6 +562308,8 @@ resources:
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     compression: targz
     description: KGX TSV transform of Animal Natural History and Life History Ontology
@@ -563654,6 +564189,8 @@ resources:
       to URL: HTTPSConnectionPool(host=''biosemantics.org'', port=443): Max retries
       exceeded with url: /biosearch (Caused by NewConnectionError("HTTPSConnection(host=''biosemantics.org'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
+      to URL'
   - category: GraphProduct
     description: The OREGANO knowledge graph dataset integrating drug, protein, gene,
       and disease information for drug repositioning.
@@ -564080,6 +564617,8 @@ resources:
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   publications: []
   use_instead:
   - go
@@ -564609,6 +565148,8 @@ resources:
     - ICEWS was discontinued on 11 April 2023; no further event data will be added.
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 202 error
+      when accessing file'
   - category: Product
     description: ICEWS event aggregations, time series (typically monthly) built from
       the coded event data by filtering events (for example by country or sector affiliation)
@@ -564626,6 +565167,8 @@ resources:
       source: cameo
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 202 error
       when accessing file'
   - category: DocumentationProduct
     description: ICEWS Expanded CAMEO Annotation Guidelines, the document describing
@@ -565788,6 +566331,8 @@ resources:
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   publications: []
 - activity_status: inactive
   category: DataSource
@@ -565889,6 +566434,8 @@ resources:
       all kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     description: 'Robokop Plus: the ROBOKOP KG extended with CORD-19 and text-mined
@@ -566195,6 +566742,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   publications: []
   semantic_farm_prefixes:
@@ -567259,6 +567808,8 @@ resources:
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   publications: []
   semantic_farm_prefixes:
   - epo
@@ -567578,6 +568129,8 @@ resources:
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: OntologyProduct
     description: eVOC in OBO format
     format: obo
@@ -567593,6 +568146,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   publications: []
   semantic_farm_prefixes:
@@ -570116,6 +570671,8 @@ resources:
       last Internet Archive snapshot is from 2022-08-17.
     - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
+      to URL'
   - category: GraphicalInterface
     description: Web server and query interface to the hmChIP database, retrieving
       protein-DNA binding intensities from individual human and mouse ChIP-seq and
@@ -571326,6 +571883,10 @@ resources:
       to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
       retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
       port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+      to URL: HTTPSConnectionPool(host=''hpidb.igbb.msstate.edu'', port=443): Max
+      retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host=''hpidb.igbb.msstate.edu'',
+      port=443): Failed to establish a new connection: [Errno 111] Connection refused"))'
   - category: ProgrammingInterface
     connection_url: https://www.ebi.ac.uk/intact/ws
     description: IntAct web service and URL-based programmatic interface for retrieving
@@ -571515,6 +572076,8 @@ resources:
       and other interaction databases.
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 503 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 503 error
+      when accessing file'
   - category: DocumentationProduct
     description: HPRD data in XML format for programmatic access
     format: http
@@ -571531,6 +572094,8 @@ resources:
       archive.org or integrated databases.
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 503 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 503 error
+      when accessing file'
   - category: DocumentationProduct
     description: HPRD data in tab-delimited format for programmatic access
     format: http
@@ -571546,6 +572111,8 @@ resources:
     - Original HPRD website is no longer accessible. Data may be available through
       archive.org or integrated databases.
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 503 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 503 error
       when accessing file'
   - category: GraphicalInterface
     description: PhosphoMotif Finder tool for identifying kinase/phosphatase substrate
@@ -573256,6 +573823,8 @@ resources:
       last Internet Archive snapshot is from 2022-08-17.
     - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
+      to URL'
   - category: Product
     description: Download page listing interaction tables, MITAB files, GMT gene sets,
       and binding site tables, GFF3 annotations, and FASTA sequences for each organism,
@@ -574290,6 +574859,8 @@ resources:
     - ICEWS was discontinued on 11 April 2023; no further event data will be added.
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 202 error
+      when accessing file'
   - category: Product
     description: ICEWS dictionaries of named actors and generic agents, with their
       aliases and time-dependent affiliations to other actors, countries and sectors,
@@ -574303,6 +574874,8 @@ resources:
     product_url: https://doi.org/10.7910/DVN/28118
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 202 error
       when accessing file'
   - category: Product
     description: ICEWS event aggregations, time series (typically monthly) built from
@@ -574321,6 +574894,8 @@ resources:
       source: cameo
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 202 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 202 error
       when accessing file'
   - category: Product
     description: ICEWS Events of Interest Ground Truth Data Set, recording for each
@@ -574780,6 +575355,11 @@ resources:
     product_url: http://www.inoh.org/
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: Error connecting
+      to URL: HTTPConnectionPool(host=''www.inoh.org'', port=80): Max retries exceeded
+      with url: / (Caused by NameResolutionError("HTTPConnection(host=''www.inoh.org'',
+      port=80): Failed to resolve ''www.inoh.org'' ([Errno -3] Temporary failure in
+      name resolution)"))'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
       to URL: HTTPConnectionPool(host=''www.inoh.org'', port=80): Max retries exceeded
       with url: / (Caused by NameResolutionError("HTTPConnection(host=''www.inoh.org'',
       port=80): Failed to resolve ''www.inoh.org'' ([Errno -3] Temporary failure in
@@ -578141,6 +578721,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     compression: targz
     description: KGX TSV transform of MicroRNA Ontology (MIRNAO), produced by KG-Bioportal
@@ -578482,6 +579064,8 @@ resources:
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
     - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: GraphProduct
     compression: targz
@@ -578927,6 +579511,8 @@ resources:
     product_url: http://www.netpath.org/
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 503 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 503 error
       when accessing file'
   - category: Product
     compression: gzip
@@ -579658,6 +580244,8 @@ resources:
       to URL'
     - 'File was not able to be retrieved when checked on 2026-11-12: HTTP 503 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     compression: targz
     description: KGX TSV transform of NMR-Controlled Vocabulary (NMR), produced by
@@ -579941,6 +580529,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     compression: targz
     description: KGX TSV transform of Ontology for Genetic Interval (OGI), produced
@@ -580067,6 +580657,8 @@ resources:
       when accessing file'
     - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
       to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: OntologyProduct
     description: OBO Interoperability Ontology in OBO format
     format: obo
@@ -584523,6 +585115,8 @@ resources:
       objects return HTTP 403. No replacement public download URL is available.'
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphProduct
     description: KGX nodes for Molecular Data KP
     format: kgx
@@ -585236,6 +585830,8 @@ resources:
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   publications:
   - authors:
@@ -592133,6 +592729,8 @@ resources:
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
       when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+      when accessing file'
   - category: GraphicalInterface
     description: Web portal for browsing and searching predicted and known drug-side
       effect connections by drug or side effect, with side effect-GO term and side
@@ -592366,6 +592964,8 @@ resources:
     - File was not able to be retrieved when checked on 2026-03-30_ Timeout connecting
       to URL
     - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
+      to URL'
+    - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
       to URL'
   - category: GraphProduct
     compression: gzip
@@ -595204,6 +595804,8 @@ resources:
     product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
     warnings:
     - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+      when accessing file'
+    - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
       when accessing file'
   - category: Product
     compression: targz

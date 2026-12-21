@@ -19,7 +19,7 @@ domains:
 homepage_url: https://www.omim.org/
 id: omim
 infores_id: omim
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.omim.org/help/agreement
@@ -1410,7 +1410,7 @@ products:
     source: omim
   - relation_type: prov:hadPrimarySource
     source: umls
-  product_url: https://apps.okn.us/ldf/rdkg
+  product_url: https://apps.okn.us/kgf/rdkg/latest/tpf
 - category: GraphProduct
   compression: zip
   description: PharMeBINet V3 JSON release (Zenodo version published July 9, 2026;
@@ -2921,11 +2921,13 @@ products:
     source: tcrd
   product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when
-    accessing file'
-  - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The
-    kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
+    The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending
     relocation to a new home; no live download is currently available.'
+  - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+    when accessing file'
 - category: GraphProduct
   description: Integrated pharmacological knowledge graph (PharmDB-K) of drugs, targets,
     diseases, and associations

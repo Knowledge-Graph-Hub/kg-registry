@@ -7,6 +7,6 @@ name: SAWGraph Hydrology KG TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: hydrologykg
-product_url: https://apps.okn.us/ldf/hydrologykg
+product_url: https://apps.okn.us/kgf/hydrologykg/latest/tpf
 layout: product_detail
 ---

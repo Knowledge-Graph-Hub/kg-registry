@@ -9,6 +9,13 @@ contacts:
   - contact_type: email
     value: tianyi@purdue.edu
   label: Tianyi Zhang
+- category: Individual
+  label: Yifeng Di
+  contact_details:
+  - contact_type: email
+    value: di5@purdue.edu
+  - contact_type: github
+    value: NecoraNyaru
 description: SecureChain is a knowledge graph for resilient, trustworthy, and secure
   software supply chains.
 domains:
@@ -37,14 +44,14 @@ products:
   description: Triple Pattern Fragments endpoint for SecureChain KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/securechainkg
+  product_url: https://apps.okn.us/kgf/securechainkg/latest/tpf
   original_source:
   - source: securechainkg
     relation_type: prov:hadPrimarySource
 - category: GraphProduct
-  description: SecureChain knowledge graph of software supply-chain components,
-    versions, dependencies, and vulnerabilities, served as RDF/Turtle via the
-    project's SPARQL and Triple Pattern Fragments endpoints.
+  description: SecureChain knowledge graph of software supply-chain components, versions,
+    dependencies, and vulnerabilities, served as RDF/Turtle via the project's SPARQL
+    and Triple Pattern Fragments endpoints.
   format: ttl
   id: securechainkg.graph
   name: SecureChain KG Graph
@@ -67,7 +74,7 @@ products:
   - source: osv
     relation_type: prov:hadPrimarySource
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 SecureChain KG
 

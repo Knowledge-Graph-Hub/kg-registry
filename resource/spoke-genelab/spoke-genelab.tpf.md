@@ -7,7 +7,7 @@ name: SPOKE GeneLab TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: spoke-genelab
-product_url: https://apps.okn.us/ldf/spoke-genelab
+product_url: https://apps.okn.us/kgf/spoke-genelab/latest/tpf
 secondary_source:
 - relation_type: prov:wasInfluencedBy
   source: spoke-okn

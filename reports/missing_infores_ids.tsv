@@ -67,7 +67,7 @@ biodata-catalyst	NHLBI BioData Catalyst	Aggregator	https://biodatacatalyst.nhlbi
 biodivportal	BiodivPortal	Aggregator	https://biodivportal.gfbio.org/	resource/biodivportal/biodivportal.md
 biofactoid	Biofactoid	DataSource	https://biofactoid.org/	resource/biofactoid/biofactoid.md
 biogps	BioGPS	Aggregator	http://biogps.org/	resource/biogps/biogps.md
-biohealth	Bio-Health KG	KnowledgeGraph	https://frink.renci.org/registry/kgs/biohealth/	resource/biohealth/biohealth.md
+biohealth	Bio-Health KG	KnowledgeGraph	https://registry.okn.us/registry/kgs/biohealth/	resource/biohealth/biohealth.md
 biolincc	BioLINCC	DataSource	https://biolincc.nhlbi.nih.gov/	resource/biolincc/biolincc.md
 biolink	Biolink-Model	DataModel	https://biolink.github.io/biolink-model/	resource/biolink/biolink.md
 biomappings	Biomappings	DataSource	https://biopragmatics.github.io/biomappings/	resource/biomappings/biomappings.md
@@ -144,7 +144,7 @@ circbase	circBase	Aggregator	https://www.circbase.org/	resource/circbase/circbas
 cito	CiTO	Ontology	https://sparontologies.github.io/cito/current/cito.html	resource/cito/cito.md
 cl-kg	Cell Ontology Knowledge Graph (CL-KG)	KnowledgeGraph	https://cellular-semantics.github.io/CL_KG/	resource/cl-kg/cl-kg.md
 clao	Collembola Anatomy Ontology	Ontology	https://github.com/luis-gonzalez-m/Collembola	resource/clao/clao.md
-climatemodelskg	Climate Models KG	KnowledgeGraph	https://frink.renci.org/registry/kgs/climatepub4-kg/	resource/climatemodelskg/climatemodelskg.md
+climatemodelskg	Climate Models KG	KnowledgeGraph	https://registry.okn.us/registry/kgs/climatemodelskg/	resource/climatemodelskg/climatemodelskg.md
 clinical-data-kp	Clinical Data KP	KnowledgeGraph	https://ncats.nih.gov/research/research-activities/translator/projects	resource/clinical-data-kp/clinical-data-kp.md
 clinicalkg	Clinical Knowledge Graph (CKG)	KnowledgeGraph	https://ckg.readthedocs.io/	resource/clinicalkg/clinicalkg.md
 clinpgx	ClinPGx	Resource	https://www.clinpgx.org/	resource/clinpgx/clinpgx.md
@@ -608,7 +608,7 @@ nifc	National Interagency Fire Center Open Data	DataSource	https://data-nifc.ope
 nih-era	NIH eRA (electronic Research Administration)	DataSource	https://www.era.nih.gov/	resource/nih-era/nih-era.md
 nihreporter	NIH Reporter	DataSource	https://reporter.nih.gov/	resource/nihreporter/nihreporter.md
 nij	National Institute of Justice	DataSource	https://nij.ojp.gov/	resource/nij/nij.md
-nikg	Neighborhood Information KG	KnowledgeGraph	https://frink.renci.org/registry/kgs/neighborhood-kg/	resource/nikg/nikg.md
+nikg	Neighborhood Information KG	KnowledgeGraph	https://registry.okn.us/registry/kgs/nikg/	resource/nikg/nikg.md
 nlm	National Library of Medicine	DataSource	https://www.nlm.nih.gov/	resource/nlm/nlm.md
 nlm-ckn	NLM-CKN	KnowledgeGraph	https://nlm-ckn.org	resource/nlm-ckn/nlm-ckn.md
 nmcd	Natural Medicines Comprehensive Database (NMCD)	DataSource	https://naturalmedicines.therapeuticresearch.com/	resource/nmcd/nmcd.md
@@ -787,7 +787,7 @@ raras	Raras	KnowledgeGraph	https://raras.org/	resource/raras/raras.md
 rbo	Radiation Biology Ontology	Ontology	https://github.com/Radiobiology-Informatics-Consortium/RBO	resource/rbo/rbo.md
 rdbridge	RDBridge	KnowledgeGraph	http://rdb.lifesynther.com/	resource/rdbridge/rdbridge.md
 rdf-portal	RDF Portal	Aggregator	https://rdfportal.org/	resource/rdf-portal/rdf-portal.md
-rdkg	Rare Disease Knowledge Graph	KnowledgeGraph	https://frink.renci.org/registry/kgs/rdkg/	resource/rdkg/rdkg.md
+rdkg	Rare Disease Knowledge Graph	KnowledgeGraph	https://registry.okn.us/registry/kgs/rdkg/	resource/rdkg/rdkg.md
 rdp	Ribosomal Database Project	DataSource	https://github.com/rdpstaff/RDPTools	resource/rdp/rdp.md
 re3data	re3data	Aggregator	https://www.re3data.org/	resource/re3data/re3data.md
 reacto	Reactome Entity Ontology (REACTO)	Resource	http://purl.obolibrary.org/obo/go/extensions/reacto.owl	resource/reacto/reacto.md
@@ -816,7 +816,7 @@ ror	Research Organization Registry	DataSource	https://ror.org/	resource/ror/ror.
 rs	Rat Strain Ontology	Ontology	http://rgd.mcw.edu/rgdweb/search/strains.html	resource/rs/rs.md
 rubygems	RubyGems.org	DataSource	https://rubygems.org/	resource/rubygems/rubygems.md
 rural-urban-continuum-codes	Rural-Urban Continuum Codes	DataSource	https://www.ers.usda.gov/data-products/rural-urban-continuum-codes	resource/rural-urban-continuum-codes/rural-urban-continuum-codes.md
-ruralkg	Rural Resilience KG	KnowledgeGraph	https://frink.renci.org/registry/kgs/rural-kg/	resource/ruralkg/ruralkg.md
+ruralkg	Rural Resilience KG	KnowledgeGraph	https://registry.okn.us/registry/kgs/ruralkg/	resource/ruralkg/ruralkg.md
 rxno	Name Reaction Ontology	Ontology	https://github.com/rsc-ontologies/rxno	resource/rxno/rxno.md
 sabdab	Structural Antibody Database (SAbDab)	DataSource	https://sabdab.opig.stats.ox.ac.uk/	resource/sabdab/sabdab.md
 sao	Subcellular anatomy ontology	Ontology	http://ccdb.ucsd.edu/CCDBWebSite/sao.html	resource/sao/sao.md

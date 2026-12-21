@@ -9,6 +9,13 @@ contacts:
   - contact_type: email
     value: torsten.hahmann@maine.edu
   label: Torsten Hahmann
+- category: Individual
+  label: Katrina Schweikert
+  contact_details:
+  - contact_type: email
+    value: katrina.schweikert@maine.edu
+  - contact_type: github
+    value: kschweikert
 description: The FRS (Facility Registry Service) KG is the part of the SAWGraph project
   that stores data about facilities from EPA's Facility Registry service (FRS) together
   with their NAICS industry classification and the spatial location.
@@ -45,7 +52,7 @@ products:
   description: Triple Pattern Fragments endpoint for SAWGraph FRS KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/fiokg
+  product_url: https://apps.okn.us/kgf/fiokg/latest/tpf
   original_source:
   - source: fiokg
     relation_type: prov:hadPrimarySource
@@ -72,7 +79,7 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: sic
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 SAWGraph FIO KG
 

@@ -3,10 +3,11 @@ category: GraphProduct
 description: The Neighborhood Information KG (NIKG) RDF graph, a knowledge graph warehouse
   integrating neighborhood-level information such as demographics, land use, local
   incidents and injuries, and proximity to trauma centers. Built from census data
-  and other neighborhood-level records, the graph is served in RDF (Turtle) through
-  the NIKG SPARQL and Triple Pattern Fragments endpoints hosted on the FRINK / Proto-OKN
-  infrastructure.
-format: ttl
+  and other neighborhood-level records, the graph is served through the NIKG SPARQL
+  and Triple Pattern Fragments endpoints hosted on the FRINK / Proto-OKN infrastructure.
+  Distributed by the Proto-OKN FRINK platform as an HDT file; the product URL always
+  resolves to the latest release.
+format: hdt
 id: nikg.graph
 is_public: true
 name: Neighborhood Information KG RDF Graph
@@ -15,7 +16,7 @@ original_source:
   source: nikg
 - relation_type: prov:hadPrimarySource
   source: us-census
-product_url: https://frink.renci.org/registry/kgs/neighborhood-kg/
+product_url: https://apps.okn.us/kgf/nikg/latest/export/data.hdt
 secondary_source:
 - relation_type: prov:wasInfluencedBy
   source: nij

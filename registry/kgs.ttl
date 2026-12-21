@@ -1833,7 +1833,7 @@ kgr:bio101 a schema1:KnowledgeGraph ;
     dcterms:identifier "bio101" ;
     dcterms:isReferencedBy <https://doi.org/10.1609/aimag.v34i3.2486> ;
     dcterms:license <https://creativecommons.org/licenses/by-nc-sa/3.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:bio101.exported-kb,
         kgr:bio101.kg-bioportal ;
     schema1:name "KB Bio 101" ;
@@ -1877,7 +1877,7 @@ kgr:biobricks-aopwiki a schema1:KnowledgeGraph ;
     dcterms:description "BioBricks AOP-Wiki is an open knowledge graph for Adverse Outcome Pathways from the AOP-Wiki." ;
     dcterms:identifier "biobricks-aopwiki" ;
     dcterms:license <https://aopwiki.org/> ;
-    dcterms:modified "2026-10-19T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biobricks-aopwiki.graph,
         kgr:biobricks-aopwiki.sparql,
         kgr:biobricks-aopwiki.tpf ;
@@ -1894,7 +1894,7 @@ kgr:biobricks-ice a schema1:KnowledgeGraph ;
     dcterms:description "BioBricks ICE (Integrated Chemical Environment) is an open knowledge graph for cheminformatics and chemical safety data from EPA's CompTox database." ;
     dcterms:identifier "biobricks-ice" ;
     dcterms:license <https://opensource.org/licenses/MIT> ;
-    dcterms:modified "2026-10-19T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biobricks-ice.graph,
         kgr:biobricks-ice.sparql,
         kgr:biobricks-ice.tpf ;
@@ -1912,7 +1912,7 @@ kgr:biobricks-mesh a schema1:KnowledgeGraph ;
     dcterms:description "BioBricks MeSH is an open knowledge graph of Medical Subject Headings (MeSH) biomedical vocabulary." ;
     dcterms:identifier "biobricks-mesh" ;
     dcterms:license <https://www.nlm.nih.gov/databases/download/terms_and_conditions_mesh.html> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biobricks-mesh.graph,
         kgr:biobricks-mesh.sparql,
         kgr:biobricks-mesh.tpf ;
@@ -1929,7 +1929,7 @@ kgr:biobricks-pubchem-annotations a schema1:KnowledgeGraph ;
     dcterms:description "BioBricks PubChem Annotations is an open knowledge graph of chemical annotations from PubChem." ;
     dcterms:identifier "biobricks-pubchem-annotations" ;
     dcterms:license <https://www.ncbi.nlm.nih.gov/home/about/policies/> ;
-    dcterms:modified "2026-09-16T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biobricks-pubchem-annotations.graph,
         kgr:biobricks-pubchem-annotations.sparql,
         kgr:biobricks-pubchem-annotations.tpf ;
@@ -1945,7 +1945,7 @@ kgr:biobricks-tox21 a schema1:KnowledgeGraph ;
     dcterms:description "BioBricks Tox21 is an open knowledge graph for Tox21 toxicology screening data." ;
     dcterms:identifier "biobricks-tox21" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-10-19T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biobricks-tox21.graph,
         kgr:biobricks-tox21.sparql,
         kgr:biobricks-tox21.tpf ;
@@ -1963,7 +1963,7 @@ kgr:biobricks-toxcast a schema1:KnowledgeGraph ;
     dcterms:description "BioBricks ToxCast is an open knowledge graph for EPA ToxCast high-throughput screening data." ;
     dcterms:identifier "biobricks-toxcast" ;
     dcterms:license <https://www.epa.gov/privacy/privacy-and-security-notice> ;
-    dcterms:modified "2026-10-19T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biobricks-toxcast.graph,
         kgr:biobricks-toxcast.sparql,
         kgr:biobricks-toxcast.tpf ;
@@ -2265,7 +2265,7 @@ kgr:biohealth a schema1:KnowledgeGraph ;
     dcterms:created "2025-12-08T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "Bio-Health KG is a dynamically-updated open knowledge network for health, integrating biomedical insights with social determinants of health." ;
     dcterms:identifier "biohealth" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biohealth.sparql,
         kgr:biohealth.tpf ;
     schema1:name "Bio-Health KG" ;
@@ -2273,7 +2273,7 @@ kgr:biohealth a schema1:KnowledgeGraph ;
         "public health",
         "social determinants of health" ;
     adms:status "Active" ;
-    foaf:homepage <https://frink.renci.org/registry/kgs/biohealth/> .
+    foaf:homepage <https://registry.okn.us/registry/kgs/biohealth/> .
 
 kgr:biolincc a schema1:DataSource ;
     rdfs:label "BioLINCC" ;
@@ -2364,7 +2364,7 @@ kgr:biomarker a schema1:KnowledgeGraph ;
     dcterms:identifier "biomarker" ;
     dcterms:isReferencedBy <doi:10.64898/2026.01.26.701395> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-16T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biomarker.api,
         kgr:biomarker.bkg.edges.anatomy,
         kgr:biomarker.bkg.edges.compound,
@@ -3058,7 +3058,7 @@ kgr:cabi-isc a schema1:DataSource ;
     dcterms:description "The CABI Invasive Species Compendium (ISC) is an encyclopedic reference resource covering invasive species that threaten agriculture, biodiversity, and the environment. It brings together datasheets, distribution data, host and pathway information, images, and a bibliographic database, and is published by CABI as part of the CABI Compendium on the CABI Digital Library." ;
     dcterms:identifier "cabi-isc" ;
     dcterms:license <https://www.cabidigitallibrary.org/terms-and-conditions> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cabi-isc.portal,
         kgr:wildlifekn.graph ;
     schema1:name "CABI Invasive Species Compendium" ;
@@ -4867,7 +4867,7 @@ kgr:climatemodelskg a schema1:KnowledgeGraph ;
     dcterms:created "2025-12-08T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "Climate Models KG is a knowledge graph to support evaluation and development of climate models." ;
     dcterms:identifier "climatemodelskg" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:climatemodelskg.graph,
         kgr:climatemodelskg.sparql,
         kgr:climatemodelskg.tpf ;
@@ -4876,7 +4876,7 @@ kgr:climatemodelskg a schema1:KnowledgeGraph ;
         "environment",
         "information technology" ;
     adms:status "Active" ;
-    foaf:homepage <https://frink.renci.org/registry/kgs/climatepub4-kg/> .
+    foaf:homepage <https://registry.okn.us/registry/kgs/climatemodelskg/> .
 
 kgr:clingen a schema1:DataSource ;
     rdfs:label "ClinGen" ;
@@ -5080,7 +5080,7 @@ kgr:clinvar a schema1:DataSource ;
     dcterms:isReferencedBy <doi:10.1093/nar/gkae1090>,
         <doi:10.1093/nar/gkx1153> ;
     dcterms:license <https://www.ncbi.nlm.nih.gov/home/about/policies/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:activedriverdb.downloads,
         kgr:biobtree.api,
@@ -5139,6 +5139,7 @@ kgr:clinvar a schema1:DataSource ;
         kgr:raras.encyclopedia,
         kgr:raras.portal,
         kgr:rdf-portal.sparql.ncbi,
+        kgr:rdkg.graph,
         kgr:service-kp.trapi,
         kgr:sniff.federation-edges,
         kgr:sniff.federation-nodes,
@@ -5337,7 +5338,7 @@ kgr:cmip a schema1:DataSource ;
     dcterms:created "2026-07-03T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "The Coupled Model Intercomparison Project (CMIP) is a coordinated climate modeling framework organized under the World Climate Research Programme (WCRP). Its CMIP6 Controlled Vocabularies (CMIP6CV) define the standardized identifiers used across CMIP, including source_id (models), experiment_id (experiments), activity_id (MIP activities), and institution_id, published as machine-readable files." ;
     dcterms:identifier "cmip" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:climatemodelskg.graph,
         kgr:cmip.cmip6cvs ;
     schema1:name "Coupled Model Intercomparison Project (CMIP)" ;
@@ -7879,7 +7880,7 @@ kgr:dreamkg a schema1:KnowledgeGraph ;
     dcterms:created "2025-12-08T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "Develop Dynamic, REsponsive, Adaptive, and Multifaceted Knowledge Graphs to Address Homelessness With Explainable AI" ;
     dcterms:identifier "dreamkg" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:dreamkg.graph,
         kgr:dreamkg.sparql,
         kgr:dreamkg.tpf ;
@@ -7958,7 +7959,7 @@ kgr:drugbank a schema1:DataSource ;
     dcterms:isReferencedBy <https://doi.org/10.1093/nar/gkad976>,
         <https://doi.org/10.1093/nar/gkx1037> ;
     dcterms:license <https://go.drugbank.com/legal/terms_of_use> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:alzkb.browser,
         kgr:alzkb.data,
@@ -8036,6 +8037,7 @@ kgr:drugbank a schema1:DataSource ;
         kgr:primekg.graph,
         kgr:pubchem.substances.asn,
         kgr:pubchem.substances.sdf,
+        kgr:rdkg.graph,
         kgr:redrugs.source,
         kgr:rtx-kg2.graph.edges,
         kgr:rtx-kg2.graph.nodes,
@@ -8738,7 +8740,7 @@ kgr:edrr-invasive-catalog a schema1:DataSource ;
     dcterms:description "The Catalog of U.S. Federal Early Detection/Rapid Response (EDRR) Invasive Species Databases and Tools catalogs and describes existing online, federally supported databases and tools relevant to a potential national early detection and rapid response invasive species framework. It is published as a USGS data release on ScienceBase." ;
     dcterms:identifier "edrr-invasive-catalog" ;
     dcterms:isReferencedBy <doi:10.5066/P9CNVBYR> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:edrr-invasive-catalog.dataset,
         kgr:wildlifekn.graph ;
     schema1:name "Catalog of U.S. Federal Early Detection/Rapid Response Invasive Species Databases and Tools" ;
@@ -10080,7 +10082,7 @@ kgr:esgf a schema1:DataSource ;
     dcterms:created "2026-07-03T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "The Earth System Grid Federation (ESGF) is an international, distributed data infrastructure that archives and serves climate model output and observational data, including the CMIP model ensembles. ESGF exposes dataset metadata such as source_id, experiment_id, variable_id, and activity_id through federated search nodes and APIs, enabling discovery and download of climate simulation datasets." ;
     dcterms:identifier "esgf" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:climatemodelskg.graph,
         kgr:esgf.search ;
     schema1:name "Earth System Grid Federation (ESGF)" ;
@@ -10355,7 +10357,7 @@ kgr:evoweb a schema1:KnowledgeGraph ;
     dcterms:description "EvoWeb - An Open Knowledge Graph of Co-evolving Genes (NIAID)" ;
     dcterms:identifier "evoweb" ;
     dcterms:isReferencedBy <https://doi.org/10.1038/s41467-025-59175-6> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:evoweb.sparql,
         kgr:evoweb.tpf ;
     schema1:name "EvoWeb" ;
@@ -10437,7 +10439,7 @@ kgr:expressionatlas a schema1:Aggregator ;
     dcterms:isReferencedBy <https://doi.org/10.1093/nar/gkad1021>,
         <https://doi.org/10.1093/nar/gkz947> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biobtree.api,
         kgr:biobtree.graph.human-subgraph,
         kgr:eco-kg.graph,
@@ -10894,7 +10896,7 @@ kgr:fiokg a schema1:KnowledgeGraph ;
     dcterms:description "The FRS (Facility Registry Service) KG is the part of the SAWGraph project that stores data about facilities from EPA's Facility Registry service (FRS) together with their NAICS industry classification and the spatial location." ;
     dcterms:identifier "fiokg" ;
     dcterms:license "US federal government public domain" ;
-    dcterms:modified "2026-09-16T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:fiokg.graph,
         kgr:fiokg.sparql,
         kgr:fiokg.tpf ;
@@ -11442,7 +11444,7 @@ kgr:gcmd a schema1:DataSource ;
     dcterms:created "2026-07-03T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "The Global Change Master Directory (GCMD) Keywords are NASA's hierarchical controlled vocabulary of Earth science keywords, covering science topics, instruments, platforms, data centers, locations, and related concepts. GCMD Keywords are widely used to describe and discover Earth science datasets and serve as the taxonomic backbone for climate metadata." ;
     dcterms:identifier "gcmd" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:climatemodelskg.graph,
         kgr:gcmd.keywords,
         kgr:nasa-gesdisc-kg.cypher,
@@ -11766,7 +11768,7 @@ kgr:gene-expression-atlas-okn a schema1:KnowledgeGraph ;
     dcterms:description "Selected studies from the Gene Expression Atlas (https://www.ebi.ac.uk/gxa/home)." ;
     dcterms:identifier "gene-expression-atlas-okn" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:gene-expression-atlas-okn.graph,
         kgr:gene-expression-atlas-okn.sparql,
         kgr:gene-expression-atlas-okn.tpf ;
@@ -11783,7 +11785,7 @@ kgr:gene-expression-omnibus a schema1:Aggregator ;
     dcterms:created "2026-07-01T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "The Gene Expression Omnibus (GEO) is a public functional genomics data repository maintained by the NCBI at the U.S. National Library of Medicine. It archives and freely distributes high-throughput gene expression and other functional genomics datasets, including the single-cell and single-nucleus studies of human pancreatic islets that PanKbase identified and reprocessed." ;
     dcterms:identifier "gene-expression-omnibus" ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:archs4.human.gene_counts,
         kgr:archs4.human.transcript_counts,
         kgr:archs4.mouse.gene_counts,
@@ -12273,7 +12275,7 @@ kgr:geoconnex a schema1:KnowledgeGraph ;
     dcterms:description "Geoconnex is an open, community-driven knowledge graph linking U.S. hydrologic features to enable seamless water data discovery, access, and collaborative monitoring." ;
     dcterms:identifier "geoconnex" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:geoconnex.graph,
         kgr:geoconnex.sparql,
         kgr:geoconnex.tpf ;
@@ -14417,7 +14419,7 @@ kgr:hp a schema1:Ontology ;
         <https://www.ncbi.nlm.nih.gov/pubmed/26119816>,
         <https://www.ncbi.nlm.nih.gov/pubmed/30476213> ;
     dcterms:license <https://hpo.jax.org/app/license> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:annotator.api,
         kgr:babel.compendia,
@@ -14536,6 +14538,7 @@ kgr:hp a schema1:Ontology ;
         kgr:primekg-plus.bundle,
         kgr:primekg.graph,
         kgr:prokn.hgnchpo.gene.associated_with.diseaseorphenotype.edges,
+        kgr:rdkg.graph,
         kgr:reprotox-kg.graph.drugshot-hpo,
         kgr:reprotox-kg.graph.geneshot-hpo,
         kgr:reprotox-kg.graph.hpo,
@@ -14974,7 +14977,7 @@ kgr:hubmap a schema1:Aggregator ;
     dcterms:isReferencedBy <doi:10.1038/s41592-024-02497-x>,
         <doi:10.1038/s41592-025-02120-1> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:cfde-ddkg.hubmap,
         kgr:cfde-gse.genesets,
@@ -15124,7 +15127,7 @@ kgr:hydrologykg a schema1:KnowledgeGraph ;
     dcterms:description "The Hydrology KG is the part of the SAWGraph project that describes streams, waterbodies and wells and their locations." ;
     dcterms:identifier "hydrologykg" ;
     dcterms:license "U.S. federal government public domain" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:hydrologykg.graph,
         kgr:hydrologykg.sparql,
         kgr:hydrologykg.tpf ;
@@ -15545,7 +15548,7 @@ kgr:identifier-mappings a schema1:KnowledgeGraph ;
     dcterms:description "Mappings using standard RDF predicates between Wikidata entities and external identifiers represented as RDF IRIs" ;
     dcterms:identifier "identifier-mappings" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:identifier-mappings.graph,
         kgr:identifier-mappings.sparql,
         kgr:identifier-mappings.tpf ;
@@ -15838,7 +15841,7 @@ kgr:immport a schema1:DataSource ;
     dcterms:identifier "immport" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/29485622> ;
     dcterms:license <https://docs.immport.org/home/agreement/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:immport.api,
         kgr:immport.databrowser,
@@ -16614,7 +16617,7 @@ kgr:iucn-red-list a schema1:DataSource ;
     dcterms:created "2026-07-03T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "The IUCN Red List of Threatened Species is the world's most comprehensive information source on the global extinction risk status of animal, fungus, and plant species. It provides assessments of conservation status, population trends, threats, habitats, and geographic ranges, and is maintained by the International Union for Conservation of Nature (IUCN)." ;
     dcterms:identifier "iucn-red-list" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:iucn-red-list.api,
         kgr:iucn-red-list.portal,
         kgr:wildlifekn.graph ;
@@ -17092,7 +17095,7 @@ kgr:kg-monarch a schema1:KnowledgeGraph ;
     dcterms:description "The Monarch Initiative is an international consortium that leads key global standards and semantic data integration technologies. To maximize utility and impact, the Monarch platform is composed of multiple open-source, open-access components." ;
     dcterms:identifier "kg-monarch" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-17T21:45:30+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T18:22:19+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cpathkg.code,
         kgr:epigraphdb.graph,
         kgr:genecards.web.interface,
@@ -17352,7 +17355,7 @@ kgr:knowwheregraph a schema1:KnowledgeGraph ;
         <doi:10.1016/j.websem.2024.100842>,
         <doi:10.48550/arXiv.2502.13874> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:knowwheregraph.explorer,
         kgr:knowwheregraph.graph,
         kgr:knowwheregraph.ontology,
@@ -17471,7 +17474,7 @@ kgr:lincs a schema1:DataSource ;
     dcterms:isReferencedBy <doi:10.1038/s41467-022-32205-3>,
         <https://doi.org/10.1016/j.cels.2017.11.001>,
         <https://doi.org/10.1093/nar/gkx1063> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:bioteque.embeddings,
         kgr:cfde-ddkg.lincs,
@@ -18171,7 +18174,7 @@ kgr:massive a schema1:DataSource ;
     dcterms:description "MassIVE is a community mass spectrometry data repository developed by the NIH-funded UC San Diego Center for Computational Mass Spectrometry to support global, free exchange, browsing, redistribution, reanalysis, and publication-linked sharing of mass spectrometry datasets." ;
     dcterms:identifier "massive" ;
     dcterms:isReferencedBy <https://doi.org/10.1038/nbt.3597> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:massive.docs,
         kgr:massive.portal,
         kgr:metabokg.graph,
@@ -18308,7 +18311,7 @@ kgr:maxo a schema1:Ontology ;
     dcterms:identifier "maxo" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/37963467> ;
     dcterms:license <http://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:ecto.json,
         kgr:ecto.obo,
         kgr:ecto.owl,
@@ -18327,6 +18330,7 @@ kgr:maxo a schema1:Ontology ;
         kgr:maxo.maxo-base.owl,
         kgr:maxo.obo,
         kgr:maxo.owl,
+        kgr:rdkg.graph,
         kgr:sri-reference-kg.graph ;
     schema1:identifier "maxo" ;
     schema1:name "Medical Action Ontology" ;
@@ -19844,7 +19848,7 @@ kgr:mondo a schema1:Ontology ;
     dcterms:isReferencedBy <https://doi.org/10.1093/genetics/iyaf215>,
         <https://www.medrxiv.org/content/10.1101/2022.04.13.22273750> ;
     dcterms:license <http://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:33208> ;
     schema1:hasPart kgr:automat.robokopkg,
         kgr:babel.compendia,
@@ -19920,6 +19924,7 @@ kgr:mondo a schema1:Ontology ;
         kgr:primekg.graph,
         kgr:raras.encyclopedia,
         kgr:raras.portal,
+        kgr:rdkg.graph,
         kgr:rdkg.tpf,
         kgr:rna-kg.kg.edges,
         kgr:rna-kg.kg.neo4j,
@@ -20738,7 +20743,7 @@ kgr:nasa-gesdisc-kg a schema1:KnowledgeGraph ;
     dcterms:identifier "nasa-gesdisc-kg" ;
     dcterms:isReferencedBy <doi:10.5334/dsj-2024-001> ;
     dcterms:license <https://opensource.org/licenses/Apache-2.0> ;
-    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:nasa-gesdisc-kg.cypher,
         kgr:nasa-gesdisc-kg.graph,
         kgr:nasa-gesdisc-kg.graphml,
@@ -20775,7 +20780,7 @@ kgr:national-directory-mental-health-facilities a schema1:DataSource ;
     dcterms:description "The National Directory of Mental Health Treatment Facilities is a directory published by the Substance Abuse and Mental Health Services Administration (SAMHSA) listing mental health treatment facilities across the United States. For each facility it records identifying and location information along with the mental health services offered. The directory is compiled primarily from SAMHSA's National Substance Use and Mental Health Services Survey and is widely reused to locate and characterize mental health treatment providers and the services they deliver." ;
     dcterms:identifier "national-directory-mental-health-facilities" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:national-directory-mental-health-facilities.samhsa-page,
         kgr:ruralkg.graph ;
     schema1:name "National Directory of Mental Health Treatment Facilities" ;
@@ -21164,7 +21169,7 @@ kgr:ncipidkg a schema1:KnowledgeGraph ;
     dcterms:created "2026-03-30T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "The NCI-PID 2.0 Knowledge Graph converts NCI Pathway Interaction Database version 2.0 networks into RDF, capturing protein interactions, signaling pathways, and post-translational modifications enriched with INDRA evidence metadata." ;
     dcterms:identifier "ncipidkg" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:enrichr.libraries,
         kgr:ncipidkg.graph.ttl,
         kgr:ncipidkg.sparql,
@@ -21309,7 +21314,7 @@ kgr:nde a schema1:KnowledgeGraph ;
     dcterms:identifier "nde" ;
     dcterms:isReferencedBy <https://doi.org/10.48550/arXiv.2509.13524> ;
     dcterms:license <https://opensource.org/licenses/Apache-2.0> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:nde.graph,
         kgr:nde.sparql,
@@ -21555,7 +21560,7 @@ kgr:nibrs a schema1:DataSource ;
     dcterms:description "The National Incident-Based Reporting System (NIBRS) is the crime data collection program of the FBI Uniform Crime Reporting (UCR) Program, administered by the Criminal Justice Information Services (CJIS) Division. NIBRS captures detailed, incident-level data on criminal offenses reported by participating law enforcement agencies, including information on offenses, offenders, victims, arrestees, and property. Each incident is described through a standardized set of data elements and segments. NIBRS data are widely reused for justice and public safety analysis and are published through the FBI Crime Data Explorer." ;
     dcterms:identifier "nibrs" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:nibrs.cde,
         kgr:ruralkg.graph ;
     schema1:name "National Incident-Based Reporting System" ;
@@ -21754,7 +21759,7 @@ kgr:nij a schema1:DataSource ;
     dcterms:description "The National Institute of Justice (NIJ) is the research, development, and evaluation agency of the U.S. Department of Justice, Office of Justice Programs. NIJ produces and disseminates data, research findings, and publications on crime, victimization, firearms violence, forensic science, and community safety. As a partner in the NSF Proto-OKN program, NIJ contributed the \"Data on Nonfatal Firearms Injuries\" use case motivating the integration of criminal victimization and neighborhood-level data." ;
     dcterms:identifier "nij" ;
     dcterms:license "U.S. Government Work (public domain)" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:nij.publications,
         kgr:nikg.graph ;
     schema1:name "National Institute of Justice" ;
@@ -21769,7 +21774,7 @@ kgr:nikg a schema1:KnowledgeGraph ;
     dcterms:description "Neighborhood Information KG (NIKG) is a knowledge graph warehouse for neighborhood information." ;
     dcterms:identifier "nikg" ;
     dcterms:license "U.S. Government Work (public domain)" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:nikg.graph,
         kgr:nikg.sparql,
         kgr:nikg.tpf ;
@@ -21777,7 +21782,7 @@ kgr:nikg a schema1:KnowledgeGraph ;
     skos:inScheme "public health",
         "social determinants of health" ;
     adms:status "Active" ;
-    foaf:homepage <https://frink.renci.org/registry/kgs/neighborhood-kg/> .
+    foaf:homepage <https://registry.okn.us/registry/kgs/nikg/> .
 
 kgr:nlm a schema1:DataSource ;
     rdfs:label "National Library of Medicine" ;
@@ -22173,7 +22178,7 @@ kgr:nsduh a schema1:DataSource ;
     dcterms:description "The National Survey on Drug Use and Health (NSDUH) is an annual survey sponsored by the Substance Abuse and Mental Health Services Administration (SAMHSA) that provides nationally representative data on the use of tobacco, alcohol, and illicit drugs, as well as substance use disorders, mental health, and related behaviors among the US civilian, noninstitutionalized population. NSDUH survey variables, answer options, and substance categories are widely reused for public health and behavioral health analysis." ;
     dcterms:identifier "nsduh" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:nsduh.samhsa-page,
         kgr:ruralkg.graph ;
     schema1:identifier "RRID:SCR_007031" ;
@@ -22348,7 +22353,7 @@ kgr:oard-kg a schema1:KnowledgeGraph ;
     dcterms:created "2026-03-30T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "Clinical associations between rare diseases and phenotypes derived from electronic health records" ;
     dcterms:identifier "oard-kg" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:oard-kg.sparql,
         kgr:oard-kg.tpf ;
     schema1:name "Open Annotations for Rare Diseases (OARD) Knowledge Graph" ;
@@ -23322,7 +23327,7 @@ kgr:omicsdi a schema1:Aggregator ;
         <doi:10.1038/s41467-019-11461-w>,
         <doi:10.1093/nar/gkaa326> ;
     dcterms:license <https://www.ebi.ac.uk/about/terms-of-use/> ;
-    dcterms:modified "2026-10-04T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:nde.graph,
         kgr:omicsdi.api,
         kgr:omicsdi.portal ;
@@ -23347,7 +23352,7 @@ kgr:omim a schema1:DataSource ;
     dcterms:isReferencedBy <doi:10.1093/nar/gku1205>,
         <https://doi.org/10.1093/nar/gky1151> ;
     dcterms:license <https://www.omim.org/help/agreement> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:amyco.annotations,
         kgr:babel.compendia,
@@ -24260,7 +24265,7 @@ kgr:ordo a schema1:DataSource ;
     dcterms:identifier "ordo" ;
     dcterms:isReferencedBy <https://www.researchgate.net/publication/281824026_ORDO_An_Ontology_Connecting_Rare_Disease_Epidemiology_and_Genetic_Data> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:efo.obo,
         kgr:efo.owl,
@@ -24277,6 +24282,7 @@ kgr:ordo a schema1:DataSource ;
         kgr:ordo.owl,
         kgr:ordo.sparql,
         kgr:orphanet.ordo_release,
+        kgr:rdkg.graph,
         kgr:rdkg.tpf,
         kgr:sri-reference-kg.graph,
         kgr:ubkg.csv,
@@ -24747,7 +24753,7 @@ kgr:pankgraph a schema1:KnowledgeGraph ;
     dcterms:description "PanKgraph — PanKbase Knowledge Graph (NIDDK)" ;
     dcterms:identifier "pankgraph" ;
     dcterms:license <https://opensource.org/licenses/MIT> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:pankgraph.graph,
         kgr:pankgraph.portal,
         kgr:pankgraph.sparql,
@@ -25319,7 +25325,7 @@ kgr:pdb a schema1:DataSource ;
     dcterms:description "The global archive of experimentally determined three-dimensional structures of proteins, nucleic acids, and macromolecular complexes." ;
     dcterms:identifier "pdb" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/30357364> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:amypro.json,
         kgr:amypro.txt,
         kgr:biobtree.api,
@@ -25983,7 +25989,7 @@ kgr:phaseskg a schema1:KnowledgeGraph ;
     dcterms:created "2026-04-02T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "Knowledge graph Promoting Healthy Aging through Semantic Enrichment" ;
     dcterms:identifier "phaseskg" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:phaseskg.knowledge-graph-docs,
         kgr:phaseskg.sparql,
         kgr:phaseskg.tpf ;
@@ -27227,7 +27233,7 @@ kgr:prokn a schema1:KnowledgeGraph ;
     dcterms:description "The Protein Knowledge Network (ProKN) integrates protein-centric data with the genomic-centric datasets of the Common Fund Data Ecosystem (CFDE), spanning heterogeneous biological data types across multiple domains to foster CFDE re-use and collaboration through enhanced connectivity and data integration, enabling new capabilities for functional genomics and systems-level understanding of disease mechanisms." ;
     dcterms:identifier "prokn" ;
     dcterms:license <https://www.gsea-msigdb.org/gsea/license_terms_list.jsp> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:prokn.api,
         kgr:prokn.clinvar.gene.associated_with.diseaseorphenotype.edges,
         kgr:prokn.downloads,
@@ -28256,15 +28262,19 @@ kgr:rdkg a schema1:KnowledgeGraph ;
     dcterms:created "2026-03-30T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "RDKG is an open knowledge graph for rare diseases that integrates standardized disease identifiers and cross-references to support discovery and evidence synthesis." ;
     dcterms:identifier "rdkg" ;
+    dcterms:isReferencedBy <https://doi.org/10.1093/database/baag075> ;
     dcterms:license <https://uts.nlm.nih.gov/uts/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
-    schema1:hasPart kgr:rdkg.tpf ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:rdkg.code,
+        kgr:rdkg.graph,
+        kgr:rdkg.sparql,
+        kgr:rdkg.tpf ;
     schema1:name "Rare Disease Knowledge Graph" ;
     skos:inScheme "biomedical",
         "clinical",
         "rare disease" ;
     adms:status "Active" ;
-    foaf:homepage <https://frink.renci.org/registry/kgs/rdkg/> .
+    foaf:homepage <https://registry.okn.us/registry/kgs/rdkg/> .
 
 kgr:rdp a schema1:DataSource ;
     rdfs:label "Ribosomal Database Project" ;
@@ -29520,7 +29530,7 @@ kgr:rural-urban-continuum-codes a schema1:DataSource ;
     dcterms:description "The Rural-Urban Continuum Codes (RUCC) are a classification scheme from the USDA Economic Research Service that distinguishes US counties by their metropolitan or nonmetropolitan status and degree of urbanization. Metro counties are classified by the population size of their metro area, and nonmetro counties are classified by degree of urbanization and adjacency to a metro area. The codes provide a county-level measure of rurality widely used for socioeconomic and geographic analysis. RUCC serves as an upstream source for the Cancer Registry KG, supporting socioeconomic and geographic linkage." ;
     dcterms:identifier "rural-urban-continuum-codes" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cancer-registry-kg.cdi,
         kgr:rural-urban-continuum-codes.ers-page,
         kgr:ruralkg.graph ;
@@ -29538,7 +29548,7 @@ kgr:ruralkg a schema1:KnowledgeGraph ;
     dcterms:description "Rural Resilience KG is a cross-domain knowledge graph to integrate health and justice for rural resilience." ;
     dcterms:identifier "ruralkg" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:ruralkg.graph,
         kgr:ruralkg.sparql,
         kgr:ruralkg.tpf ;
@@ -29548,7 +29558,7 @@ kgr:ruralkg a schema1:KnowledgeGraph ;
         "public health",
         "social determinants of health" ;
     adms:status "Active" ;
-    foaf:homepage <https://frink.renci.org/registry/kgs/rural-kg/> .
+    foaf:homepage <https://registry.okn.us/registry/kgs/ruralkg/> .
 
 kgr:rxno a schema1:Ontology ;
     rdfs:label "Name Reaction Ontology" ;
@@ -29689,7 +29699,7 @@ kgr:sawgraph a schema1:KnowledgeGraph ;
     dcterms:description "The Safe Agricultural Products and Water Graph (SAWGraph) PFAS KG stores data on PFAS observations and releases, describing the samples, the geospatial features they were taken from, the sampled environmental media, the specific chemical substances and the measurement values observed." ;
     dcterms:identifier "sawgraph" ;
     dcterms:license "US federal government public domain" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:fiokg.graph,
         kgr:hydrologykg.graph,
         kgr:sawgraph.graph,
@@ -29735,7 +29745,7 @@ kgr:scales a schema1:KnowledgeGraph ;
     dcterms:description "SCALES is an integrated justice platform to connect criminal justice data across data silos." ;
     dcterms:identifier "scales" ;
     dcterms:license "U.S. Government Work (public domain records; PACER access subject to per-page usage fees)" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:scales.graph,
         kgr:scales.sparql,
         kgr:scales.tpf ;
@@ -29836,7 +29846,7 @@ kgr:securechainkg a schema1:KnowledgeGraph ;
     dcterms:description "SecureChain is a knowledge graph for resilient, trustworthy, and secure software supply chains." ;
     dcterms:identifier "securechainkg" ;
     dcterms:license <https://opensource.org/licenses/Apache-2.0> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:securechainkg.graph,
         kgr:securechainkg.sparql,
         kgr:securechainkg.tpf ;
@@ -30973,7 +30983,7 @@ kgr:sockg a schema1:KnowledgeGraph ;
     dcterms:description "The Soil Organic Carbon Knowledge Graph (SOCKG) enhances robust soil carbon modeling, which is crucial for voluntary carbon markets." ;
     dcterms:identifier "sockg" ;
     dcterms:license "U.S. Government Work (public domain)" ;
-    dcterms:modified "2026-09-16T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:sockg.graph,
         kgr:sockg.sparql,
         kgr:sockg.tpf ;
@@ -31037,7 +31047,7 @@ kgr:spatialkg a schema1:KnowledgeGraph ;
     dcterms:description "The SAWGraph Spatial KG is part of the Safe Agricultural Products and Water Graph (SAWGraph) project. It contains all the Level 13 grid cells from the S2 grid as well as administrative regions of levels 1 to 3 (states, counties, and county subdivisions) and the spatial relationships between them for the 48 contiguous states in the U.S." ;
     dcterms:identifier "spatialkg" ;
     dcterms:license "US federal government public domain" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:spatialkg.graph,
         kgr:spatialkg.sparql,
         kgr:spatialkg.tpf ;
@@ -31150,7 +31160,7 @@ kgr:spoke-genelab a schema1:KnowledgeGraph ;
     dcterms:created "2025-12-08T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "The spoke-genelab KG complements the spokeokn (SPOKE Open Knowledge Network) KG and is designed to integrate omics data from NASA’s Open Science Data Repository (OSDR/GeneLab), which hosts results from spaceflight experiments." ;
     dcterms:identifier "spoke-genelab" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:spoke-genelab.sparql,
         kgr:spoke-genelab.tpf ;
     schema1:name "SPOKE GeneLab" ;
@@ -31167,7 +31177,7 @@ kgr:spoke-okn a schema1:KnowledgeGraph ;
     dcterms:isReferencedBy <https://doi.org/10.1002/aaai.12037>,
         <https://doi.org/10.1093/bioinformatics/btad080> ;
     dcterms:license <https://spoke.rbvi.ucsf.edu/docs/licenses.html> ;
-    dcterms:modified "2026-09-16T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:spoke-genelab.sparql,
         kgr:spoke-genelab.tpf,
         kgr:spoke-okn.graph,
@@ -31189,7 +31199,7 @@ kgr:sra a schema1:DataSource ;
     dcterms:description "The Sequence Read Archive (SRA) is NCBI's public archive of high-throughput sequencing data and part of the International Nucleotide Sequence Database Collaboration, providing searchable access to raw sequence runs, metadata, cloud delivery, and download tooling." ;
     dcterms:identifier "sra" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/34850094> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:archs4.human.gene_counts,
         kgr:archs4.human.transcript_counts,
         kgr:archs4.mouse.gene_counts,
@@ -31617,7 +31627,7 @@ kgr:sudokn a schema1:KnowledgeGraph ;
     dcterms:description "Supply and Demand Open Knowledge Network is an interconnected network of publicly available manufacturing capability data focused on Small and Medium-Sized Manufacturers." ;
     dcterms:identifier "sudokn" ;
     dcterms:isReferencedBy <https://doi.org/10.1007/978-3-031-71637-9_21> ;
-    dcterms:modified "2026-07-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:sudokn.graph,
         kgr:sudokn.sparql,
         kgr:sudokn.tpf ;
@@ -33104,7 +33114,7 @@ kgr:ubergraph a schema1:KnowledgeGraph ;
     dcterms:description "Integrated suite of OBO ontologies with precomputed inferred relationships" ;
     dcterms:identifier "ubergraph" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:aragorn.api,
         kgr:automat.alliance-orthologs,
         kgr:automat.binding,
@@ -33381,7 +33391,7 @@ kgr:uf-okn a schema1:KnowledgeGraph ;
     dcterms:description "The Urban Flooding Open Knowledge Network (UF-OKN) is an informational infrastructure built using knowledge graphs aiming to extract structured content from the information scattered across open-source geospatial datasets and hydrologic models." ;
     dcterms:identifier "uf-okn" ;
     dcterms:license "Open Database License (ODbL) 1.0" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:uf-okn.code,
         kgr:uf-okn.graph,
         kgr:uf-okn.portal,
@@ -33431,7 +33441,7 @@ kgr:umls a schema1:Aggregator ;
     dcterms:identifier "umls" ;
     dcterms:isReferencedBy <PMID:14681409> ;
     dcterms:license <https://uts.nlm.nih.gov/uts/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:babel.compendia,
         kgr:bioportal.api,
@@ -33974,7 +33984,7 @@ kgr:us-census a schema1:DataSource ;
     dcterms:description "The United States Census Bureau is the federal agency responsible for producing demographic, socioeconomic, and geographic data about the people and economy of the United States. Its data products include the decennial Census, the American Community Survey (ACS), economic and business surveys, and TIGER/Line geographic boundary files. These datasets are widely reused for socioeconomic linkage and administrative geography enrichment in downstream knowledge graphs." ;
     dcterms:identifier "us-census" ;
     dcterms:license "U.S. Government Work (public domain)" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cancer-registry-kg.cdi,
         kgr:cdc-svi.data,
         kgr:geoconnex.graph,
@@ -34018,7 +34028,7 @@ kgr:usgs a schema1:DataSource ;
     dcterms:description "The U.S. Geological Survey (USGS) is the science agency of the U.S. Department of the Interior. It produces and publishes data and research across the biological, geological, hydrological, and geographic sciences, and distributes datasets through its data repositories, including the ScienceBase catalog." ;
     dcterms:identifier "usgs" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-07-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:usgs.data,
         kgr:usgs.sciencebase,
         kgr:wildlifekn.graph ;
@@ -34149,7 +34159,7 @@ kgr:vdjserver a schema1:DataSource ;
     dcterms:description "VDJServer is a NIAID-supported, cloud-based analysis portal and public data repository for adaptive immune receptor repertoire (AIRR) sequencing data. It provides tools for processing B-cell and T-cell receptor repertoire sequences and hosts an AIRR Data Commons-compliant repository for sharing immune repertoire datasets. It is a member repository of the AIRR Data Commons, queryable through the ADC API, and its public studies are often reprocessed from NCBI SRA reads with IMGT germline references. VDJServer is one of the NIAID-sponsored repositories whose dataset metadata is harvested and indexed by the NIAID Data Ecosystem Discovery Portal." ;
     dcterms:identifier "vdjserver" ;
     dcterms:isReferencedBy <doi:10.3389/fimmu.2018.00976> ;
-    dcterms:modified "2026-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:nde.graph,
         kgr:vdjserver.adc-api,
@@ -34514,7 +34524,7 @@ kgr:wikidata a schema1:KnowledgeGraph ;
     dcterms:description "Wikidata is a free and open knowledge base that can be read and edited by both humans and machines" ;
     dcterms:identifier "wikidata" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:bioregistry.registry.json,
         kgr:bioregistry.sssom,
         kgr:dbpedia.latest-core,
@@ -34741,7 +34751,7 @@ kgr:wildlifekn a schema1:KnowledgeGraph ;
     dcterms:description "This project seeks to create a comprehensive, integrative knowledge network for the management of wildlife in the context of climate change" ;
     dcterms:identifier "wildlifekn" ;
     dcterms:license <https://www.cabidigitallibrary.org/terms-and-conditions> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:131567> ;
     schema1:hasPart kgr:wildlifekn.graph,
         kgr:wildlifekn.portal,
@@ -34810,7 +34820,7 @@ kgr:worldclim a schema1:DataSource ;
     dcterms:created "2026-07-03T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "WorldClim is a set of global climate layers (gridded climate data) at spatial resolutions down to about 1 km2, providing historical monthly, bioclimatic, and future (downscaled climate model) surfaces for temperature, precipitation, and related variables. It is widely used for species distribution modeling and other ecological and environmental applications." ;
     dcterms:identifier "worldclim" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:wildlifekn.graph,
         kgr:worldclim.download,
         kgr:worldclim.portal ;
@@ -36327,7 +36337,7 @@ kgr:biobricks-aopwiki.sparql a schema1:ProgrammingInterface ;
 kgr:biobricks-aopwiki.tpf a schema1:ProgrammingInterface ;
     rdfs:label "BioBricks AOP-Wiki TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for BioBricks AOP-Wiki" ;
-    schema1:url <https://apps.okn.us/ldf/biobricks-aopwiki> .
+    schema1:url <https://apps.okn.us/kgf/biobricks-aopwiki/latest/tpf> .
 
 kgr:biobricks-ice.sparql a schema1:ProgrammingInterface ;
     rdfs:label "BioBricks ICE SPARQL" ;
@@ -36337,7 +36347,7 @@ kgr:biobricks-ice.sparql a schema1:ProgrammingInterface ;
 kgr:biobricks-ice.tpf a schema1:ProgrammingInterface ;
     rdfs:label "BioBricks ICE TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for BioBricks ICE" ;
-    schema1:url <https://apps.okn.us/ldf/biobricks-ice> .
+    schema1:url <https://apps.okn.us/kgf/biobricks-ice/latest/tpf> .
 
 kgr:biobricks-mesh.sparql a schema1:ProgrammingInterface ;
     rdfs:label "BioBricks MeSH SPARQL" ;
@@ -36347,7 +36357,7 @@ kgr:biobricks-mesh.sparql a schema1:ProgrammingInterface ;
 kgr:biobricks-mesh.tpf a schema1:ProgrammingInterface ;
     rdfs:label "BioBricks MeSH TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for BioBricks MeSH" ;
-    schema1:url <https://apps.okn.us/ldf/biobricks-mesh> .
+    schema1:url <https://apps.okn.us/kgf/biobricks-mesh/latest/tpf> .
 
 kgr:biobricks-pubchem-annotations.sparql a schema1:ProgrammingInterface ;
     rdfs:label "BioBricks PubChem Annotations SPARQL" ;
@@ -36357,7 +36367,7 @@ kgr:biobricks-pubchem-annotations.sparql a schema1:ProgrammingInterface ;
 kgr:biobricks-pubchem-annotations.tpf a schema1:ProgrammingInterface ;
     rdfs:label "BioBricks PubChem Annotations TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for BioBricks PubChem Annotations" ;
-    schema1:url <https://apps.okn.us/ldf/biobricks-pubchem-annotations> .
+    schema1:url <https://apps.okn.us/kgf/biobricks-pubchem-annotations/latest/tpf> .
 
 kgr:biobricks-tox21.sparql a schema1:ProgrammingInterface ;
     rdfs:label "BioBricks Tox21 SPARQL" ;
@@ -36367,7 +36377,7 @@ kgr:biobricks-tox21.sparql a schema1:ProgrammingInterface ;
 kgr:biobricks-tox21.tpf a schema1:ProgrammingInterface ;
     rdfs:label "BioBricks Tox21 TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for BioBricks Tox21" ;
-    schema1:url <https://apps.okn.us/ldf/biobricks-tox21> .
+    schema1:url <https://apps.okn.us/kgf/biobricks-tox21/latest/tpf> .
 
 kgr:biobricks-toxcast.sparql a schema1:ProgrammingInterface ;
     rdfs:label "BioBricks ToxCast SPARQL" ;
@@ -36377,7 +36387,7 @@ kgr:biobricks-toxcast.sparql a schema1:ProgrammingInterface ;
 kgr:biobricks-toxcast.tpf a schema1:ProgrammingInterface ;
     rdfs:label "BioBricks ToxCast TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for BioBricks ToxCast" ;
-    schema1:url <https://apps.okn.us/ldf/biobricks-toxcast> .
+    schema1:url <https://apps.okn.us/kgf/biobricks-toxcast/latest/tpf> .
 
 kgr:biobtree.bench a schema1:Product ;
     rdfs:label "BioBTree Benchmark (biobtree-bench)" ;
@@ -36492,7 +36502,7 @@ kgr:biohealth.sparql a schema1:ProgrammingInterface ;
 kgr:biohealth.tpf a schema1:ProgrammingInterface ;
     rdfs:label "Bio-Health KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for Bio-Health KG" ;
-    schema1:url <https://apps.okn.us/ldf/biohealth> .
+    schema1:url <https://apps.okn.us/kgf/biohealth/latest/tpf> .
 
 kgr:biolincc.faq a schema1:DocumentationProduct ;
     rdfs:label "BioLINCC FAQ" ;
@@ -36622,7 +36632,7 @@ kgr:biomarker.sparql a schema1:ProgrammingInterface ;
 kgr:biomarker.tpf a schema1:ProgrammingInterface ;
     rdfs:label "BiomarkerKB KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for BiomarkerKB KG" ;
-    schema1:url <https://apps.okn.us/ldf/biomarkerkg> .
+    schema1:url <https://apps.okn.us/kgf/biomarkerkg/latest/tpf> .
 
 kgr:biomodels.api a schema1:ProgrammingInterface ;
     rdfs:label "BioModels REST API" ;
@@ -37996,7 +38006,7 @@ kgr:climatemodelskg.sparql a schema1:ProgrammingInterface ;
 kgr:climatemodelskg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "Climate Models KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for Climate Models KG" ;
-    schema1:url <https://apps.okn.us/ldf/climatemodelskg> .
+    schema1:url <https://apps.okn.us/kgf/climatemodelskg/latest/tpf> .
 
 kgr:clingen.actionability a schema1:Product ;
     rdfs:label "Clinical Actionability Curations" ;
@@ -39720,7 +39730,7 @@ kgr:dreamkg.sparql a schema1:ProgrammingInterface ;
 kgr:dreamkg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "DREAM-KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for DREAM-KG" ;
-    schema1:url <https://apps.okn.us/ldf/dreamkg> .
+    schema1:url <https://apps.okn.us/kgf/dreamkg/latest/tpf> .
 
 kgr:dron.owl a schema1:OntologyProduct ;
     rdfs:label "dron.owl" ;
@@ -41032,7 +41042,7 @@ kgr:evoweb.sparql a schema1:ProgrammingInterface ;
 kgr:evoweb.tpf a schema1:ProgrammingInterface ;
     rdfs:label "EvoWeb TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for EvoWeb" ;
-    schema1:url <https://apps.okn.us/ldf/evoweb> .
+    schema1:url <https://apps.okn.us/kgf/evoweb/latest/tpf> .
 
 kgr:excape-db.search a schema1:GraphicalInterface ;
     rdfs:label "ExCAPE-DB Search" ;
@@ -41392,7 +41402,7 @@ kgr:fiokg.sparql a schema1:ProgrammingInterface ;
 kgr:fiokg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "SAWGraph FRS KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for SAWGraph FRS KG" ;
-    schema1:url <https://apps.okn.us/ldf/fiokg> .
+    schema1:url <https://apps.okn.us/kgf/fiokg/latest/tpf> .
 
 kgr:fire.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "FIRE KGX graph (KG-Bioportal)" ;
@@ -41727,7 +41737,7 @@ kgr:gbif a schema1:DataSource,
     dcterms:identifier "gbif" ;
     dcterms:isReferencedBy <doi:10.1371/journal.pone.0102623> ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:1> ;
     schema1:hasPart kgr:catalogue-of-life.annual-releases,
         kgr:catalogue-of-life.downloads,
@@ -41944,7 +41954,7 @@ kgr:gene-expression-atlas-okn.sparql a schema1:ProgrammingInterface ;
 kgr:gene-expression-atlas-okn.tpf a schema1:ProgrammingInterface ;
     rdfs:label "Gene Expression Atlas TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for Gene Expression Atlas" ;
-    schema1:url <https://apps.okn.us/ldf/gene-expression-atlas-okn> .
+    schema1:url <https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/tpf> .
 
 kgr:gene-expression-omnibus.portal a schema1:GraphicalInterface ;
     rdfs:label "GEO Portal" ;
@@ -42102,7 +42112,7 @@ kgr:geoconnex.sparql a schema1:ProgrammingInterface ;
 kgr:geoconnex.tpf a schema1:ProgrammingInterface ;
     rdfs:label "GEOCONNEX TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for GEOCONNEX" ;
-    schema1:url <https://apps.okn.us/ldf/geoconnex> .
+    schema1:url <https://apps.okn.us/kgf/geoconnex/latest/tpf> .
 
 kgr:geonames.api a schema1:ProgrammingInterface ;
     rdfs:label "GeoNames Web Services" ;
@@ -43556,7 +43566,7 @@ kgr:hydrologykg.sparql a schema1:ProgrammingInterface ;
 kgr:hydrologykg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "SAWGraph Hydrology KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for SAWGraph Hydrology KG" ;
-    schema1:url <https://apps.okn.us/ldf/hydrologykg> .
+    schema1:url <https://apps.okn.us/kgf/hydrologykg/latest/tpf> .
 
 kgr:i-adopt.docs a schema1:DocumentationProduct ;
     rdfs:label "I-ADOPT Framework Ontology Documentation" ;
@@ -43811,7 +43821,7 @@ kgr:identifier-mappings.sparql a schema1:ProgrammingInterface ;
 kgr:identifier-mappings.tpf a schema1:ProgrammingInterface ;
     rdfs:label "ID Mappings TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for ID Mappings" ;
-    schema1:url <https://apps.okn.us/ldf/identifier-mappings> .
+    schema1:url <https://apps.okn.us/kgf/identifier-mappings/latest/tpf> .
 
 kgr:identifiers-org.code a schema1:ProcessProduct ;
     rdfs:label "Identifiers.org Source Code" ;
@@ -44888,7 +44898,7 @@ kgr:knowwheregraph.ontology a schema1:DocumentationProduct ;
 kgr:knowwheregraph.sparql a schema1:ProgrammingInterface ;
     rdfs:label "KnowWhereGraph SPARQL Endpoint" ;
     dcterms:description "SPARQL endpoint with GeoSPARQL support for querying KnowWhereGraph data and performing geospatial queries, served via the FRINK (Proto-OKN) platform" ;
-    schema1:url <https://frink.apps.renci.org/spatialkg/sparql> .
+    schema1:url <https://apps.okn.us/spatialkg/sparql> .
 
 kgr:labeledin.corpus-html a schema1:GraphicalInterface ;
     rdfs:label "LabeledIn Visual HTML Corpus" ;
@@ -46731,7 +46741,7 @@ kgr:nasa-gesdisc-kg.sparql a schema1:ProgrammingInterface ;
 kgr:nasa-gesdisc-kg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "NASA-GESDISC-KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for NASA-GESDISC-KG" ;
-    schema1:url <https://apps.okn.us/ldf/nasa-gesdisc-kg> .
+    schema1:url <https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/tpf> .
 
 kgr:nasa-gesdisc.archive a schema1:Product ;
     rdfs:label "GES DISC Data Archive" ;
@@ -46930,7 +46940,7 @@ kgr:ncipidkg.sparql a schema1:ProgrammingInterface ;
 kgr:ncipidkg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "NCI-PID 2.0 KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for NCI-PID 2.0 KG" ;
-    schema1:url <https://apps.okn.us/ldf/ncipidkg> .
+    schema1:url <https://apps.okn.us/kgf/ncipidkg/latest/tpf> .
 
 kgr:ncit.obo a schema1:OntologyProduct ;
     rdfs:label "NCIt OBO Edition OBO format" ;
@@ -46985,7 +46995,7 @@ kgr:nde.sparql a schema1:ProgrammingInterface ;
 kgr:nde.tpf a schema1:ProgrammingInterface ;
     rdfs:label "NIAID Data Ecosystem KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for NIAID Data Ecosystem KG" ;
-    schema1:url <https://apps.okn.us/ldf/nde> .
+    schema1:url <https://apps.okn.us/kgf/nde/latest/tpf> .
 
 kgr:ndfrt.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "VANDF KGX graph (KG-Bioportal)" ;
@@ -47180,7 +47190,7 @@ kgr:nikg.sparql a schema1:ProgrammingInterface ;
 kgr:nikg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "Neighborhood Information KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for Neighborhood Information KG" ;
-    schema1:url <https://apps.okn.us/ldf/nikg> .
+    schema1:url <https://apps.okn.us/kgf/nikg/latest/tpf> .
 
 kgr:nlm-ckn.etl a schema1:ProcessProduct ;
     rdfs:label "nlm-ckn-etl" ;
@@ -48880,7 +48890,7 @@ kgr:pankgraph.sparql a schema1:ProgrammingInterface ;
 kgr:pankgraph.tpf a schema1:ProgrammingInterface ;
     rdfs:label "PanKgraph TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for PanKgraph" ;
-    schema1:url <https://apps.okn.us/ldf/pankgraph> .
+    schema1:url <https://apps.okn.us/kgf/pankgraph/latest/tpf> .
 
 kgr:panorama-public.code a schema1:ProcessProduct ;
     rdfs:label "Panorama Public Source Code" ;
@@ -49518,7 +49528,7 @@ kgr:phaseskg.sparql a schema1:ProgrammingInterface ;
 kgr:phaseskg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "PHASES KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for PHASES KG" ;
-    schema1:url <https://apps.okn.us/ldf/phaseskg> .
+    schema1:url <https://apps.okn.us/kgf/phaseskg/latest/tpf> .
 
 kgr:pheknowlator.code a schema1:ProcessProduct ;
     rdfs:label "PheKnowLator code" ;
@@ -50192,7 +50202,7 @@ kgr:prokn.sparql a schema1:ProgrammingInterface ;
 kgr:prokn.tpf a schema1:ProgrammingInterface ;
     rdfs:label "Protein Knowledge Network TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for Protein Knowledge Network" ;
-    schema1:url <https://apps.okn.us/ldf/prokn> .
+    schema1:url <https://apps.okn.us/kgf/prokn/latest/tpf> .
 
 kgr:propan.downloads a schema1:Product ;
     rdfs:label "ProPan Downloads" ;
@@ -50527,6 +50537,16 @@ kgr:rdf-portal.sparql.kero a schema1:ProgrammingInterface ;
     rdfs:label "RDF Portal KERO SPARQL Endpoint" ;
     dcterms:description "SPARQL endpoint for the DBKERO RDF dataset." ;
     schema1:url <https://rdfportal.org/kero/sparql> .
+
+kgr:rdkg.code a schema1:ProcessProduct ;
+    rdfs:label "RDKG Source Code" ;
+    dcterms:description "Source code for building and deploying RDKG, including the integration pipeline, node and edge CSV releases, Docker Compose deployment (Neo4j, REST API, and Apache Jena Fuseki), a Model Context Protocol (MCP) server, and scripts that reproduce the published use cases." ;
+    schema1:url <https://github.com/wangjl99/RDKG> .
+
+kgr:rdkg.sparql a schema1:ProgrammingInterface ;
+    rdfs:label "RDKG SPARQL" ;
+    dcterms:description "SPARQL endpoint for RDKG" ;
+    schema1:url <https://apps.okn.us/rdkg/sparql> .
 
 kgr:rdp.classifier a schema1:ProcessProduct ;
     rdfs:label "RDP Classifier (stand-alone)" ;
@@ -51184,7 +51204,7 @@ kgr:ruralkg.sparql a schema1:ProgrammingInterface ;
 kgr:ruralkg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "Rural Resilience KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for Rural Resilience KG" ;
-    schema1:url <https://apps.okn.us/ldf/ruralkg> .
+    schema1:url <https://apps.okn.us/kgf/ruralkg/latest/tpf> .
 
 kgr:rxno.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "RXNO KGX graph (KG-Bioportal)" ;
@@ -51257,7 +51277,7 @@ kgr:sawgraph.sparql a schema1:ProgrammingInterface ;
 kgr:sawgraph.tpf a schema1:ProgrammingInterface ;
     rdfs:label "SAWGraph PFAS KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for SAWGraph PFAS KG" ;
-    schema1:url <https://apps.okn.us/ldf/sawgraph> .
+    schema1:url <https://apps.okn.us/kgf/sawgraph/latest/tpf> .
 
 kgr:sbo.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "SBO KGX graph (KG-Bioportal)" ;
@@ -51277,7 +51297,7 @@ kgr:scales.sparql a schema1:ProgrammingInterface ;
 kgr:scales.tpf a schema1:ProgrammingInterface ;
     rdfs:label "SCALES TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for SCALES" ;
-    schema1:url <https://apps.okn.us/ldf/scales> .
+    schema1:url <https://apps.okn.us/kgf/scales/latest/tpf> .
 
 kgr:scdo.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "SCDO KGX graph (KG-Bioportal)" ;
@@ -51331,7 +51351,7 @@ kgr:securechainkg.sparql a schema1:ProgrammingInterface ;
 kgr:securechainkg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "SecureChain KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for SecureChain KG" ;
-    schema1:url <https://apps.okn.us/ldf/securechainkg> .
+    schema1:url <https://apps.okn.us/kgf/securechainkg/latest/tpf> .
 
 kgr:semantic-scholar.api a schema1:ProgrammingInterface ;
     rdfs:label "Semantic Scholar Academic Graph API" ;
@@ -52067,7 +52087,7 @@ kgr:sockg.sparql a schema1:ProgrammingInterface ;
 kgr:sockg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "SOC-KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for SOC-KG" ;
-    schema1:url <https://apps.okn.us/ldf/sockg> .
+    schema1:url <https://apps.okn.us/kgf/sockg/latest/tpf> .
 
 kgr:sopharm.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "SOPHARM KGX graph (KG-Bioportal)" ;
@@ -52120,7 +52140,7 @@ kgr:spatialkg.sparql a schema1:ProgrammingInterface ;
 kgr:spatialkg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "SAWGraph Spatial KG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for SAWGraph Spatial KG" ;
-    schema1:url <https://apps.okn.us/ldf/spatialkg> .
+    schema1:url <https://apps.okn.us/kgf/spatialkg/latest/tpf> .
 
 kgr:spd.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "SPD KGX graph (KG-Bioportal)" ;
@@ -52155,7 +52175,7 @@ kgr:spoke-okn.sparql a schema1:ProgrammingInterface ;
 kgr:spoke-okn.tpf a schema1:ProgrammingInterface ;
     rdfs:label "SPOKE-OKN TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for SPOKE-OKN" ;
-    schema1:url <https://apps.okn.us/ldf/spoke-okn> .
+    schema1:url <https://apps.okn.us/kgf/spoke-okn/latest/tpf> .
 
 kgr:spoke.api a schema1:ProgrammingInterface ;
     rdfs:label "SPOKE REST API" ;
@@ -52583,7 +52603,7 @@ kgr:sudokn.sparql a schema1:ProgrammingInterface ;
 kgr:sudokn.tpf a schema1:ProgrammingInterface ;
     rdfs:label "SUDOKN TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for SUDOKN" ;
-    schema1:url <https://apps.okn.us/ldf/sudokn> .
+    schema1:url <https://apps.okn.us/kgf/sudokn/latest/tpf> .
 
 kgr:sugi-atlas.code a schema1:ProcessProduct ;
     rdfs:label "Sugi Atlas Pipeline" ;
@@ -53397,7 +53417,7 @@ kgr:ubergraph.sparql a schema1:ProgrammingInterface ;
 kgr:ubergraph.tpf a schema1:ProgrammingInterface ;
     rdfs:label "Ubergraph TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for Ubergraph" ;
-    schema1:url <https://apps.okn.us/ldf/ubergraph> .
+    schema1:url <https://apps.okn.us/kgf/ubergraph/latest/tpf> .
 
 kgr:uberon.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "UBERON KGX graph (KG-Bioportal)" ;
@@ -53475,7 +53495,7 @@ kgr:uf-okn.sparql a schema1:ProgrammingInterface ;
 kgr:uf-okn.tpf a schema1:ProgrammingInterface ;
     rdfs:label "UF-OKN TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for UF-OKN" ;
-    schema1:url <https://apps.okn.us/ldf/ufokn> .
+    schema1:url <https://apps.okn.us/kgf/ufokn/latest/tpf> .
 
 kgr:ukbiobank.showcase a schema1:GraphicalInterface ;
     rdfs:label "UK Biobank Data Showcase" ;
@@ -54177,12 +54197,12 @@ kgr:wikidata.query.editor a schema1:GraphicalInterface ;
 kgr:wikidata.sparql a schema1:ProgrammingInterface ;
     rdfs:label "Wikidata SPARQL" ;
     dcterms:description "SPARQL endpoint for Wikidata" ;
-    schema1:url <https://frink.apps.renci.org/wikidata/sparql> .
+    schema1:url <https://qlever.dev/api/wikidata> .
 
 kgr:wikidata.tpf a schema1:ProgrammingInterface ;
     rdfs:label "Wikidata TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for Wikidata" ;
-    schema1:url <https://frink.apps.renci.org/ldf/wikidata> .
+    schema1:url <https://frink-kgf.apps.renci.org/wikidata/latest/tpf> .
 
 kgr:wikimedia-commons.api a schema1:ProgrammingInterface ;
     rdfs:label "Wikimedia Commons Action API" ;
@@ -54327,7 +54347,7 @@ kgr:wildlifekn.sparql a schema1:ProgrammingInterface ;
 kgr:wildlifekn.tpf a schema1:ProgrammingInterface ;
     rdfs:label "Wildlife-KN TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for Wildlife-KN" ;
-    schema1:url <https://apps.okn.us/ldf/wildlifekn> .
+    schema1:url <https://apps.okn.us/kgf/wildlifekn/latest/tpf> .
 
 kgr:wipo-tkp.portal a schema1:GraphicalInterface ;
     rdfs:label "WIPO Traditional Knowledge Portal" ;
@@ -55660,8 +55680,8 @@ kgr:gendr.expression-signatures a schema1:Product ;
 
 kgr:gene-expression-atlas-okn.graph a schema1:GraphProduct ;
     rdfs:label "Gene Expression Atlas OKN Graph" ;
-    dcterms:description "RDF graph of the Gene Expression Atlas OKN knowledge graph, served via the FRINK federated knowledge network." ;
-    schema1:url <https://frink.apps.renci.org/gene-expression-atlas-okn> .
+    dcterms:description "RDF graph of the Gene Expression Atlas OKN knowledge graph, served via the FRINK federated knowledge network. Distributed by the Proto-OKN FRINK platform as an HDT file; the product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/export/data.hdt> .
 
 kgr:genecards.clinical.trials a schema1:Product ;
     rdfs:label "GeneCards Clinical Trials" ;
@@ -59039,7 +59059,7 @@ kgr:spoke-genelab.sparql a schema1:ProgrammingInterface ;
 kgr:spoke-genelab.tpf a schema1:ProgrammingInterface ;
     rdfs:label "SPOKE GeneLab TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for SPOKE GeneLab" ;
-    schema1:url <https://apps.okn.us/ldf/spoke-genelab> .
+    schema1:url <https://apps.okn.us/kgf/spoke-genelab/latest/tpf> .
 
 kgr:sssom.schema a schema1:DataModelProduct ;
     rdfs:label "SSSOM LinkML Schema" ;
@@ -59940,8 +59960,8 @@ kgr:nihreporter.patents a schema1:Product ;
 
 kgr:nikg.graph a schema1:GraphProduct ;
     rdfs:label "Neighborhood Information KG RDF Graph" ;
-    dcterms:description "The Neighborhood Information KG (NIKG) RDF graph, a knowledge graph warehouse integrating neighborhood-level information such as demographics, land use, local incidents and injuries, and proximity to trauma centers. Built from census data and other neighborhood-level records, the graph is served in RDF (Turtle) through the NIKG SPARQL and Triple Pattern Fragments endpoints hosted on the FRINK / Proto-OKN infrastructure." ;
-    schema1:url <https://frink.renci.org/registry/kgs/neighborhood-kg/> .
+    dcterms:description "The Neighborhood Information KG (NIKG) RDF graph, a knowledge graph warehouse integrating neighborhood-level information such as demographics, land use, local incidents and injuries, and proximity to trauma centers. Built from census data and other neighborhood-level records, the graph is served through the NIKG SPARQL and Triple Pattern Fragments endpoints hosted on the FRINK / Proto-OKN infrastructure. Distributed by the Proto-OKN FRINK platform as an HDT file; the product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/nikg/latest/export/data.hdt> .
 
 kgr:nlm.data-distribution a schema1:DocumentationProduct ;
     rdfs:label "NLM Data Distribution" ;
@@ -59961,7 +59981,7 @@ kgr:oard-kg.sparql a schema1:ProgrammingInterface ;
 kgr:oard-kg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "Open Annotations for Rare Diseases (OARD) Knowledge Graph TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for Open Annotations for Rare Diseases (OARD) Knowledge Graph" ;
-    schema1:url <https://apps.okn.us/ldf/oard-kg> .
+    schema1:url <https://apps.okn.us/kgf/oard-kg/latest/tpf> .
 
 kgr:obo-db-ingest.bigg.compartment.sssom.tsv a schema1:MappingProduct ;
     rdfs:label "bigg.compartment SSSOM" ;
@@ -60533,8 +60553,8 @@ kgr:camera.explore a schema1:GraphicalInterface ;
 
 kgr:climatemodelskg.graph a schema1:GraphProduct ;
     rdfs:label "Climate Models KG Graph" ;
-    dcterms:description "RDF/Turtle knowledge graph integrating climate model and dataset metadata (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword taxonomy) with entities and relationships extracted from climate-science publications. Served through the FRINK federation and the SPARQL and TPF endpoints." ;
-    schema1:url <https://frink.renci.org/registry/kgs/climatepub4-kg/> .
+    dcterms:description "RDF knowledge graph integrating climate model and dataset metadata (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword taxonomy) with entities and relationships extracted from climate-science publications. Also served through the FRINK SPARQL and TPF endpoints. Distributed by the Proto-OKN FRINK platform as an HDT file; the product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/climatemodelskg/latest/export/data.hdt> .
 
 kgr:clyh.obo a schema1:OntologyProduct ;
     rdfs:label "clyh.obo" ;
@@ -61463,7 +61483,7 @@ kgr:rdf-portal.graphql a schema1:ProgrammingInterface ;
 kgr:rdkg.tpf a schema1:ProgrammingInterface ;
     rdfs:label "RDKG TPF" ;
     dcterms:description "Triple Pattern Fragments endpoint for RDKG" ;
-    schema1:url <https://apps.okn.us/ldf/rdkg> .
+    schema1:url <https://apps.okn.us/kgf/rdkg/latest/tpf> .
 
 kgr:redrugs.source a schema1:Product ;
     rdfs:label "ReDrugs Source Code" ;
@@ -61728,8 +61748,8 @@ kgr:rdf-portal.sparql.sib a schema1:ProgrammingInterface ;
 
 kgr:ruralkg.graph a schema1:GraphProduct ;
     rdfs:label "Rural Resilience KG graph" ;
-    dcterms:description "The Rural Resilience KG graph, a cross-domain RDF knowledge graph integrating health and justice data for rural resilience. It integrates justice/crime data from the National Incident-Based Reporting System (NIBRS), substance-use survey data from the National Survey on Drug Use and Health (NSDUH), mental health treatment providers from the National Directory of Mental Health Treatment Facilities, county rurality classifications from the USDA Rural-Urban Continuum Codes, and US administrative-area geography, served via the FRINK/Proto-OKN infrastructure." ;
-    schema1:url <https://frink.renci.org/registry/kgs/rural-kg/> .
+    dcterms:description "The Rural Resilience KG graph, a cross-domain RDF knowledge graph integrating health and justice data for rural resilience. It integrates justice/crime data from the National Incident-Based Reporting System (NIBRS), substance-use survey data from the National Survey on Drug Use and Health (NSDUH), mental health treatment providers from the National Directory of Mental Health Treatment Facilities, county rurality classifications from the USDA Rural-Urban Continuum Codes, and US administrative-area geography, served via the FRINK/Proto-OKN infrastructure. Distributed by the Proto-OKN FRINK platform as an HDT file; the product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt> .
 
 kgr:sldb.data a schema1:Product ;
     rdfs:label "SLDB Interaction Table" ;
@@ -61965,6 +61985,11 @@ kgr:rdf-portal.sparql.ncbi a schema1:ProgrammingInterface ;
     dcterms:description "SPARQL endpoint for NCBI- and NLM-derived RDF datasets, including ClinVar, MedGen, MeSH, NCBI Gene, NLM Catalog, PubMed and PubTator Central." ;
     schema1:url <https://rdfportal.org/ncbi/sparql> .
 
+kgr:rdkg.graph a schema1:GraphProduct ;
+    rdfs:label "RDKG Graph (HDT)" ;
+    dcterms:description "RDF export of RDKG in HDT format, as hosted by the Proto-OKN FRINK platform. The graph integrates rare disease data from MONDO, ORDO, HPO annotations, ClinVar, MAxO annotations, and DrugBank." ;
+    schema1:url <https://apps.okn.us/kgf/rdkg/latest/export/data.hdt> .
+
 kgr:sib a "Organization" ;
     rdfs:label "Bgee Team - SIB Swiss Institute of Bioinformatics",
         "CALIPHO Group - SIB Swiss Institute of Bioinformatics",
@@ -61997,7 +62022,7 @@ kgr:translator.geneticskp.graph a schema1:GraphProduct ;
 kgr:wildlifekn.graph a schema1:GraphProduct ;
     rdfs:label "Wildlife-KN Knowledge Graph" ;
     dcterms:description "The Wildlife-KN knowledge graph, an integrative RDF network of managed species and their habitats, environmental factors, and climate context, built to support wildlife management under climate change. It is served as Linked Data through the Wildlife-KN SPARQL and Triple Pattern Fragments endpoints." ;
-    schema1:url <https://apps.okn.us/ldf/wildlifekn> .
+    schema1:url <https://apps.okn.us/kgf/wildlifekn/latest/tpf> .
 
 kgr:athena.mappings a schema1:MappingProduct ;
     rdfs:label "Athena Concept Mappings" ;
@@ -62503,8 +62528,8 @@ kgr:medgen.mgconso a schema1:Product ;
 
 kgr:nde.graph a schema1:GraphProduct ;
     rdfs:label "NIAID Data Ecosystem KG (graph)" ;
-    dcterms:description "RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant infectious and immune-mediated disease repositories. Served through the Proto-OKN FRINK federated SPARQL platform." ;
-    schema1:url <https://frink.apps.renci.org/nde> .
+    dcterms:description "RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant infectious and immune-mediated disease repositories. Distributed by the Proto-OKN FRINK platform as an HDT file; the product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/nde/latest/export/data.hdt> .
 
 kgr:rdf-portal.sparql.primary a schema1:ProgrammingInterface ;
     rdfs:label "RDF Portal Primary SPARQL Endpoint" ;

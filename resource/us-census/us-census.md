@@ -189,10 +189,11 @@ products:
   description: The Neighborhood Information KG (NIKG) RDF graph, a knowledge graph
     warehouse integrating neighborhood-level information such as demographics, land
     use, local incidents and injuries, and proximity to trauma centers. Built from
-    census data and other neighborhood-level records, the graph is served in RDF (Turtle)
-    through the NIKG SPARQL and Triple Pattern Fragments endpoints hosted on the FRINK
-    / Proto-OKN infrastructure.
-  format: ttl
+    census data and other neighborhood-level records, the graph is served through
+    the NIKG SPARQL and Triple Pattern Fragments endpoints hosted on the FRINK / Proto-OKN
+    infrastructure. Distributed by the Proto-OKN FRINK platform as an HDT file; the
+    product URL always resolves to the latest release.
+  format: hdt
   id: nikg.graph
   is_public: true
   name: Neighborhood Information KG RDF Graph
@@ -201,7 +202,8 @@ products:
     source: nikg
   - relation_type: prov:hadPrimarySource
     source: us-census
-  product_url: https://frink.renci.org/registry/kgs/neighborhood-kg/
+  product_file_size: 5958541
+  product_url: https://apps.okn.us/kgf/nikg/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: nij
@@ -212,8 +214,9 @@ products:
     data from the National Survey on Drug Use and Health (NSDUH), mental health treatment
     providers from the National Directory of Mental Health Treatment Facilities, county
     rurality classifications from the USDA Rural-Urban Continuum Codes, and US administrative-area
-    geography, served via the FRINK/Proto-OKN infrastructure.
-  format: ttl
+    geography, served via the FRINK/Proto-OKN infrastructure. Distributed by the Proto-OKN
+    FRINK platform as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: ruralkg.graph
   name: Rural Resilience KG graph
   original_source:
@@ -227,7 +230,8 @@ products:
     source: national-directory-mental-health-facilities
   - relation_type: prov:hadPrimarySource
     source: rural-urban-continuum-codes
-  product_url: https://frink.renci.org/registry/kgs/rural-kg/
+  product_file_size: 9374918
+  product_url: https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: us-census

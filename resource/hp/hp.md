@@ -27,7 +27,7 @@ domains:
 homepage_url: http://www.human-phenotype-ontology.org/
 id: hp
 infores_id: hpo
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://hpo.jax.org/app/license
@@ -5244,11 +5244,13 @@ products:
   product_url: https://kghub.io/kg-covid-19/
   warnings:
   - 'Download offline as of 2026-07-01: the KG-Hub reorganization has taken this file
-    offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all kg-covid-19
-    artifacts (current and dated) and the kg-hub-public-data S3 objects return HTTP
-    403. No replacement public download URL is available.'
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when
-    accessing file'
+    offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all
+    kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects
+    return HTTP 403. No replacement public download URL is available.'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+    when accessing file'
 - category: GraphProduct
   description: KGX Distribution of KG-IDG
   format: kgx
@@ -5287,11 +5289,13 @@ products:
     source: tcrd
   product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when
-    accessing file'
-  - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error. The
-    kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
+    The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending
     relocation to a new home; no live download is currently available.'
+  - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+    when accessing file'
 - category: GraphProduct
   description: Merged KG with ontology-grounded KG and literature-based graph as TSV
     file
@@ -5664,7 +5668,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: oard-kg
-  product_url: https://apps.okn.us/ldf/oard-kg
+  product_url: https://apps.okn.us/kgf/oard-kg/latest/tpf
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: hp
@@ -7610,6 +7614,30 @@ products:
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: biothings
+- category: GraphProduct
+  description: RDF export of RDKG in HDT format, as hosted by the Proto-OKN FRINK
+    platform. The graph integrates rare disease data from MONDO, ORDO, HPO annotations,
+    ClinVar, MAxO annotations, and DrugBank.
+  format: hdt
+  id: rdkg.graph
+  name: RDKG Graph (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: rdkg
+  - relation_type: prov:hadPrimarySource
+    source: mondo
+  - relation_type: prov:hadPrimarySource
+    source: ordo
+  - relation_type: prov:hadPrimarySource
+    source: hp
+  - relation_type: prov:hadPrimarySource
+    source: clinvar
+  - relation_type: prov:hadPrimarySource
+    source: maxo
+  - relation_type: prov:hadPrimarySource
+    source: drugbank
+  product_file_size: 5952386
+  product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
 publications:
 - authors:
   - Robinson PN

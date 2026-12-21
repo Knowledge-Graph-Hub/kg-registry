@@ -18,6 +18,7 @@ contacts:
   - contact_type: github
     value: twhetzel
   label: Trish Whetzel
+creation_date: '2025-12-08T00:00:00Z'
 description: The nde (NIAID Data Ecosystem) KG contains infectious and immune-mediated
   disease datasets. These include datasets from NIAID-funded repositories as well
   as globally-relevant infectious and immune-mediated disease (IID) repositories from
@@ -29,6 +30,7 @@ domains:
 - infectious disease
 homepage_url: https://data.niaid.nih.gov/
 id: nde
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://opensource.org/licenses/Apache-2.0
@@ -41,27 +43,26 @@ products:
   id: nde.sparql
   name: NIAID Data Ecosystem KG SPARQL
   original_source:
-  - source: nde
-    relation_type: prov:hadPrimarySource
+  - relation_type: prov:hadPrimarySource
+    source: nde
   product_url: https://apps.okn.us/nde/sparql
-- id: nde.tpf
-  name: NIAID Data Ecosystem KG TPF
+- category: ProgrammingInterface
   description: Triple Pattern Fragments endpoint for NIAID Data Ecosystem KG
-  category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/nde
+  id: nde.tpf
+  name: NIAID Data Ecosystem KG TPF
   original_source:
-  - source: nde
-    relation_type: prov:hadPrimarySource
+  - relation_type: prov:hadPrimarySource
+    source: nde
+  product_url: https://apps.okn.us/kgf/nde/latest/tpf
 - category: GraphProduct
-  description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-    dataset and computational-tool metadata harvested from NIAID-funded and
-    globally-relevant infectious and immune-mediated disease repositories. Served
-    through the Proto-OKN FRINK federated SPARQL platform.
-  format: ttl
+  description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+    and computational-tool metadata harvested from NIAID-funded and globally-relevant
+    infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+    FRINK platform as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: nde.graph
   name: NIAID Data Ecosystem KG (graph)
-  product_url: https://frink.apps.renci.org/nde
   original_source:
   - relation_type: prov:hadPrimarySource
     source: nde
@@ -69,6 +70,8 @@ products:
     source: immport
   - relation_type: prov:hadPrimarySource
     source: vdjserver
+  product_file_size: 267862665
+  product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: gene-expression-omnibus
@@ -85,8 +88,7 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: lincs
 publications:
-- id: https://doi.org/10.48550/arXiv.2509.13524
-  authors:
+- authors:
   - Ginger Tsueng
   - Emily Bullen
   - Candice Czech
@@ -109,6 +111,7 @@ publications:
   - Andrew I. Su
   - Chunlei Wu
   doi: 10.48550/arXiv.2509.13524
+  id: https://doi.org/10.48550/arXiv.2509.13524
   journal: arXiv
   preferred: true
   title: 'The NIAID Discovery Portal: A Unified Search Engine for Infectious and Immune-Mediated
@@ -117,8 +120,6 @@ publications:
 repository: https://github.com/NIAID-Data-Ecosystem/nde-crawlers
 taxon:
 - NCBITaxon:9606
-creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
 ---
 NIAID Data Ecosystem KG
 

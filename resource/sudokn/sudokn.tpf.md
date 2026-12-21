@@ -7,6 +7,6 @@ name: SUDOKN TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: sudokn
-product_url: https://apps.okn.us/ldf/sudokn
+product_url: https://apps.okn.us/kgf/sudokn/latest/tpf
 layout: product_detail
 ---

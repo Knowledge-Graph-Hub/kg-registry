@@ -25,7 +25,7 @@ domains:
 - adverse outcome pathways
 homepage_url: https://github.com/biobricks-ai/aopwikirdf-kg
 id: biobricks-aopwiki
-last_modified_date: '2026-10-19T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   display_note: 'No license is declared for this resource. This is the most restrictive
@@ -56,7 +56,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: biobricks-aopwiki
-  product_url: https://apps.okn.us/ldf/biobricks-aopwiki
+  product_url: https://apps.okn.us/kgf/biobricks-aopwiki/latest/tpf
 - category: GraphProduct
   description: RDF knowledge graph (Turtle) repackaging AOP-Wiki data as an open knowledge
     graph
@@ -70,8 +70,10 @@ products:
     source: aop-wiki
   product_url: https://github.com/biobricks-ai/aopwikirdf-kg
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when
-    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+    when accessing file'
 repository: https://github.com/biobricks-ai/aopwikirdf-kg
 ---
 BioBricks AOP-Wiki

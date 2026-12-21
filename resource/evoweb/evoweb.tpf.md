@@ -7,6 +7,6 @@ name: EvoWeb TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: evoweb
-product_url: https://apps.okn.us/ldf/evoweb
+product_url: https://apps.okn.us/kgf/evoweb/latest/tpf
 layout: product_detail
 ---

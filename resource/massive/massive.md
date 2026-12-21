@@ -17,7 +17,7 @@ domains:
 - proteomics
 homepage_url: https://massive.ucsd.edu/ProteoSAFe/static/massive.jsp
 id: massive
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 name: MassIVE
 products:
@@ -128,11 +128,11 @@ products:
   - relation_type: prov:wasInformedBy
     source: massive
 - category: GraphProduct
-  description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-    dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-    infectious and immune-mediated disease repositories. Served through the Proto-OKN
-    FRINK federated SPARQL platform.
-  format: ttl
+  description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+    and computational-tool metadata harvested from NIAID-funded and globally-relevant
+    infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+    FRINK platform as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: nde.graph
   name: NIAID Data Ecosystem KG (graph)
   original_source:
@@ -142,7 +142,8 @@ products:
     source: immport
   - relation_type: prov:hadPrimarySource
     source: vdjserver
-  product_url: https://frink.apps.renci.org/nde
+  product_file_size: 267862665
+  product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: gene-expression-omnibus
@@ -289,9 +290,9 @@ products:
     source: proteomexchange
   product_url: https://www.omicsdi.org/ws/swagger-ui/index.html
 - category: GraphicalInterface
-  description: ProteomeCentral, the central index of ProteomeXchange datasets announced by
-    all member repositories, with search, filtering and browsing of datasets and spectral
-    libraries, plus USI and Quetzal spectrum viewers.
+  description: ProteomeCentral, the central index of ProteomeXchange datasets announced
+    by all member repositories, with search, filtering and browsing of datasets and
+    spectral libraries, plus USI and Quetzal spectrum viewers.
   format: http
   id: proteomexchange.proteomecentral
   name: ProteomeCentral
@@ -312,10 +313,10 @@ products:
     source: panorama-public
   product_url: https://proteomecentral.proteomexchange.org/
 - category: Product
-  description: Full tab-separated listing of all public ProteomeXchange datasets (about 57,000
-    rows when checked on 2026-10-04), with identifier, title, repository, species, instrument,
-    publication, lab head, announcement date and keywords. Some cells contain HTML anchor
-    markup.
+  description: Full tab-separated listing of all public ProteomeXchange datasets (about
+    57,000 rows when checked on 2026-10-04), with identifier, title, repository, species,
+    instrument, publication, lab head, announcement date and keywords. Some cells
+    contain HTML anchor markup.
   format: tsv
   id: proteomexchange.dataset-list
   name: ProteomeXchange Dataset Listing
@@ -337,8 +338,8 @@ products:
   product_url: https://proteomecentral.proteomexchange.org/cgi/GetDataset?outputMode=tsv
 - category: Product
   description: Per-dataset ProteomeXchange announcement records retrieved by PXD accession
-    from ProteomeCentral, available as ProteomeXchange XML (outputMode=XML) or JSON (outputMode=JSON).
-    The URL shows dataset PXD000001 as an example.
+    from ProteomeCentral, available as ProteomeXchange XML (outputMode=XML) or JSON
+    (outputMode=JSON). The URL shows dataset PXD000001 as an example.
   format: xml
   id: proteomexchange.dataset-records
   name: ProteomeXchange Dataset Records

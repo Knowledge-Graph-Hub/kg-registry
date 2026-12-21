@@ -30,7 +30,7 @@ domains:
 - biomedical
 homepage_url: https://www.ebi.ac.uk/gxa/home
 id: expressionatlas
-last_modified_date: '2026-10-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -93,8 +93,8 @@ products:
     source: arrayexpress
   product_url: https://www.ebi.ac.uk/gxa/download
 - category: Product
-  description: Normalized gene expression data and raw count matrices delivered as R
-    SummarizedExperiment objects via the ExpressionAtlas Bioconductor package, which
+  description: Normalized gene expression data and raw count matrices delivered as
+    R SummarizedExperiment objects via the ExpressionAtlas Bioconductor package, which
     downloads and imports Expression Atlas experiment data into R for computational
     analysis
   format: mixed
@@ -703,12 +703,12 @@ products:
   - standard: biolink
     version: 4.2.1
   compression: gzip
-  description: Human-scoped, Neo4j-ready subgraph of the BioBTree knowledge graph, exported
-    as a biolink-typed KGX graph (~47M nodes / ~151M edges, ~9.6 GB compressed across
-    node and edge files in both TSV and JSON Lines, plus a manifest). A practical projection
-    of the full graph for human-centric biomedical use. Sources without compatible redistribution
-    terms are excluded (full OMIM data, CTD, PanelApp, miRDB, and the SpliceAI and AlphaMissense
-    variant-prediction layers). Published on Zenodo.
+  description: Human-scoped, Neo4j-ready subgraph of the BioBTree knowledge graph,
+    exported as a biolink-typed KGX graph (~47M nodes / ~151M edges, ~9.6 GB compressed
+    across node and edge files in both TSV and JSON Lines, plus a manifest). A practical
+    projection of the full graph for human-centric biomedical use. Sources without
+    compatible redistribution terms are excluded (full OMIM data, CTD, PanelApp, miRDB,
+    and the SpliceAI and AlphaMissense variant-prediction layers). Published on Zenodo.
   edge_count: 150949120
   format: kgx
   id: biobtree.graph.human-subgraph
@@ -938,8 +938,9 @@ products:
   product_url: https://github.com/Knowledge-Graph-Hub/eco-kg
 - category: GraphProduct
   description: RDF graph of the Gene Expression Atlas OKN knowledge graph, served
-    via the FRINK federated knowledge network.
-  format: ttl
+    via the FRINK federated knowledge network. Distributed by the Proto-OKN FRINK
+    platform as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: gene-expression-atlas-okn.graph
   name: Gene Expression Atlas OKN Graph
   original_source:
@@ -947,7 +948,8 @@ products:
     source: gene-expression-atlas-okn
   - relation_type: prov:wasDerivedFrom
     source: expressionatlas
-  product_url: https://frink.apps.renci.org/gene-expression-atlas-okn
+  product_file_size: 772281387
+  product_url: https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/export/data.hdt
 - category: GraphicalInterface
   description: Web portal for searching and browsing integrated omics dataset metadata
     across repositories.

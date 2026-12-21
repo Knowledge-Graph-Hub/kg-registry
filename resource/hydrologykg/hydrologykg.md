@@ -9,6 +9,13 @@ contacts:
   - contact_type: email
     value: torsten.hahmann@maine.edu
   label: Torsten Hahmann
+- category: Individual
+  label: David Kedrowski
+  contact_details:
+  - contact_type: email
+    value: david.kedrowski@maine.edu
+  - contact_type: github
+    value: dkedrowski
 description: The Hydrology KG is the part of the SAWGraph project that describes streams,
   waterbodies and wells and their locations.
 domains:
@@ -44,7 +51,7 @@ products:
   description: Triple Pattern Fragments endpoint for SAWGraph Hydrology KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/hydrologykg
+  product_url: https://apps.okn.us/kgf/hydrologykg/latest/tpf
   original_source:
   - source: hydrologykg
     relation_type: prov:hadPrimarySource
@@ -54,8 +61,8 @@ products:
     (aquifers, wells, springs) together with their locations. Surface water bodies
     and flowlines are modeled from USGS NHDPlus data (NHDWaterbody and NHDFlowline);
     groundwater features are drawn primarily from individual state geological surveys
-    (for example, the Maine Geological Survey). The RDF (Turtle) graph is served
-    through the SAWGraph Hydrology KG SPARQL and Triple Pattern Fragments endpoints.
+    (for example, the Maine Geological Survey). The RDF (Turtle) graph is served through
+    the SAWGraph Hydrology KG SPARQL and Triple Pattern Fragments endpoints.
   format: ttl
   id: hydrologykg.graph
   name: SAWGraph Hydrology Knowledge Graph
@@ -68,7 +75,7 @@ products:
   - source: usgs-nhd
     relation_type: prov:hadPrimarySource
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 SAWGraph Hydrology KG
 

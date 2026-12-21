@@ -45,7 +45,7 @@ products:
   description: Triple Pattern Fragments endpoint for BioBricks ICE
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/biobricks-ice
+  product_url: https://apps.okn.us/kgf/biobricks-ice/latest/tpf
   original_source:
   - source: biobricks-ice
     relation_type: prov:hadPrimarySource
@@ -64,7 +64,7 @@ products:
     relation_type: prov:wasDerivedFrom
 repository: https://github.com/biobricks-ai/biobricks-okg
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-10-19T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 BioBricks ICE
 

@@ -60,7 +60,7 @@ products:
   description: Triple Pattern Fragments endpoint for SUDOKN
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/sudokn
+  product_url: https://apps.okn.us/kgf/sudokn/latest/tpf
   original_source:
   - source: sudokn
     relation_type: prov:hadPrimarySource
@@ -77,7 +77,7 @@ publications:
   title: Open Manufacturing Capability Network Supported by Formal Ontologies
   year: '2024'
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-07-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 # SUDOKN
 

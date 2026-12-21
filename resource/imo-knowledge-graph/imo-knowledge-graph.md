@@ -187,11 +187,11 @@ products:
     source: imo-knowledge-graph
   product_url: https://developer.imohealth.com/
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
+  - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
     to URL'
   - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error
     when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
+  - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
     to URL'
 - category: DocumentationProduct
   description: Product page describing the IMO Health Knowledge Graph, its clinical

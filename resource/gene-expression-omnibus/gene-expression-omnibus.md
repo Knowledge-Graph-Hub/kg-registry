@@ -21,7 +21,7 @@ domains:
 - gene expression profiling
 homepage_url: https://www.ncbi.nlm.nih.gov/geo/
 id: gene-expression-omnibus
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 name: Gene Expression Omnibus (GEO)
 products:
@@ -57,11 +57,11 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: gene-expression-omnibus
 - category: GraphProduct
-  description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-    dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-    infectious and immune-mediated disease repositories. Served through the Proto-OKN
-    FRINK federated SPARQL platform.
-  format: ttl
+  description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+    and computational-tool metadata harvested from NIAID-funded and globally-relevant
+    infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+    FRINK platform as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: nde.graph
   name: NIAID Data Ecosystem KG (graph)
   original_source:
@@ -71,7 +71,8 @@ products:
     source: immport
   - relation_type: prov:hadPrimarySource
     source: vdjserver
-  product_url: https://frink.apps.renci.org/nde
+  product_file_size: 267862665
+  product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: gene-expression-omnibus
@@ -1908,6 +1909,9 @@ products:
     without response''))'
   - 'File was not able to be retrieved when checked on 2026-12-16: Timeout connecting
     to URL'
+  - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
+    to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
+    without response''))'
 - category: Product
   compression: zip
   description: CellMarker 3.0 markers for human tissues, as a tab-delimited text file.

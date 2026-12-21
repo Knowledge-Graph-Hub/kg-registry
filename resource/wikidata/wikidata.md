@@ -27,7 +27,7 @@ domains:
 homepage_url: https://www.wikidata.org/
 id: wikidata
 infores_id: wikidata
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/publicdomain/zero/1.0/
@@ -52,7 +52,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: wikidata
-  product_url: https://frink.apps.renci.org/wikidata/sparql
+  product_url: https://qlever.dev/api/wikidata
 - category: GraphicalInterface
   description: Interactive web-based SPARQL query editor with example queries, visualization
     tools, and query assistance for exploring Wikidata
@@ -237,7 +237,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: wikidata
-  product_url: https://frink.apps.renci.org/ldf/wikidata
+  product_url: https://frink-kgf.apps.renci.org/wikidata/latest/tpf
 - category: GraphicalInterface
   description: Main Raras portal for searching rare diseases, symptoms, genes, and
     patient communities
@@ -381,8 +381,10 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: chembl
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error when
-    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 406 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 406 error
+    when accessing file'
 - category: Product
   compression: gzip
   description: PubChem substance information in ASN.1 format

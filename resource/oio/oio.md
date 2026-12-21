@@ -40,10 +40,12 @@ products:
   warnings:
   - OIO is deprecated and retained for legacy compatibility; use OMO for current ontology
     metadata.
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when
-    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-03: Timeout connecting
     to URL'
+  - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+    when accessing file'
 - category: OntologyProduct
   description: OBO Interoperability Ontology in OBO format
   format: obo

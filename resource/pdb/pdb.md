@@ -9,7 +9,7 @@ domains:
 - protein structure
 homepage_url: https://www.rcsb.org/
 id: pdb
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 name: Protein Data Bank (PDB)
 products:
@@ -1196,12 +1196,12 @@ products:
   - standard: biolink
     version: 4.2.1
   compression: gzip
-  description: Human-scoped, Neo4j-ready subgraph of the BioBTree knowledge graph, exported
-    as a biolink-typed KGX graph (~47M nodes / ~151M edges, ~9.6 GB compressed across
-    node and edge files in both TSV and JSON Lines, plus a manifest). A practical projection
-    of the full graph for human-centric biomedical use. Sources without compatible redistribution
-    terms are excluded (full OMIM data, CTD, PanelApp, miRDB, and the SpliceAI and AlphaMissense
-    variant-prediction layers). Published on Zenodo.
+  description: Human-scoped, Neo4j-ready subgraph of the BioBTree knowledge graph,
+    exported as a biolink-typed KGX graph (~47M nodes / ~151M edges, ~9.6 GB compressed
+    across node and edge files in both TSV and JSON Lines, plus a manifest). A practical
+    projection of the full graph for human-centric biomedical use. Sources without
+    compatible redistribution terms are excluded (full OMIM data, CTD, PanelApp, miRDB,
+    and the SpliceAI and AlphaMissense variant-prediction layers). Published on Zenodo.
   edge_count: 150949120
   format: kgx
   id: biobtree.graph.human-subgraph
@@ -1401,11 +1401,11 @@ products:
   - biolink:treats_or_applied_or_studied_to_treat
   product_url: https://doi.org/10.5281/zenodo.20816741
 - category: GraphProduct
-  description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-    dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-    infectious and immune-mediated disease repositories. Served through the Proto-OKN
-    FRINK federated SPARQL platform.
-  format: ttl
+  description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+    and computational-tool metadata harvested from NIAID-funded and globally-relevant
+    infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+    FRINK platform as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: nde.graph
   name: NIAID Data Ecosystem KG (graph)
   original_source:
@@ -1415,7 +1415,8 @@ products:
     source: immport
   - relation_type: prov:hadPrimarySource
     source: vdjserver
-  product_url: https://frink.apps.renci.org/nde
+  product_file_size: 267862665
+  product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: gene-expression-omnibus
@@ -1694,9 +1695,10 @@ products:
     source: wikipedia
   product_url: https://mygene.info/v3/api
 - category: GraphicalInterface
-  description: GPCRdb web portal for browsing and analyzing GPCR receptors, sequence alignments,
-    structures and structure models, ligands and bioactivities, mutations, drugs and signaling
-    proteins, with interactive diagrams such as snake plots and phylogenetic trees.
+  description: GPCRdb web portal for browsing and analyzing GPCR receptors, sequence
+    alignments, structures and structure models, ligands and bioactivities, mutations,
+    drugs and signaling proteins, with interactive diagrams such as snake plots and
+    phylogenetic trees.
   format: http
   id: gpcrdb.portal
   name: GPCRdb Web Portal
@@ -1731,9 +1733,9 @@ products:
     source: gtopdb
   product_url: https://gpcrdb.org/services/reference/
 - category: Product
-  description: GitHub repository collecting the reference data used to build GPCRdb, including
-    protein, structure, ligand, mutant, drug, G protein, arrestin and residue data files,
-    plus a PDSP Ki data backup.
+  description: GitHub repository collecting the reference data used to build GPCRdb,
+    including protein, structure, ligand, mutant, drug, G protein, arrestin and residue
+    data files, plus a PDSP Ki data backup.
   format: mixed
   id: gpcrdb.data
   name: GPCRdb Reference Data Repository
@@ -1752,8 +1754,8 @@ products:
     source: pdsp
   product_url: https://github.com/protwis/gpcrdb_data
   warnings:
-  - The repository has no license file; the GPCRdb legal notice states that GPCRdb data are
-    available under CC BY 4.0.
+  - The repository has no license file; the GPCRdb legal notice states that GPCRdb
+    data are available under CC BY 4.0.
 - category: ProgrammingInterface
   description: SPARQL endpoint for Protein Data Bank RDF datasets (wwPDB/RDF and BMRB/RDF).
   format: http
