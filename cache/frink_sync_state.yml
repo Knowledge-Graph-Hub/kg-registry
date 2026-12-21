@@ -1,5 +1,31 @@
 version: 1
 kgs:
+  babel:
+    fields:
+      name: Babel KG
+      description: Babel creates cliques of equivalent identifiers across many biomedical
+        vocabularies
+      homepage_url: https://github.com/NCATSTranslator/Babel
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      babel.sparql:
+        name: Babel KG SPARQL
+        description: SPARQL endpoint for Babel KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/babel/sparql
+        original_source:
+        - source: babel
+          relation_type: prov:hadPrimarySource
+      babel.tpf:
+        name: Babel KG TPF
+        description: Triple Pattern Fragments endpoint for Babel KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/babel/latest/tpf
+        original_source:
+        - source: babel
+          relation_type: prov:hadPrimarySource
   bio101:
     fields:
       name: KB Bio 101
@@ -242,6 +268,34 @@ kgs:
         original_source:
         - source: climatemodelskg
           relation_type: prov:hadPrimarySource
+  cognitive-kb:
+    fields:
+      name: Cognitive Active Inference knowledge base
+      description: Concept pages on Active Inference and related fields, with typed
+        and untyped relations and citation records, as SKOS/Dublin Core/schema.org
+        RDF.
+      homepage_url: https://github.com/ActiveInferenceInstitute/cognitive
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      cognitive-kb.sparql:
+        name: Cognitive Active Inference knowledge base SPARQL
+        description: SPARQL endpoint for Cognitive Active Inference knowledge base
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/cognitive-kb/sparql
+        original_source:
+        - source: cognitive-kb
+          relation_type: prov:hadPrimarySource
+      cognitive-kb.tpf:
+        name: Cognitive Active Inference knowledge base TPF
+        description: Triple Pattern Fragments endpoint for Cognitive Active Inference
+          knowledge base
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/cognitive-kb/latest/tpf
+        original_source:
+        - source: cognitive-kb
+          relation_type: prov:hadPrimarySource
   digcfdekg:
     fields:
       name: CFDE REVEAL Knowledge Graph
@@ -303,6 +357,135 @@ kgs:
         product_url: https://apps.okn.us/ldf/evoweb
         original_source:
         - source: evoweb
+          relation_type: prov:hadPrimarySource
+  fda-animal-health-kg:
+    fields:
+      name: FDA Animal Health Knowledge Graph
+      description: FDA Center for Veterinary Medicine adverse event reports for animal
+        drugs and devices as RDF, with the animal, the drugs and active ingredients,
+        doses, routes and outcomes for 1.38 million reports, plus the approved animal
+        drug applications of Animal Drugs @ FDA (the Green Book).
+      homepage_url: https://github.com/medical-device-design/FDA-kg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      fda-animal-health-kg.tpf:
+        name: FDA Animal Health Knowledge Graph TPF
+        description: Triple Pattern Fragments endpoint for FDA Animal Health Knowledge
+          Graph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/fda-animal-health-kg/latest/tpf
+        original_source:
+        - source: fda-animal-health-kg
+          relation_type: prov:hadPrimarySource
+  fda-compliance-kg:
+    fields:
+      name: FDA Compliance Knowledge Graph
+      description: FDA recalls and enforcement reports for drugs and foods, warning
+        letters, inspections, compliance actions, import refusals, Import Alerts and
+        the import product code taxonomy as RDF, keyed on the FDA Establishment Identifier
+        (FEI). The shared compliance hub for the FDA regulated-products graphs.
+      homepage_url: https://github.com/medical-device-design/FDA-kg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      fda-compliance-kg.tpf:
+        name: FDA Compliance Knowledge Graph TPF
+        description: Triple Pattern Fragments endpoint for FDA Compliance Knowledge
+          Graph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/fda-compliance-kg/latest/tpf
+        original_source:
+        - source: fda-compliance-kg
+          relation_type: prov:hadPrimarySource
+  fda-drug-biologic-kg:
+    fields:
+      name: FDA Drug and Biologic Knowledge Graph
+      description: 'FDA drug and biologic regulatory data as RDF, keyed on the application
+        number (NDA, ANDA, BLA): Drugs@FDA, the NDC Directory, the Orange Book, the
+        Purple Book, NSDE, SPL drug labels, drug shortages, complete response letters,
+        establishment registries, inactive ingredients and drug master files, linked
+        to FDA substances.'
+      homepage_url: https://github.com/medical-device-design/FDA-kg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products: {}
+  fda-drug-event-kg:
+    fields:
+      name: FDA Drug and Vaccine Adverse Event Knowledge Graph
+      description: FDA Adverse Event Reporting System (FAERS) and Vaccine Adverse
+        Event Reporting System (VAERS) reports as RDF, with patient, drug, vaccine,
+        reaction and outcome fields, linked to FDA applications, package NDCs and
+        substances.
+      homepage_url: https://github.com/medical-device-design/FDA-kg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products: {}
+  fda-food-cosmetic-kg:
+    fields:
+      name: FDA Food and Cosmetic Knowledge Graph
+      description: FDA adverse event reports for foods, dietary supplements and cosmetics
+        (CAERS and the cosmetic event reports), FDA's food ingredient inventories
+        (Substances Added to Food, GRAS notices, food contact notifications, SCOGS,
+        food-contact regulations, color additives and others), new dietary ingredient
+        notifications and Total Diet Study results as RDF.
+      homepage_url: https://github.com/medical-device-design/FDA-kg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      fda-food-cosmetic-kg.tpf:
+        name: FDA Food and Cosmetic Knowledge Graph TPF
+        description: Triple Pattern Fragments endpoint for FDA Food and Cosmetic Knowledge
+          Graph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/fda-food-cosmetic-kg/latest/tpf
+        original_source:
+        - source: fda-food-cosmetic-kg
+          relation_type: prov:hadPrimarySource
+  fda-substance-kg:
+    fields:
+      name: FDA Substance Knowledge Graph
+      description: FDA's Global Substance Registration System (GSRS) and UNII substance
+        identifiers as RDF, with CAS, PubChem, DSSTox, RxCUI and other cross-references
+        for linking drugs, foods, cosmetics, devices and chemical-safety graphs.
+      homepage_url: https://github.com/medical-device-design/FDA-kg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      fda-substance-kg.tpf:
+        name: FDA Substance Knowledge Graph TPF
+        description: Triple Pattern Fragments endpoint for FDA Substance Knowledge
+          Graph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/fda-substance-kg/latest/tpf
+        original_source:
+        - source: fda-substance-kg
+          relation_type: prov:hadPrimarySource
+  fda-tobacco-kg:
+    fields:
+      name: FDA Tobacco Knowledge Graph
+      description: 'FDA Center for Tobacco Products data as RDF: the Searchable Tobacco
+        Products Database, tobacco marketing orders, tobacco product problem reports
+        and the Center''s published research datasets on harm perception, prevention
+        advertising and the smokefree.gov program.'
+      homepage_url: https://github.com/medical-device-design/FDA-kg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      fda-tobacco-kg.tpf:
+        name: FDA Tobacco Knowledge Graph TPF
+        description: Triple Pattern Fragments endpoint for FDA Tobacco Knowledge Graph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/fda-tobacco-kg/latest/tpf
+        original_source:
+        - source: fda-tobacco-kg
           relation_type: prov:hadPrimarySource
   fiokg:
     fields:
@@ -383,6 +566,51 @@ kgs:
         original_source:
         - source: geoconnex
           relation_type: prov:hadPrimarySource
+  glygenkg:
+    fields:
+      name: GlyGen KG
+      description: A knowledge graph of glycans, glycoproteins, genes that code for
+        these proteins and glycosylation sites integrated with protein, gene, disease
+        and publication data.
+      homepage_url: https://www.glygen.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      glygenkg.sparql:
+        name: GlyGen KG SPARQL
+        description: SPARQL endpoint for GlyGen KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/glygenkg/sparql
+        original_source:
+        - source: glygenkg
+          relation_type: prov:hadPrimarySource
+      glygenkg.tpf:
+        name: GlyGen KG TPF
+        description: Triple Pattern Fragments endpoint for GlyGen KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/glygenkg/latest/tpf
+        original_source:
+        - source: glygenkg
+          relation_type: prov:hadPrimarySource
+  graphmert-diabetes:
+    fields:
+      name: GraphMERT Diabetes KG
+      description: Diabetes-related biomedical knowledge graph extracted from PubMed
+        Central abstracts with GraphMERT, with per-triple provenance.
+      homepage_url: https://openreview.net/forum?id=tnXSdDhvqc
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      graphmert-diabetes.sparql:
+        name: GraphMERT Diabetes KG SPARQL
+        description: SPARQL endpoint for GraphMERT Diabetes KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/graphmert-diabetes/sparql
+        original_source:
+        - source: graphmert-diabetes
+          relation_type: prov:hadPrimarySource
   hydrologykg:
     fields:
       name: SAWGraph Hydrology KG
@@ -435,6 +663,84 @@ kgs:
         original_source:
         - source: identifier-mappings
           relation_type: prov:hadPrimarySource
+  kwg-environment:
+    fields:
+      name: KnowWhereGraph Environment
+      description: Environmental observation layers from KnowWhereGraph, covering
+        SSURGO soils, the USDA Cropland Data Layer, EPA air quality measurements,
+        and NOAA climate division observations for the United States.
+      homepage_url: https://knowwheregraph.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      kwg-environment.tpf:
+        name: KnowWhereGraph Environment TPF
+        description: Triple Pattern Fragments endpoint for KnowWhereGraph Environment
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/kwg-environment/latest/tpf
+        original_source:
+        - source: kwg-environment
+          relation_type: prov:hadPrimarySource
+  kwg-hazards:
+    fields:
+      name: KnowWhereGraph Hazards
+      description: Natural hazard and disaster layers from KnowWhereGraph, covering
+        storms, hurricanes, earthquakes, wildfires, smoke, drought, FEMA disaster
+        declarations, and ReliefWeb reports, located by S2 cell and administrative
+        region.
+      homepage_url: https://knowwheregraph.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      kwg-hazards.tpf:
+        name: KnowWhereGraph Hazards TPF
+        description: Triple Pattern Fragments endpoint for KnowWhereGraph Hazards
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/kwg-hazards/latest/tpf
+        original_source:
+        - source: kwg-hazards
+          relation_type: prov:hadPrimarySource
+  kwg-places:
+    fields:
+      name: KnowWhereGraph Places
+      description: Place and region identifiers from KnowWhereGraph (global administrative
+        areas, US Census regions, ZIP code areas, weather forecast zones, judicial
+        districts, GNIS features, and highways) with their relations to each other
+        and to S2 cells.
+      homepage_url: https://knowwheregraph.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      kwg-places.tpf:
+        name: KnowWhereGraph Places TPF
+        description: Triple Pattern Fragments endpoint for KnowWhereGraph Places
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/kwg-places/latest/tpf
+        original_source:
+        - source: kwg-places
+          relation_type: prov:hadPrimarySource
+  kwg-society:
+    fields:
+      name: KnowWhereGraph Society
+      description: Demographic and public health layers from KnowWhereGraph, covering
+        US Census statistical areas, county-level public health indicators, hospitals,
+        public health departments, and federally qualified health centers.
+      homepage_url: https://knowwheregraph.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      kwg-society.tpf:
+        name: KnowWhereGraph Society TPF
+        description: Triple Pattern Fragments endpoint for KnowWhereGraph Society
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/kwg-society/latest/tpf
+        original_source:
+        - source: kwg-society
+          relation_type: prov:hadPrimarySource
   maudekg:
     fields:
       name: FDA MAUDE Adverse Event Knowledge Graph
@@ -461,6 +767,34 @@ kgs:
         product_url: https://apps.okn.us/ldf/maudekg
         original_source:
         - source: maudekg
+          relation_type: prov:hadPrimarySource
+  medical-device-kg:
+    fields:
+      name: Medical Device Knowledge Graph
+      description: Public FDA medical-device data in one linked graph, covering clearances
+        and approvals, UDI device records, MAUDE adverse events, recalls, establishments,
+        standards, and 21 CFR.
+      homepage_url: https://bmedesign.org/knowledgegraph
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      medical-device-kg.sparql:
+        name: Medical Device Knowledge Graph SPARQL
+        description: SPARQL endpoint for Medical Device Knowledge Graph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/medical-device-kg/sparql
+        original_source:
+        - source: medical-device-kg
+          relation_type: prov:hadPrimarySource
+      medical-device-kg.tpf:
+        name: Medical Device Knowledge Graph TPF
+        description: Triple Pattern Fragments endpoint for Medical Device Knowledge
+          Graph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/medical-device-kg/latest/tpf
+        original_source:
+        - source: medical-device-kg
           relation_type: prov:hadPrimarySource
   nasa-gesdisc-kg:
     fields:
@@ -550,6 +884,37 @@ kgs:
         product_url: https://apps.okn.us/ldf/nde
         original_source:
         - source: nde
+          relation_type: prov:hadPrimarySource
+  nestkg:
+    fields:
+      name: NeST KG
+      description: The NeST (Nested Systems in Tumors) Knowledge Graph converts the
+        NeST hierarchical map of cancer protein systems into RDF, together with the
+        IAS (Integrated Association Stringency) protein-association network from which
+        the map was derived. It captures the nested containment hierarchy of protein
+        systems, their member proteins, per-system cancer-mutation statistics and
+        MONDO-typed cancer associations, and ~210k scored protein-protein associations
+        as reified statements.
+      homepage_url: https://www.ndexbio.org/viewer/networks/9a8f5326-aa6e-11ea-aaef-0ac135e8bacf
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      nestkg.sparql:
+        name: NeST KG SPARQL
+        description: SPARQL endpoint for NeST KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/nestkg/sparql
+        original_source:
+        - source: nestkg
+          relation_type: prov:hadPrimarySource
+      nestkg.tpf:
+        name: NeST KG TPF
+        description: Triple Pattern Fragments endpoint for NeST KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/kgf/nestkg/latest/tpf
+        original_source:
+        - source: nestkg
           relation_type: prov:hadPrimarySource
   nikg:
     fields:

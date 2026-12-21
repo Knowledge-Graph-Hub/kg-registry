@@ -3,6 +3,7 @@ activity_status: active
 category: Aggregator
 collection:
   - translator
+  - okn
 contacts:
   - category: Organization
     contact_details:
@@ -11,6 +12,13 @@ contacts:
       - contact_type: github
         value: NCATSTranslator
     label: RENCI / NCATS Biomedical Data Translator SRI team
+  - category: Individual
+    contact_details:
+      - contact_type: email
+        value: balhoff@renci.org
+      - contact_type: github
+        value: balhoff
+    label: Jim Balhoff
 creation_date: '2026-10-04T00:00:00Z'
 description: Babel is the NCATS Biomedical Data Translator pipeline, built at RENCI, that groups equivalent identifiers from many biomedical vocabularies into cliques and assigns each clique a preferred identifier, label and Biolink type. Release 2026jul22 holds about 605.9 million CURIEs in 388.5 million cliques, built against Biolink Model 4.4.3. Its compendia, synonym and conflation files back the Translator Node Normalizer and Name Resolver services.
 domains:
@@ -19,7 +27,7 @@ domains:
   - metadata
 homepage_url: https://github.com/NCATSTranslator/Babel
 id: babel
-last_modified_date: '2026-12-08T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://opensource.org/licenses/MIT
@@ -252,6 +260,36 @@ products:
       - relation_type: prov:wasDerivedFrom
         source: babel
     product_url: https://nodenorm.transltr.io/docs
+  - category: ProgrammingInterface
+    description: SPARQL endpoint for Babel KG, the RDF form of the Babel cliques served by the Proto-OKN FRINK platform.
+    format: http
+    id: babel.sparql
+    name: Babel KG SPARQL
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: babel
+    product_url: https://apps.okn.us/babel/sparql
+  - category: ProgrammingInterface
+    description: Triple Pattern Fragments endpoint for Babel KG, the RDF form of the Babel cliques served by the Proto-OKN FRINK platform.
+    format: http
+    id: babel.tpf
+    name: Babel KG TPF
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: babel
+    product_url: https://apps.okn.us/kgf/babel/latest/tpf
+  - category: GraphProduct
+    description: Babel KG, the RDF form of the Babel cliques, as an HDT file from the Proto-OKN FRINK platform (CC BY 4.0). The product URL always resolves to the latest release.
+    format: hdt
+    id: babel.okn.graph
+    license:
+      id: https://creativecommons.org/licenses/by/4.0/
+      label: CC-BY-4.0
+    name: Babel KG (HDT)
+    original_source:
+      - relation_type: prov:hadPrimarySource
+        source: babel
+    product_url: https://apps.okn.us/kgf/babel/latest/export/data.hdt
 publications:
   - authors:
       - Evan Morris

@@ -27,7 +27,7 @@ domains:
 - nutrition
 homepage_url: https://open.fda.gov/
 id: openfda
-last_modified_date: '2026-10-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://open.fda.gov/license/
@@ -206,6 +206,20 @@ products:
   - relation_type: prov:hadPrimarySource
     source: doid
   product_url: http://www.organchip.cn/
+- category: GraphProduct
+  description: Medical Device Knowledge Graph, as an HDT file from the Proto-OKN FRINK
+    platform. The product URL always resolves to the latest release.
+  format: hdt
+  id: medical-device-kg.graph
+  name: Medical Device Knowledge Graph (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: medical-device-kg
+  - relation_type: prov:hadPrimarySource
+    source: maude
+  - relation_type: prov:hadPrimarySource
+    source: openfda
+  product_url: https://apps.okn.us/kgf/medical-device-kg/latest/export/data.hdt
 publications:
 - authors:
   - Taha A Kass-Hout

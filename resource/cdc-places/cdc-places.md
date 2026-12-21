@@ -16,7 +16,7 @@ domains:
   - epidemiology
 homepage_url: https://www.cdc.gov/places/
 id: "cdc-places"
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: "https://www.usa.gov/government-works"
@@ -214,6 +214,24 @@ products:
     - relation_type: prov:hadPrimarySource
       source: wikipathways
     product_url: https://spoke.ucsf.edu/data-tools
+  - category: GraphProduct
+    description: KnowWhereGraph Society, as an HDT file from the Proto-OKN FRINK platform.
+      The product URL always resolves to the latest release.
+    format: hdt
+    id: kwg-society.graph
+    name: KnowWhereGraph Society (HDT)
+    original_source:
+    - relation_type: prov:hadPrimarySource
+      source: kwg-society
+    - relation_type: prov:wasDerivedFrom
+      source: knowwheregraph
+    - relation_type: prov:hadPrimarySource
+      source: us-census
+    - relation_type: prov:hadPrimarySource
+      source: cdc-places
+    - relation_type: prov:hadPrimarySource
+      source: hifld
+    product_url: https://apps.okn.us/kgf/kwg-society/latest/export/data.hdt
 publications:
   - authors:
       - Greenlund KJ

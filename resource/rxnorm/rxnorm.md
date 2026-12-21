@@ -38,7 +38,7 @@ domains:
 homepage_url: https://www.nlm.nih.gov/research/umls/rxnorm/
 id: rxnorm
 infores_id: rxnorm
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 name: RxNorm
 products:
@@ -907,6 +907,24 @@ products:
     source: dailymed
   product_file_size: 14477857
   product_url: https://precision.fda.gov/uniisearch/archive/latest/UNII_Data.zip
+- category: GraphProduct
+  description: FDA Substance Knowledge Graph, as an HDT file from the Proto-OKN FRINK
+    platform. The product URL always resolves to the latest release.
+  format: hdt
+  id: fda-substance-kg.graph
+  name: FDA Substance Knowledge Graph (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: fda-substance-kg
+  - relation_type: prov:hadPrimarySource
+    source: unii
+  - relation_type: prov:wasInfluencedBy
+    source: pubchem
+  - relation_type: prov:wasInfluencedBy
+    source: dsstoxdb
+  - relation_type: prov:wasInfluencedBy
+    source: rxnorm
+  product_url: https://apps.okn.us/kgf/fda-substance-kg/latest/export/data.hdt
 publications:
 - authors:
   - Nelson SJ
