@@ -13,6 +13,10 @@ original_source:
   source: comptox-dashboard
 - relation_type: prov:wasDerivedFrom
   source: pubchem
+- relation_type: prov:wasDerivedFrom
+  source: ecotox
+- relation_type: prov:wasDerivedFrom
+  source: epa-srs
 product_url: https://www.echemportal.org/echemportal/
 layout: product_detail
 ---

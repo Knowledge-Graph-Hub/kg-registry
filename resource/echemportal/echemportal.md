@@ -8,6 +8,8 @@ contacts:
   contact_details:
   - contact_type: url
     value: https://www.echemportal.org/echemportal/
+  - contact_type: email
+    value: echemportal@oecd.org
   label: Organisation for Economic Co-operation and Development (OECD)
 creation_date: '2026-10-19T00:00:00Z'
 description: eChemPortal (The Global Portal to Information on Chemical Substances)
@@ -26,7 +28,7 @@ domains:
 - public health
 homepage_url: https://www.echemportal.org/
 id: echemportal
-last_modified_date: '2026-10-19T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.echemportal.org/echemportal/page/12
@@ -48,6 +50,10 @@ products:
     source: comptox-dashboard
   - relation_type: prov:wasDerivedFrom
     source: pubchem
+  - relation_type: prov:wasDerivedFrom
+    source: ecotox
+  - relation_type: prov:wasDerivedFrom
+    source: epa-srs
   product_url: https://www.echemportal.org/echemportal/
 - category: DocumentationProduct
   description: List of eChemPortal participating data sources, indicating which
@@ -59,7 +65,29 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: echemportal
-  product_url: https://www.echemportal.org/echemportal/page/2
+  product_url: https://www.echemportal.org/echemportal/content/participants
+- category: DocumentationProduct
+  description: Links to regulatory authority and international convention web sites
+    with information on regulatory measures for specific substances, as notified
+    to the OECD by member countries and stakeholders.
+  format: http
+  id: echemportal.regulatory-measures
+  name: eChemPortal Regulatory Measures
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: echemportal
+  product_url: https://www.echemportal.org/echemportal/page/313
+- category: DocumentationProduct
+  description: Guidance for organisations on the types of chemicals information shared
+    on eChemPortal and on how to participate as a data source.
+  format: pdf
+  id: echemportal.participant-guidance
+  name: eChemPortal Guidance for New Participants
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: echemportal
+  product_file_size: 1417606
+  product_url: https://www.echemportal.org/echemportal/api/downloads/442/lob?lobType=BINARY
 publications:
 - authors:
   - Sally de Marcellus
@@ -77,7 +105,7 @@ synonyms:
 
 ## Overview
 
-eChemPortal provides free public access to information on chemical properties and direct links to collections of information prepared for government chemical programmes at national, regional, and international levels. It is an effort of the OECD with contributions from governments and other stakeholders, developed in collaboration with the European Chemicals Agency (ECHA), and was launched in 2007. Because it brings together regulatory hazard data on structurally related substances, it is widely used to gather source data for grouping and read-across.
+eChemPortal provides free public access to information on chemical properties and direct links to collections of information prepared for government chemical programmes at national, regional, and international levels. It is an effort of the OECD with contributions from governments and other stakeholders, developed in collaboration with the European Chemicals Agency (ECHA), which hosts it, and was launched in 2007. Because it brings together regulatory hazard data on structurally related substances, it is widely used to gather source data for grouping and read-across.
 
 ## Data Content
 
@@ -86,11 +114,16 @@ eChemPortal provides free public access to information on chemical properties an
 - Property search over physical-chemical, environmental fate, ecotoxicity, and toxicity endpoint data from sources that provide structured data (OECD Harmonised Templates).
 - Classification search over GHS and national/regional hazard classification results.
 - Exposure and use information on chemicals, and schedules of assessments from government programmes.
+- Links to information on regulatory measures for specific substances (page added in October 2026).
+
+ECHA REACH registration data were last refreshed in April 2026, adding 1,229 newly registered substances; search results now link directly to the source data in ECHA CHEM.
 
 ## Access
 
 - Portal: https://www.echemportal.org/echemportal/
-- Participating sources: https://www.echemportal.org/echemportal/page/2
+- Participating sources: https://www.echemportal.org/echemportal/content/participants
+- Regulatory measures: https://www.echemportal.org/echemportal/page/313
+- Linking directly to a search: https://www.echemportal.org/echemportal/page/33
 
 ## License
 

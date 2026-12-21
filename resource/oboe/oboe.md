@@ -28,9 +28,15 @@ domains:
 - environment
 - metadata
 - information technology
+fairsharing_id: FAIRsharing.5970hq
+funding:
+- National Science Foundation (NSF) (0225676)
+- National Science Foundation (NSF) (0743429)
+- National Science Foundation (NSF) (0753144)
+- National Science Foundation (NSF) (1430508)
 homepage_url: https://github.com/NCEAS/oboe
 id: oboe
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/licenses/by/3.0/
@@ -109,6 +115,19 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: bioportal
   product_url: https://bioportal.bioontology.org/ontologies/OBOE
+- category: GraphicalInterface
+  description: EcoPortal page for OBOE (acronym OBOE), hosted by LifeWatch ERIC, providing
+    browsing of the ontology and its metadata. The listed submission is dated 2025-02-13
+    and uses the version 1.2 namespace.
+  format: http
+  id: oboe.ecoportal
+  name: OBOE on EcoPortal
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: oboe
+  - relation_type: prov:wasInfluencedBy
+    source: ecoportal
+  product_url: https://ecoportal.lifewatch.eu/ontologies/OBOE
 - category: Product
   description: GitHub repository for OBOE, containing the OWL source files, design
     documentation, and branches for released versions 1.0 through 1.2.
@@ -226,6 +245,10 @@ Full OBOE 1.2 ontology in OWL, importing the core, characteristics, and standard
 ### OBOE on BioPortal
 
 **URL**: [https://bioportal.bioontology.org/ontologies/OBOE](https://bioportal.bioontology.org/ontologies/OBOE)
+
+### OBOE on EcoPortal
+
+**URL**: [https://ecoportal.lifewatch.eu/ontologies/OBOE](https://ecoportal.lifewatch.eu/ontologies/OBOE)
 
 ### OBOE GitHub repository
 

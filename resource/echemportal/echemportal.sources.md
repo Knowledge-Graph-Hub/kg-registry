@@ -9,6 +9,6 @@ name: eChemPortal Participating Sources
 original_source:
 - relation_type: prov:hadPrimarySource
   source: echemportal
-product_url: https://www.echemportal.org/echemportal/page/2
+product_url: https://www.echemportal.org/echemportal/content/participants
 layout: product_detail
 ---

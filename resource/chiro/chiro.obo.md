@@ -3,6 +3,7 @@ category: OntologyProduct
 description: CHEBI Integrated Role Ontology in OBO format
 format: obo
 id: chiro.obo
+latest_version: '2026-08-24'
 name: chiro.obo
 original_source:
 - relation_type: prov:hadPrimarySource
@@ -21,7 +22,7 @@ original_source:
   source: pr
 - relation_type: prov:hadPrimarySource
   source: uberon
-product_file_size: 3337
+product_file_size: 72747
 product_url: http://purl.obolibrary.org/obo/chiro.obo
 layout: product_detail
 ---

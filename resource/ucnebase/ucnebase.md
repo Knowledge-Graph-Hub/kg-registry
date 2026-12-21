@@ -5,20 +5,27 @@ contacts:
 - category: Organization
   contact_details:
   - contact_type: url
-    value: https://ccg.epfl.ch/UCNEbase/
-  label: Swiss Institute of Bioinformatics / EPFL
+    value: https://epd.expasy.org/ucnebase/
+  - contact_type: email
+    value: ask-epd@googlegroups.com
+  label: Swiss Institute of Bioinformatics
 creation_date: '2026-06-17T00:00:00Z'
 description: UCNEbase is a database of ultraconserved non-coding elements (UCNEs)
-  and genomic regulatory blocks. It catalogues highly conserved non-coding elements
-  across vertebrate genomes and organizes them by their associated target genes and
-  regulatory blocks.
+  and genomic regulatory blocks. It covers 4351 human non-coding regions longer than
+  200 bp with at least 95% sequence identity between human and chicken, together with
+  their homologs in other, mostly vertebrate, genomes, and organizes them into clusters
+  named after their putative target genes.
 domains:
 - genomics
 - gene regulation
-homepage_url: https://ccg.epfl.ch/UCNEbase/
+- molecular evolution
+homepage_url: https://epd.expasy.org/ucnebase/
 id: ucnebase
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
+license:
+  id: https://creativecommons.org/licenses/by/4.0/
+  label: CC BY 4.0
 name: UCNEbase
 products:
 - category: GraphicalInterface
@@ -26,12 +33,86 @@ products:
     regulatory blocks.
   format: http
   id: ucnebase.site
-  is_public: true
   name: UCNEbase Website
   original_source:
   - relation_type: prov:hadPrimarySource
     source: ucnebase
-  product_url: https://ccg.epfl.ch/UCNEbase/
+  product_url: https://epd.expasy.org/ucnebase/
+- category: Product
+  description: Download page for UCNE and cluster coordinates, homologs and paralogs,
+    sequences, UCSC custom tracks, and MySQL source files.
+  format: mixed
+  id: ucnebase.downloads
+  name: UCNEbase Downloads
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ucnebase
+  product_url: https://epd.expasy.org/ucnebase/download.php
+- category: Product
+  description: Genomic coordinates (hg19 assembly), names, and identifiers of human
+    UCNEs, in BED format.
+  format: tsv
+  id: ucnebase.ucnes.hg19
+  name: UCNEbase Human UCNE Coordinates
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ucnebase
+  product_file_size: 190509
+  product_url: https://epd.expasy.org/ucnebase/data/download/ucnes/hg19_UCNE_coord.bed
+- category: Product
+  description: Genomic coordinates (hg19 assembly), names, and identifiers of human
+    UCNE clusters, which correspond to genomic regulatory blocks.
+  format: tsv
+  id: ucnebase.clusters.hg19
+  name: UCNEbase Human UCNE Cluster Coordinates
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ucnebase
+  product_file_size: 8360
+  product_url: https://epd.expasy.org/ucnebase/data/download/clusters/hg19_clusters_coord.bed
+- category: Product
+  compression: gzip
+  description: Sequences of human UCNEs (hg19 assembly) in FASTA format.
+  format: fasta
+  id: ucnebase.fasta.hg19
+  name: UCNEbase Human UCNE Sequences
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ucnebase
+  product_file_size: 545832
+  product_url: https://epd.expasy.org/ucnebase/data/download/fasta/hg19_UCNEs.fasta.gz
+- category: Product
+  compression: gzip
+  description: SQL source of the UCNEbase MySQL database, database version 2.0.
+  format: mysql
+  id: ucnebase.mysql
+  name: UCNEbase MySQL Database
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ucnebase
+  product_file_size: 13470440
+  product_url: https://epd.expasy.org/ucnebase/data/download/mysql_data/UCNEbase_v_2_0.sql.gz
+- category: Product
+  description: Zenodo archive of UCNEbase release 1.0.1, with coordinates, clusters,
+    sequences, UCSC custom tracks, MySQL source files, and documentation.
+  format: mixed
+  id: ucnebase.zenodo
+  latest_version: 1.0.1
+  name: UCNEbase Zenodo Archive
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ucnebase
+  product_url: https://doi.org/10.5281/zenodo.17747734
+- category: DocumentationProduct
+  description: PDF documentation for UCNEbase.
+  format: pdf
+  id: ucnebase.docs
+  name: UCNEbase Documentation
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: ucnebase
+  product_file_size: 1185342
+  product_url: https://epd.expasy.org/ucnebase/data/ftp/UCNEbase_doc.pdf
 - category: GraphicalInterface
   description: Web-based interface for searching and browsing comprehensive gene-centric
     information integrating data from over 200 sources
@@ -307,18 +388,33 @@ publications:
   title: UCNEbase--a database of ultraconserved non-coding elements and genomic regulatory
     blocks
   year: '2013'
+- authors:
+  - Slavica Dimitrieva
+  - Philipp Bucher
+  doi: 10.1093/bioinformatics/bts400
+  id: https://doi.org/10.1093/bioinformatics/bts400
+  journal: Bioinformatics
+  title: Genomic context analysis reveals dense interaction network between vertebrate
+    ultraconserved non-coding elements
+  year: '2012'
+taxon:
+- NCBITaxon:7742
+version: 1.0.1
 ---
 # UCNEbase
 
-UCNEbase is a database of ultraconserved non-coding elements (UCNEs), maintained at the
-Swiss Institute of Bioinformatics and EPFL. UCNEs are non-coding DNA segments that are
-extremely conserved between distant vertebrate species and are frequently associated with
-the regulation of developmental genes.
+UCNEbase is a database of ultraconserved non-coding elements (UCNEs), maintained by the
+EPD group at the Swiss Institute of Bioinformatics. UCNEs are non-coding DNA segments that
+are extremely conserved between distant vertebrate species and are frequently associated
+with the regulation of developmental genes.
 
 Content includes:
 
-- Ultraconserved non-coding elements identified across vertebrate genomes
+- 4351 ultraconserved non-coding elements, with homologs in other genomes
 - Organization of UCNEs into genomic regulatory blocks around target genes
 - Browsable annotations and links to genome browsers
+
+The current release is version 1.0.1 (March 2023), which is also archived on
+[Zenodo](https://doi.org/10.5281/zenodo.17747734).
 
 GeneCards integrates ultraconserved non-coding element annotations from UCNEbase.

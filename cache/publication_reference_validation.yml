@@ -1705,6 +1705,15 @@ entries:
     source_path: resource/chembl/chembl.md
     status: valid
     warnings: []
+  resource/chemical-roles/chemical-roles.md#publication[0]#DOI:10.26434/chemrxiv.12591221:
+    checked_at: '2026-12-21T21:22:00Z'
+    errors: []
+    fingerprint: 19b1f813205ed3e0ac388023b30f0021d95c4ec00ed36d70f53057bb95693b1a
+    publication_index: 0
+    reference_id: DOI:10.26434/chemrxiv.12591221
+    source_path: resource/chemical-roles/chemical-roles.md
+    status: valid
+    warnings: []
   resource/chemicalchecker/chemicalchecker.md#publication[0]#PMID:32440005:
     checked_at: '2026-08-06T18:16:48Z'
     errors: []
@@ -7191,6 +7200,15 @@ entries:
     source_path: resource/ncatsgardkg/ncatsgardkg.md
     status: valid
     warnings: []
+  resource/ncbi-protein/ncbi-protein.md#publication[0]#DOI:10.1093/nar/gkag1159:
+    checked_at: '2026-12-21T21:22:43Z'
+    errors: []
+    fingerprint: 3087ff0d8de0ddae84f328ea5d95319c97ca59b87bc175a9732fa459c752ec53
+    publication_index: 0
+    reference_id: DOI:10.1093/nar/gkag1159
+    source_path: resource/ncbi-protein/ncbi-protein.md
+    status: valid
+    warnings: []
   resource/ncbi/ncbi.md#publication[0]#DOI:10.1093/nar/gkaf1060:
     checked_at: '2026-11-10T16:54:56Z'
     errors: []
@@ -11551,6 +11569,15 @@ entries:
     fingerprint: a9f447c0220731d13eccabe385635e758ebca523c60f30c72303c2401b9d1321
     publication_index: 0
     reference_id: DOI:10.1093/nar/gks1092
+    source_path: resource/ucnebase/ucnebase.md
+    status: valid
+    warnings: []
+  resource/ucnebase/ucnebase.md#publication[1]#DOI:10.1093/bioinformatics/bts400:
+    checked_at: '2026-12-21T21:22:22Z'
+    errors: []
+    fingerprint: 2f278fa77caa4ac1ef339cb0526f3c963a336f1def3764283557dddcd3b10ac4
+    publication_index: 1
+    reference_id: DOI:10.1093/bioinformatics/bts400
     source_path: resource/ucnebase/ucnebase.md
     status: valid
     warnings: []

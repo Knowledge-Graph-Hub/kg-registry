@@ -7,7 +7,7 @@ name: EnvThes CSV
 original_source:
 - relation_type: prov:hadPrimarySource
   source: envthes
-product_file_size: 2376357
+product_file_size: 2454336
 product_url: https://raw.githubusercontent.com/LTER-Europe/EnvThes/main/EnvThes.csv
 repository: https://github.com/LTER-Europe/EnvThes
 layout: product_detail

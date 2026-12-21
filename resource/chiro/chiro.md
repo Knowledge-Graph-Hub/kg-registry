@@ -23,7 +23,7 @@ domains:
 - chemistry and biochemistry
 homepage_url: https://github.com/obophenotype/chiro
 id: chiro
-last_modified_date: '2026-12-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: http://creativecommons.org/publicdomain/zero/1.0/
@@ -35,6 +35,7 @@ products:
   description: CHEBI Integrated Role Ontology in OWL format
   format: owl
   id: chiro.owl
+  latest_version: '2026-08-24'
   name: chiro.owl
   original_source:
   - relation_type: prov:hadPrimarySource
@@ -53,12 +54,13 @@ products:
     source: pr
   - relation_type: prov:hadPrimarySource
     source: uberon
-  product_file_size: 7043
+  product_file_size: 294510
   product_url: http://purl.obolibrary.org/obo/chiro.owl
 - category: OntologyProduct
   description: CHEBI Integrated Role Ontology in OBO format
   format: obo
   id: chiro.obo
+  latest_version: '2026-08-24'
   name: chiro.obo
   original_source:
   - relation_type: prov:hadPrimarySource
@@ -77,7 +79,7 @@ products:
     source: pr
   - relation_type: prov:hadPrimarySource
     source: uberon
-  product_file_size: 3337
+  product_file_size: 72747
   product_url: http://purl.obolibrary.org/obo/chiro.obo
 - category: GraphProduct
   compression: targz
