@@ -20,7 +20,7 @@ domains:
 homepage_url: https://www.fda.gov/drugs/drug-approvals-and-databases/national-drug-code-directory
 id: ndcd
 infores_id: ndcd
-last_modified_date: '2026-10-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.fda.gov/about-fda/about-website/website-policies
@@ -211,6 +211,22 @@ products:
   - relation_type: prov:hadPrimarySource
     source: fda-orphan-drugs
   product_url: https://mychem.info/v1/query
+- category: GraphProduct
+  description: FDA Drug and Biologic Knowledge Graph, as an HDT file from the Proto-OKN
+    FRINK platform. The product URL always resolves to the latest release.
+  format: hdt
+  id: fda-drug-biologic-kg.graph
+  name: FDA Drug and Biologic Knowledge Graph (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: fda-drug-biologic-kg
+  - relation_type: prov:hadPrimarySource
+    source: fda-orange-book
+  - relation_type: prov:hadPrimarySource
+    source: ndcd
+  - relation_type: prov:hadPrimarySource
+    source: dailymed
+  product_url: https://apps.okn.us/kgf/fda-drug-biologic-kg/latest/export/data.hdt
 rrid: SCR_013721
 synonyms:
 - NDC

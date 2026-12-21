@@ -181,6 +181,80 @@ products:
     source: knowwheregraph
   - relation_type: prov:wasInfluencedBy
     source: us-census
+- category: GraphProduct
+  description: KnowWhereGraph Environment, as an HDT file from the Proto-OKN FRINK
+    platform. The product URL always resolves to the latest release.
+  format: hdt
+  id: kwg-environment.graph
+  name: KnowWhereGraph Environment (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: kwg-environment
+  - relation_type: prov:wasDerivedFrom
+    source: knowwheregraph
+  - relation_type: prov:hadPrimarySource
+    source: ssurgo
+  - relation_type: prov:hadPrimarySource
+    source: cropland-data-layer
+  - relation_type: prov:hadPrimarySource
+    source: epa-aqs
+  - relation_type: prov:hadPrimarySource
+    source: noaa-ncei
+  product_url: https://apps.okn.us/kgf/kwg-environment/latest/export/data.hdt
+- category: GraphProduct
+  description: KnowWhereGraph Hazards, as an HDT file from the Proto-OKN FRINK platform.
+    The product URL always resolves to the latest release.
+  format: hdt
+  id: kwg-hazards.graph
+  name: KnowWhereGraph Hazards (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: kwg-hazards
+  - relation_type: prov:wasDerivedFrom
+    source: knowwheregraph
+  - relation_type: prov:hadPrimarySource
+    source: openfema
+  - relation_type: prov:hadPrimarySource
+    source: reliefweb
+  product_url: https://apps.okn.us/kgf/kwg-hazards/latest/export/data.hdt
+- category: GraphProduct
+  description: KnowWhereGraph Places, as an HDT file from the Proto-OKN FRINK platform.
+    The product URL always resolves to the latest release.
+  format: hdt
+  id: kwg-places.graph
+  name: KnowWhereGraph Places (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: kwg-places
+  - relation_type: prov:wasDerivedFrom
+    source: knowwheregraph
+  - relation_type: prov:hadPrimarySource
+    source: gadm
+  - relation_type: prov:hadPrimarySource
+    source: us-census
+  - relation_type: prov:hadPrimarySource
+    source: gnis
+  - relation_type: prov:hadPrimarySource
+    source: nhpn
+  product_url: https://apps.okn.us/kgf/kwg-places/latest/export/data.hdt
+- category: GraphProduct
+  description: KnowWhereGraph Society, as an HDT file from the Proto-OKN FRINK platform.
+    The product URL always resolves to the latest release.
+  format: hdt
+  id: kwg-society.graph
+  name: KnowWhereGraph Society (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: kwg-society
+  - relation_type: prov:wasDerivedFrom
+    source: knowwheregraph
+  - relation_type: prov:hadPrimarySource
+    source: us-census
+  - relation_type: prov:hadPrimarySource
+    source: cdc-places
+  - relation_type: prov:hadPrimarySource
+    source: hifld
+  product_url: https://apps.okn.us/kgf/kwg-society/latest/export/data.hdt
 publications:
 - authors:
   - Zhu R

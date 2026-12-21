@@ -20,7 +20,7 @@ domains:
 - disasters
 homepage_url: https://www.fema.gov/about/openfema
 id: openfema
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.usa.gov/government-works
@@ -101,6 +101,22 @@ products:
   - relation_type: prov:hadPrimarySource
     source: usgs-comcat
   product_url: https://knowwheregraph.org/
+- category: GraphProduct
+  description: KnowWhereGraph Hazards, as an HDT file from the Proto-OKN FRINK platform.
+    The product URL always resolves to the latest release.
+  format: hdt
+  id: kwg-hazards.graph
+  name: KnowWhereGraph Hazards (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: kwg-hazards
+  - relation_type: prov:wasDerivedFrom
+    source: knowwheregraph
+  - relation_type: prov:hadPrimarySource
+    source: openfema
+  - relation_type: prov:hadPrimarySource
+    source: reliefweb
+  product_url: https://apps.okn.us/kgf/kwg-hazards/latest/export/data.hdt
 ---
 # OpenFEMA
 

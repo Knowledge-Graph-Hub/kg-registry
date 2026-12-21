@@ -24,7 +24,7 @@ domains:
 - geographic information systems
 homepage_url: https://www.fhwa.dot.gov/planning/processes/tools/nhpn/
 id: nhpn
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.usa.gov/government-works
@@ -106,6 +106,26 @@ products:
   - relation_type: prov:hadPrimarySource
     source: usgs-comcat
   product_url: https://knowwheregraph.org/
+- category: GraphProduct
+  description: KnowWhereGraph Places, as an HDT file from the Proto-OKN FRINK platform.
+    The product URL always resolves to the latest release.
+  format: hdt
+  id: kwg-places.graph
+  name: KnowWhereGraph Places (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: kwg-places
+  - relation_type: prov:wasDerivedFrom
+    source: knowwheregraph
+  - relation_type: prov:hadPrimarySource
+    source: gadm
+  - relation_type: prov:hadPrimarySource
+    source: us-census
+  - relation_type: prov:hadPrimarySource
+    source: gnis
+  - relation_type: prov:hadPrimarySource
+    source: nhpn
+  product_url: https://apps.okn.us/kgf/kwg-places/latest/export/data.hdt
 ---
 ## Description
 

@@ -19,7 +19,7 @@ domains:
 - biomedical
 homepage_url: https://www.fda.gov/drugs/drug-approvals-and-databases/approved-drug-products-therapeutic-equivalence-evaluations-orange-book
 id: fda-orange-book
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.usa.gov/government-works
@@ -236,6 +236,22 @@ products:
   warnings:
   - File was not able to be retrieved when checked on 2026-11-12 (HTTP 404); no archived
     copy was found in the Internet Archive.
+- category: GraphProduct
+  description: FDA Drug and Biologic Knowledge Graph, as an HDT file from the Proto-OKN
+    FRINK platform. The product URL always resolves to the latest release.
+  format: hdt
+  id: fda-drug-biologic-kg.graph
+  name: FDA Drug and Biologic Knowledge Graph (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: fda-drug-biologic-kg
+  - relation_type: prov:hadPrimarySource
+    source: fda-orange-book
+  - relation_type: prov:hadPrimarySource
+    source: ndcd
+  - relation_type: prov:hadPrimarySource
+    source: dailymed
+  product_url: https://apps.okn.us/kgf/fda-drug-biologic-kg/latest/export/data.hdt
 rrid: SCR_013727
 synonyms:
 - Approved Drug Products with Therapeutic Equivalence Evaluations

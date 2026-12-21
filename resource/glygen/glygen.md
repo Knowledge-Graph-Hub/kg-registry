@@ -16,7 +16,7 @@ domains:
 - glycomics
 homepage_url: https://glygen.org/
 id: glygen
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -1489,6 +1489,20 @@ products:
   - relation_type: prov:hadPrimarySource
     source: pubtator
   product_url: https://pharos.nih.gov/graphql
+- category: GraphProduct
+  description: GlyGen KG, as an HDT file from the Proto-OKN FRINK platform. The product
+    URL always resolves to the latest release.
+  format: hdt
+  id: glygenkg.graph
+  name: GlyGen KG (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: glygenkg
+  - relation_type: prov:wasDerivedFrom
+    source: glygen
+  - relation_type: prov:hadPrimarySource
+    source: uniprot
+  product_url: https://apps.okn.us/kgf/glygenkg/latest/export/data.hdt
 publications:
 - authors:
   - William S York
