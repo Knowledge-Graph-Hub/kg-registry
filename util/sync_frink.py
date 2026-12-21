@@ -50,12 +50,13 @@ SHORTNAME_ALIASES = {
 }
 
 
-# Graph pages on the OKN registry. Used as the homepage only when neither FRINK
-# nor the page gives one (the old frink.renci.org pages now redirect to the
-# registry's front page).
-OKN_REGISTRY_KG_PAGE = "https://registry.okn.us/registry/kgs/{path}/"
-# The fallback this script used before; frink.renci.org now redirects to the
-# OKN registry's front page. A page holding it has no curated homepage.
+# Graph pages on the OKN registry, named by FRINK shortname (not by
+# documentation-path). Used as the homepage only when neither FRINK nor the
+# page gives one.
+OKN_REGISTRY_KG_PAGE = "https://registry.okn.us/registry/kgs/{shortname}/"
+# The fallback this script used before, named by documentation-path;
+# frink.renci.org now redirects to the OKN registry's front page. A page
+# holding it has no curated homepage.
 LEGACY_FRINK_KG_PAGE = "https://frink.renci.org/registry/kgs/{path}/"
 
 
@@ -384,7 +385,8 @@ class FRINKSync:
 
     def default_homepage(self, frink_kg: Dict[str, Any], resource_id: str) -> str:
         """The graph's OKN registry page, for pages without any homepage."""
-        return OKN_REGISTRY_KG_PAGE.format(path=self._documentation_path(frink_kg, resource_id))
+        shortname = str(frink_kg.get("shortname") or "").strip() or resource_id
+        return OKN_REGISTRY_KG_PAGE.format(shortname=shortname)
 
     def _documentation_path(self, frink_kg: Dict[str, Any], resource_id: str) -> str:
         return (frink_kg.get("frink-options", {}) or {}).get("documentation-path") or resource_id
@@ -393,7 +395,8 @@ class FRINKSync:
         """Whether a homepage is one this script filled in, not a curated one."""
         path = self._documentation_path(frink_kg, resource_id)
         return url in (
-            OKN_REGISTRY_KG_PAGE.format(path=path),
+            self.default_homepage(frink_kg, resource_id),
+            OKN_REGISTRY_KG_PAGE.format(shortname=path),
             LEGACY_FRINK_KG_PAGE.format(path=path),
         )
 

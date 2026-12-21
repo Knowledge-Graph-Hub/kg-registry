@@ -270,6 +270,25 @@ def test_old_fallback_homepage_is_replaced(tmp_path, frink_entry_example):
     assert [c for c in syncer.conflicts if c["field"] == "homepage_url"] == []
 
 
+def test_default_homepage_uses_shortname_not_documentation_path(frink_syncer):
+    """registry.okn.us names graph pages by shortname; documentation-path pages 404."""
+    entry = {"shortname": "ruralkg", "frink-options": {"documentation-path": "rural-kg"}}
+
+    assert (
+        frink_syncer.default_homepage(entry, "ruralkg")
+        == "https://registry.okn.us/registry/kgs/ruralkg/"
+    )
+    # Both the old frink.renci.org fallback and a documentation-path guess count
+    # as filled in by the sync, not curated.
+    for url in (
+        "https://frink.renci.org/registry/kgs/rural-kg/",
+        "https://registry.okn.us/registry/kgs/rural-kg/",
+        "https://registry.okn.us/registry/kgs/ruralkg/",
+    ):
+        assert frink_syncer.is_fallback_homepage(url, entry, "ruralkg")
+    assert not frink_syncer.is_fallback_homepage("https://example.org/", entry, "ruralkg")
+
+
 def test_seeded_state_then_sync_keeps_local_edits(tmp_path, frink_entry_example):
     import frontmatter
 

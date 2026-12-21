@@ -77,7 +77,7 @@ after changes reach `main`. "On demand" steps are run by a maintainer.
   both sides keep the local value and are listed in
   `reports/frink_sync_conflicts.tsv`. Contacts already on a page (matched by
   name or email) are kept as they are. A graph with no homepage in FRINK gets
-  its OKN registry page (`https://registry.okn.us/registry/kgs/<id>/`), which
+  its OKN registry page (`https://registry.okn.us/registry/kgs/<FRINK shortname>/`), which
   also replaces the old `frink.renci.org` fallback the sync used to write.
 - **License of this metadata:** none stated for the registry. Each graph entry carries its own license, which we copy to its page.
 - **How to cite:** none requested. Cite the individual graphs as their pages describe.
