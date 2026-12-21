@@ -64,7 +64,7 @@ products:
   description: Triple Pattern Fragments endpoint for PanKgraph
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/pankgraph
+  product_url: https://apps.okn.us/kgf/pankgraph/latest/tpf
   original_source:
   - source: pankgraph
     relation_type: prov:hadPrimarySource
@@ -73,7 +73,7 @@ collection:
 layout: resource_detail
 category: KnowledgeGraph
 creation_date: '2026-03-30T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 contacts:
 - category: Individual
   label: Jie Liu

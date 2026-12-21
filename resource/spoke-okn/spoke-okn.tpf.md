@@ -7,6 +7,6 @@ name: SPOKE-OKN TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: spoke-okn
-product_url: https://apps.okn.us/ldf/spoke-okn
+product_url: https://apps.okn.us/kgf/spoke-okn/latest/tpf
 layout: product_detail
 ---

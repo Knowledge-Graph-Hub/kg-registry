@@ -20,7 +20,7 @@ domains:
 - biodiversity
 homepage_url: https://www.cabidigitallibrary.org/product/qi
 id: cabi-isc
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.cabidigitallibrary.org/terms-and-conditions
@@ -61,7 +61,7 @@ products:
     source: iucn-red-list
   - relation_type: prov:hadPrimarySource
     source: cabi-isc
-  product_url: https://apps.okn.us/ldf/wildlifekn
+  product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
 ---
 # CABI Invasive Species Compendium
 

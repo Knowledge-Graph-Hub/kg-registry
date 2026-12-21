@@ -5664,7 +5664,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: oard-kg
-  product_url: https://apps.okn.us/ldf/oard-kg
+  product_url: https://apps.okn.us/kgf/oard-kg/latest/tpf
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: hp

@@ -7,6 +7,6 @@ name: Ubergraph TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: ubergraph
-product_url: https://apps.okn.us/ldf/ubergraph
+product_url: https://apps.okn.us/kgf/ubergraph/latest/tpf
 layout: product_detail
 ---

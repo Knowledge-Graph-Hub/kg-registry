@@ -7,6 +7,6 @@ name: SAWGraph FRS KG TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: fiokg
-product_url: https://apps.okn.us/ldf/fiokg
+product_url: https://apps.okn.us/kgf/fiokg/latest/tpf
 layout: product_detail
 ---

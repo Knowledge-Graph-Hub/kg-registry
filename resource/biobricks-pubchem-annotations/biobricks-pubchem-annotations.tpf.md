@@ -7,6 +7,6 @@ name: BioBricks PubChem Annotations TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: biobricks-pubchem-annotations
-product_url: https://apps.okn.us/ldf/biobricks-pubchem-annotations
+product_url: https://apps.okn.us/kgf/biobricks-pubchem-annotations/latest/tpf
 layout: product_detail
 ---

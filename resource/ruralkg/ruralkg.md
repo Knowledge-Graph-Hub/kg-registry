@@ -56,7 +56,7 @@ products:
   description: Triple Pattern Fragments endpoint for Rural Resilience KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/ruralkg
+  product_url: https://apps.okn.us/kgf/ruralkg/latest/tpf
   original_source:
   - source: ruralkg
     relation_type: prov:hadPrimarySource
@@ -68,8 +68,9 @@ products:
     (NSDUH), mental health treatment providers from the National Directory of
     Mental Health Treatment Facilities, county rurality classifications from the
     USDA Rural-Urban Continuum Codes, and US administrative-area geography, served
-    via the FRINK/Proto-OKN infrastructure.
-  format: ttl
+    via the FRINK/Proto-OKN infrastructure. Distributed by the Proto-OKN FRINK
+    platform as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: ruralkg.graph
   name: Rural Resilience KG graph
   original_source:
@@ -86,9 +87,9 @@ products:
   secondary_source:
   - source: us-census
     relation_type: prov:wasInfluencedBy
-  product_url: https://frink.renci.org/registry/kgs/rural-kg/
+  product_url: https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 Rural Resilience KG
 

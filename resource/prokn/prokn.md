@@ -24,7 +24,7 @@ domains:
 - systems biology
 homepage_url: https://research.bioinformatics.udel.edu/ProKN/
 id: prokn
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   display_note: 'No license is declared for this resource. This is the most restrictive
@@ -1308,7 +1308,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: prokn
-  product_url: https://apps.okn.us/ldf/prokn
+  product_url: https://apps.okn.us/kgf/prokn/latest/tpf
 - category: ProgrammingInterface
   description: SPARQL endpoint for Protein Knowledge Network
   format: http
@@ -1332,7 +1332,7 @@ Recent ProKN infrastructure also includes an MCP server implementation for AI cl
 - Web explorer: [ProKN Explorer](https://research.bioinformatics.udel.edu/ProKN/explorer)
 - Downloads catalog: [ProKN Downloads](https://research.bioinformatics.udel.edu/ProKN/downloads)
 - REST API: [ProKN API docs](https://research.bioinformatics.udel.edu/ProKN/restapi)
-- Triple Pattern Fragments: [FRINK ProKN TPF](https://frink.apps.renci.org/ldf/prokn)
+- Triple Pattern Fragments: [FRINK ProKN TPF](https://apps.okn.us/kgf/prokn/latest/tpf)
 - MCP endpoint: [ProKN MCP](https://research.bioinformatics.udel.edu/ProKN/mcp)
 
 ## Automated Evaluation

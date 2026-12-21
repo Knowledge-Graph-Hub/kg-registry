@@ -7,6 +7,6 @@ name: BioBricks MeSH TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: biobricks-mesh
-product_url: https://apps.okn.us/ldf/biobricks-mesh
+product_url: https://apps.okn.us/kgf/biobricks-mesh/latest/tpf
 layout: product_detail
 ---

@@ -22,6 +22,6 @@ original_source:
   source: iucn-red-list
 - relation_type: prov:hadPrimarySource
   source: cabi-isc
-product_url: https://apps.okn.us/ldf/wildlifekn
+product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
 layout: product_detail
 ---

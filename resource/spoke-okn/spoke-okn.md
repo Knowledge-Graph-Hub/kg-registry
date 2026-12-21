@@ -23,7 +23,7 @@ domains:
 - pharmacology
 homepage_url: https://spoke.ucsf.edu
 id: spoke-okn
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://spoke.rbvi.ucsf.edu/docs/licenses.html
@@ -47,7 +47,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: spoke-okn
-  product_url: https://apps.okn.us/ldf/spoke-okn
+  product_url: https://apps.okn.us/kgf/spoke-okn/latest/tpf
 - category: GraphProduct
   description: The SPOKE-OKN knowledge graph, an OKN-hosted RDF publication of the
     SPOKE biomedical and environmental health knowledge graph, served through FRINK
@@ -152,7 +152,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: spoke-genelab
-  product_url: https://apps.okn.us/ldf/spoke-genelab
+  product_url: https://apps.okn.us/kgf/spoke-genelab/latest/tpf
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: spoke-okn

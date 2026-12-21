@@ -7,6 +7,6 @@ name: GEOCONNEX TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: geoconnex
-product_url: https://apps.okn.us/ldf/geoconnex
+product_url: https://apps.okn.us/kgf/geoconnex/latest/tpf
 layout: product_detail
 ---

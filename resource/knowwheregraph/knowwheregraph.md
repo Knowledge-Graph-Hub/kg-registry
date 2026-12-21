@@ -29,7 +29,7 @@ funding:
 homepage_url: https://knowwheregraph.org/
 id: knowwheregraph
 infores_id: knowwheregraph
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -98,7 +98,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: knowwheregraph
-  product_url: https://frink.apps.renci.org/spatialkg/sparql
+  product_url: https://apps.okn.us/spatialkg/sparql
 - category: GraphicalInterface
   description: Faceted search interface providing table and map-based views for browsing
     and discovering KnowWhereGraph data with automatic SPARQL query generation
@@ -298,7 +298,7 @@ KnowWhereGraph covers a comprehensive range of environmental and human systems:
 
 **SPARQL Endpoint**
 - Direct SPARQL and GeoSPARQL query support
-- Location: https://frink.apps.renci.org/spatialkg/sparql (served via the FRINK / Proto-OKN platform)
+- Location: https://apps.okn.us/spatialkg/sparql (served via the FRINK / Proto-OKN platform)
 - Enables complex geospatial queries across all data layers
 - Supports spatial reasoning and analysis
 

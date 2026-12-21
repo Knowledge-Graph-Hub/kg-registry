@@ -17,7 +17,7 @@ domains:
 - general
 homepage_url: https://www.usgs.gov/
 id: usgs
-last_modified_date: '2026-07-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.usa.gov/government-works
@@ -68,7 +68,7 @@ products:
     source: iucn-red-list
   - relation_type: prov:hadPrimarySource
     source: cabi-isc
-  product_url: https://apps.okn.us/ldf/wildlifekn
+  product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
 rrid: SCR_010168
 ---
 # U.S. Geological Survey (USGS)

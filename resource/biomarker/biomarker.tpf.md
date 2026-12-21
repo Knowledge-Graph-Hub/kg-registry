@@ -7,6 +7,6 @@ name: BiomarkerKB KG TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: biomarker
-product_url: https://apps.okn.us/ldf/biomarkerkg
+product_url: https://apps.okn.us/kgf/biomarkerkg/latest/tpf
 layout: product_detail
 ---

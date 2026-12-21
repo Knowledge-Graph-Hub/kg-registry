@@ -17,7 +17,7 @@ collection:
 layout: resource_detail
 category: KnowledgeGraph
 creation_date: '2026-03-30T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 products:
 - id: ncipidkg.graph.ttl
   name: NCI-PID 2.0 KG RDF graph
@@ -48,7 +48,7 @@ products:
   description: Triple Pattern Fragments endpoint for NCI-PID 2.0 KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/ncipidkg
+  product_url: https://apps.okn.us/kgf/ncipidkg/latest/tpf
   original_source:
   - source: ncipidkg
     relation_type: prov:hadPrimarySource

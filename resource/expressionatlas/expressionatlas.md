@@ -30,7 +30,7 @@ domains:
 - biomedical
 homepage_url: https://www.ebi.ac.uk/gxa/home
 id: expressionatlas
-last_modified_date: '2026-10-03T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by/4.0/
@@ -937,9 +937,10 @@ products:
     source: rapdb
   product_url: https://github.com/Knowledge-Graph-Hub/eco-kg
 - category: GraphProduct
-  description: RDF graph of the Gene Expression Atlas OKN knowledge graph, served
-    via the FRINK federated knowledge network.
-  format: ttl
+  description: RDF graph of the Gene Expression Atlas OKN knowledge graph, served via
+    the FRINK federated knowledge network. Distributed by the Proto-OKN FRINK platform
+    as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: gene-expression-atlas-okn.graph
   name: Gene Expression Atlas OKN Graph
   original_source:
@@ -947,7 +948,7 @@ products:
     source: gene-expression-atlas-okn
   - relation_type: prov:wasDerivedFrom
     source: expressionatlas
-  product_url: https://frink.apps.renci.org/gene-expression-atlas-okn
+  product_url: https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/export/data.hdt
 - category: GraphicalInterface
   description: Web portal for searching and browsing integrated omics dataset metadata
     across repositories.

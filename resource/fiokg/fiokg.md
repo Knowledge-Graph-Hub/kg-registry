@@ -45,7 +45,7 @@ products:
   description: Triple Pattern Fragments endpoint for SAWGraph FRS KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/fiokg
+  product_url: https://apps.okn.us/kgf/fiokg/latest/tpf
   original_source:
   - source: fiokg
     relation_type: prov:hadPrimarySource
@@ -72,7 +72,7 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: sic
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-16T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 SAWGraph FIO KG
 

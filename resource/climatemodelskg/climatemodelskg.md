@@ -42,20 +42,21 @@ products:
   description: Triple Pattern Fragments endpoint for Climate Models KG
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/climatemodelskg
+  product_url: https://apps.okn.us/kgf/climatemodelskg/latest/tpf
   original_source:
   - source: climatemodelskg
     relation_type: prov:hadPrimarySource
 - category: GraphProduct
   id: climatemodelskg.graph
   name: Climate Models KG Graph
-  description: RDF/Turtle knowledge graph integrating climate model and dataset
-    metadata (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword
-    taxonomy) with entities and relationships extracted from climate-science
-    publications. Served through the FRINK federation and the SPARQL and TPF
-    endpoints.
-  format: ttl
-  product_url: https://frink.renci.org/registry/kgs/climatepub4-kg/
+  description: RDF knowledge graph integrating climate model and dataset metadata
+    (from ESGF, CMIP controlled vocabularies, and the NASA GCMD keyword taxonomy)
+    with entities and relationships extracted from climate-science publications.
+    Also served through the FRINK SPARQL and TPF endpoints. Distributed by the
+    Proto-OKN FRINK platform as an HDT file; the product URL always resolves to
+    the latest release.
+  format: hdt
+  product_url: https://apps.okn.us/kgf/climatemodelskg/latest/export/data.hdt
   original_source:
   - source: climatemodelskg
     relation_type: prov:hadPrimarySource
@@ -66,7 +67,7 @@ products:
   - source: gcmd
     relation_type: prov:hadPrimarySource
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 Climate Models KG
 

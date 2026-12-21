@@ -21,7 +21,7 @@ domains:
 - social determinants of health
 homepage_url: https://www.census.gov/
 id: us-census
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: ''
@@ -186,13 +186,14 @@ products:
   - relation_type: prov:wasInfluencedBy
     source: us-census
 - category: GraphProduct
-  description: The Neighborhood Information KG (NIKG) RDF graph, a knowledge graph
-    warehouse integrating neighborhood-level information such as demographics, land
-    use, local incidents and injuries, and proximity to trauma centers. Built from
-    census data and other neighborhood-level records, the graph is served in RDF (Turtle)
-    through the NIKG SPARQL and Triple Pattern Fragments endpoints hosted on the FRINK
-    / Proto-OKN infrastructure.
-  format: ttl
+  description: The Neighborhood Information KG (NIKG) RDF graph, a knowledge graph warehouse
+    integrating neighborhood-level information such as demographics, land use, local
+    incidents and injuries, and proximity to trauma centers. Built from census data
+    and other neighborhood-level records, the graph is served through the NIKG SPARQL
+    and Triple Pattern Fragments endpoints hosted on the FRINK / Proto-OKN infrastructure.
+    Distributed by the Proto-OKN FRINK platform as an HDT file; the product URL always
+    resolves to the latest release.
+  format: hdt
   id: nikg.graph
   is_public: true
   name: Neighborhood Information KG RDF Graph
@@ -201,19 +202,20 @@ products:
     source: nikg
   - relation_type: prov:hadPrimarySource
     source: us-census
-  product_url: https://frink.renci.org/registry/kgs/neighborhood-kg/
+  product_url: https://apps.okn.us/kgf/nikg/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: nij
 - category: GraphProduct
   description: The Rural Resilience KG graph, a cross-domain RDF knowledge graph integrating
-    health and justice data for rural resilience. It integrates justice/crime data
-    from the National Incident-Based Reporting System (NIBRS), substance-use survey
-    data from the National Survey on Drug Use and Health (NSDUH), mental health treatment
+    health and justice data for rural resilience. It integrates justice/crime data from
+    the National Incident-Based Reporting System (NIBRS), substance-use survey data
+    from the National Survey on Drug Use and Health (NSDUH), mental health treatment
     providers from the National Directory of Mental Health Treatment Facilities, county
     rurality classifications from the USDA Rural-Urban Continuum Codes, and US administrative-area
-    geography, served via the FRINK/Proto-OKN infrastructure.
-  format: ttl
+    geography, served via the FRINK/Proto-OKN infrastructure. Distributed by the Proto-OKN
+    FRINK platform as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: ruralkg.graph
   name: Rural Resilience KG graph
   original_source:
@@ -227,7 +229,7 @@ products:
     source: national-directory-mental-health-facilities
   - relation_type: prov:hadPrimarySource
     source: rural-urban-continuum-codes
-  product_url: https://frink.renci.org/registry/kgs/rural-kg/
+  product_url: https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: us-census

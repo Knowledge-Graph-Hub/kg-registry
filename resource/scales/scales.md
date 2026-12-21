@@ -53,7 +53,7 @@ products:
   description: Triple Pattern Fragments endpoint for SCALES
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/scales
+  product_url: https://apps.okn.us/kgf/scales/latest/tpf
   original_source:
   - source: scales
     relation_type: prov:hadPrimarySource
@@ -70,7 +70,7 @@ products:
     relation_type: prov:wasDerivedFrom
   product_url: https://scales-okn.org/
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 SCALES
 

@@ -7,6 +7,6 @@ name: PHASES KG TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: phaseskg
-product_url: https://apps.okn.us/ldf/phaseskg
+product_url: https://apps.okn.us/kgf/phaseskg/latest/tpf
 layout: product_detail
 ---

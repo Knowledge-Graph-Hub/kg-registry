@@ -7,6 +7,6 @@ name: PanKgraph TPF
 original_source:
 - relation_type: prov:hadPrimarySource
   source: pankgraph
-product_url: https://apps.okn.us/ldf/pankgraph
+product_url: https://apps.okn.us/kgf/pankgraph/latest/tpf
 layout: product_detail
 ---

@@ -14,7 +14,7 @@ contacts:
 description: Mappings using standard RDF predicates between Wikidata entities and
   external identifiers represented as RDF IRIs
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-11-30T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 domains:
 - general
 homepage_url: https://www.wikidata.org/
@@ -58,7 +58,7 @@ products:
   original_source:
   - source: identifier-mappings
     relation_type: prov:hadPrimarySource
-  product_url: https://apps.okn.us/ldf/identifier-mappings
+  product_url: https://apps.okn.us/kgf/identifier-mappings/latest/tpf
 ---
 ID Mappings
 

@@ -66,7 +66,7 @@ products:
   description: Triple Pattern Fragments endpoint for Wildlife-KN
   category: ProgrammingInterface
   format: http
-  product_url: https://apps.okn.us/ldf/wildlifekn
+  product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
   original_source:
   - source: wildlifekn
     relation_type: prov:hadPrimarySource
@@ -93,11 +93,11 @@ products:
     relation_type: prov:hadPrimarySource
   - source: cabi-isc
     relation_type: prov:hadPrimarySource
-  product_url: https://apps.okn.us/ldf/wildlifekn
+  product_url: https://apps.okn.us/kgf/wildlifekn/latest/tpf
 taxon:
 - NCBITaxon:131567
 creation_date: '2025-12-08T00:00:00Z'
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 ---
 Wildlife-KN is an open knowledge network for wildlife management under climate
 change, developed to support exploration of species observations in relation to

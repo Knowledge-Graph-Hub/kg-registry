@@ -24,7 +24,7 @@ domains:
 - environmental exposure
 homepage_url: https://sawgraph.github.io/
 id: sawgraph
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   display_note: 'No license is declared for this resource. This is the most restrictive
@@ -61,7 +61,7 @@ products:
   original_source:
   - relation_type: prov:hadPrimarySource
     source: sawgraph
-  product_url: https://apps.okn.us/ldf/sawgraph
+  product_url: https://apps.okn.us/kgf/sawgraph/latest/tpf
 - category: GraphProduct
   description: The SAWGraph PFAS knowledge graph, integrating PFAS observations and
     releases with the samples, geospatial features, environmental media, and chemical

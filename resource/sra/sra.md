@@ -19,7 +19,7 @@ domains:
 - organisms
 homepage_url: https://www.ncbi.nlm.nih.gov/sra
 id: sra
-last_modified_date: '2026-09-23T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 name: Sequence Read Archive
 products:
@@ -187,11 +187,11 @@ products:
   - relation_type: prov:wasInformedBy
     source: string
 - category: GraphProduct
-  description: RDF (Turtle) knowledge graph of the NIAID Data Ecosystem, harmonizing
-    dataset and computational-tool metadata harvested from NIAID-funded and globally-relevant
-    infectious and immune-mediated disease repositories. Served through the Proto-OKN
-    FRINK federated SPARQL platform.
-  format: ttl
+  description: RDF knowledge graph of the NIAID Data Ecosystem, harmonizing dataset
+    and computational-tool metadata harvested from NIAID-funded and globally-relevant
+    infectious and immune-mediated disease repositories. Distributed by the Proto-OKN
+    FRINK platform as an HDT file; the product URL always resolves to the latest release.
+  format: hdt
   id: nde.graph
   name: NIAID Data Ecosystem KG (graph)
   original_source:
@@ -201,7 +201,7 @@ products:
     source: immport
   - relation_type: prov:hadPrimarySource
     source: vdjserver
-  product_url: https://frink.apps.renci.org/nde
+  product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy
     source: gene-expression-omnibus
