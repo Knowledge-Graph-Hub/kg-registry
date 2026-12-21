@@ -1,5 +1,8 @@
 """Tests for Translator release synchronization."""
 
+import json
+from datetime import datetime, timedelta, timezone
+
 from util.sync_translator import TranslatorSync
 
 
@@ -187,3 +190,49 @@ def test_build_products_keeps_products_owned_by_other_resources():
 
     assert [product["id"] for product in products] == ["translator.alliance.graph", "retriever.api"]
     assert products[1] == foreign
+
+
+# ------------------------------------------------------------------------ cache
+
+
+def _cache_syncer(tmp_path):
+    syncer = TranslatorSync(cache_ttl_hours=24)
+    syncer.cache_dir = tmp_path
+    syncer.cache_file = tmp_path / "translator_release_cache.json"
+    return syncer
+
+
+def _hours_ago(hours):
+    stamp = datetime.now(timezone.utc) - timedelta(hours=hours)
+    return stamp.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+RELEASES = [{"release_key": "bindingdb", "summary": {}, "graph_metadata": {}}]
+
+
+def test_cache_in_old_list_format_counts_as_expired(tmp_path):
+    syncer = _cache_syncer(tmp_path)
+    syncer.cache_file.write_text(json.dumps(RELEASES))
+    assert syncer._is_cache_valid() is False
+    assert syncer._load_from_cache() == RELEASES
+
+
+def test_cache_freshness_uses_recorded_fetch_time_not_mtime(tmp_path):
+    syncer = _cache_syncer(tmp_path)
+    syncer.cache_file.write_text(
+        json.dumps({"fetched_at": _hours_ago(24 * 30), "releases": RELEASES})
+    )
+    assert syncer._is_cache_valid() is False
+
+    syncer.cache_file.write_text(json.dumps({"fetched_at": _hours_ago(1), "releases": RELEASES}))
+    assert syncer._is_cache_valid() is True
+
+
+def test_save_records_fetch_time_and_round_trips(tmp_path):
+    syncer = _cache_syncer(tmp_path)
+    syncer._save_to_cache(RELEASES)
+    saved = json.loads(syncer.cache_file.read_text())
+    assert saved["fetched_at"]
+    assert saved["source"] == syncer.SUMMARY_URL
+    assert syncer._is_cache_valid() is True
+    assert syncer._load_from_cache() == RELEASES

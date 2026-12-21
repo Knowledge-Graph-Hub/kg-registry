@@ -2,6 +2,7 @@
 
 import os
 import time
+from datetime import datetime, timedelta, timezone
 
 import pytest
 import yaml
@@ -48,9 +49,15 @@ def syncer(tmp_path, fetches):
 
 
 def age_cache(syncer, hours):
-    """Backdate the cache file so it reads as ``hours`` old."""
-    stale = time.time() - hours * 3600
-    os.utime(syncer.cache_file, (stale, stale))
+    """Backdate the cache's recorded fetch time so it reads as ``hours`` old.
+
+    The file's mtime is left alone on purpose: freshness comes from the time
+    recorded in the file, because a git checkout resets every mtime.
+    """
+    data = yaml.safe_load(syncer.cache_file.read_text())
+    stale = datetime.now(timezone.utc) - timedelta(hours=hours)
+    data["fetched_at"] = stale.strftime("%Y-%m-%dT%H:%M:%SZ")
+    syncer.cache_file.write_text(yaml.safe_dump(data, sort_keys=False))
 
 
 def test_cache_created_on_first_fetch(syncer, fetches):
@@ -62,7 +69,10 @@ def test_cache_created_on_first_fetch(syncer, fetches):
     assert data == SAMPLE_ONTOLOGIES
     assert len(fetches) == 1
     assert syncer.cache_file.exists()
-    assert yaml.safe_load(syncer.cache_file.read_text()) == SAMPLE_ONTOLOGIES
+    saved = yaml.safe_load(syncer.cache_file.read_text())
+    assert saved["ontologies"] == SAMPLE_ONTOLOGIES
+    assert saved["source"] == syncer.obo_foundry_url
+    assert saved["fetched_at"]
 
 
 def test_cache_reused_within_ttl(syncer, fetches):
@@ -119,3 +129,36 @@ def test_fetch_failure_without_cache_raises(syncer, monkeypatch):
 
     with pytest.raises(RuntimeError):
         syncer.fetch_obo_foundry_data()
+
+
+def test_cache_in_old_list_format_counts_as_expired(syncer, fetches):
+    """A bare-list cache (the old format) has no fetch time, so it is refetched."""
+    syncer.cache_file.write_text(yaml.safe_dump(SAMPLE_ONTOLOGIES))
+
+    assert syncer._is_cache_valid() is False
+    syncer.fetch_obo_foundry_data()
+    assert len(fetches) == 1
+
+
+def test_cache_freshness_uses_recorded_fetch_time_not_mtime(syncer, fetches):
+    """A just-checked-out cache (new mtime, old fetch time) is still expired."""
+    syncer.fetch_obo_foundry_data()
+    age_cache(syncer, hours=24 * 180)
+    now = time.time()
+    os.utime(syncer.cache_file, (now, now))
+
+    assert syncer._is_cache_valid() is False
+    syncer.fetch_obo_foundry_data()
+    assert len(fetches) == 2
+
+
+def test_old_list_format_is_fallback_when_fetch_fails(syncer, monkeypatch):
+    """An old-format cache is still served when the refetch fails."""
+    syncer.cache_file.write_text(yaml.safe_dump(SAMPLE_ONTOLOGIES))
+
+    def boom(url, **kwargs):
+        raise RuntimeError("network down")
+
+    monkeypatch.setattr("util.sync_obo_foundry.requests.get", boom)
+
+    assert syncer.fetch_obo_foundry_data() == SAMPLE_ONTOLOGIES

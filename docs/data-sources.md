@@ -59,6 +59,7 @@ after changes reach `main`. "On demand" steps are run by a maintainer.
   Inactive, orphaned and obsolete ontologies are skipped.
 - **License of this metadata:** [CC0 1.0](https://github.com/OBOFoundry/OBOFoundry.github.io/blob/master/LICENSE.md) (the registry data; the site code is BSD-3-Clause). Each ontology keeps its own license, which we record on its page.
 - **How to cite:** no single citation is requested for the registry. The project overview papers are Smith et al. (2007), *Nat Biotechnol*, [doi:10.1038/nbt1346](https://doi.org/10.1038/nbt1346), and Jackson et al. (2021), "OBO Foundry in 2021", *Database*, [doi:10.1093/database/baab069](https://doi.org/10.1093/database/baab069). Cite individual ontologies as their own pages ask.
+- **Cache:** `cache/obo_foundry_cache.yml` records when it was fetched (`fetched_at`) and is refetched after 24 hours. The file's own date is not used, because a fresh checkout resets it.
 - **Maintainers:** `util/sync_obo_foundry.py`, `make sync-obo-foundry`.
   Details in [OBO Foundry Synchronization](obo-foundry-sync.html).
 
@@ -96,6 +97,7 @@ after changes reach `main`. "On demand" steps are run by a maintainer.
   KG-Registry, so that would be circular.
 - **License of this metadata:** none for the manifest as a whole. Each ontology's license is passed through from BioPortal or the ontology itself ([README](https://github.com/ncbo/kg-bioportal#readme)); the code is BSD-3-Clause. BioPortal content is also subject to the [BioPortal terms of use](https://www.bioontology.org/terms/).
 - **How to cite:** none requested for KG-Bioportal. For BioPortal, see [NCBO's citation guidance](https://www.bioontology.org/citing-ncbo/).
+- **Cache:** `cache/kg_bioportal_cache.yaml` records when it was fetched (`fetched_at`) and is refetched after 24 hours. The file's own date is not used, because a fresh checkout resets it.
 - **Maintainers:** `util/sync_kg_bioportal.py`, `make sync-kg-bioportal`.
   Details in [KG-Bioportal Synchronization](kg-bioportal-sync.html).
 
@@ -154,6 +156,7 @@ after changes reach `main`. "On demand" steps are run by a maintainer.
   that belong to other resources are kept as they are.
 - **License of this metadata:** none stated for the release listing. Each release's `graph-metadata.json` describes the terms of each upstream source. We record a license on a single-source product when the file gives both a name and a URL for it, and none on the aggregate graphs.
 - **How to cite:** none requested for the release feed. The program's public-release paper is Fecho et al. (2025), "Announcing the Biomedical Data Translator: Initial Public Release", *Clin Transl Sci*, [doi:10.1111/cts.70284](https://doi.org/10.1111/cts.70284).
+- **Cache:** `cache/translator_release_cache.json` records when it was fetched (`fetched_at`) and is refetched after 24 hours. The file's own date is not used, because a fresh checkout resets it.
 - **Maintainers:** `util/sync_translator.py`, `make sync-translator`.
 
 ## Semantic Farm

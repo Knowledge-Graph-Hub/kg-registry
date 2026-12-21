@@ -11,8 +11,6 @@ import copy
 import sys
 import yaml
 import requests
-import os
-import time
 from pathlib import Path
 from typing import Dict, List, Any, Optional, Tuple
 from datetime import datetime, timezone
@@ -358,39 +356,77 @@ class OBOFoundrySync:
 
         return normalized
 
-    def _is_cache_valid(self) -> bool:
-        """Check if cache file exists and is within TTL"""
+    def _read_cache(self) -> Tuple[Optional[List[Dict[str, Any]]], Optional[datetime]]:
+        """Return the cached ontologies and when they were fetched.
+
+        The fetch time is stored in the file, not taken from its mtime: a fresh
+        git checkout gives the committed cache a new mtime, so an mtime check
+        always found it fresh and the build never refetched. A cache in the old
+        bare-list format has no fetch time; its entries are still returned (for
+        the offline fallback) but it never counts as fresh.
+        """
         if not self.cache_file.exists():
+            return None, None
+        try:
+            with open(self.cache_file, 'r', encoding='utf-8') as f:
+                data = yaml.safe_load(f)
+        except Exception as e:
+            logger.warning(f"Failed to load cache: {e}")
+            return None, None
+
+        if isinstance(data, list):
+            return data, None
+        if not isinstance(data, dict) or not isinstance(data.get('ontologies'), list):
+            return None, None
+
+        fetched_at = data.get('fetched_at')
+        try:
+            when = (
+                datetime.fromisoformat(str(fetched_at).replace('Z', '+00:00'))
+                if fetched_at
+                else None
+            )
+        except ValueError:
+            when = None
+        if when is not None and when.tzinfo is None:
+            when = when.replace(tzinfo=timezone.utc)
+        return data['ontologies'], when
+
+    def _is_cache_valid(self) -> bool:
+        """Check that the cache exists and was fetched within the TTL"""
+        entries, fetched_at = self._read_cache()
+        if entries is None:
+            return False
+        if fetched_at is None:
+            logger.info("OBO Foundry cache has no fetch time; treating it as expired")
             return False
 
-        cache_age_hours = (time.time() - os.path.getmtime(self.cache_file)) / 3600
+        cache_age_hours = (datetime.now(timezone.utc) - fetched_at).total_seconds() / 3600
         is_valid = cache_age_hours < self.cache_ttl_hours
-
-        if is_valid:
-            logger.info(
-                f"Cache is valid (age: {cache_age_hours:.1f} hours, TTL: {self.cache_ttl_hours} hours)")
-        else:
-            logger.info(
-                f"Cache expired (age: {cache_age_hours:.1f} hours, TTL: {self.cache_ttl_hours} hours)")
-
+        logger.info(
+            f"OBO Foundry cache {'is valid' if is_valid else 'expired'} "
+            f"(fetched {fetched_at.strftime('%Y-%m-%dT%H:%M:%SZ')}, "
+            f"age: {cache_age_hours:.1f} hours, TTL: {self.cache_ttl_hours} hours)"
+        )
         return is_valid
 
     def _load_from_cache(self) -> Optional[List[Dict[str, Any]]]:
         """Load OBO Foundry data from cache"""
-        try:
-            with open(self.cache_file, 'r') as f:
-                data = yaml.safe_load(f)
-                logger.info(f"Loaded {len(data)} ontologies from cache")
-                return data
-        except Exception as e:
-            logger.warning(f"Failed to load cache: {e}")
-            return None
+        entries, _ = self._read_cache()
+        if entries is not None:
+            logger.info(f"Loaded {len(entries)} ontologies from cache")
+        return entries
 
     def _save_to_cache(self, data: List[Dict[str, Any]]) -> None:
-        """Save OBO Foundry data to cache"""
+        """Save OBO Foundry data to cache, with the time it was fetched"""
+        payload = {
+            'fetched_at': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+            'source': self.obo_foundry_url,
+            'ontologies': data,
+        }
         try:
             with open(self.cache_file, 'w', encoding="utf-8") as f:
-                yaml.dump(data, f, default_flow_style=False, sort_keys=False, allow_unicode=True)
+                yaml.dump(payload, f, default_flow_style=False, sort_keys=False, allow_unicode=True)
             logger.info(f"Cached {len(data)} ontologies to {self.cache_file}")
         except Exception as e:
             logger.warning(f"Failed to save cache: {e}")
@@ -785,21 +821,45 @@ class OBOFoundrySync:
         return label, email, github
 
     def merge_contacts(self, existing_contacts: Any, synced_contacts: Any) -> List[Dict[str, Any]]:
+        """Keep the page's contacts and add OBO Foundry contacts the page lacks.
+
+        An OBO Foundry contact is the same person as a page contact when the
+        label or the email matches. The page's version wins, but it gains any
+        ORCID or contact detail type (such as a GitHub handle) it does not
+        already have. Matching on the whole (label, email, github) triple made
+        a second copy of a person whenever OBO Foundry added a GitHub handle.
+        """
         existing = [copy.deepcopy(c) for c in existing_contacts or [] if isinstance(c, dict)]
         synced = [copy.deepcopy(c) for c in synced_contacts or [] if isinstance(c, dict)]
         if not existing:
             return synced
-        if not synced:
-            return existing
 
-        merged = synced[:]
-        seen = {self._contact_identity(contact) for contact in synced}
-        for contact in existing:
-            identity = self._contact_identity(contact)
-            if identity in seen:
+        merged = existing[:]
+        for contact in synced:
+            label, email, _ = self._contact_identity(contact)
+            match = None
+            for candidate in merged:
+                c_label, c_email, _ = self._contact_identity(candidate)
+                if (label and label == c_label) or (email and email == c_email):
+                    match = candidate
+                    break
+            if match is None:
+                merged.append(contact)
                 continue
-            merged.append(contact)
-            seen.add(identity)
+            if contact.get('orcid') and not match.get('orcid'):
+                match['orcid'] = contact['orcid']
+            details = match.get('contact_details')
+            if not isinstance(details, list):
+                details = []
+            have_types = {d.get('contact_type') for d in details if isinstance(d, dict)}
+            added = False
+            for detail in contact.get('contact_details') or []:
+                if isinstance(detail, dict) and detail.get('contact_type') not in have_types:
+                    details.append(detail)
+                    have_types.add(detail.get('contact_type'))
+                    added = True
+            if added:
+                match['contact_details'] = details
         return merged
 
     def merge_products(

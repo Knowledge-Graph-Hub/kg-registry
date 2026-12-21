@@ -1,6 +1,8 @@
 """Tests for KG-Bioportal transform sync behavior."""
 
 import textwrap
+from datetime import datetime, timedelta, timezone
+from urllib.error import URLError
 
 import frontmatter
 import pytest
@@ -389,3 +391,66 @@ def test_shipped_sync_map_is_internally_consistent():
 
     for acronym, resource_id in (data.get("confirmed") or {}).items():
         assert resource_id in syncer.resource_names, f"{acronym} points at missing {resource_id}"
+
+
+# ------------------------------------------------------------------------ cache
+
+
+def _manifest_cache(syncer, tmp_path, fetched_at=None):
+    syncer.cache_file = tmp_path / "kg_bioportal_cache.yaml"
+    data = {"ontologies": [{"id": "AGRO", "status": "OK"}], "totals": {"ok": 1}}
+    if fetched_at is not None:
+        data = {"fetched_at": fetched_at, **data}
+    syncer.cache_file.write_text(yaml.safe_dump(data, sort_keys=False))
+    return data
+
+
+def _hours_ago(hours):
+    stamp = datetime.now(timezone.utc) - timedelta(hours=hours)
+    return stamp.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def test_cache_without_fetch_time_counts_as_expired(syncer, tmp_path):
+    """The old cache format has no fetch time, so it is never fresh."""
+    _manifest_cache(syncer, tmp_path)
+    assert syncer._is_cache_valid() is False
+
+
+def test_cache_freshness_uses_recorded_fetch_time_not_mtime(syncer, tmp_path):
+    """A cache with a new mtime (as after a checkout) but an old fetch time is expired."""
+    _manifest_cache(syncer, tmp_path, fetched_at=_hours_ago(24 * 120))
+    assert syncer._is_cache_valid() is False
+
+    _manifest_cache(syncer, tmp_path, fetched_at=_hours_ago(1))
+    assert syncer._is_cache_valid() is True
+
+
+def test_fetch_records_time_and_serves_the_manifest_from_cache(syncer, tmp_path, monkeypatch):
+    syncer.cache_file = tmp_path / "kg_bioportal_cache.yaml"
+    calls = []
+
+    def fake_fetch(url):
+        calls.append(url)
+        if url.endswith("onto_stats.yaml"):
+            return {"ontologies": [{"id": "AGRO", "status": "OK"}]}
+        return {"ok": 1}
+
+    monkeypatch.setattr(syncer, "_fetch_yaml", fake_fetch)
+    first = syncer.fetch_manifest()
+    saved = yaml.safe_load(syncer.cache_file.read_text())
+    assert saved["fetched_at"]
+    assert saved["ontologies"] == first["ontologies"]
+
+    second = syncer.fetch_manifest()
+    assert second == {"ontologies": first["ontologies"], "totals": first["totals"]}
+    assert len(calls) == len(set(calls))  # the second call came from the cache
+
+
+def test_fetch_falls_back_to_old_format_cache_when_offline(syncer, tmp_path, monkeypatch):
+    data = _manifest_cache(syncer, tmp_path)
+
+    def boom(url):
+        raise URLError("network down")
+
+    monkeypatch.setattr(syncer, "_fetch_yaml", boom)
+    assert syncer.fetch_manifest() == data

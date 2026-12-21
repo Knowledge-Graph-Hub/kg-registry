@@ -621,3 +621,55 @@ def test_dependency_sources_merge_with_curated_sources(tmp_path):
         ontology_id="cl",
     )
     assert merged[0]["original_source"] == [own, curated, bfo, uberon]
+
+
+def _person(label, email, **extra):
+    details = [{"contact_type": "email", "value": email}]
+    if "github" in extra:
+        details.append({"contact_type": "github", "value": extra.pop("github")})
+    return {"category": "Individual", "label": label, "contact_details": details, **extra}
+
+
+def test_merge_contacts_enriches_a_matching_contact_instead_of_duplicating(tmp_path):
+    """OBO Foundry adding a GitHub handle and ORCID must not make a second copy."""
+    syncer = OBOFoundrySync(registry_root=str(tmp_path / "resource"))
+    existing = [_person("Burke Squires", "burkesquires@gmail.com")]
+    synced = [
+        _person(
+            "Burke Squires",
+            "burkesquires@gmail.com",
+            github="burkesquires",
+            orcid="0000-0001-9666-6285",
+        )
+    ]
+
+    merged = syncer.merge_contacts(existing, synced)
+
+    assert len(merged) == 1
+    assert merged[0]["orcid"] == "0000-0001-9666-6285"
+    assert {"contact_type": "github", "value": "burkesquires"} in merged[0]["contact_details"]
+
+
+def test_merge_contacts_matches_on_email_and_keeps_the_page_label(tmp_path):
+    """A renamed contact with the same email is the same person; the page's label wins."""
+    syncer = OBOFoundrySync(registry_root=str(tmp_path / "resource"))
+    existing = [_person("Maria Herrero", "maria.herrero@kcl.ac.uk")]
+    synced = [_person("Maria Herrero-Zazo", "maria.herrero@kcl.ac.uk")]
+
+    merged = syncer.merge_contacts(existing, synced)
+
+    assert [c["label"] for c in merged] == ["Maria Herrero"]
+
+
+def test_merge_contacts_keeps_page_details_and_adds_new_people(tmp_path):
+    syncer = OBOFoundrySync(registry_root=str(tmp_path / "resource"))
+    existing = [_person("Ann Curator", "ann@example.org", github="ann-fixed")]
+    synced = [
+        _person("Ann Curator", "ann@example.org", github="ann-old"),
+        _person("New Person", "new@example.org"),
+    ]
+
+    merged = syncer.merge_contacts(existing, synced)
+
+    assert merged[0]["contact_details"] == existing[0]["contact_details"]
+    assert [c["label"] for c in merged] == ["Ann Curator", "New Person"]
