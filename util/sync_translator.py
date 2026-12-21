@@ -13,10 +13,8 @@ import argparse
 import copy
 import json
 import logging
-import os
 import re
 import sys
-import time
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -153,42 +151,73 @@ class TranslatorSync:
                 names[resource_id] = name.strip()
         return names
 
-    def _is_cache_valid(self) -> bool:
+    def _read_cache(self) -> Tuple[Optional[List[Dict[str, Any]]], Optional[datetime]]:
+        """Return the cached release entries and when they were fetched.
+
+        The fetch time is stored in the file, not taken from its mtime, which a
+        git checkout resets. A cache in the old bare-list format is still
+        returned (for the offline fallback) but never counts as fresh.
+        """
         if not self.cache_file.exists():
-            return False
-
-        cache_age_hours = (time.time() - os.path.getmtime(self.cache_file)) / 3600
-        is_valid = cache_age_hours < self.cache_ttl_hours
-        if is_valid:
-            logger.info(
-                "Translator cache is valid (age: %.1f hours, TTL: %s hours)",
-                cache_age_hours,
-                self.cache_ttl_hours,
-            )
-        else:
-            logger.info(
-                "Translator cache expired (age: %.1f hours, TTL: %s hours)",
-                cache_age_hours,
-                self.cache_ttl_hours,
-            )
-        return is_valid
-
-    def _load_from_cache(self) -> Optional[List[Dict[str, Any]]]:
+            return None, None
         try:
             data = json.loads(self.cache_file.read_text(encoding="utf-8"))
         except Exception as exc:
             logger.warning("Failed to load Translator cache: %s", exc)
-            return None
+            return None, None
 
         if isinstance(data, list):
-            logger.info("Loaded %s Translator release entries from cache", len(data))
-            return data
-        return None
+            return data, None
+        if not isinstance(data, dict) or not isinstance(data.get("releases"), list):
+            return None, None
+
+        fetched_at = data.get("fetched_at")
+        try:
+            when = (
+                datetime.fromisoformat(str(fetched_at).replace("Z", "+00:00"))
+                if fetched_at
+                else None
+            )
+        except ValueError:
+            when = None
+        if when is not None and when.tzinfo is None:
+            when = when.replace(tzinfo=timezone.utc)
+        return data["releases"], when
+
+    def _is_cache_valid(self) -> bool:
+        entries, fetched_at = self._read_cache()
+        if entries is None:
+            return False
+        if fetched_at is None:
+            logger.info("Translator cache has no fetch time; treating it as expired")
+            return False
+        cache_age_hours = (datetime.now(timezone.utc) - fetched_at).total_seconds() / 3600
+        is_valid = cache_age_hours < self.cache_ttl_hours
+        logger.info(
+            "Translator cache %s (fetched %s, age: %.1f hours, TTL: %s hours)",
+            "is valid" if is_valid else "expired",
+            fetched_at.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            cache_age_hours,
+            self.cache_ttl_hours,
+        )
+        return is_valid
+
+    def _load_from_cache(self) -> Optional[List[Dict[str, Any]]]:
+        entries, _ = self._read_cache()
+        if entries is not None:
+            logger.info("Loaded %s Translator release entries from cache", len(entries))
+        return entries
 
     def _save_to_cache(self, data: List[Dict[str, Any]]) -> None:
+        payload = {
+            "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "source": self.SUMMARY_URL,
+            "releases": data,
+        }
         try:
-            self.cache_file.write_text(json.dumps(
-                data, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+            self.cache_file.write_text(
+                json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+            )
             logger.info("Cached %s Translator release entries to %s", len(data), self.cache_file)
         except Exception as exc:
             logger.warning("Failed to save Translator cache: %s", exc)

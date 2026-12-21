@@ -36,10 +36,8 @@ import argparse
 import copy
 import csv
 import logging
-import os
 import re
 import sys
-import time
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -272,41 +270,78 @@ class KGBioportalSync:
 
     # ------------------------------------------------------------ manifest IO
 
-    def _is_cache_valid(self) -> bool:
-        if not self.cache_file.exists():
-            return False
-        cache_age_hours = (time.time() - os.path.getmtime(self.cache_file)) / 3600
-        if cache_age_hours < self.cache_ttl_hours:
-            logger.info(
-                "KG-Bioportal cache is valid (age: %.1f hours, TTL: %s hours)",
-                cache_age_hours,
-                self.cache_ttl_hours,
-            )
-            return True
-        logger.info(
-            "KG-Bioportal cache expired (age: %.1f hours, TTL: %s hours)",
-            cache_age_hours,
-            self.cache_ttl_hours,
-        )
-        return False
+    def _read_cache(self) -> Tuple[Optional[Dict[str, Any]], Optional[datetime]]:
+        """Return the cached manifest and when it was fetched.
 
-    def _load_from_cache(self) -> Optional[Dict[str, Any]]:
+        The fetch time is stored in the file, not taken from its mtime: a fresh
+        git checkout gives the committed cache a new mtime, so an mtime check
+        always found it fresh and the build never refetched. A cache written
+        before the fetch time was recorded is still returned (for the offline
+        fallback) but never counts as fresh.
+        """
+        if not self.cache_file.exists():
+            return None, None
         try:
             data = yaml.safe_load(self.cache_file.read_text(encoding="utf-8"))
         except Exception as exc:
             logger.warning("Failed to load KG-Bioportal cache: %s", exc)
-            return None
-        if isinstance(data, dict) and isinstance(data.get("ontologies"), list):
-            logger.info(
-                "Loaded %s KG-Bioportal transform records from cache", len(data["ontologies"])
+            return None, None
+        if not isinstance(data, dict) or not isinstance(data.get("ontologies"), list):
+            return None, None
+
+        fetched_at = data.get("fetched_at")
+        try:
+            when = (
+                datetime.fromisoformat(str(fetched_at).replace("Z", "+00:00"))
+                if fetched_at
+                else None
             )
-            return data
-        return None
+        except ValueError:
+            when = None
+        if when is not None and when.tzinfo is None:
+            when = when.replace(tzinfo=timezone.utc)
+        totals = data.get("totals")
+        manifest = {
+            "ontologies": data["ontologies"],
+            "totals": totals if isinstance(totals, dict) else {},
+        }
+        return manifest, when
+
+    def _is_cache_valid(self) -> bool:
+        manifest, fetched_at = self._read_cache()
+        if manifest is None:
+            return False
+        if fetched_at is None:
+            logger.info("KG-Bioportal cache has no fetch time; treating it as expired")
+            return False
+        cache_age_hours = (datetime.now(timezone.utc) - fetched_at).total_seconds() / 3600
+        is_valid = cache_age_hours < self.cache_ttl_hours
+        logger.info(
+            "KG-Bioportal cache %s (fetched %s, age: %.1f hours, TTL: %s hours)",
+            "is valid" if is_valid else "expired",
+            fetched_at.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            cache_age_hours,
+            self.cache_ttl_hours,
+        )
+        return is_valid
+
+    def _load_from_cache(self) -> Optional[Dict[str, Any]]:
+        manifest, _ = self._read_cache()
+        if manifest is not None:
+            logger.info(
+                "Loaded %s KG-Bioportal transform records from cache", len(manifest["ontologies"])
+            )
+        return manifest
 
     def _save_to_cache(self, data: Dict[str, Any]) -> None:
+        payload = {
+            "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "source": ONTO_STATS_URL,
+            **data,
+        }
         try:
             self.cache_file.write_text(
-                yaml.safe_dump(data, default_flow_style=False, sort_keys=False),
+                yaml.safe_dump(payload, default_flow_style=False, sort_keys=False),
                 encoding="utf-8",
             )
         except Exception as exc:

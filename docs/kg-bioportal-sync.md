@@ -23,7 +23,7 @@ the graph browser rather than listing the transforms.
 - `util/kg_bioportal_sync_map.yaml` — curated acronym-to-resource decisions
 - `resource/kg-bioportal/kg-bioportal.md` — the KG-Bioportal resource page
 - `reports/kg_bioportal_unmatched.tsv` — worklist written after every run
-- `cache/kg_bioportal_cache.yaml` — cached manifest (24 h TTL by default)
+- `cache/kg_bioportal_cache.yaml` — cached manifest (24 h TTL by default; age is taken from the `fetched_at` time recorded in the file, not the file's date)
 
 ## Usage
 

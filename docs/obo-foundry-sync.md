@@ -89,6 +89,10 @@ page, the recorded value, and the incoming OBO value.
 | edited | same | the local edit is kept |
 | edited | changed | the local edit is kept and the clash is reported |
 
+Contacts are matched to the page's contacts by label or email. A match keeps
+the page's version and only gains an ORCID or a contact detail type (such as a
+GitHub handle) it lacks; an OBO contact with no match is added.
+
 A license is compared as a whole object, URL and label together. Fields missing
 from the page are always filled in. A product that was synced before and has
 since been removed from the page is not re-added. Clashes are logged, counted in
