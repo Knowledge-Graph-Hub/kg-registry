@@ -1,0 +1,1095 @@
+version: 1
+kgs:
+  bio101:
+    fields:
+      name: KB Bio 101
+      description: A knowledge base created from an introductory biology textbook
+      homepage_url: https://www.ai.sri.com/~halo/public/exported-kb/biokb.html
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products: {}
+  biobricks-aopwiki:
+    fields:
+      name: BioBricks AOP-Wiki
+      description: BioBricks AOP-Wiki is an open knowledge graph for Adverse Outcome
+        Pathways from the AOP-Wiki.
+      homepage_url: https://github.com/biobricks-ai/aopwikirdf-kg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      biobricks-aopwiki.sparql:
+        name: BioBricks AOP-Wiki SPARQL
+        description: SPARQL endpoint for BioBricks AOP-Wiki
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/biobricks-aopwiki/sparql
+        original_source:
+        - source: biobricks-aopwiki
+          relation_type: prov:hadPrimarySource
+      biobricks-aopwiki.tpf:
+        name: BioBricks AOP-Wiki TPF
+        description: Triple Pattern Fragments endpoint for BioBricks AOP-Wiki
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/biobricks-aopwiki
+        original_source:
+        - source: biobricks-aopwiki
+          relation_type: prov:hadPrimarySource
+  biobricks-ice:
+    fields:
+      name: BioBricks ICE
+      description: BioBricks ICE (Integrated Chemical Environment) is an open knowledge
+        graph for cheminformatics and chemical safety data from EPA's CompTox database.
+      homepage_url: https://github.com/biobricks-ai/biobricks-okg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      biobricks-ice.sparql:
+        name: BioBricks ICE SPARQL
+        description: SPARQL endpoint for BioBricks ICE
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/biobricks-ice/sparql
+        original_source:
+        - source: biobricks-ice
+          relation_type: prov:hadPrimarySource
+      biobricks-ice.tpf:
+        name: BioBricks ICE TPF
+        description: Triple Pattern Fragments endpoint for BioBricks ICE
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/biobricks-ice
+        original_source:
+        - source: biobricks-ice
+          relation_type: prov:hadPrimarySource
+  biobricks-mesh:
+    fields:
+      name: BioBricks MeSH
+      description: BioBricks MeSH is an open knowledge graph of Medical Subject Headings
+        (MeSH) biomedical vocabulary.
+      homepage_url: https://github.com/biobricks-ai/mesh-kg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      biobricks-mesh.sparql:
+        name: BioBricks MeSH SPARQL
+        description: SPARQL endpoint for BioBricks MeSH
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/biobricks-mesh/sparql
+        original_source:
+        - source: biobricks-mesh
+          relation_type: prov:hadPrimarySource
+      biobricks-mesh.tpf:
+        name: BioBricks MeSH TPF
+        description: Triple Pattern Fragments endpoint for BioBricks MeSH
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/biobricks-mesh
+        original_source:
+        - source: biobricks-mesh
+          relation_type: prov:hadPrimarySource
+  biobricks-pubchem-annotations:
+    fields:
+      name: BioBricks PubChem Annotations
+      description: BioBricks PubChem Annotations is an open knowledge graph of chemical
+        annotations from PubChem.
+      homepage_url: https://github.com/biobricks-ai/pubchem-annotations-kg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      biobricks-pubchem-annotations.sparql:
+        name: BioBricks PubChem Annotations SPARQL
+        description: SPARQL endpoint for BioBricks PubChem Annotations
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/biobricks-pubchem-annotations/sparql
+        original_source:
+        - source: biobricks-pubchem-annotations
+          relation_type: prov:hadPrimarySource
+      biobricks-pubchem-annotations.tpf:
+        name: BioBricks PubChem Annotations TPF
+        description: Triple Pattern Fragments endpoint for BioBricks PubChem Annotations
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/biobricks-pubchem-annotations
+        original_source:
+        - source: biobricks-pubchem-annotations
+          relation_type: prov:hadPrimarySource
+  biobricks-tox21:
+    fields:
+      name: BioBricks Tox21
+      description: BioBricks Tox21 is an open knowledge graph for Tox21 toxicology
+        screening data.
+      homepage_url: https://github.com/biobricks-ai/biobricks-okg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      biobricks-tox21.sparql:
+        name: BioBricks Tox21 SPARQL
+        description: SPARQL endpoint for BioBricks Tox21
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/biobricks-tox21/sparql
+        original_source:
+        - source: biobricks-tox21
+          relation_type: prov:hadPrimarySource
+      biobricks-tox21.tpf:
+        name: BioBricks Tox21 TPF
+        description: Triple Pattern Fragments endpoint for BioBricks Tox21
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/biobricks-tox21
+        original_source:
+        - source: biobricks-tox21
+          relation_type: prov:hadPrimarySource
+  biobricks-toxcast:
+    fields:
+      name: BioBricks ToxCast
+      description: BioBricks ToxCast is an open knowledge graph for EPA ToxCast high-throughput
+        screening data.
+      homepage_url: https://github.com/biobricks-ai/biobricks-okg
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      biobricks-toxcast.sparql:
+        name: BioBricks ToxCast SPARQL
+        description: SPARQL endpoint for BioBricks ToxCast
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/biobricks-toxcast/sparql
+        original_source:
+        - source: biobricks-toxcast
+          relation_type: prov:hadPrimarySource
+      biobricks-toxcast.tpf:
+        name: BioBricks ToxCast TPF
+        description: Triple Pattern Fragments endpoint for BioBricks ToxCast
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/biobricks-toxcast
+        original_source:
+        - source: biobricks-toxcast
+          relation_type: prov:hadPrimarySource
+  biohealth:
+    fields:
+      name: Bio-Health KG
+      description: Bio-Health KG is a dynamically-updated open knowledge network for
+        health, integrating biomedical insights with social determinants of health.
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      biohealth.sparql:
+        name: Bio-Health KG SPARQL
+        description: SPARQL endpoint for Bio-Health KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/biohealth/sparql
+        original_source:
+        - source: biohealth
+          relation_type: prov:hadPrimarySource
+      biohealth.tpf:
+        name: Bio-Health KG TPF
+        description: Triple Pattern Fragments endpoint for Bio-Health KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/biohealth
+        original_source:
+        - source: biohealth
+          relation_type: prov:hadPrimarySource
+  biomarker:
+    fields:
+      name: BiomarkerKB KG
+      description: The BiomarkerKB knowledge graph is a structured network that connects
+        biomarkers to diseases, drugs, biological entities, and evidence from the
+        scientific literature.
+      homepage_url: https://biomarkerkb.org/home/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      biomarker.sparql:
+        name: BiomarkerKB KG SPARQL
+        description: SPARQL endpoint for BiomarkerKB KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/biomarkerkg/sparql
+        original_source:
+        - source: biomarker
+          relation_type: prov:hadPrimarySource
+      biomarker.tpf:
+        name: BiomarkerKB KG TPF
+        description: Triple Pattern Fragments endpoint for BiomarkerKB KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/biomarkerkg
+        original_source:
+        - source: biomarker
+          relation_type: prov:hadPrimarySource
+  climatemodelskg:
+    fields:
+      name: Climate Models KG
+      description: Climate Models KG is a knowledge graph to support evaluation and
+        development of climate models.
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      climatemodelskg.sparql:
+        name: Climate Models KG SPARQL
+        description: SPARQL endpoint for Climate Models KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/climatemodelskg/sparql
+        original_source:
+        - source: climatemodelskg
+          relation_type: prov:hadPrimarySource
+      climatemodelskg.tpf:
+        name: Climate Models KG TPF
+        description: Triple Pattern Fragments endpoint for Climate Models KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/climatemodelskg
+        original_source:
+        - source: climatemodelskg
+          relation_type: prov:hadPrimarySource
+  digcfdekg:
+    fields:
+      name: CFDE REVEAL Knowledge Graph
+      description: The CFDE REVEAL Knowledge Graph is a statistically inferred genomic
+        evidence graph to integrate and disseminate knowledge within the Common Fund
+        Data Ecosystem (CFDE).
+      homepage_url: https://cfdeknowledge.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products: {}
+  dreamkg:
+    fields:
+      name: DREAM-KG
+      description: Develop Dynamic, REsponsive, Adaptive, and Multifaceted Knowledge
+        Graphs to Address Homelessness With Explainable AI
+      homepage_url: https://dreamkg.com/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      dreamkg.sparql:
+        name: DREAM-KG SPARQL
+        description: SPARQL endpoint for DREAM-KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/dreamkg/sparql
+        original_source:
+        - source: dreamkg
+          relation_type: prov:hadPrimarySource
+      dreamkg.tpf:
+        name: DREAM-KG TPF
+        description: Triple Pattern Fragments endpoint for DREAM-KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/dreamkg
+        original_source:
+        - source: dreamkg
+          relation_type: prov:hadPrimarySource
+  evoweb:
+    fields:
+      name: EvoWeb
+      description: EvoWeb - An Open Knowledge Graph of Co-evolving Genes (NIAID)
+      homepage_url: https://data.niaid.nih.gov/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      evoweb.sparql:
+        name: EvoWeb SPARQL
+        description: SPARQL endpoint for EvoWeb
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/evoweb/sparql
+        original_source:
+        - source: evoweb
+          relation_type: prov:hadPrimarySource
+      evoweb.tpf:
+        name: EvoWeb TPF
+        description: Triple Pattern Fragments endpoint for EvoWeb
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/evoweb
+        original_source:
+        - source: evoweb
+          relation_type: prov:hadPrimarySource
+  fiokg:
+    fields:
+      name: SAWGraph FRS KG
+      description: The FRS (Facility Registry Service) KG is the part of the SAWGraph
+        project that stores data about facilities from EPA's Facility Registry service
+        (FRS) together with their NAICS industry classification and the spatial location.
+      homepage_url: https://sawgraph.github.io/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      fiokg.sparql:
+        name: SAWGraph FRS KG SPARQL
+        description: SPARQL endpoint for SAWGraph FRS KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/fiokg/sparql
+        original_source:
+        - source: fiokg
+          relation_type: prov:hadPrimarySource
+      fiokg.tpf:
+        name: SAWGraph FRS KG TPF
+        description: Triple Pattern Fragments endpoint for SAWGraph FRS KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/fiokg
+        original_source:
+        - source: fiokg
+          relation_type: prov:hadPrimarySource
+  gene-expression-atlas-okn:
+    fields:
+      name: Gene Expression Atlas
+      description: Selected studies from the Gene Expression Atlas (https://www.ebi.ac.uk/gxa/home).
+      homepage_url: https://www.ebi.ac.uk/gxa/home
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      gene-expression-atlas-okn.sparql:
+        name: Gene Expression Atlas SPARQL
+        description: SPARQL endpoint for Gene Expression Atlas
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/gene-expression-atlas-okn/sparql
+        original_source:
+        - source: gene-expression-atlas-okn
+          relation_type: prov:hadPrimarySource
+      gene-expression-atlas-okn.tpf:
+        name: Gene Expression Atlas TPF
+        description: Triple Pattern Fragments endpoint for Gene Expression Atlas
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/gene-expression-atlas-okn
+        original_source:
+        - source: gene-expression-atlas-okn
+          relation_type: prov:hadPrimarySource
+  geoconnex:
+    fields:
+      name: GEOCONNEX
+      description: Geoconnex is an open, community-driven knowledge graph linking
+        U.S. hydrologic features to enable seamless water data discovery, access,
+        and collaborative monitoring.
+      homepage_url: https://docs.geoconnex.us/about/intro
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      geoconnex.sparql:
+        name: GEOCONNEX SPARQL
+        description: SPARQL endpoint for GEOCONNEX
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/geoconnex/sparql
+        original_source:
+        - source: geoconnex
+          relation_type: prov:hadPrimarySource
+      geoconnex.tpf:
+        name: GEOCONNEX TPF
+        description: Triple Pattern Fragments endpoint for GEOCONNEX
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/geoconnex
+        original_source:
+        - source: geoconnex
+          relation_type: prov:hadPrimarySource
+  hydrologykg:
+    fields:
+      name: SAWGraph Hydrology KG
+      description: The Hydrology KG is the part of the SAWGraph project that describes
+        streams, waterbodies and wells and their locations.
+      homepage_url: https://sawgraph.github.io/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      hydrologykg.sparql:
+        name: SAWGraph Hydrology KG SPARQL
+        description: SPARQL endpoint for SAWGraph Hydrology KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/hydrologykg/sparql
+        original_source:
+        - source: hydrologykg
+          relation_type: prov:hadPrimarySource
+      hydrologykg.tpf:
+        name: SAWGraph Hydrology KG TPF
+        description: Triple Pattern Fragments endpoint for SAWGraph Hydrology KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/hydrologykg
+        original_source:
+        - source: hydrologykg
+          relation_type: prov:hadPrimarySource
+  identifier-mappings:
+    fields:
+      name: ID Mappings
+      description: Mappings using standard RDF predicates between Wikidata entities
+        and external identifiers represented as RDF IRIs
+      homepage_url: https://www.wikidata.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      identifier-mappings.sparql:
+        name: ID Mappings SPARQL
+        description: SPARQL endpoint for ID Mappings
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/identifier-mappings/sparql
+        original_source:
+        - source: identifier-mappings
+          relation_type: prov:hadPrimarySource
+      identifier-mappings.tpf:
+        name: ID Mappings TPF
+        description: Triple Pattern Fragments endpoint for ID Mappings
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/identifier-mappings
+        original_source:
+        - source: identifier-mappings
+          relation_type: prov:hadPrimarySource
+  maudekg:
+    fields:
+      name: FDA MAUDE Adverse Event Knowledge Graph
+      description: Knowledge graph constructed from FDA MAUDE adverse event reports
+        using standardized FDA product codes.
+      homepage_url: https://github.com/Prabhadeus/Proto-OKN
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      maudekg.sparql:
+        name: FDA MAUDE Adverse Event Knowledge Graph SPARQL
+        description: SPARQL endpoint for FDA MAUDE Adverse Event Knowledge Graph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/maudekg/sparql
+        original_source:
+        - source: maudekg
+          relation_type: prov:hadPrimarySource
+      maudekg.tpf:
+        name: FDA MAUDE Adverse Event Knowledge Graph TPF
+        description: Triple Pattern Fragments endpoint for FDA MAUDE Adverse Event
+          Knowledge Graph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/maudekg
+        original_source:
+        - source: maudekg
+          relation_type: prov:hadPrimarySource
+  nasa-gesdisc-kg:
+    fields:
+      name: NASA-GESDISC-KG
+      description: The NASA Knowledge Graph Dataset is an expansive graph-based dataset
+        designed to integrate and interconnect information about satellite datasets,
+        scientific publications, instruments, platforms, projects, data centers, and
+        science keywords. This knowledge graph is particularly focused on datasets
+        managed by NASA's Distributed Active Archive Centers (DAACs), which are NASA's
+        data repositories responsible for archiving and distributing scientific data.
+        In addition to NASA DAACs, the graph includes datasets from 184 data providers
+        worldwide, including various government agencies and academic institutions.
+      homepage_url: https://disc.gsfc.nasa.gov
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      nasa-gesdisc-kg.sparql:
+        name: NASA-GESDISC-KG SPARQL
+        description: SPARQL endpoint for NASA-GESDISC-KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/nasa-gesdisc-kg/sparql
+        original_source:
+        - source: nasa-gesdisc-kg
+          relation_type: prov:hadPrimarySource
+      nasa-gesdisc-kg.tpf:
+        name: NASA-GESDISC-KG TPF
+        description: Triple Pattern Fragments endpoint for NASA-GESDISC-KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/nasa-gesdisc-kg
+        original_source:
+        - source: nasa-gesdisc-kg
+          relation_type: prov:hadPrimarySource
+  ncipidkg:
+    fields:
+      name: NCI-PID 2.0 KG
+      description: The NCI-PID 2.0 Knowledge Graph converts NCI Pathway Interaction
+        Database version 2.0 networks into RDF, capturing protein interactions, signaling
+        pathways, and post-translational modifications enriched with INDRA evidence
+        metadata.
+      homepage_url: https://www.ndexbio.org/index.html#/networkset/7bc65b82-2a2f-11ed-ac45-0ac135e8bacf
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      ncipidkg.sparql:
+        name: NCI-PID 2.0 KG SPARQL
+        description: SPARQL endpoint for NCI-PID 2.0 KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ncipidkg/sparql
+        original_source:
+        - source: ncipidkg
+          relation_type: prov:hadPrimarySource
+      ncipidkg.tpf:
+        name: NCI-PID 2.0 KG TPF
+        description: Triple Pattern Fragments endpoint for NCI-PID 2.0 KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/ncipidkg
+        original_source:
+        - source: ncipidkg
+          relation_type: prov:hadPrimarySource
+  nde:
+    fields:
+      name: NIAID Data Ecosystem KG
+      description: The nde (NIAID Data Ecosystem) KG contains infectious and immune-mediated
+        disease datasets. These include datasets from NIAID-funded repositories as
+        well as globally-relevant infectious and immune-mediated disease (IID) repositories
+        from NIH and beyond. The datasets include -omics data, clinical data, epidemiological
+        data, pathogen-host interaction data, flow cytometry, and imaging.
+      homepage_url: https://data.niaid.nih.gov/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      nde.sparql:
+        name: NIAID Data Ecosystem KG SPARQL
+        description: SPARQL endpoint for NIAID Data Ecosystem KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/nde/sparql
+        original_source:
+        - source: nde
+          relation_type: prov:hadPrimarySource
+      nde.tpf:
+        name: NIAID Data Ecosystem KG TPF
+        description: Triple Pattern Fragments endpoint for NIAID Data Ecosystem KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/nde
+        original_source:
+        - source: nde
+          relation_type: prov:hadPrimarySource
+  nikg:
+    fields:
+      name: Neighborhood Information KG
+      description: Neighborhood Information KG (NIKG) is a knowledge graph warehouse
+        for neighborhood information.
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      nikg.sparql:
+        name: Neighborhood Information KG SPARQL
+        description: SPARQL endpoint for Neighborhood Information KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/nikg/sparql
+        original_source:
+        - source: nikg
+          relation_type: prov:hadPrimarySource
+      nikg.tpf:
+        name: Neighborhood Information KG TPF
+        description: Triple Pattern Fragments endpoint for Neighborhood Information
+          KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/nikg
+        original_source:
+        - source: nikg
+          relation_type: prov:hadPrimarySource
+  oard-kg:
+    fields:
+      name: Open Annotations for Rare Diseases (OARD) Knowledge Graph
+      description: Clinical associations between rare diseases and phenotypes derived
+        from electronic health records
+      homepage_url: https://github.com/WengLab-InformaticsResearch/oard-react
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      oard-kg.sparql:
+        name: Open Annotations for Rare Diseases (OARD) Knowledge Graph SPARQL
+        description: SPARQL endpoint for Open Annotations for Rare Diseases (OARD)
+          Knowledge Graph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/oard-kg/sparql
+        original_source:
+        - source: oard-kg
+          relation_type: prov:hadPrimarySource
+      oard-kg.tpf:
+        name: Open Annotations for Rare Diseases (OARD) Knowledge Graph TPF
+        description: Triple Pattern Fragments endpoint for Open Annotations for Rare
+          Diseases (OARD) Knowledge Graph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/oard-kg
+        original_source:
+        - source: oard-kg
+          relation_type: prov:hadPrimarySource
+  okn-void:
+    fields:
+      name: OKN VoID graph descriptions
+      description: Collected VoID (Vocabulary of Interlinked Datasets) metadata for
+        all OKN graphs
+      homepage_url: https://registry.okn.us/registry/kgs/okn-void/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      okn-void.sparql:
+        name: OKN VoID graph descriptions SPARQL
+        description: SPARQL endpoint for OKN VoID graph descriptions
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/okn-void/sparql
+        original_source:
+        - source: okn-void
+          relation_type: prov:hadPrimarySource
+      okn-void.tpf:
+        name: OKN VoID graph descriptions TPF
+        description: Triple Pattern Fragments endpoint for OKN VoID graph descriptions
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/okn-void
+        original_source:
+        - source: okn-void
+          relation_type: prov:hadPrimarySource
+  pankgraph:
+    fields:
+      name: PanKgraph
+      description: PanKgraph — PanKbase Knowledge Graph (NIDDK)
+      homepage_url: https://pankbase.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      pankgraph.sparql:
+        name: PanKgraph SPARQL
+        description: SPARQL endpoint for PanKgraph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/pankgraph/sparql
+        original_source:
+        - source: pankgraph
+          relation_type: prov:hadPrimarySource
+      pankgraph.tpf:
+        name: PanKgraph TPF
+        description: Triple Pattern Fragments endpoint for PanKgraph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/pankgraph
+        original_source:
+        - source: pankgraph
+          relation_type: prov:hadPrimarySource
+  phaseskg:
+    fields:
+      name: PHASES KG
+      description: Knowledge graph Promoting Healthy Aging through Semantic Enrichment
+      homepage_url: https://healthyphases.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      phaseskg.sparql:
+        name: PHASES KG SPARQL
+        description: SPARQL endpoint for PHASES KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/phaseskg/sparql
+        original_source:
+        - source: phaseskg
+          relation_type: prov:hadPrimarySource
+      phaseskg.tpf:
+        name: PHASES KG TPF
+        description: Triple Pattern Fragments endpoint for PHASES KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/phaseskg
+        original_source:
+        - source: phaseskg
+          relation_type: prov:hadPrimarySource
+  prokn:
+    fields:
+      name: Protein Knowledge Network
+      description: The Protein Knowledge Network (ProKN) integrates protein-centric
+        data with the genomic-centric datasets of the Common Fund Data Ecosystem (CFDE),
+        spanning heterogeneous biological data types across multiple domains to foster
+        CFDE re-use and collaboration through enhanced connectivity and data integration,
+        enabling new capabilities for functional genomics and systems-level understanding
+        of disease mechanisms.
+      homepage_url: https://research.bioinformatics.udel.edu/ProKN/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      prokn.sparql:
+        name: Protein Knowledge Network SPARQL
+        description: SPARQL endpoint for Protein Knowledge Network
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/prokn/sparql
+        original_source:
+        - source: prokn
+          relation_type: prov:hadPrimarySource
+      prokn.tpf:
+        name: Protein Knowledge Network TPF
+        description: Triple Pattern Fragments endpoint for Protein Knowledge Network
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/prokn
+        original_source:
+        - source: prokn
+          relation_type: prov:hadPrimarySource
+  rdkg:
+    fields:
+      name: Rare Disease Knowledge Graph
+      description: RDKG is an open knowledge graph for rare diseases that integrates
+        standardized disease identifiers and cross-references to support discovery
+        and evidence synthesis.
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products: {}
+  ruralkg:
+    fields:
+      name: Rural Resilience KG
+      description: Rural Resilience KG is a cross-domain knowledge graph to integrate
+        health and justice for rural resilience.
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      ruralkg.sparql:
+        name: Rural Resilience KG SPARQL
+        description: SPARQL endpoint for Rural Resilience KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ruralkg/sparql
+        original_source:
+        - source: ruralkg
+          relation_type: prov:hadPrimarySource
+      ruralkg.tpf:
+        name: Rural Resilience KG TPF
+        description: Triple Pattern Fragments endpoint for Rural Resilience KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/ruralkg
+        original_source:
+        - source: ruralkg
+          relation_type: prov:hadPrimarySource
+  sawgraph:
+    fields:
+      name: SAWGraph PFAS KG
+      description: The Safe Agricultural Products and Water Graph (SAWGraph) PFAS
+        KG stores data on PFAS observations and releases, describing the samples,
+        the geospatial features they were taken from, the sampled environmental media,
+        the specific chemical substances and the measurement values observed.
+      homepage_url: https://sawgraph.github.io/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      sawgraph.sparql:
+        name: SAWGraph PFAS KG SPARQL
+        description: SPARQL endpoint for SAWGraph PFAS KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/sawgraph/sparql
+        original_source:
+        - source: sawgraph
+          relation_type: prov:hadPrimarySource
+      sawgraph.tpf:
+        name: SAWGraph PFAS KG TPF
+        description: Triple Pattern Fragments endpoint for SAWGraph PFAS KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/sawgraph
+        original_source:
+        - source: sawgraph
+          relation_type: prov:hadPrimarySource
+  scales:
+    fields:
+      name: SCALES
+      description: SCALES is an integrated justice platform to connect criminal justice
+        data across data silos.
+      homepage_url: https://scales-okn.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      scales.sparql:
+        name: SCALES SPARQL
+        description: SPARQL endpoint for SCALES
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/scales/sparql
+        original_source:
+        - source: scales
+          relation_type: prov:hadPrimarySource
+      scales.tpf:
+        name: SCALES TPF
+        description: Triple Pattern Fragments endpoint for SCALES
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/scales
+        original_source:
+        - source: scales
+          relation_type: prov:hadPrimarySource
+  securechainkg:
+    fields:
+      name: SecureChain KG
+      description: SecureChain is a knowledge graph for resilient, trustworthy, and
+        secure software supply chains.
+      homepage_url: https://purdue-hcss.github.io/nsf-software-supply-chain_security/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      securechainkg.sparql:
+        name: SecureChain KG SPARQL
+        description: SPARQL endpoint for SecureChain KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/securechainkg/sparql
+        original_source:
+        - source: securechainkg
+          relation_type: prov:hadPrimarySource
+      securechainkg.tpf:
+        name: SecureChain KG TPF
+        description: Triple Pattern Fragments endpoint for SecureChain KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/securechainkg
+        original_source:
+        - source: securechainkg
+          relation_type: prov:hadPrimarySource
+  semopenalex:
+    fields:
+      name: SemOpenAlex
+      description: Comprehensive information on scientific publications and related
+        entities.
+      homepage_url: https://semopenalex.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      semopenalex.sparql:
+        name: SemOpenAlex SPARQL
+        description: SPARQL endpoint for SemOpenAlex
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/semopenalex/sparql
+        original_source:
+        - source: semopenalex
+          relation_type: prov:hadPrimarySource
+      semopenalex.tpf:
+        name: SemOpenAlex TPF
+        description: Triple Pattern Fragments endpoint for SemOpenAlex
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/semopenalex
+        original_source:
+        - source: semopenalex
+          relation_type: prov:hadPrimarySource
+  sockg:
+    fields:
+      name: SOC-KG
+      description: The Soil Organic Carbon Knowledge Graph (SOCKG) enhances robust
+        soil carbon modeling, which is crucial for voluntary carbon markets.
+      homepage_url: https://idir.sockg.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      sockg.sparql:
+        name: SOC-KG SPARQL
+        description: SPARQL endpoint for SOC-KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/sockg/sparql
+        original_source:
+        - source: sockg
+          relation_type: prov:hadPrimarySource
+      sockg.tpf:
+        name: SOC-KG TPF
+        description: Triple Pattern Fragments endpoint for SOC-KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/sockg
+        original_source:
+        - source: sockg
+          relation_type: prov:hadPrimarySource
+  spatialkg:
+    fields:
+      name: SAWGraph Spatial KG
+      description: The SAWGraph Spatial KG is part of the Safe Agricultural Products
+        and Water Graph (SAWGraph) project. It contains all the Level 13 grid cells
+        from the S2 grid as well as administrative regions of levels 1 to 3 (states,
+        counties, and county subdivisions) and the spatial relationships between them
+        for the 48 contiguous states in the U.S.
+      homepage_url: https://sawgraph.github.io/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      spatialkg.sparql:
+        name: SAWGraph Spatial KG SPARQL
+        description: SPARQL endpoint for SAWGraph Spatial KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/spatialkg/sparql
+        original_source:
+        - source: spatialkg
+          relation_type: prov:hadPrimarySource
+      spatialkg.tpf:
+        name: SAWGraph Spatial KG TPF
+        description: Triple Pattern Fragments endpoint for SAWGraph Spatial KG
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/spatialkg
+        original_source:
+        - source: spatialkg
+          relation_type: prov:hadPrimarySource
+  spoke-genelab:
+    fields:
+      name: SPOKE GeneLab
+      description: The spoke-genelab KG complements the spokeokn (SPOKE Open Knowledge
+        Network) KG and is designed to integrate omics data from NASA’s Open Science
+        Data Repository (OSDR/GeneLab), which hosts results from spaceflight experiments.
+      homepage_url: https://github.com/BaranziniLab/spoke_genelab
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      spoke-genelab.sparql:
+        name: SPOKE GeneLab SPARQL
+        description: SPARQL endpoint for SPOKE GeneLab
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/spoke-genelab/sparql
+        original_source:
+        - source: spoke-genelab
+          relation_type: prov:hadPrimarySource
+      spoke-genelab.tpf:
+        name: SPOKE GeneLab TPF
+        description: Triple Pattern Fragments endpoint for SPOKE GeneLab
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/spoke-genelab
+        original_source:
+        - source: spoke-genelab
+          relation_type: prov:hadPrimarySource
+  spoke-okn:
+    fields:
+      name: SPOKE-OKN
+      description: The spoke-okn (SPOKE Open Knowledge Network) KG is a comprehensive
+        biomedical and environmental health knowledge graph that integrates diverse
+        data across genomics, environmental science, and public health.
+      homepage_url: https://spoke.ucsf.edu
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      spoke-okn.sparql:
+        name: SPOKE-OKN SPARQL
+        description: SPARQL endpoint for SPOKE-OKN
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/spoke-okn/sparql
+        original_source:
+        - source: spoke-okn
+          relation_type: prov:hadPrimarySource
+      spoke-okn.tpf:
+        name: SPOKE-OKN TPF
+        description: Triple Pattern Fragments endpoint for SPOKE-OKN
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/spoke-okn
+        original_source:
+        - source: spoke-okn
+          relation_type: prov:hadPrimarySource
+  sudokn:
+    fields:
+      name: SUDOKN
+      description: Supply and Demand Open Knowledge Network is an interconnected network
+        of publicly available manufacturing capability data focused on Small and Medium-Sized
+        Manufacturers.
+      homepage_url: https://projects.engineering.asu.edu/sudokn/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      sudokn.sparql:
+        name: SUDOKN SPARQL
+        description: SPARQL endpoint for SUDOKN
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/sudokn/sparql
+        original_source:
+        - source: sudokn
+          relation_type: prov:hadPrimarySource
+      sudokn.tpf:
+        name: SUDOKN TPF
+        description: Triple Pattern Fragments endpoint for SUDOKN
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/sudokn
+        original_source:
+        - source: sudokn
+          relation_type: prov:hadPrimarySource
+  ubergraph:
+    fields:
+      name: Ubergraph
+      description: Integrated suite of OBO ontologies with precomputed inferred relationships
+      homepage_url: https://github.com/INCATools/ubergraph/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      ubergraph.sparql:
+        name: Ubergraph SPARQL
+        description: SPARQL endpoint for Ubergraph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ubergraph/sparql
+        original_source:
+        - source: ubergraph
+          relation_type: prov:hadPrimarySource
+      ubergraph.tpf:
+        name: Ubergraph TPF
+        description: Triple Pattern Fragments endpoint for Ubergraph
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/ubergraph
+        original_source:
+        - source: ubergraph
+          relation_type: prov:hadPrimarySource
+  uf-okn:
+    fields:
+      name: UF-OKN
+      description: The Urban Flooding Open Knowledge Network (UF-OKN) is an informational
+        infrastructure built using knowledge graphs aiming to extract structured content
+        from the information scattered across open-source geospatial datasets and
+        hydrologic models.
+      homepage_url: https://ufokn.com
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      uf-okn.sparql:
+        name: UF-OKN SPARQL
+        description: SPARQL endpoint for UF-OKN
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ufokn/sparql
+        original_source:
+        - source: uf-okn
+          relation_type: prov:hadPrimarySource
+      uf-okn.tpf:
+        name: UF-OKN TPF
+        description: Triple Pattern Fragments endpoint for UF-OKN
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/ufokn
+        original_source:
+        - source: uf-okn
+          relation_type: prov:hadPrimarySource
+  wikidata:
+    fields:
+      name: Wikidata
+      description: Wikidata is a free and open knowledge base that can be read and
+        edited by both humans and machines
+      homepage_url: https://www.wikidata.org/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      wikidata.sparql:
+        name: Wikidata SPARQL
+        description: SPARQL endpoint for Wikidata
+        category: ProgrammingInterface
+        product_url: https://frink.apps.renci.org/wikidata/sparql
+        original_source:
+        - source: wikidata
+          relation_type: prov:hadPrimarySource
+      wikidata.tpf:
+        name: Wikidata TPF
+        description: Triple Pattern Fragments endpoint for Wikidata
+        category: ProgrammingInterface
+        product_url: https://frink.apps.renci.org/ldf/wikidata
+        original_source:
+        - source: wikidata
+          relation_type: prov:hadPrimarySource
+  wildlifekn:
+    fields:
+      name: Wildlife-KN
+      description: This project seeks to create a comprehensive, integrative knowledge
+        network for the management of wildlife in the context of climate change
+      homepage_url: https://sites.nd.edu/kn-wildlife/
+      activity_status: active
+      category: KnowledgeGraph
+      layout: resource_detail
+    products:
+      wildlifekn.sparql:
+        name: Wildlife-KN SPARQL
+        description: SPARQL endpoint for Wildlife-KN
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/wildlifekn/sparql
+        original_source:
+        - source: wildlifekn
+          relation_type: prov:hadPrimarySource
+      wildlifekn.tpf:
+        name: Wildlife-KN TPF
+        description: Triple Pattern Fragments endpoint for Wildlife-KN
+        category: ProgrammingInterface
+        product_url: https://apps.okn.us/ldf/wildlifekn
+        original_source:
+        - source: wildlifekn
+          relation_type: prov:hadPrimarySource

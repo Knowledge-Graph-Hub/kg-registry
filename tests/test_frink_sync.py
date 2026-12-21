@@ -49,10 +49,13 @@ def test_merge_preserves_existing_graph_products_and_adds_frink_endpoints(
     frink_syncer,
     frink_existing_resource_example,
     frink_synced_resource_example,
+    frink_baseline_example,
 ):
+    """FRINK changed its values since the last sync, so they replace the page's."""
     merged = frink_syncer.merge_resource_metadata(
         frink_existing_resource_example,
         frink_synced_resource_example,
+        baseline=frink_baseline_example,
     )
 
     assert merged["name"] == "Protein Knowledge Network"
@@ -60,6 +63,7 @@ def test_merge_preserves_existing_graph_products_and_adds_frink_endpoints(
     assert merged["homepage_url"] == "https://example.org/prokn"
     assert merged["domains"] == ["proteomics"]
     assert len(merged["contacts"]) == 2
+    assert frink_syncer.conflicts == []
 
     merged_products = {product["id"]: product for product in merged["products"]}
     assert set(merged_products) == {"prokn.graph", "prokn.sparql", "prokn.tpf"}
@@ -68,10 +72,209 @@ def test_merge_preserves_existing_graph_products_and_adds_frink_endpoints(
         merged_products["prokn.sparql"]["product_url"]
         == "https://frink.apps.renci.org/prokn/sparql"
     )
+    # A curated source on a synced product is kept.
     assert merged_products["prokn.sparql"]["original_source"] == [
-        {"source": "prokn", "relation_type": "prov:hadPrimarySource"}
+        {"source": "prokn", "relation_type": "prov:hadPrimarySource"},
+        {"source": "legacy", "relation_type": "prov:hadPrimarySource"},
     ]
     assert merged_products["prokn.tpf"]["product_url"] == "https://frink.apps.renci.org/ldf/prokn"
+
+
+def test_merge_keeps_local_edit_when_frink_unchanged(
+    frink_syncer, frink_existing_resource_example, frink_synced_resource_example
+):
+    """A local correction survives when FRINK still has the value it had last time."""
+    existing = copy.deepcopy(frink_existing_resource_example)
+    existing["homepage_url"] = "https://corrected.example.org"
+    baseline = frink_syncer.snapshot(frink_synced_resource_example)
+
+    merged = frink_syncer.merge_resource_metadata(
+        existing, frink_synced_resource_example, baseline=baseline
+    )
+
+    assert merged["homepage_url"] == "https://corrected.example.org"
+    assert merged["name"] == "Old ProKN"
+    assert frink_syncer.conflicts == []
+
+
+def test_merge_without_baseline_keeps_local_and_reports(
+    frink_syncer, frink_existing_resource_example, frink_synced_resource_example
+):
+    """With no sync record, a differing local value is kept and reported."""
+    merged = frink_syncer.merge_resource_metadata(
+        frink_existing_resource_example, frink_synced_resource_example
+    )
+
+    assert merged["name"] == "Old ProKN"
+    assert merged["homepage_url"] == "https://old.example.org"
+    merged_products = {product["id"]: product for product in merged["products"]}
+    assert merged_products["prokn.sparql"]["product_url"] == "https://old.example.org/sparql"
+    reported = {conflict["field"] for conflict in frink_syncer.conflicts}
+    assert {"name", "description", "homepage_url", "products[prokn.sparql].product_url"} <= (
+        reported
+    )
+    assert all(conflict["last_synced"] is None for conflict in frink_syncer.conflicts)
+
+
+def test_merge_changed_on_both_sides_keeps_local_and_reports(
+    frink_syncer,
+    frink_existing_resource_example,
+    frink_synced_resource_example,
+    frink_baseline_example,
+):
+    existing = copy.deepcopy(frink_existing_resource_example)
+    existing["description"] = "Curated description."
+
+    merged = frink_syncer.merge_resource_metadata(
+        existing, frink_synced_resource_example, baseline=frink_baseline_example
+    )
+
+    assert merged["description"] == "Curated description."
+    assert merged["name"] == "Protein Knowledge Network"
+    assert frink_syncer.conflicts == [
+        {
+            "resource": "prokn",
+            "field": "description",
+            "local": "Curated description.",
+            "last_synced": "Old description.",
+            "incoming": "Protein-centric graph.",
+        }
+    ]
+
+
+def test_merge_does_not_readd_product_removed_locally(
+    frink_syncer,
+    frink_existing_resource_example,
+    frink_synced_resource_example,
+    frink_baseline_example,
+):
+    baseline = copy.deepcopy(frink_baseline_example)
+    baseline["products"]["prokn.tpf"] = {"product_url": "https://frink.apps.renci.org/ldf/prokn"}
+
+    merged = frink_syncer.merge_resource_metadata(
+        frink_existing_resource_example, frink_synced_resource_example, baseline=baseline
+    )
+
+    assert {product["id"] for product in merged["products"]} == {"prokn.graph", "prokn.sparql"}
+
+
+def test_merge_contacts_keeps_corrected_details_without_duplicates(frink_syncer):
+    """A page contact matching FRINK's by name keeps its corrected GitHub handle."""
+    existing = [
+        {
+            "category": "Individual",
+            "label": "Jinlian Wang",
+            "contact_details": [
+                {"contact_type": "email", "value": "jinlian.wang@uth.tmc.edu"},
+                {"contact_type": "github", "value": "wangjl99"},
+            ],
+        }
+    ]
+    synced = frink_syncer._transform_contacts(
+        {"label": "Jinlian Wang", "email": "jinlian.wang@uth.tmc.edu", "github": "wnagjl99"}
+    )
+
+    assert frink_syncer.merge_contacts(existing, synced) == existing
+
+
+def test_transform_reads_contacts_list(frink_syncer, frink_entry_example):
+    entry = copy.deepcopy(frink_entry_example)
+    entry.pop("contact")
+    entry["contacts"] = [
+        {"label": "A Person", "email": "a@example.org"},
+        {"label": "B Person", "github": "bperson"},
+    ]
+
+    resource = frink_syncer.transform_frink_to_kg_registry(entry)
+
+    assert [contact["label"] for contact in resource["contacts"]] == ["A Person", "B Person"]
+
+
+def _write_page(registry_root, resource_id, metadata, body="Body text.\n"):
+    import yaml
+
+    page_dir = registry_root / resource_id
+    page_dir.mkdir(parents=True)
+    page = page_dir / f"{resource_id}.md"
+    page.write_text(f"---\n{yaml.safe_dump(metadata, sort_keys=False)}---\n{body}")
+    return page
+
+
+def test_default_homepage_only_when_page_has_none(tmp_path, frink_entry_example):
+    import frontmatter
+
+    from util.sync_frink import FRINKSync
+
+    registry_root = tmp_path / "resource"
+    registry_root.mkdir()
+    entry = copy.deepcopy(frink_entry_example)
+    entry.pop("homepage")
+    syncer = FRINKSync(registry_root=str(registry_root), state_path=str(tmp_path / "state.yml"))
+
+    assert syncer.transform_frink_to_kg_registry(entry).get("homepage_url") is None
+
+    # A new page gets the OKN registry page.
+    syncer.sync_kg(entry)
+    page = frontmatter.load(registry_root / "prokn" / "prokn.md")
+    assert page["homepage_url"] == "https://registry.okn.us/registry/kgs/prokn/"
+
+    # A curated homepage is kept.
+    other = copy.deepcopy(entry)
+    other["shortname"] = "otherkg"
+    other["frink-options"] = {"documentation-path": "otherkg"}
+    _write_page(
+        registry_root,
+        "otherkg",
+        {
+            "id": "otherkg",
+            "name": "Protein Knowledge Network",
+            "homepage_url": "https://curated.example.org/",
+        },
+    )
+    syncer.sync_kg(other)
+    page = frontmatter.load(registry_root / "otherkg" / "otherkg.md")
+    assert page["homepage_url"] == "https://curated.example.org/"
+    assert syncer.conflicts == []
+
+
+def test_seeded_state_then_sync_keeps_local_edits(tmp_path, frink_entry_example):
+    import frontmatter
+
+    from util.sync_frink import FRINKSync
+
+    registry_root = tmp_path / "resource"
+    registry_root.mkdir()
+    state_path = tmp_path / "state.yml"
+    syncer = FRINKSync(registry_root=str(registry_root), state_path=str(state_path))
+
+    syncer.sync_kg(frink_entry_example)
+    syncer.save_state()
+    assert state_path.exists()
+    page_file = registry_root / "prokn" / "prokn.md"
+
+    # A curator corrects the homepage; FRINK has not changed.
+    text = page_file.read_text().replace(
+        "https://example.org/prokn", "https://corrected.example.org/prokn"
+    )
+    page_file.write_text(text)
+
+    syncer = FRINKSync(registry_root=str(registry_root), state_path=str(state_path))
+    assert syncer.sync_kg(frink_entry_example) == "skipped"
+    assert frontmatter.load(page_file)["homepage_url"] == "https://corrected.example.org/prokn"
+    assert syncer.conflicts == []
+
+
+def test_dry_run_writes_no_state(tmp_path, frink_entry_example):
+    from util.sync_frink import FRINKSync
+
+    registry_root = tmp_path / "resource"
+    registry_root.mkdir()
+    syncer = FRINKSync(registry_root=str(registry_root), state_path=str(tmp_path / "state.yml"))
+
+    syncer.sync_kg(frink_entry_example, dry_run=True)
+
+    assert syncer.state["kgs"] == {}
+    assert not (registry_root / "prokn").exists()
 
 
 def test_merge_backfills_missing_domains_from_frink_sync(
@@ -112,7 +315,7 @@ def test_aliased_shortname_transforms_to_canonical_id(frink_syncer):
 
 
 def test_merge_preserve_identity_keeps_canonical_fields(
-    frink_syncer, frink_existing_resource_example
+    frink_syncer, frink_existing_resource_example, frink_baseline_example
 ):
     """When a FRINK entry is aliased onto a curated resource, its identity fields
     (name/description/homepage) must not be overwritten, but products still merge."""
@@ -135,7 +338,10 @@ def test_merge_preserve_identity_keeps_canonical_fields(
     }
 
     merged = frink_syncer.merge_resource_metadata(
-        frink_existing_resource_example, synced, preserve_identity=True
+        frink_existing_resource_example,
+        synced,
+        preserve_identity=True,
+        baseline=frink_baseline_example,
     )
 
     # Canonical identity preserved.
@@ -150,10 +356,10 @@ def test_merge_preserve_identity_keeps_canonical_fields(
     )
 
 
-def test_merge_without_preserve_identity_still_overwrites(
-    frink_syncer, frink_existing_resource_example
+def test_merge_without_preserve_identity_takes_frink_changes(
+    frink_syncer, frink_existing_resource_example, frink_baseline_example
 ):
-    """Non-aliased entries keep the original overwrite behavior."""
+    """Non-aliased entries take FRINK's values when FRINK changed them."""
     synced = {
         "id": "prokn",
         "name": "New Name",
@@ -161,7 +367,10 @@ def test_merge_without_preserve_identity_still_overwrites(
         "homepage_url": "https://new.example.org",
     }
     merged = frink_syncer.merge_resource_metadata(
-        frink_existing_resource_example, synced, preserve_identity=False
+        frink_existing_resource_example,
+        synced,
+        preserve_identity=False,
+        baseline=frink_baseline_example,
     )
     assert merged["name"] == "New Name"
     assert merged["description"] == "New description."

@@ -50,10 +50,34 @@ SHORTNAME_ALIASES = {
 }
 
 
-class FRINKSync:
-    """Synchronize FRINK OKN registry entries with KG-Registry."""
+# Graph pages on the OKN registry. Used as the homepage only when neither FRINK
+# nor the page gives one (the old frink.renci.org pages now redirect to the
+# registry's front page).
+OKN_REGISTRY_KG_PAGE = "https://registry.okn.us/registry/kgs/{path}/"
 
-    def __init__(self, registry_root: Optional[str] = None, cache_ttl_hours: int = 24):
+
+class FRINKSync:
+    """Synchronize FRINK OKN registry entries with KG-Registry.
+
+    Synced fields use a three-way merge against the values FRINK gave at the
+    last sync (``cache/frink_sync_state.yml``): a field takes the FRINK value
+    only when FRINK changed it since then, so local corrections survive. A
+    field changed on both sides keeps the local value and is reported in
+    ``self.conflicts``.
+    """
+
+    # Page fields that FRINK supplies.
+    SYNCED_FIELDS = ("name", "description", "homepage_url", "activity_status", "category", "layout")
+    # The same rule applied to each synced product (the SPARQL and TPF endpoints).
+    SYNCED_PRODUCT_FIELDS = ("name", "description", "category", "product_url")
+    STATE_VERSION = 1
+
+    def __init__(
+        self,
+        registry_root: Optional[str] = None,
+        cache_ttl_hours: int = 24,
+        state_path: Optional[str] = None,
+    ):
         script_dir = Path(__file__).resolve().parent
         self.registry_root = (
             Path(registry_root)
@@ -69,6 +93,167 @@ class FRINKSync:
         self.cache_file = self.cache_dir / "frink_registry_cache.yaml"
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self.existing_resources = self._load_existing_resources()
+
+        # What FRINK said for each graph at the last sync. Comparing it with
+        # the incoming record tells us which side changed a field.
+        self.state_path = (
+            Path(state_path)
+            if state_path is not None
+            else script_dir.parent / "cache" / "frink_sync_state.yml"
+        )
+        self.state = self._load_state()
+        self.conflicts: List[Dict[str, Any]] = []
+
+    def _load_state(self) -> Dict[str, Any]:
+        """Load the last-synced FRINK values, or an empty state."""
+        if not self.state_path.exists():
+            return {"version": self.STATE_VERSION, "kgs": {}}
+        try:
+            data = yaml.safe_load(self.state_path.read_text(encoding="utf-8")) or {}
+        except Exception as exc:
+            logger.warning("Failed to load sync state from %s: %s", self.state_path, exc)
+            data = {}
+        data.setdefault("version", self.STATE_VERSION)
+        data["kgs"] = data.get("kgs") or {}
+        return data
+
+    def save_state(self) -> None:
+        """Write the last-synced FRINK values."""
+        self.state_path.parent.mkdir(parents=True, exist_ok=True)
+        kgs = {key: self.state["kgs"][key] for key in sorted(self.state["kgs"])}
+        self.state_path.write_text(
+            yaml.safe_dump(
+                {"version": self.STATE_VERSION, "kgs": kgs},
+                default_flow_style=False,
+                sort_keys=False,
+                allow_unicode=True,
+            ),
+            encoding="utf-8",
+        )
+
+    def snapshot(self, synced_metadata: Dict[str, Any]) -> Dict[str, Any]:
+        """Record what FRINK said for one graph."""
+        fields = {
+            field: copy.deepcopy(synced_metadata[field])
+            for field in self.SYNCED_FIELDS
+            if synced_metadata.get(field) is not None
+        }
+        products: Dict[str, Any] = {}
+        for product in synced_metadata.get("products") or []:
+            product_id = product.get("id") if isinstance(product, dict) else None
+            if not isinstance(product_id, str):
+                continue
+            entry = {
+                field: copy.deepcopy(product[field])
+                for field in self.SYNCED_PRODUCT_FIELDS
+                if product.get(field) is not None
+            }
+            if product.get("original_source"):
+                entry["original_source"] = copy.deepcopy(product["original_source"])
+            products[product_id] = entry
+        return {"fields": fields, "products": products}
+
+    def seed_state(self, entries: List[Dict[str, Any]]) -> int:
+        """Record current FRINK values as the baseline without touching any page."""
+        seeded = 0
+        for entry in entries:
+            try:
+                synced = self.transform_frink_to_kg_registry(entry)
+            except ValueError as exc:
+                logger.warning("Skipping FRINK entry while seeding: %s", exc)
+                continue
+            self.state["kgs"][synced["id"]] = self.snapshot(synced)
+            seeded += 1
+        return seeded
+
+    def _record_conflict(
+        self, resource_id: str, field: str, local: Any, base: Any, incoming: Any
+    ) -> None:
+        self.conflicts.append(
+            {
+                "resource": resource_id,
+                "field": field,
+                "local": local,
+                "last_synced": base,
+                "incoming": incoming,
+            }
+        )
+        if base is None:
+            logger.warning(
+                "Kept local %s for %s: no sync record to compare, and FRINK has %r (local %r)",
+                field,
+                resource_id,
+                incoming,
+                local,
+            )
+        else:
+            logger.warning(
+                "Kept local %s for %s: FRINK changed it to %r, but it was edited locally (%r)",
+                field,
+                resource_id,
+                incoming,
+                local,
+            )
+
+    def _three_way(
+        self,
+        resource_id: str,
+        field: str,
+        local: Any,
+        incoming: Any,
+        baseline: Optional[Dict[str, Any]],
+        label: Optional[str] = None,
+    ) -> Any:
+        """Pick a field value, keeping local edits unless FRINK changed the field.
+
+        ``baseline`` is the dict of last-synced values for this graph or
+        product, or None when there is no record yet.
+        """
+        label = label or field
+        if incoming is None:
+            return local
+        if local is None:
+            return copy.deepcopy(incoming)
+        if local == incoming:
+            return local
+        if baseline is None:
+            # No record of what we last synced, so we cannot tell which side
+            # moved. Keep the page and report the difference.
+            self._record_conflict(resource_id, label, local, None, incoming)
+            return local
+        base = baseline.get(field)
+        if incoming == base:
+            return local
+        if local == base:
+            return copy.deepcopy(incoming)
+        self._record_conflict(resource_id, label, local, base, incoming)
+        return local
+
+    @staticmethod
+    def _source_key(source: Any) -> Tuple[str, str]:
+        if isinstance(source, dict):
+            return (str(source.get("source", "")), str(source.get("relation_type", "")))
+        return (str(source), "")
+
+    def _merge_sources(self, local: Any, incoming: Any, base: Any) -> List[Any]:
+        """Apply upstream source additions and removals to the local list.
+
+        A source FRINK added since the last sync is added; one it dropped is
+        removed. Sources curated locally are left alone.
+        """
+        local = [copy.deepcopy(s) for s in local or []]
+        incoming = list(incoming or [])
+        base_keys = {self._source_key(s) for s in base or []}
+        incoming_keys = {self._source_key(s) for s in incoming}
+        removed = base_keys - incoming_keys
+        merged = [s for s in local if self._source_key(s) not in removed]
+        merged_keys = {self._source_key(s) for s in merged}
+        for source in incoming:
+            key = self._source_key(source)
+            if key not in base_keys and key not in merged_keys:
+                merged.append(copy.deepcopy(source))
+                merged_keys.add(key)
+        return merged
 
     def _load_existing_resources(self) -> Dict[str, Path]:
         resources: Dict[str, Path] = {}
@@ -169,14 +354,13 @@ class FRINKSync:
         resource_name = str(frink_kg.get("title", resource_id)).strip()
         description = str(frink_kg.get("description", "")).strip() or "Description unavailable."
 
-        documentation_path = (
-            frink_kg.get("frink-options", {}) or {}
-        ).get("documentation-path") or resource_id
-        homepage = frink_kg.get("homepage") or (
-            f"https://frink.renci.org/registry/kgs/{documentation_path}/"
-        )
+        # Only FRINK's own homepage counts as a synced value. The OKN registry
+        # page is a default for pages with none (see default_homepage).
+        homepage = str(frink_kg.get("homepage") or "").strip() or None
 
         contacts = self._transform_contacts(frink_kg.get("contact"))
+        for contact_data in frink_kg.get("contacts") or []:
+            contacts.extend(self._transform_contacts(contact_data))
         products = self._build_products(resource_id=resource_id,
                                         resource_name=resource_name, data=frink_kg)
 
@@ -194,6 +378,13 @@ class FRINKSync:
             "category": "KnowledgeGraph",
         }
         return {k: v for k, v in resource.items() if v not in (None, [], "")}
+
+    def default_homepage(self, frink_kg: Dict[str, Any], resource_id: str) -> str:
+        """The graph's OKN registry page, for pages without any homepage."""
+        documentation_path = (
+            frink_kg.get("frink-options", {}) or {}
+        ).get("documentation-path") or resource_id
+        return OKN_REGISTRY_KG_PAGE.format(path=documentation_path)
 
     def _transform_contacts(self, contact_data: Any) -> List[Dict[str, Any]]:
         if not isinstance(contact_data, dict):
@@ -277,26 +468,51 @@ class FRINKSync:
     def merge_contacts(
         self, existing_contacts: Any, synced_contacts: Any
     ) -> List[Dict[str, Any]]:
+        """Keep the page's contacts and add FRINK contacts the page lacks.
+
+        A FRINK contact is the same person as a page contact when the label or
+        the email matches. The page's version wins, so a corrected detail (such
+        as a GitHub handle) is not replaced or duplicated by the FRINK one.
+        """
         existing = [copy.deepcopy(c) for c in existing_contacts or [] if isinstance(c, dict)]
         synced = [copy.deepcopy(c) for c in synced_contacts or [] if isinstance(c, dict)]
         if not existing:
             return synced
-        if not synced:
-            return existing
 
-        merged = synced[:]
-        seen = {self._contact_identity(contact) for contact in synced}
+        merged = existing[:]
+        labels = set()
+        emails = set()
         for contact in existing:
-            identity = self._contact_identity(contact)
-            if identity in seen:
+            label, email, _ = self._contact_identity(contact)
+            if label:
+                labels.add(label)
+            if email:
+                emails.add(email)
+        for contact in synced:
+            label, email, _ = self._contact_identity(contact)
+            if (label and label in labels) or (email and email in emails):
                 continue
             merged.append(contact)
-            seen.add(identity)
+            if label:
+                labels.add(label)
+            if email:
+                emails.add(email)
         return merged
 
     def merge_products(
-        self, existing_products: Any, synced_products: Any, resource_id: str
+        self,
+        existing_products: Any,
+        synced_products: Any,
+        resource_id: str,
+        baseline_products: Optional[Dict[str, Any]] = None,
     ) -> List[Dict[str, Any]]:
+        """Merge FRINK endpoint products into the page's products.
+
+        Synced fields follow the same rule as page fields: a locally edited
+        value is kept unless FRINK changed it since the last sync.
+        ``baseline_products`` maps product id to its last-synced values, or is
+        None when the graph has no sync record.
+        """
         existing = [copy.deepcopy(p) for p in existing_products or [] if isinstance(p, dict)]
         synced = [copy.deepcopy(p) for p in synced_products or [] if isinstance(p, dict)]
         if not existing:
@@ -313,8 +529,27 @@ class FRINKSync:
         for product in existing:
             product_id = product.get("id")
             if isinstance(product_id, str) and product_id in synced_by_id:
+                incoming = synced_by_id[product_id]
+                base = (
+                    None if baseline_products is None else baseline_products.get(product_id, {})
+                )
                 updated = copy.deepcopy(product)
-                updated.update(synced_by_id[product_id])
+                for field, value in incoming.items():
+                    if field == "original_source":
+                        updated[field] = self._merge_sources(
+                            product.get(field), value, (base or {}).get(field)
+                        )
+                    elif field in self.SYNCED_PRODUCT_FIELDS:
+                        updated[field] = self._three_way(
+                            resource_id,
+                            field,
+                            product.get(field),
+                            value,
+                            base,
+                            label=f"products[{product_id}].{field}",
+                        )
+                    elif field not in updated:
+                        updated[field] = copy.deepcopy(value)
                 if not updated.get("original_source"):
                     updated["original_source"] = make_original_source_associations([resource_id])
                 merged.append(updated)
@@ -326,6 +561,10 @@ class FRINKSync:
             product_id = product.get("id")
             if product_id in seen_ids:
                 continue
+            if baseline_products is not None and product_id in baseline_products:
+                # Synced before and gone from the page now: a curator removed it.
+                logger.info("Not re-adding product %s, removed locally", product_id)
+                continue
             merged.append(product)
 
         return merged
@@ -335,14 +574,27 @@ class FRINKSync:
         existing_metadata: Dict[str, Any],
         synced_metadata: Dict[str, Any],
         preserve_identity: bool = False,
+        baseline: Optional[Dict[str, Any]] = None,
     ) -> Dict[str, Any]:
+        """Merge a FRINK record into a page's metadata.
+
+        ``baseline`` is this graph's entry in the sync state (``fields`` and
+        ``products`` as FRINK gave them at the last sync), or None when there
+        is no record. A synced field takes the FRINK value only when FRINK
+        changed it since then; with no record, a differing local value is kept
+        and reported.
+        """
         if not existing_metadata:
             return copy.deepcopy(synced_metadata)
 
         merged = copy.deepcopy(existing_metadata)
+        resource_id = str(existing_metadata.get("id") or synced_metadata.get("id") or "")
+        baseline_fields = None if baseline is None else (baseline.get("fields") or {})
+        baseline_products = None if baseline is None else (baseline.get("products") or {})
 
-        for field in ["name", "description", "homepage_url", "activity_status", "category", "layout"]:
-            if not synced_metadata.get(field):
+        for field in self.SYNCED_FIELDS:
+            incoming = synced_metadata.get(field) or None
+            if incoming is None:
                 continue
             # When a FRINK entry has been aliased onto a canonical, curated
             # resource (see SHORTNAME_ALIASES), the synced entry describes only
@@ -350,7 +602,11 @@ class FRINKSync:
             # resource's own identity fields; only backfill when missing.
             if preserve_identity and merged.get(field):
                 continue
-            merged[field] = synced_metadata[field]
+            value = self._three_way(
+                resource_id, field, existing_metadata.get(field), incoming, baseline_fields
+            )
+            if value is not None:
+                merged[field] = value
 
         merged["collection"] = self._merge_unique_lists(
             existing_metadata.get("collection"), synced_metadata.get("collection")
@@ -362,8 +618,10 @@ class FRINKSync:
             existing_metadata.get("contacts"), synced_metadata.get("contacts")
         )
         merged["products"] = self.merge_products(
-            existing_metadata.get("products"), synced_metadata.get(
-                "products"), synced_metadata["id"]
+            existing_metadata.get("products"),
+            synced_metadata.get("products"),
+            synced_metadata["id"],
+            baseline_products=baseline_products,
         )
 
         return merged
@@ -426,9 +684,22 @@ class FRINKSync:
         resource_file = resource_dir / f"{resource_id}.md"
 
         existing_metadata, existing_content = self._load_existing_post(resource_file)
+        baseline = self.state["kgs"].get(resource_id)
         merged_metadata = self.merge_resource_metadata(
-            existing_metadata, synced_metadata, preserve_identity=is_alias
+            existing_metadata, synced_metadata, preserve_identity=is_alias, baseline=baseline
         )
+        if not merged_metadata.get("homepage_url"):
+            merged_metadata["homepage_url"] = self.default_homepage(frink_kg, resource_id)
+        if not synced_metadata.get("homepage_url"):
+            # The default homepage also feeds new pages' body text.
+            synced_metadata["homepage_url"] = merged_metadata["homepage_url"]
+
+        if not dry_run:
+            # Record what FRINK said this time, whether or not the page
+            # changes, so the next sync can tell which side moved.
+            self.state["kgs"][resource_id] = self.snapshot(
+                self.transform_frink_to_kg_registry(frink_kg)
+            )
 
         today_iso = self._today_iso()
         if existing_metadata.get("creation_date"):
@@ -467,7 +738,14 @@ class FRINKSync:
 
     def sync_all(self, dry_run: bool = False, limit: Optional[int] = None) -> Dict[str, int]:
         logger.info("Starting FRINK OKN sync")
-        stats = {"processed": 0, "created": 0, "updated": 0, "failed": 0, "skipped": 0}
+        stats = {
+            "processed": 0,
+            "created": 0,
+            "updated": 0,
+            "failed": 0,
+            "skipped": 0,
+            "conflicts": 0,
+        }
 
         entries = self.fetch_frink_data()
         if limit:
@@ -484,8 +762,38 @@ class FRINKSync:
                 logger.error("Failed to sync FRINK entry %s: %s", resource_id, exc)
                 stats["failed"] += 1
 
+        stats["conflicts"] = len(self.conflicts)
+        if not dry_run:
+            self.save_state()
         logger.info("FRINK sync completed. Stats: %s", stats)
         return stats
+
+
+def write_conflicts_report(conflicts: List[Dict[str, Any]], path: str) -> None:
+    """Write sync conflicts as TSV: resource, field, local, last synced, incoming."""
+    import csv
+    import json
+
+    def _cell(value: Any) -> str:
+        if value is None:
+            return ""
+        if isinstance(value, str):
+            return value
+        return json.dumps(value, sort_keys=True)
+
+    with open(path, "w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle, delimiter="\t")
+        writer.writerow(["resource", "field", "local", "last_synced", "incoming"])
+        for conflict in conflicts:
+            writer.writerow(
+                [
+                    conflict["resource"],
+                    conflict["field"],
+                    _cell(conflict["local"]),
+                    _cell(conflict["last_synced"]),
+                    _cell(conflict["incoming"]),
+                ]
+            )
 
 
 def main() -> None:
@@ -513,6 +821,22 @@ def main() -> None:
         default=24,
         help="Cache time-to-live in hours (default: 24)",
     )
+    parser.add_argument(
+        "--state",
+        type=str,
+        help="Path to the last-synced FRINK values (default: cache/frink_sync_state.yml)",
+    )
+    parser.add_argument(
+        "--seed-state",
+        action="store_true",
+        help="Record current FRINK values as the sync baseline without changing any "
+        "resource page, then exit",
+    )
+    parser.add_argument(
+        "--conflicts-report",
+        type=str,
+        help="Write fields that differ locally and upstream (local value kept) to this TSV file",
+    )
 
     args = parser.parse_args()
     if args.verbose:
@@ -520,8 +844,20 @@ def main() -> None:
 
     cache_ttl = 0 if args.no_cache else args.cache_ttl
     try:
-        syncer = FRINKSync(registry_root=args.registry_root, cache_ttl_hours=cache_ttl)
+        syncer = FRINKSync(
+            registry_root=args.registry_root, cache_ttl_hours=cache_ttl, state_path=args.state
+        )
+
+        if args.seed_state:
+            seeded = syncer.seed_state(syncer.fetch_frink_data())
+            syncer.save_state()
+            print(f"Seeded sync state for {seeded} FRINK graphs at {syncer.state_path}")
+            return
+
         stats = syncer.sync_all(dry_run=args.dry_run, limit=args.limit)
+
+        if args.conflicts_report:
+            write_conflicts_report(syncer.conflicts, args.conflicts_report)
 
         print("\nSync Summary:")
         print(f"  Processed: {stats['processed']}")
@@ -529,6 +865,12 @@ def main() -> None:
         print(f"  Updated: {stats['updated']}")
         print(f"  Failed: {stats['failed']}")
         print(f"  Skipped: {stats['skipped']}")
+        print(f"  Conflicts (local value kept): {stats['conflicts']}")
+        for conflict in syncer.conflicts:
+            print(
+                f"    {conflict['resource']} {conflict['field']}: "
+                f"local={conflict['local']!r} incoming={conflict['incoming']!r}"
+            )
 
         if stats["processed"] == 0 or (
             stats["created"] == 0 and stats["updated"] == 0 and stats["failed"] == stats["processed"]

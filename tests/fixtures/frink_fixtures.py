@@ -6,8 +6,30 @@ from util.sync_frink import FRINKSync
 
 
 @pytest.fixture
-def frink_syncer():
-    return FRINKSync(cache_ttl_hours=1)
+def frink_syncer(tmp_path):
+    # Keep the sync state out of the real cache/frink_sync_state.yml.
+    return FRINKSync(cache_ttl_hours=1, state_path=str(tmp_path / "frink_sync_state.yml"))
+
+
+@pytest.fixture
+def frink_baseline_example():
+    """The FRINK values recorded at the last sync, matching the existing page."""
+    return {
+        "fields": {
+            "name": "Old ProKN",
+            "description": "Old description.",
+            "homepage_url": "https://old.example.org",
+        },
+        "products": {
+            "prokn.sparql": {
+                "name": "Legacy SPARQL",
+                "description": "Old endpoint description",
+                "category": "ProgrammingInterface",
+                "product_url": "https://old.example.org/sparql",
+                "original_source": [{"source": "prokn", "relation_type": "prov:hadPrimarySource"}],
+            }
+        },
+    }
 
 
 @pytest.fixture
