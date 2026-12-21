@@ -20,10 +20,11 @@ creation_date: '2026-10-04T00:00:00Z'
 description: MyVariant.info is a BioThings web service from the Su and Wu labs at
   Scripps Research that serves human genetic variant annotations aggregated from about
   20 sources, including dbSNP, ClinVar, gnomAD, ExAC, dbNSFP, CADD, CIViC, COSMIC,
-  DoCM, the Cancer Genome Interpreter, the GWAS Catalog and SnpEff predictions, through
-  a fast query and annotation API keyed on HGVS identifiers. The build of 2025-06-24
-  held about 1.51 billion variant documents. It is one of the knowledge sources of
-  the Translator Service Provider KP.
+  DoCM, the Cancer Genome Interpreter, the GWAS Catalog, UniProt, ClinGen allele
+  identifiers and SnpEff predictions, through a fast query and annotation API keyed
+  on HGVS identifiers. The December 2026 builds held about 1.60 billion variant documents
+  for hg19 and 1.61 billion for hg38. It is one of the knowledge sources of the Translator
+  Service Provider KP.
 domains:
 - genomics
 - genetic variation
@@ -32,7 +33,7 @@ domains:
 homepage_url: https://myvariant.info/
 id: myvariant
 infores_id: myvariant-info
-last_modified_date: '2026-10-05T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.apache.org/licenses/LICENSE-2.0
@@ -46,6 +47,7 @@ products:
   format: http
   id: myvariant.api
   infores_id: myvariant-info
+  is_public: true
   name: MyVariant.info API
   original_source:
   - relation_type: prov:hadPrimarySource
@@ -72,11 +74,15 @@ products:
     source: dbnsfp
   - relation_type: prov:hadPrimarySource
     source: cadd
+  - relation_type: prov:hadPrimarySource
+    source: uniprot
+  - relation_type: prov:hadPrimarySource
+    source: clingen
   product_url: https://myvariant.info/v1/query
 - category: Product
   description: JSON metadata for the current MyVariant.info build, with build date
-    and version, variant counts per assembly, and the version, license and URL of
-    each integrated source.
+    and version, variant counts, and the version, license and URL of each integrated
+    source. Describes the hg19 build by default and the hg38 build with assembly=hg38.
   format: json
   id: myvariant.metadata
   name: MyVariant.info Build Metadata
@@ -108,6 +114,19 @@ products:
     source: myvariant
   product_url: https://pypi.org/project/myvariant/
   repository: https://github.com/biothings/myvariant.py
+- category: Product
+  description: myvariant, the R/Bioconductor client for the MyVariant.info query and
+    annotation services (version 1.44.0 in Bioconductor 3.24).
+  format: r
+  id: myvariant.r
+  license:
+    id: https://opensource.org/licenses/Artistic-2.0
+    label: Artistic-2.0
+  name: myvariant R Client
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: myvariant
+  product_url: https://bioconductor.org/packages/release/bioc/html/myvariant.html
 - category: ProcessProduct
   description: Source code for the MyVariant.info service, including the BioThings
     data plugins and parsers that build the variant index.
@@ -274,12 +293,17 @@ MyVariant.info is a BioThings API that merges human variant annotations from man
 
 ## Sources
 
-The 2025-06-24 build metadata lists these sources: dbSNP (156), ClinVar (2025-05), gnomAD (2.1.1), ExAC (0.3.1), dbNSFP (4.8a), CADD, CIViC, COSMIC (68), DoCM, the Cancer Genome Interpreter, the GWAS Catalog, SnpEff (4.3k), the NHLBI Exome Variant Server, Geno2MP, EMVClass, GRASP, Wellderly, SNPedia and MutDB. Sources that have KG-Registry pages are cited on the API product. Each source keeps its own license (gnomAD and ExAC are ODbL, SNPedia is CC BY-NC-SA). The Apache-2.0 license on this page covers the service code only.
+The hg19 and hg38 assemblies are built separately. The metadata for the hg19 build of 2026-12-03 lists these sources: dbSNP (157), ClinVar (2026-08), gnomAD (2.1.1), ExAC (0.3.1), dbNSFP (5.4a), CADD, CIViC (2026-08-18), COSMIC (68), DoCM, the Cancer Genome Interpreter, the GWAS Catalog, SnpEff (4.3k), the NHLBI Exome Variant Server, Geno2MP, EMVClass, GRASP, Wellderly, SNPedia and MutDB.
+
+The hg38 build of 2026-12-06 has fewer sources: dbSNP, ClinVar, gnomAD, dbNSFP, SnpEff, the NHLBI Exome Variant Server and EMVClass at the same versions, plus UniProt (2026-06-10) and ClinGen allele identifiers (2018-05-25), which are not in the hg19 build.
+
+Sources that have KG-Registry pages are cited on the API product. Each source keeps its own license (gnomAD and ExAC are ODbL, SNPedia is CC BY-NC-SA, dbNSFP is listed as CC BY-NC-ND 4.0). The Apache-2.0 license on this page covers the service code only.
 
 ## Access
 
 - API: `https://myvariant.info/v1/query` and `https://myvariant.info/v1/variant/<hgvs id>`
-- Build metadata: `https://myvariant.info/v1/metadata`
-- Python client: `pip install myvariant`
+- Build metadata: `https://myvariant.info/v1/metadata` (hg19) and `https://myvariant.info/v1/metadata?assembly=hg38`
+- Python client: `pip install myvariant`, a thin wrapper around `biothings_client`
+- R client: `BiocManager::install("myvariant")`
 
 MyVariant.info is also exposed to the NCATS Biomedical Data Translator through the Service Provider KP's TRAPI endpoint.

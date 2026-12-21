@@ -8,7 +8,7 @@ name: EnvThes Spreadsheet
 original_source:
 - relation_type: prov:hadPrimarySource
   source: envthes
-product_file_size: 4862426
+product_file_size: 5055552
 product_url: https://raw.githubusercontent.com/LTER-Europe/EnvThes/main/EnvThes.xlsx
 repository: https://github.com/LTER-Europe/EnvThes
 layout: product_detail

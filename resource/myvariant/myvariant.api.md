@@ -6,6 +6,7 @@ description: MyVariant.info REST API (v1) for variant query and annotation retri
 format: http
 id: myvariant.api
 infores_id: myvariant-info
+is_public: true
 name: MyVariant.info API
 original_source:
 - relation_type: prov:hadPrimarySource
@@ -32,6 +33,10 @@ original_source:
   source: dbnsfp
 - relation_type: prov:hadPrimarySource
   source: cadd
+- relation_type: prov:hadPrimarySource
+  source: uniprot
+- relation_type: prov:hadPrimarySource
+  source: clingen
 product_url: https://myvariant.info/v1/query
 layout: product_detail
 ---

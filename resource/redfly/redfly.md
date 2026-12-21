@@ -33,7 +33,7 @@ domains:
 - organisms
 homepage_url: https://redfly.ccr.buffalo.edu/
 id: redfly
-last_modified_date: '2026-10-19T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -552,10 +552,12 @@ publications:
   year: '2006'
 repository: https://github.com/redflydb/redfly
 rrid: SCR_006790
+synonyms:
+- Regulatory Element Database for Drosophila
 taxon:
 - NCBITaxon:7227
 - NCBITaxon:50557
-version: '10.0.1'
+version: '10.0.3'
 ---
 # REDfly
 
@@ -565,7 +567,7 @@ REDfly (Regulatory Element Database for Drosophila and other insects) is a curat
 
 ## Data Content
 
-REDfly separates regulatory elements into reporter constructs (RCs, which define CRMs), CRM segments, inferred CRMs (derived from overlapping REDfly records), predicted CRMs (pCRMs, from computational or chromatin-based methods), and transcription factor binding sites (TFBSs). Records are curated from the literature and include sequence, coordinates, associated genes, supporting PubMed IDs, and the expression patterns that each element directs, annotated with Drosophila anatomy ontology terms for interoperability with FlyBase. Most records are for *Drosophila melanogaster*, with growing coverage of other insects. REDfly data are also shared with FlyBase and FlyMine.
+REDfly separates regulatory elements into reporter constructs (RCs, which define CRMs), CRM segments, inferred CRMs (derived from overlapping REDfly records), predicted CRMs (pCRMs, from computational or chromatin-based methods), and transcription factor binding sites (TFBSs). Records are curated from the literature and include sequence, coordinates, associated genes, supporting PubMed IDs, and the expression patterns that each element directs, annotated with Drosophila anatomy ontology terms for interoperability with FlyBase. Most records are for *Drosophila melanogaster*, with growing coverage of other insects, including *Anopheles gambiae*, *Tribolium castaneum*, and *Aedes aegypti*. REDfly data are also shared with FlyBase and FlyMine.
 
 ## Access
 

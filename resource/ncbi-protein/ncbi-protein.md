@@ -9,10 +9,10 @@ contacts:
   label: National Center for Biotechnology Information (NCBI)
 creation_date: '2026-10-27T00:00:00Z'
 description: The NCBI Protein database is a collection of protein sequence records
-  from several sources, including translations of annotated coding regions in GenBank
-  and RefSeq, as well as records from UniProtKB/Swiss-Prot, PIR, PRF, and PDB. It
-  is searchable through Entrez and linked to related NCBI resources such as Gene,
-  Nucleotide, Structure, and Conserved Domains. On 2026-10-26 it held about 1.66
+  from several sources, including translations of annotated coding regions in GenBank,
+  RefSeq, and Third Party Annotation (TPA) records, as well as records from UniProtKB/Swiss-Prot,
+  PIR, PRF, and PDB. It is searchable through Entrez and linked to related NCBI resources such as Gene,
+  Nucleotide, Structure, and Conserved Domains. On 2026-12-20 it held about 1.68
   billion records.
 domains:
 - proteomics
@@ -20,7 +20,7 @@ domains:
 - biomedical
 homepage_url: https://www.ncbi.nlm.nih.gov/protein/
 id: ncbi-protein
-last_modified_date: '2026-10-27T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 license:
   id: https://www.ncbi.nlm.nih.gov/home/about/policies/
@@ -215,15 +215,31 @@ products:
     source: biosample
   product_url: https://www.ncbi.nlm.nih.gov/books/NBK179288/
   repository: https://github.com/ncbi/entrez-direct
+publications:
+- authors:
+  - Françoise Thibaud-Nissen
+  - Eric W. Sayers
+  - et al.
+  doi: 10.1093/nar/gkag1159
+  id: doi:10.1093/nar/gkag1159
+  journal: Nucleic Acids Research
+  preferred: true
+  title: Sequence resources of the National Center for Biotechnology Information in
+    2027
+  year: '2026'
+rrid: SCR_003257
+semantic_farm_prefixes:
+- ncbiprotein
 synonyms:
 - Protein
 - Entrez Protein
+- NCBI Protein Database
 ---
 # NCBI Protein
 
 ## Overview
 
-The NCBI Protein database collects protein sequence records from several sources: translations of annotated coding regions in GenBank and RefSeq, and records from UniProtKB/Swiss-Prot, PIR, PRF, and PDB. Entrez queries on 2026-10-27 counted about 811 million GenBank, 511 million RefSeq, 1.1 million PDB, 576,000 Swiss-Prot, 22,000 PIR, and 12,000 PRF records, out of 1.66 billion in total.
+The NCBI Protein database collects protein sequence records from several sources: translations of annotated coding regions in GenBank, RefSeq, and Third Party Annotation (TPA) records, and records from UniProtKB/Swiss-Prot, PIR, PRF, and PDB. Entrez queries on 2026-12-21 counted about 813 million GenBank, 526 million RefSeq, 3.6 million TPA, 1.1 million PDB, 576,000 Swiss-Prot, 22,000 PIR, and 12,000 PRF records, out of 1.68 billion in total.
 
 ## Access
 

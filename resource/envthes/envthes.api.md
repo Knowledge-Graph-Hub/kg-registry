@@ -12,6 +12,6 @@ product_url: https://vocabs.lter-europe.net/rest/v1/EnvThes/
 warnings:
 - The whole-vocabulary download endpoint (https_//vocabs.lter-europe.net/rest/v1/EnvThes/data)
   returned HTTP 404 ("No download source URL known for vocabulary EnvThes") when checked
-  on 2026-10-05. Per-concept data requests with a uri parameter worked.
+  on 2026-12-21. Per-concept data requests with a uri parameter worked.
 layout: product_detail
 ---

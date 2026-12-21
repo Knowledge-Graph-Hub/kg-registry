@@ -25,7 +25,7 @@ domains:
 homepage_url: https://github.com/BioPack-team/retriever
 id: "retriever"
 infores_id: "retriever"
-last_modified_date: '2026-10-04T00:00:00Z'
+last_modified_date: '2026-12-21T00:00:00Z'
 layout: resource_detail
 name: BioPack Retriever
 repository: https://github.com/BioPack-team/retriever
@@ -33,7 +33,7 @@ synonyms:
   - Retriever
 products:
   - category: ProgrammingInterface
-    description: Production TRAPI 1.6 Knowledge Provider endpoint (/query, /asyncquery, /meta_knowledge_graph).
+    description: Production TRAPI 1.6 Knowledge Provider endpoint (/query, /asyncquery, /meta_knowledge_graph), with metadata on the graphs behind each data tier (/metadata/tier_0, /metadata/tier_1). Tier 0 served release 1.0.2 of the merged Translator KG when checked on 2026-12-21.
     format: http
     id: retriever.api
     is_public: true
@@ -43,11 +43,14 @@ products:
         relation_type: prov:hadPrimarySource
       - source: translator
         relation_type: prov:hadPrimarySource
+      - source: translator.translator_kg.graph
+        relation_type: prov:wasDerivedFrom
     product_url: https://retriever.transltr.io/
   - category: ProcessProduct
     description: Retriever source code implementing query deduplication, caching, and TRAPI aggregation workflows.
     format: http
     id: retriever.code
+    latest_version: v2.0.0
     name: Retriever Source Repository
     original_source:
       - source: retriever
