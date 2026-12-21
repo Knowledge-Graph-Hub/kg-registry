@@ -1674,8 +1674,8 @@ products:
     source: orphanet
   product_url: https://www.genecards.org/
   warnings:
-  - The site returns HTTP 403 to automated clients (2026-03-30 and 2026-11-24), so this
-    URL has not been confirmed by an automated check.
+  - The site returns HTTP 403 to automated clients (2026-03-30 and 2026-11-24), so
+    this URL has not been confirmed by an automated check.
 - category: Product
   description: Genetic variant data from ClinVar, dbSNP, GWAS Catalog and other variant
     databases
@@ -1693,8 +1693,8 @@ products:
     source: gwascatalog
   product_url: https://www.genecards.org/
   warnings:
-  - The site returns HTTP 403 to automated clients (2026-03-30 and 2026-11-24), so this
-    URL has not been confirmed by an automated check.
+  - The site returns HTTP 403 to automated clients (2026-03-30 and 2026-11-24), so
+    this URL has not been confirmed by an automated check.
 - category: GraphProduct
   description: ClinVar gene associated with disease/phenotype edges
   format: csv
@@ -3091,12 +3091,12 @@ products:
   - standard: biolink
     version: 4.2.1
   compression: gzip
-  description: Human-scoped, Neo4j-ready subgraph of the BioBTree knowledge graph, exported
-    as a biolink-typed KGX graph (~47M nodes / ~151M edges, ~9.6 GB compressed across
-    node and edge files in both TSV and JSON Lines, plus a manifest). A practical projection
-    of the full graph for human-centric biomedical use. Sources without compatible redistribution
-    terms are excluded (full OMIM data, CTD, PanelApp, miRDB, and the SpliceAI and AlphaMissense
-    variant-prediction layers). Published on Zenodo.
+  description: Human-scoped, Neo4j-ready subgraph of the BioBTree knowledge graph,
+    exported as a biolink-typed KGX graph (~47M nodes / ~151M edges, ~9.6 GB compressed
+    across node and edge files in both TSV and JSON Lines, plus a manifest). A practical
+    projection of the full graph for human-centric biomedical use. Sources without
+    compatible redistribution terms are excluded (full OMIM data, CTD, PanelApp, miRDB,
+    and the SpliceAI and AlphaMissense variant-prediction layers). Published on Zenodo.
   edge_count: 150949120
   format: kgx
   id: biobtree.graph.human-subgraph
@@ -4886,6 +4886,7 @@ products:
     source: maxo
   - relation_type: prov:hadPrimarySource
     source: drugbank
+  product_file_size: 5952386
   product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
 publications:
 - authors:

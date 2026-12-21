@@ -4374,8 +4374,10 @@ products:
     source: sep-l1000
   product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error when
-    accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
+    when accessing file'
 - category: GraphicalInterface
   description: Web portal for browsing and searching predicted and known drug-side
     effect connections by drug or side effect, with side effect-GO term and side effect-phenotype
@@ -4783,6 +4785,7 @@ products:
     source: maxo
   - relation_type: prov:hadPrimarySource
     source: drugbank
+  product_file_size: 5952386
   product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
 publications:
 - authors:

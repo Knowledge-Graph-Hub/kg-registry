@@ -11,6 +11,13 @@ contacts:
   - contact_type: github
     value: kschweikert
   label: Katrina Schweikert
+- category: Individual
+  label: Torsten Hahmann
+  contact_details:
+  - contact_type: email
+    value: torsten.hahmann@maine.edu
+  - contact_type: github
+    value: thahmann
 creation_date: '2025-12-08T00:00:00Z'
 description: The Safe Agricultural Products and Water Graph (SAWGraph) PFAS KG stores
   data on PFAS observations and releases, describing the samples, the geospatial features

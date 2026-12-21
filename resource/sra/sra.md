@@ -201,6 +201,7 @@ products:
     source: immport
   - relation_type: prov:hadPrimarySource
     source: vdjserver
+  product_file_size: 267862665
   product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy

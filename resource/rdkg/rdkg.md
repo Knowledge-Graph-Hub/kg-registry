@@ -1,5 +1,27 @@
 ---
+activity_status: active
+category: KnowledgeGraph
+collection:
+- okn
+contacts:
+- category: Individual
+  contact_details:
+  - contact_type: email
+    value: jinlian.wang@uth.tmc.edu
+  - contact_type: github
+    value: wangjl99
+  label: Jinlian Wang
+creation_date: '2026-03-30T00:00:00Z'
+description: RDKG is an open knowledge graph for rare diseases that integrates standardized
+  disease identifiers and cross-references to support discovery and evidence synthesis.
+domains:
+- biomedical
+- clinical
+- rare disease
+homepage_url: https://registry.okn.us/registry/kgs/rdkg/
 id: rdkg
+last_modified_date: '2026-12-21T00:00:00Z'
+layout: resource_detail
 license:
   display_note: 'No license is declared for this resource. This is the most restrictive
     license (custom) among its sources: umls.'
@@ -11,24 +33,6 @@ license:
   status: inferred
   unresolved_sources: []
 name: Rare Disease Knowledge Graph
-description: RDKG is an open knowledge graph for rare diseases that integrates standardized
-  disease identifiers and cross-references to support discovery and evidence synthesis.
-activity_status: active
-homepage_url: https://registry.okn.us/registry/kgs/rdkg/
-collection:
-- okn
-layout: resource_detail
-category: KnowledgeGraph
-creation_date: '2026-03-30T00:00:00Z'
-last_modified_date: '2026-12-21T00:00:00Z'
-contacts:
-- category: Individual
-  contact_details:
-  - contact_type: email
-    value: jinlian.wang@uth.tmc.edu
-  - contact_type: github
-    value: wangjl99
-  label: Jinlian Wang
 products:
 - category: ProgrammingInterface
   description: SPARQL endpoint for RDKG
@@ -78,6 +82,7 @@ products:
     source: maxo
   - relation_type: prov:hadPrimarySource
     source: drugbank
+  product_file_size: 5952386
   product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
 - category: ProcessProduct
   description: Source code for building and deploying RDKG, including the integration
@@ -108,10 +113,6 @@ publications:
   title: 'RDKG: an ontology-based rare disease knowledge graph for federated querying
     and AI-assisted discovery'
   year: '2026'
-domains:
-- biomedical
-- clinical
-- rare disease
 ---
 Rare Disease Knowledge Graph
 

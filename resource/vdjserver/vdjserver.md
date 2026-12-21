@@ -17,7 +17,8 @@ description: VDJServer is a NIAID-supported, cloud-based analysis portal and pub
   datasets. It is a member repository of the AIRR Data Commons, queryable through
   the ADC API, and its public studies are often reprocessed from NCBI SRA reads with
   IMGT germline references. VDJServer is one of the NIAID-sponsored repositories whose
-  dataset metadata is harvested and indexed by the NIAID Data Ecosystem Discovery Portal.
+  dataset metadata is harvested and indexed by the NIAID Data Ecosystem Discovery
+  Portal.
 domains:
 - biomedical
 - immunology
@@ -39,7 +40,9 @@ products:
     source: vdjserver
   product_url: https://vdjserver.org/
 - category: ProgrammingInterface
-  description: AIRR Data Commons (ADC) API v1 for querying repertoire and rearrangement records in the VDJServer Community Data Portal. The product URL returns the service description; queries are POSTed to the repertoire and rearrangement endpoints.
+  description: AIRR Data Commons (ADC) API v1 for querying repertoire and rearrangement
+    records in the VDJServer Community Data Portal. The product URL returns the service
+    description; queries are POSTed to the repertoire and rearrangement endpoints.
   format: http
   id: vdjserver.adc-api
   is_public: true
@@ -54,7 +57,8 @@ products:
   - relation_type: prov:used
     source: imgt
 - category: ProgrammingInterface
-  description: Asynchronous AIRR Data Commons API for large query result downloads from the VDJServer Community Data Portal.
+  description: Asynchronous AIRR Data Commons API for large query result downloads
+    from the VDJServer Community Data Portal.
   format: http
   id: vdjserver.adc-async-api
   is_public: true
@@ -69,7 +73,8 @@ products:
   - relation_type: prov:used
     source: imgt
 - category: GraphicalInterface
-  description: Web interface for browsing and downloading published AIRR-seq studies curated into the VDJServer repository.
+  description: Web interface for browsing and downloading published AIRR-seq studies
+    curated into the VDJServer repository.
   format: http
   id: vdjserver.community
   name: VDJServer Community Data Portal
@@ -83,7 +88,8 @@ products:
   - relation_type: prov:used
     source: imgt
 - category: DocumentationProduct
-  description: User and developer documentation for VDJServer, its analysis tools, and the Community Data Portal.
+  description: User and developer documentation for VDJServer, its analysis tools,
+    and the Community Data Portal.
   format: http
   id: vdjserver.docs
   name: VDJServer Documentation
@@ -106,6 +112,7 @@ products:
     source: immport
   - relation_type: prov:hadPrimarySource
     source: vdjserver
+  product_file_size: 267862665
   product_url: https://apps.okn.us/kgf/nde/latest/export/data.hdt
   secondary_source:
   - relation_type: prov:wasInfluencedBy

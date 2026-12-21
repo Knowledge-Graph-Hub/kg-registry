@@ -1655,6 +1655,7 @@ products:
     source: maxo
   - relation_type: prov:hadPrimarySource
     source: drugbank
+  product_file_size: 5952386
   product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
 publications:
 - authors:
