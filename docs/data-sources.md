@@ -37,8 +37,8 @@ after changes reach `main`. "On demand" steps are run by a maintainer.
 ## What the syncs never do
 
 - **Overwrite local curation silently.** The page-creating syncs merge
-  conservatively. The OBO Foundry sync records what it last wrote, so local
-  edits win over upstream changes, and clashes are reported.
+  conservatively. The OBO Foundry and FRINK syncs record what they last wrote,
+  so local edits win over upstream changes, and clashes are reported.
 - **Write to `registry/` directly.** They edit the source pages under
   `resource/`; the files in `registry/` are rebuilt from those.
 - **Remove what curators added.** A sync may drop or replace only what it wrote
@@ -71,10 +71,17 @@ after changes reach `main`. "On demand" steps are run by a maintainer.
   contacts and domains, plus its SPARQL and Triple Pattern Fragments endpoints
   as products. Graphs become Resource pages of category
   `KnowledgeGraph` in the `okn` collection. Existing pages are merged
-  conservatively, so hand-curated products and fields stay.
+  conservatively, so hand-curated products and fields stay: the sync records
+  what FRINK said last time in `cache/frink_sync_state.yml`, and a field takes
+  the FRINK value only when FRINK changed it since then. Fields that differ on
+  both sides keep the local value and are listed in
+  `reports/frink_sync_conflicts.tsv`. Contacts already on a page (matched by
+  name or email) are kept as they are. A graph with no homepage in FRINK gets
+  its OKN registry page (`https://registry.okn.us/registry/kgs/<FRINK shortname>/`), which
+  also replaces the old `frink.renci.org` fallback the sync used to write.
 - **License of this metadata:** none stated for the registry. Each graph entry carries its own license, which we copy to its page.
 - **How to cite:** none requested. Cite the individual graphs as their pages describe.
-- **Maintainers:** `util/sync_frink.py`, `make sync-frink`.
+- **Maintainers:** `util/sync_frink.py`, `make sync-frink` (`make sync-frink-seed-state` to reset the baseline).
 
 ## KG-Bioportal
 

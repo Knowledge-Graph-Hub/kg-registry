@@ -99,16 +99,25 @@ ingest-kg-monarch:
 	$(RUN) python src/kg_registry/ingests/kg-monarch/kg-monarch.py
 
 # Sync FRINK OKN registry graphs to KG-Registry
-.PHONY: sync-frink sync-frink-dry-run sync-frink-test
+.PHONY: sync-frink sync-frink-dry-run sync-frink-test sync-frink-seed-state
 
 sync-frink-dry-run:
-	$(RUN) python util/sync_frink.py --dry-run --verbose
+	$(RUN) python util/sync_frink.py --dry-run --verbose --conflicts-report reports/frink_sync_conflicts.tsv
 
 sync-frink-test:
 	$(RUN) python util/sync_frink.py --limit 5 --verbose
 
+# Full sync of FRINK graphs. A synced field changes only when FRINK changed it
+# since the last sync (cache/frink_sync_state.yml); fields that differ locally
+# and upstream keep the local value and are listed in
+# reports/frink_sync_conflicts.tsv.
 sync-frink:
-	$(RUN) python util/sync_frink.py --verbose
+	$(RUN) python util/sync_frink.py --verbose --conflicts-report reports/frink_sync_conflicts.tsv
+
+# Record current FRINK values as the sync baseline without changing any page.
+# Only safe when the pages match FRINK (or differ only by local corrections).
+sync-frink-seed-state:
+	$(RUN) python util/sync_frink.py --seed-state
 
 # Sync OBO Foundry ontologies to KG-Registry
 .PHONY: sync-obo-foundry sync-obo-foundry-dry-run sync-obo-foundry-test sync-obo-foundry-seed-state
