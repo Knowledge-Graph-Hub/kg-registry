@@ -17,6 +17,7 @@ original_source:
   source: cmip
 - relation_type: prov:hadPrimarySource
   source: gcmd
+product_file_size: 77018329
 product_url: https://apps.okn.us/kgf/climatemodelskg/latest/export/data.hdt
 layout: product_detail
 ---

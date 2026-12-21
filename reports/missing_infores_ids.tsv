@@ -159,6 +159,7 @@ cmo	Clinical measurement ontology	Ontology	http://rgd.mcw.edu/rgdweb/ontology/se
 cngbdb	China National GeneBank DataBase	DataSource	https://db.cngb.org/	resource/cngbdb/cngbdb.md
 cob	Core Ontology for Biology and Biomedicine	Ontology	https://obofoundry.org/COB/	resource/cob/cob.md
 cog	COG	DataSource	https://www.ncbi.nlm.nih.gov/research/cog-project/	resource/cog/cog.md
+cognitive-kb	Cognitive Active Inference knowledge base	KnowledgeGraph	https://github.com/ActiveInferenceInstitute/cognitive	resource/cognitive-kb/cognitive-kb.md
 colao	Coleoptera Anatomy Ontology (COLAO)	Ontology	https://github.com/insect-morphology/colao	resource/colao/colao.md
 collectri	CollecTRI	DataSource	https://github.com/saezlab/CollecTRI	resource/collectri/collectri.md
 compartments	COMPARTMENTS	DataSource	https://compartments.jensenlab.org/	resource/compartments/compartments.md
@@ -313,7 +314,14 @@ fantom5	FANTOM5	DataSource	https://fantom.gsc.riken.jp/5/	resource/fantom5/fanto
 fao	Fungal gross anatomy	Ontology	https://github.com/obophenotype/fungal-anatomy-ontology/	resource/fao/fao.md
 fbbi	Biological Imaging Methods Ontology	Ontology	https://github.com/foundingGIDE/fbbi	resource/fbbi/fbbi.md
 fbsp	Fly taxonomy	Ontology	http://www.flybase.org/	resource/fbsp/fbsp.md
+fda-animal-health-kg	FDA Animal Health Knowledge Graph	KnowledgeGraph	https://github.com/medical-device-design/FDA-kg	resource/fda-animal-health-kg/fda-animal-health-kg.md
+fda-compliance-kg	FDA Compliance Knowledge Graph	KnowledgeGraph	https://github.com/medical-device-design/FDA-kg	resource/fda-compliance-kg/fda-compliance-kg.md
+fda-drug-biologic-kg	FDA Drug and Biologic Knowledge Graph	KnowledgeGraph	https://github.com/medical-device-design/FDA-kg	resource/fda-drug-biologic-kg/fda-drug-biologic-kg.md
+fda-drug-event-kg	FDA Drug and Vaccine Adverse Event Knowledge Graph	KnowledgeGraph	https://github.com/medical-device-design/FDA-kg	resource/fda-drug-event-kg/fda-drug-event-kg.md
+fda-food-cosmetic-kg	FDA Food and Cosmetic Knowledge Graph	KnowledgeGraph	https://github.com/medical-device-design/FDA-kg	resource/fda-food-cosmetic-kg/fda-food-cosmetic-kg.md
 fda-orange-book	FDA Orange Book	DataSource	https://www.fda.gov/drugs/drug-approvals-and-databases/approved-drug-products-therapeutic-equivalence-evaluations-orange-book	resource/fda-orange-book/fda-orange-book.md
+fda-substance-kg	FDA Substance Knowledge Graph	KnowledgeGraph	https://github.com/medical-device-design/FDA-kg	resource/fda-substance-kg/fda-substance-kg.md
+fda-tobacco-kg	FDA Tobacco Knowledge Graph	KnowledgeGraph	https://github.com/medical-device-design/FDA-kg	resource/fda-tobacco-kg/fda-tobacco-kg.md
 fideo	Food Interactions with Drugs Evidence Ontology	Ontology	https://gitub.u-bordeaux.fr/erias/fideo	resource/fideo/fideo.md
 finngen	FinnGen	DataSource	https://www.finngen.fi/en	resource/finngen/finngen.md
 fiokg	SAWGraph FRS KG	KnowledgeGraph	https://sawgraph.github.io/	resource/fiokg/fiokg.md
@@ -366,6 +374,7 @@ glyconavi	GlycoNAVI	DataSource	https://glyconavi.org/	resource/glyconavi/glycona
 glyconnect	GlyConnect	DataSource	https://glyconnect.expasy.org/	resource/glyconnect/glyconnect.md
 glycordf	GlycoRDF: An Ontology to Standardize Glycomics Data in RDF	Ontology	https://www.glycoinfo.org/GlycoRDF/	resource/glycordf/glycordf.md
 glygen	GlyGen	DataSource	https://glygen.org/	resource/glygen/glygen.md
+glygenkg	GlyGen KG	KnowledgeGraph	https://www.glygen.org/	resource/glygenkg/glygenkg.md
 glytoucan	GlyTouCan	DataSource	https://glytoucan.org/	resource/glytoucan/glytoucan.md
 gmrepo	GMrepo	DataSource	https://gmrepo.humangut.info/	resource/gmrepo/gmrepo.md
 gnis	Geographic Names Information System	DataSource	https://www.usgs.gov/tools/geographic-names-information-system-gnis	resource/gnis/gnis.md
@@ -380,6 +389,7 @@ gp-kg	GP-KG	KnowledgeGraph	http://nlp.case.edu/public/data/GPKG-Predict/	resourc
 gpcrdb	GPCRdb	DataSource	https://gpcrdb.org/	resource/gpcrdb/gpcrdb.md
 gpmdb	Global Proteome Machine Database	DataSource	https://www.thegpm.org/	resource/gpmdb/gpmdb.md
 gpn-star	GPN-Star	DataSource	https://gpn.readthedocs.io/en/latest/models/gpn-star/	resource/gpn-star/gpn-star.md
+graphmert-diabetes	GraphMERT Diabetes KG	KnowledgeGraph	https://openreview.net/forum?id=tnXSdDhvqc	resource/graphmert-diabetes/graphmert-diabetes.md
 greenclaims	GreenClaims	DataSource	https://github.com/DizzyPanda1/GreenwashingDetectionDataset	resource/greenclaims/greenclaims.md
 greengenes	Greengenes2	DataSource	https://greengenes2.ucsd.edu/	resource/greengenes/greengenes.md
 gro	Cereal Plant Gross Anatomy	Ontology	http://www.gramene.org/plant_ontology/	resource/gro/gro.md
@@ -482,6 +492,10 @@ kidsfirst	Kids First Data Resource Center	DataSource	https://kidsfirstdrc.org/	r
 kinhub	KinHub	DataSource	http://www.kinhub.org/	resource/kinhub/kinhub.md
 kisao	Kinetic Simulation Algorithm Ontology	Ontology	https://github.com/SED-ML/KiSAO	resource/kisao/kisao.md
 klocd	Knowledge Graph & Large Language Model-Enhanced Organ on a Chip Database	KnowledgeGraph	http://www.organchip.cn/	resource/klocd/klocd.md
+kwg-environment	KnowWhereGraph Environment	KnowledgeGraph	https://knowwheregraph.org/	resource/kwg-environment/kwg-environment.md
+kwg-hazards	KnowWhereGraph Hazards	KnowledgeGraph	https://knowwheregraph.org/	resource/kwg-hazards/kwg-hazards.md
+kwg-places	KnowWhereGraph Places	KnowledgeGraph	https://knowwheregraph.org/	resource/kwg-places/kwg-places.md
+kwg-society	KnowWhereGraph Society	KnowledgeGraph	https://knowwheregraph.org/	resource/kwg-society/kwg-society.md
 l1000fwd	L1000FWD	DataSource	https://maayanlab.cloud/l1000fwd/	resource/l1000fwd/l1000fwd.md
 labeledin	LabeledIn	DataSource	https://ftp.ncbi.nlm.nih.gov/pub/lu/LabeledIn/	resource/labeledin/labeledin.md
 labo	clinical LABoratory Ontology	Ontology	https://github.com/OpenLHS/LABO	resource/labo/labo.md
@@ -525,6 +539,7 @@ mechreponet	MechRepoNet	KnowledgeGraph	https://github.com/SuLab/MechRepoNet	reso
 meddra	MedDRA	DataSource	https://admin.ich.org/page/meddra	resource/meddra/meddra.md
 mediacloud	Media Cloud	DataSource	https://www.mediacloud.org/	resource/mediacloud/mediacloud.md
 mediadive	MediaDive	DataSource	https://mediadive.dsmz.de/	resource/mediadive/mediadive.md
+medical-device-kg	Medical Device Knowledge Graph	KnowledgeGraph	https://bmedesign.org/knowledgegraph	resource/medical-device-kg/medical-device-kg.md
 medispan-gpi	Medi-Span Generic Product Identifier	DataSource	https://www.wolterskluwer.com/en/solutions/medi-span/about/gpi	resource/medispan-gpi/medispan-gpi.md
 medkg	MedKG	KnowledgeGraph	http://pitools.niper.ac.in/medkg/	resource/medkg/medkg.md
 metabokg	MetaboKG	KnowledgeGraph	https://github.com/HolobiomicsLab/MetaBoKG	resource/metabokg/metabokg.md
@@ -590,6 +605,7 @@ ncrnadrug	ncRNADrug	DataSource	http://www.jianglab.cn/ncRNADrug/	resource/ncrnad
 ncro	Non-Coding RNA Ontology	Ontology	http://omnisearch.soc.southalabama.edu/w/index.php/Ontology	resource/ncro/ncro.md
 nde	NIAID Data Ecosystem KG	KnowledgeGraph	https://data.niaid.nih.gov/	resource/nde/nde.md
 neo	Noctua Entity Ontology	Resource	https://github.com/geneontology/neo/	resource/neo/neo.md
+nestkg	NeST KG	KnowledgeGraph	https://www.ndexbio.org/viewer/networks/9a8f5326-aa6e-11ea-aaef-0ac135e8bacf	resource/nestkg/nestkg.md
 netpath	NetPath	DataSource	http://www.netpath.org/	resource/netpath/netpath.md
 nextprot	neXtProt	DataSource	https://www.nextprot.org/	resource/nextprot/nextprot.md
 nfiregulomedb	NFIregulomeDB	DataSource	http://nfiregulome.ccr.buffalo.edu/	resource/nfiregulomedb/nfiregulomedb.md

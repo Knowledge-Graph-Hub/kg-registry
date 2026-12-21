@@ -120,6 +120,7 @@ products:
     source: openfema
   - relation_type: prov:hadPrimarySource
     source: reliefweb
+  product_file_size: 12091085892
   product_url: https://apps.okn.us/kgf/kwg-hazards/latest/export/data.hdt
 ---
 # ReliefWeb

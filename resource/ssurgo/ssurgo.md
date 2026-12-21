@@ -51,8 +51,6 @@ products:
     source: ssurgo
   product_url: https://nrcs.app.box.com/v/soils
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
-    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
     when accessing file'
 - category: GraphProduct
@@ -164,6 +162,7 @@ products:
     source: epa-aqs
   - relation_type: prov:hadPrimarySource
     source: noaa-ncei
+  product_file_size: 219849505490
   product_url: https://apps.okn.us/kgf/kwg-environment/latest/export/data.hdt
 ---
 ## Description

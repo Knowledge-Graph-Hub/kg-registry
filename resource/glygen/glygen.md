@@ -1502,6 +1502,7 @@ products:
     source: glygen
   - relation_type: prov:hadPrimarySource
     source: uniprot
+  product_file_size: 13117377
   product_url: https://apps.okn.us/kgf/glygenkg/latest/export/data.hdt
 publications:
 - authors:

@@ -34,8 +34,6 @@ products:
   warnings:
   - File was not able to be retrieved when checked on 2026-03-30_ Timeout connecting
     to URL
-  - 'File was not able to be retrieved when checked on 2026-12-17: Timeout connecting
-    to URL'
   - 'File was not able to be retrieved when checked on 2026-12-21: Timeout connecting
     to URL'
 - category: GraphProduct

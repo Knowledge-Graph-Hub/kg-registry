@@ -16,6 +16,7 @@ original_source:
   source: nikg
 - relation_type: prov:hadPrimarySource
   source: us-census
+product_file_size: 5958541
 product_url: https://apps.okn.us/kgf/nikg/latest/export/data.hdt
 secondary_source:
 - relation_type: prov:wasInfluencedBy

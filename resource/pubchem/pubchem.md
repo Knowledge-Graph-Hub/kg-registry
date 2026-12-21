@@ -1504,8 +1504,6 @@ products:
   warnings:
   - The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html,
     returned HTTP 404 during curation on 2026-06-02.
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 502 error
-    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 502 error
     when accessing file'
 - category: ProgrammingInterface
@@ -3450,8 +3448,6 @@ products:
     source: sep-l1000
   product_url: https://maayanlab.cloud/drugmonizome/metadata-api/libraries
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
-    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
     when accessing file'
 - category: Product
@@ -4240,6 +4236,7 @@ products:
     source: dsstoxdb
   - relation_type: prov:wasInfluencedBy
     source: rxnorm
+  product_file_size: 1243450291
   product_url: https://apps.okn.us/kgf/fda-substance-kg/latest/export/data.hdt
 publications:
 - authors:

@@ -310,6 +310,7 @@ products:
     source: gnis
   - relation_type: prov:hadPrimarySource
     source: nhpn
+  product_file_size: 14090410461
   product_url: https://apps.okn.us/kgf/kwg-places/latest/export/data.hdt
 - category: GraphProduct
   description: KnowWhereGraph Society, as an HDT file from the Proto-OKN FRINK platform.
@@ -328,6 +329,7 @@ products:
     source: cdc-places
   - relation_type: prov:hadPrimarySource
     source: hifld
+  product_file_size: 228897419
   product_url: https://apps.okn.us/kgf/kwg-society/latest/export/data.hdt
 rrid: SCR_011587
 ---

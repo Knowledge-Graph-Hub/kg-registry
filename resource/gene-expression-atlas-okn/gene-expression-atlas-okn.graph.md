@@ -11,6 +11,7 @@ original_source:
   source: gene-expression-atlas-okn
 - relation_type: prov:wasDerivedFrom
   source: expressionatlas
+product_file_size: 772281387
 product_url: https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/export/data.hdt
 layout: product_detail
 ---

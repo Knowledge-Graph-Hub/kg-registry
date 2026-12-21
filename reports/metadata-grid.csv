@@ -166,6 +166,7 @@ cmo,active,PASS
 cngbdb,active,PASS
 cob,active,PASS
 cog,active,PASS
+cognitive-kb,active,PASS
 cohd,active,PASS
 colao,active,PASS
 collectri,active,PASS
@@ -342,8 +343,15 @@ fbbi,active,PASS
 fbbt,active,PASS
 fbcv,active,PASS
 fbdv,active,PASS
+fda-animal-health-kg,active,PASS
+fda-compliance-kg,active,PASS
+fda-drug-biologic-kg,active,PASS
+fda-drug-event-kg,active,PASS
+fda-food-cosmetic-kg,active,PASS
 fda-orange-book,active,PASS
 fda-orphan-drugs,active,PASS
+fda-substance-kg,active,PASS
+fda-tobacco-kg,active,PASS
 fideo,active,PASS
 finngen,active,PASS
 fiokg,active,PASS
@@ -403,6 +411,7 @@ glyconavi,active,PASS
 glyconnect,active,PASS
 glycordf,active,PASS
 glygen,active,PASS
+glygenkg,active,PASS
 glytoucan,active,PASS
 gmrepo,active,PASS
 gnbr,active,PASS
@@ -421,6 +430,7 @@ gp-kg,active,PASS
 gpcrdb,active,PASS
 gpmdb,active,PASS
 gpn-star,active,PASS
+graphmert-diabetes,active,PASS
 greengenes,active,PASS
 gsso,active,PASS
 gtdb,active,PASS
@@ -534,6 +544,10 @@ kinomescan,active,PASS
 kisao,active,PASS
 klocd,active,PASS
 knowwheregraph,active,PASS
+kwg-environment,active,PASS
+kwg-hazards,active,PASS
+kwg-places,active,PASS
+kwg-society,active,PASS
 l1000fwd,active,PASS
 labo,active,PASS
 lepao,active,PASS
@@ -574,6 +588,7 @@ meddra,active,PASS
 medgen,active,PASS
 mediacloud,active,PASS
 mediadive,active,PASS
+medical-device-kg,active,PASS
 medispan-gpi,active,PASS
 medkg,active,PASS
 medlineplus,active,PASS
@@ -657,6 +672,7 @@ ndcd,active,PASS
 nde,active,PASS
 ndfrt,active,PASS
 neo,active,PASS
+nestkg,active,PASS
 nextprot,active,PASS
 ngbo,active,PASS
 ngdc,active,PASS

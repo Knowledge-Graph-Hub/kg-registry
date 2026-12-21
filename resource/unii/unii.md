@@ -55,8 +55,8 @@ products:
     the display name, molecular formula, InChIKey, SMILES, ingredient type and ISO
     11238 substance type, plus cross-references to CAS registry numbers, EC numbers,
     NCI Thesaurus, RxNorm, PubChem, EMA SMS IDs, EPA CompTox (DSSTox), Catalogue of
-    Life, ITIS, NCBI Taxonomy, USDA PLANTS, Plants of the World Online, GRIN, the Kew
-    Medicinal Plant Names Services, INN and USAN codes, and DailyMed. Also includes
+    Life, ITIS, NCBI Taxonomy, USDA PLANTS, Plants of the World Online, GRIN, the
+    Kew Medicinal Plant Names Services, INN and USAN codes, and DailyMed. Also includes
     the Legacy UNIIs file.
   format: tsv
   id: unii.data
@@ -95,9 +95,9 @@ products:
   product_url: https://precision.fda.gov/uniisearch/archive/latest/Legacy_UNIIs.txt
 - category: GraphicalInterface
   description: Public Global Substance Registration System hosted by NCATS, for searching
-    and browsing full GSRS substance records (chemicals, proteins, nucleic acids, polymers,
-    structurally diverse substances and mixtures) with their names, codes, relationships
-    and references
+    and browsing full GSRS substance records (chemicals, proteins, nucleic acids,
+    polymers, structurally diverse substances and mixtures) with their names, codes,
+    relationships and references
   format: http
   id: unii.gsrs
   name: NCATS Public GSRS
@@ -116,8 +116,8 @@ products:
     source: unii
   product_url: https://gsrs.ncats.nih.gov/api/v1/substances
 - category: ProcessProduct
-  description: Source repository for deploying the GSRS 3 software, a set of Java Spring
-    Boot microservices and an Angular frontend developed by NCATS and FDA
+  description: Source repository for deploying the GSRS 3 software, a set of Java
+    Spring Boot microservices and an Angular frontend developed by NCATS and FDA
   format: java
   id: unii.gsrs.software
   name: GSRS 3 Deployment Repository
@@ -333,11 +333,11 @@ products:
     source: wikipedia
   product_url: https://mygene.info/v3/api
 - category: Product
-  description: Babel compendia, one file per Biolink type (for example Gene, Protein, Disease,
-    ChemicalEntity, SmallMolecule, AnatomicalEntity). Each line is a JSON object for one clique,
-    listing its identifiers with labels, descriptions and taxa, plus the preferred name and
-    information content. Files carry a .txt extension; the Gene and Protein files (about 17.8
-    GB and 46.7 GB) are also split into parts.
+  description: Babel compendia, one file per Biolink type (for example Gene, Protein,
+    Disease, ChemicalEntity, SmallMolecule, AnatomicalEntity). Each line is a JSON
+    object for one clique, listing its identifiers with labels, descriptions and taxa,
+    plus the preferred name and information content. Files carry a .txt extension;
+    the Gene and Protein files (about 17.8 GB and 46.7 GB) are also split into parts.
   format: json
   id: babel.compendia
   latest_version: 2026jul22
@@ -461,6 +461,7 @@ products:
     source: dsstoxdb
   - relation_type: prov:wasInfluencedBy
     source: rxnorm
+  product_file_size: 1243450291
   product_url: https://apps.okn.us/kgf/fda-substance-kg/latest/export/data.hdt
 publications:
 - authors:

@@ -2505,10 +2505,8 @@ products:
     source: mesh
   product_url: https://github.com/biobricks-ai/mesh-kg
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
-    when accessing file'
-  - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
-    when accessing file'
+  - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error when
+    accessing file'
 - category: GraphProduct
   description: The SPOKE-OKN knowledge graph, an OKN-hosted RDF publication of the
     SPOKE biomedical and environmental health knowledge graph, served through FRINK

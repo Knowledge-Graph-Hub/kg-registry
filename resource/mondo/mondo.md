@@ -2018,8 +2018,6 @@ products:
   warnings:
   - The historical source website reported in the BioThings metadata, https://gtrx.rbsapp.net/about.html,
     returned HTTP 404 during curation on 2026-06-02.
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 502 error
-    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 502 error
     when accessing file'
 - category: ProcessProduct
@@ -2852,8 +2850,6 @@ products:
     offline. The kghub.io and kg-hub.berkeleybop.io hosts return HTTP 404 for all
     kg-covid-19 artifacts (current and dated) and the kg-hub-public-data S3 objects
     return HTTP 403. No replacement public download URL is available.'
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
-    when accessing file'
   - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
     when accessing file'
 - category: GraphProduct
@@ -2894,13 +2890,11 @@ products:
     source: tcrd
   product_url: https://kg-hub.berkeleybop.io/kg-idg/current/kg-idg.tar.gz
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-17: HTTP 404 error
+  - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
     when accessing file'
   - 'File was not able to be retrieved when checked on 2026-07-01: HTTP 404 error.
     The kg-hub.berkeleybop.io host is being reorganized and KG-IDG downloads are pending
     relocation to a new home; no live download is currently available.'
-  - 'File was not able to be retrieved when checked on 2026-12-21: HTTP 404 error
-    when accessing file'
 - category: GraphProduct
   description: Merged KG with ontology-grounded KG and literature-based graph as TSV
     file
@@ -4624,6 +4618,19 @@ products:
     source: drugbank
   product_file_size: 5952386
   product_url: https://apps.okn.us/kgf/rdkg/latest/export/data.hdt
+- category: GraphProduct
+  description: NeST KG, as an HDT file from the Proto-OKN FRINK platform. The product
+    URL always resolves to the latest release.
+  format: hdt
+  id: nestkg.graph
+  name: NeST KG (HDT)
+  original_source:
+  - relation_type: prov:hadPrimarySource
+    source: nestkg
+  - relation_type: prov:wasInfluencedBy
+    source: mondo
+  product_file_size: 5576699
+  product_url: https://apps.okn.us/kgf/nestkg/latest/export/data.hdt
 publications:
 - authors:
   - Nicole A Vasilevsky

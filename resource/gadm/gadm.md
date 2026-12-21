@@ -130,6 +130,7 @@ products:
     source: gnis
   - relation_type: prov:hadPrimarySource
     source: nhpn
+  product_file_size: 14090410461
   product_url: https://apps.okn.us/kgf/kwg-places/latest/export/data.hdt
 rrid: SCR_023746
 synonyms:

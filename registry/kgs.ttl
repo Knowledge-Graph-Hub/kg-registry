@@ -1326,14 +1326,17 @@ kgr:babel a schema1:Aggregator ;
     dcterms:identifier "babel" ;
     dcterms:isReferencedBy <doi:10.48550/arXiv.2601.10008> ;
     dcterms:license <https://opensource.org/licenses/MIT> ;
-    dcterms:modified "2026-12-08T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:babel.code,
         kgr:babel.compendia,
         kgr:babel.conflation,
         kgr:babel.docs,
         kgr:babel.duckdb,
         kgr:babel.kgx,
+        kgr:babel.okn.graph,
+        kgr:babel.sparql,
         kgr:babel.synonyms,
+        kgr:babel.tpf,
         kgr:name-resolver.api,
         kgr:name-resolver.translator-api,
         kgr:node-normalizer.api,
@@ -3524,10 +3527,11 @@ kgr:cdc-places a schema1:DataSource ;
     dcterms:identifier "cdc-places" ;
     dcterms:isReferencedBy <https://www.ncbi.nlm.nih.gov/pubmed/35709356> ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cdc-places.datasets,
         kgr:cdc-places.portal,
         kgr:knowwheregraph.graph,
+        kgr:kwg-society.graph,
         kgr:spoke.graph ;
     schema1:name "CDC PLACES" ;
     skos:inScheme "clinical",
@@ -5449,6 +5453,22 @@ kgr:cog a schema1:DataSource ;
     adms:status "Active" ;
     foaf:homepage <https://www.ncbi.nlm.nih.gov/research/cog-project/> .
 
+kgr:cognitive-kb a schema1:KnowledgeGraph ;
+    rdfs:label "Cognitive Active Inference knowledge base" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "Concept pages on Active Inference and related fields, with typed and untyped relations and citation records, as SKOS/Dublin Core/schema.org RDF." ;
+    dcterms:identifier "cognitive-kb" ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:cognitive-kb.graph,
+        kgr:cognitive-kb.sparql,
+        kgr:cognitive-kb.tpf ;
+    schema1:name "Cognitive Active Inference knowledge base" ;
+    skos:inScheme "literature",
+        "neuroscience",
+        "scholarly communication" ;
+    adms:status "Active" ;
+    foaf:homepage <https://github.com/ActiveInferenceInstitute/cognitive> .
+
 kgr:cohd a schema1:DataSource ;
     rdfs:label "Columbia Open Health Data (COHD)" ;
     dcterms:created "2025-11-04T00:00:00+00:00"^^xsd:dateTime ;
@@ -6120,9 +6140,10 @@ kgr:cropland-data-layer a schema1:DataSource ;
     dcterms:identifier "cropland-data-layer" ;
     dcterms:isReferencedBy <doi:10.1080/10106049.2011.562309> ;
     dcterms:license "US federal government public domain" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cropland-data-layer.croplandcros,
         kgr:knowwheregraph.graph,
+        kgr:kwg-environment.graph,
         kgr:sawgraph.graph ;
     schema1:name "Cropland Data Layer" ;
     skos:inScheme "agriculture",
@@ -6482,13 +6503,14 @@ kgr:dailymed a schema1:DataSource ;
     dcterms:created "2025-11-08T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "DailyMed is the National Library of Medicine's official provider of FDA drug label information, offering a searchable database of the most recent labeling submitted to the Food and Drug Administration by pharmaceutical companies and currently in use. As a comprehensive public resource providing over 154,000 drug labels, DailyMed contains labeling for prescription and nonprescription drugs for both human and animal use, as well as additional products including medical gases, devices, cosmetics, dietary supplements, and medical foods. All labeling information is formatted in Structured Product Labeling (SPL), an HL7 standard that provides a standardized, machine-readable format for drug product information enabling interoperability between healthcare systems. DailyMed serves as the authoritative source for current package inserts, medication guides, patient information sheets, and prescribing information directly as submitted by manufacturers to the FDA. The database is updated daily as new labeling is submitted and approved, ensuring users have access to the most current drug safety and efficacy information available. DailyMed provides detailed information including indications and usage, dosage and administration, contraindications, warnings and precautions, adverse reactions, drug interactions, use in specific populations, clinical pharmacology, and how the drug is supplied." ;
     dcterms:identifier "dailymed" ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:dailymed.mapping_files,
         kgr:dailymed.rss_feeds,
         kgr:dailymed.spl_files,
         kgr:dailymed.web_services,
         kgr:dailymed.website,
+        kgr:fda-drug-biologic-kg.graph,
         kgr:labeledin.annotated-xml,
         kgr:labeledin.crowdsourced,
         kgr:labeledin.indications,
@@ -8283,7 +8305,7 @@ kgr:dsstoxdb a schema1:DataSource ;
     dcterms:isReferencedBy <doi:10.1186/s13321-017-0247-6>,
         <https://pubmed.ncbi.nlm.nih.gov/33426407> ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-10-19T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:alzkb.browser,
         kgr:alzkb.data,
         kgr:comptox-dashboard.ctx-api,
@@ -8295,6 +8317,7 @@ kgr:dsstoxdb a schema1:DataSource ;
         kgr:dsstoxdb.description,
         kgr:dsstoxdb.downloads,
         kgr:epa-srs.rest_api,
+        kgr:fda-substance-kg.graph,
         kgr:molepro.api,
         kgr:molepro.catalog,
         kgr:molepro.graph.edges,
@@ -9612,10 +9635,11 @@ kgr:epa-aqs a schema1:DataSource ;
     dcterms:description "The Air Quality System (AQS) is the US Environmental Protection Agency's repository of ambient air-quality monitoring data, assembled to support air quality assessments, area designations, modeling for permit review, and reports to Congress mandated by the Clean Air Act. It holds pollutant measurements from thousands of monitoring stations operated by EPA, state, local, and tribal agencies, along with meteorological data, station location information, and quality-assurance records. AQS data are exposed programmatically through a public REST API that returns JSON. AQS is an upstream data source for the KnowWhereGraph." ;
     dcterms:identifier "epa-aqs" ;
     dcterms:license "US federal government public domain" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:epa-aqs.api,
         kgr:epa-aqs.landing,
-        kgr:knowwheregraph.graph ;
+        kgr:knowwheregraph.graph,
+        kgr:kwg-environment.graph ;
     schema1:name "EPA Air Quality System (AQS)" ;
     skos:inScheme "air pollution",
         "environment",
@@ -10515,7 +10539,7 @@ kgr:faers a schema1:DataSource ;
     dcterms:created "2025-11-04T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "The FDA Adverse Event Monitoring System (AEMS), formerly the FDA Adverse Event Reporting System (FAERS), is a database that contains adverse event reports, medication error reports, and product quality complaints resulting in adverse events submitted to the FDA. AEMS/FAERS supports the FDA's post-marketing safety surveillance program for drug and therapeutic biologic products. The database adheres to ICH E2B international safety reporting guidance, and adverse events are coded using MedDRA (Medical Dictionary for Regulatory Activities) terminology. FAERS provides quarterly data files in ASCII and XML formats dating back to 2012, with archives available for earlier data." ;
     dcterms:identifier "faers" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:aeolus.standardized_data,
         kgr:biobtree.api,
@@ -10525,6 +10549,7 @@ kgr:faers a schema1:DataSource ;
         kgr:faers.public_dashboard,
         kgr:faers.quarterly_data_ascii,
         kgr:faers.quarterly_data_xml,
+        kgr:fda-drug-event-kg.code,
         kgr:gp-kg.graph,
         kgr:kg-predict.gpkg,
         kgr:mps-db.portal,
@@ -10789,17 +10814,97 @@ kgr:fbsp a schema1:Ontology ;
     adms:status "Inactive" ;
     foaf:homepage <http://www.flybase.org/> .
 
+kgr:fda-animal-health-kg a schema1:KnowledgeGraph ;
+    rdfs:label "FDA Animal Health Knowledge Graph" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "FDA Center for Veterinary Medicine adverse event reports for animal drugs and devices as RDF, with the animal, the drugs and active ingredients, doses, routes and outcomes for 1.38 million reports, plus the approved animal drug applications of Animal Drugs @ FDA (the Green Book)." ;
+    dcterms:identifier "fda-animal-health-kg" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:fda-animal-health-kg.graph,
+        kgr:fda-animal-health-kg.tpf ;
+    schema1:name "FDA Animal Health Knowledge Graph" ;
+    skos:inScheme "domestic animals",
+        "organisms",
+        "pharmacology",
+        "pharmacovigilance" ;
+    adms:status "Active" ;
+    foaf:homepage <https://github.com/medical-device-design/FDA-kg> .
+
+kgr:fda-compliance-kg a schema1:KnowledgeGraph ;
+    rdfs:label "FDA Compliance Knowledge Graph" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "FDA recalls and enforcement reports for drugs and foods, warning letters, inspections, compliance actions, import refusals, Import Alerts and the import product code taxonomy as RDF, keyed on the FDA Establishment Identifier (FEI). The shared compliance hub for the FDA regulated-products graphs." ;
+    dcterms:identifier "fda-compliance-kg" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:fda-compliance-kg.graph,
+        kgr:fda-compliance-kg.tpf ;
+    schema1:name "FDA Compliance Knowledge Graph" ;
+    skos:inScheme "pharmacology",
+        "public health" ;
+    adms:status "Active" ;
+    foaf:homepage <https://github.com/medical-device-design/FDA-kg> .
+
+kgr:fda-drug-biologic-kg a schema1:KnowledgeGraph ;
+    rdfs:label "FDA Drug and Biologic Knowledge Graph" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "FDA drug and biologic regulatory data as RDF, keyed on the application number (NDA, ANDA, BLA): Drugs@FDA, the NDC Directory, the Orange Book, the Purple Book, NSDE, SPL drug labels, drug shortages, complete response letters, establishment registries, inactive ingredients and drug master files, linked to FDA substances." ;
+    dcterms:identifier "fda-drug-biologic-kg" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:fda-drug-biologic-kg.graph ;
+    schema1:name "FDA Drug and Biologic Knowledge Graph" ;
+    skos:inScheme "clinical",
+        "pharmacology" ;
+    adms:status "Active" ;
+    foaf:homepage <https://github.com/medical-device-design/FDA-kg> .
+
+kgr:fda-drug-event-kg a schema1:KnowledgeGraph ;
+    rdfs:label "FDA Drug and Vaccine Adverse Event Knowledge Graph" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "FDA Adverse Event Reporting System (FAERS) and Vaccine Adverse Event Reporting System (VAERS) reports as RDF, with patient, drug, vaccine, reaction and outcome fields, linked to FDA applications, package NDCs and substances." ;
+    dcterms:identifier "fda-drug-event-kg" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:fda-drug-event-kg.code ;
+    schema1:name "FDA Drug and Vaccine Adverse Event Knowledge Graph" ;
+    skos:inScheme "immunology",
+        "pharmacology",
+        "pharmacovigilance",
+        "vaccines" ;
+    adms:status "Active" ;
+    foaf:homepage <https://github.com/medical-device-design/FDA-kg> .
+
+kgr:fda-food-cosmetic-kg a schema1:KnowledgeGraph ;
+    rdfs:label "FDA Food and Cosmetic Knowledge Graph" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "FDA adverse event reports for foods, dietary supplements and cosmetics (CAERS and the cosmetic event reports), FDA's food ingredient inventories (Substances Added to Food, GRAS notices, food contact notifications, SCOGS, food-contact regulations, color additives and others), new dietary ingredient notifications and Total Diet Study results as RDF." ;
+    dcterms:identifier "fda-food-cosmetic-kg" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:fda-food-cosmetic-kg.graph,
+        kgr:fda-food-cosmetic-kg.tpf ;
+    schema1:name "FDA Food and Cosmetic Knowledge Graph" ;
+    skos:inScheme "food",
+        "nutrition",
+        "public health",
+        "toxicology" ;
+    adms:status "Active" ;
+    foaf:homepage <https://github.com/medical-device-design/FDA-kg> .
+
 kgr:fda-orange-book a schema1:DataSource ;
     rdfs:label "FDA Orange Book" ;
     dcterms:created "2026-06-02T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "The FDA Orange Book, Approved Drug Products with Therapeutic Equivalence Evaluations, identifies drug products approved on the basis of safety and effectiveness by FDA and provides therapeutic equivalence, patent, and exclusivity information." ;
     dcterms:identifier "fda-orange-book" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-09-16T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cdcdb.csv,
         kgr:cdcdb.figshare,
         kgr:cdcdb.sqlite,
         kgr:dcdb.plain_text_dump,
+        kgr:fda-drug-biologic-kg.graph,
         kgr:fda-orange-book.data-files,
         kgr:fda-orange-book.preface,
         kgr:fda-orange-book.search,
@@ -10837,6 +10942,36 @@ kgr:fda-orphan-drugs a schema1:DataSource ;
         "rare disease" ;
     adms:status "Active" ;
     foaf:homepage <https://www.accessdata.fda.gov/scripts/opdlisting/oopd/> .
+
+kgr:fda-substance-kg a schema1:KnowledgeGraph ;
+    rdfs:label "FDA Substance Knowledge Graph" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "FDA's Global Substance Registration System (GSRS) and UNII substance identifiers as RDF, with CAS, PubChem, DSSTox, RxCUI and other cross-references for linking drugs, foods, cosmetics, devices and chemical-safety graphs." ;
+    dcterms:identifier "fda-substance-kg" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:fda-substance-kg.graph,
+        kgr:fda-substance-kg.tpf ;
+    schema1:name "FDA Substance Knowledge Graph" ;
+    skos:inScheme "cheminformatics",
+        "chemistry and biochemistry",
+        "pharmacology" ;
+    adms:status "Active" ;
+    foaf:homepage <https://github.com/medical-device-design/FDA-kg> .
+
+kgr:fda-tobacco-kg a schema1:KnowledgeGraph ;
+    rdfs:label "FDA Tobacco Knowledge Graph" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "FDA Center for Tobacco Products data as RDF: the Searchable Tobacco Products Database, tobacco marketing orders, tobacco product problem reports and the Center's published research datasets on harm perception, prevention advertising and the smokefree.gov program." ;
+    dcterms:identifier "fda-tobacco-kg" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:fda-tobacco-kg.graph,
+        kgr:fda-tobacco-kg.tpf ;
+    schema1:name "FDA Tobacco Knowledge Graph" ;
+    skos:inScheme "public health" ;
+    adms:status "Active" ;
+    foaf:homepage <https://github.com/medical-device-design/FDA-kg> .
 
 kgr:fideo a schema1:Ontology ;
     rdfs:label "Food Interactions with Drugs Evidence Ontology" ;
@@ -11339,11 +11474,12 @@ kgr:gadm a schema1:DataSource ;
     dcterms:description "GADM (Database of Global Administrative Areas) provides maps and spatial data of administrative boundaries for all countries and their sub-divisions. The current version (4.1) delimits over 400,000 administrative areas across multiple levels, from countries down to local divisions. The polygons are distributed for download by country or for the entire world in several geospatial formats. GADM is used as an upstream source of administrative boundary data by projects such as KnowWhereGraph." ;
     dcterms:identifier "gadm" ;
     dcterms:license "GADM license (free for academic/non-commercial use)" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:gadm.download_country,
         kgr:gadm.download_world,
         kgr:gadm.metadata,
-        kgr:knowwheregraph.graph ;
+        kgr:knowwheregraph.graph,
+        kgr:kwg-places.graph ;
     schema1:identifier "RRID:SCR_023746" ;
     schema1:name "GADM" ;
     skos:altLabel "Database of Global Administrative Areas" ;
@@ -12578,7 +12714,7 @@ kgr:glygen a schema1:DataSource ;
     dcterms:identifier "glygen" ;
     dcterms:isReferencedBy <doi:10.1093/glycob/cwz080> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:biomarker.bkg.nodes.biomarker,
         kgr:cfde-ddkg.glygen,
         kgr:cfde-gse.genesets,
@@ -12589,6 +12725,7 @@ kgr:glygen a schema1:DataSource ;
         kgr:glygen.api,
         kgr:glygen.data.site,
         kgr:glygen.site,
+        kgr:glygenkg.graph,
         kgr:harmonizome.downloads,
         kgr:harmonizome.kg-neo4j,
         kgr:petagraph.graph,
@@ -12625,6 +12762,24 @@ kgr:glygen a schema1:DataSource ;
         "glycomics" ;
     adms:status "Active" ;
     foaf:homepage <https://glygen.org/> .
+
+kgr:glygenkg a schema1:KnowledgeGraph ;
+    rdfs:label "GlyGen KG" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "A knowledge graph of glycans, glycoproteins, genes that code for these proteins and glycosylation sites integrated with protein, gene, disease and publication data." ;
+    dcterms:identifier "glygenkg" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:glygenkg.graph,
+        kgr:glygenkg.sparql,
+        kgr:glygenkg.tpf ;
+    schema1:name "GlyGen KG" ;
+    skos:inScheme "biomedical",
+        "chemistry and biochemistry",
+        "glycomics",
+        "proteomics" ;
+    adms:status "Active" ;
+    foaf:homepage <https://www.glygen.org/> .
 
 kgr:glytoucan a schema1:DataSource ;
     rdfs:label "GlyTouCan" ;
@@ -12695,11 +12850,12 @@ kgr:gnis a schema1:DataSource ;
     dcterms:description "The Geographic Names Information System (GNIS) is the U.S. federal and national standard for geographic nomenclature, serving as the official repository of names and attributes for physical and cultural geographic features across the United States, its territories, and Antarctica. It is developed and maintained by the U.S. Geological Survey's National Geospatial Program in support of the U.S. Board on Geographic Names. For each feature it records the official name, feature class, state and county, geographic coordinates, elevation, historical and variant names, and related metadata. GNIS is the upstream source for the KnowWhereGraph geospatial knowledge graph." ;
     dcterms:identifier "gnis" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:gnis.download,
         kgr:gnis.linkeddata,
         kgr:gnis.search,
-        kgr:knowwheregraph.graph ;
+        kgr:knowwheregraph.graph,
+        kgr:kwg-places.graph ;
     schema1:name "Geographic Names Information System" ;
     skos:inScheme "environment",
         "general",
@@ -13315,6 +13471,24 @@ kgr:gpn-star a schema1:DataSource ;
         "organisms" ;
     adms:status "Active" ;
     foaf:homepage <https://gpn.readthedocs.io/en/latest/models/gpn-star/> .
+
+kgr:graphmert-diabetes a schema1:KnowledgeGraph ;
+    rdfs:label "GraphMERT Diabetes KG" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "Diabetes-related biomedical knowledge graph extracted from PubMed Central abstracts with GraphMERT, with per-triple provenance." ;
+    dcterms:identifier "graphmert-diabetes" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:graphmert-diabetes.sparql ;
+    schema1:name "GraphMERT Diabetes KG" ;
+    skos:inScheme "biomedical",
+        "diabetes mellitus",
+        "information technology",
+        "literature",
+        "machine learning",
+        "natural language processing" ;
+    adms:status "Active" ;
+    foaf:homepage <https://openreview.net/forum?id=tnXSdDhvqc> .
 
 kgr:greenclaims a schema1:DataSource ;
     rdfs:label "GreenClaims" ;
@@ -14146,10 +14320,11 @@ kgr:hifld a schema1:DataSource ;
     dcterms:created "2026-06-18T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:description "Homeland Infrastructure Foundation-Level Data (HIFLD) is a U.S. Department of Homeland Security program that provides national geospatial datasets describing the location and attributes of critical infrastructure across the United States. Datasets cover sectors such as hospitals and public health facilities, emergency medical and fire services, law enforcement, energy and utilities, transportation, and communications. The data are distributed as an ArcGIS Hub open-data catalog with downloads in formats including CSV, GeoJSON, KML, and shapefile, and via GeoServices/WMS/WFS APIs. HIFLD is an upstream source of the KnowWhereGraph." ;
     dcterms:identifier "hifld" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:hifld.api,
         kgr:hifld.catalog,
-        kgr:knowwheregraph.graph ;
+        kgr:knowwheregraph.graph,
+        kgr:kwg-society.graph ;
     schema1:name "Homeland Infrastructure Foundation-Level Data (HIFLD)" ;
     skos:inScheme "disasters",
         "environment",
@@ -17095,7 +17270,7 @@ kgr:kg-monarch a schema1:KnowledgeGraph ;
     dcterms:description "The Monarch Initiative is an international consortium that leads key global standards and semantic data integration technologies. To maximize utility and impact, the Monarch platform is composed of multiple open-source, open-access components." ;
     dcterms:identifier "kg-monarch" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-12-21T18:22:19+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T18:39:07+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:cpathkg.code,
         kgr:epigraphdb.graph,
         kgr:genecards.web.interface,
@@ -17360,6 +17535,10 @@ kgr:knowwheregraph a schema1:KnowledgeGraph ;
         kgr:knowwheregraph.graph,
         kgr:knowwheregraph.ontology,
         kgr:knowwheregraph.sparql,
+        kgr:kwg-environment.graph,
+        kgr:kwg-hazards.graph,
+        kgr:kwg-places.graph,
+        kgr:kwg-society.graph,
         kgr:sawgraph.graph,
         kgr:spatialkg.graph ;
     schema1:identifier "knowwheregraph" ;
@@ -17371,6 +17550,78 @@ kgr:knowwheregraph a schema1:KnowledgeGraph ;
     adms:status "Active" ;
     foaf:homepage <https://knowwheregraph.org/> ;
     foaf:maker kgr:ucsb-geography .
+
+kgr:kwg-environment a schema1:KnowledgeGraph ;
+    rdfs:label "KnowWhereGraph Environment" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "Environmental observation layers from KnowWhereGraph, covering SSURGO soils, the USDA Cropland Data Layer, EPA air quality measurements, and NOAA climate division observations for the United States." ;
+    dcterms:identifier "kwg-environment" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:kwg-environment.graph,
+        kgr:kwg-environment.tpf ;
+    schema1:name "KnowWhereGraph Environment" ;
+    skos:inScheme "agriculture",
+        "air pollution",
+        "climate",
+        "environment",
+        "geographic information systems" ;
+    adms:status "Active" ;
+    foaf:homepage <https://knowwheregraph.org/> .
+
+kgr:kwg-hazards a schema1:KnowledgeGraph ;
+    rdfs:label "KnowWhereGraph Hazards" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "Natural hazard and disaster layers from KnowWhereGraph, covering storms, hurricanes, earthquakes, wildfires, smoke, drought, FEMA disaster declarations, and ReliefWeb reports, located by S2 cell and administrative region." ;
+    dcterms:identifier "kwg-hazards" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:kwg-hazards.graph,
+        kgr:kwg-hazards.tpf ;
+    schema1:name "KnowWhereGraph Hazards" ;
+    skos:inScheme "climate",
+        "disasters",
+        "environment",
+        "geographic information systems",
+        "public health",
+        "wildfires" ;
+    adms:status "Active" ;
+    foaf:homepage <https://knowwheregraph.org/> .
+
+kgr:kwg-places a schema1:KnowledgeGraph ;
+    rdfs:label "KnowWhereGraph Places" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "Place and region identifiers from KnowWhereGraph (global administrative areas, US Census regions, ZIP code areas, weather forecast zones, judicial districts, GNIS features, and highways) with their relations to each other and to S2 cells." ;
+    dcterms:identifier "kwg-places" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:kwg-places.graph,
+        kgr:kwg-places.tpf ;
+    schema1:name "KnowWhereGraph Places" ;
+    skos:inScheme "environment",
+        "geographic information systems",
+        "transportation" ;
+    adms:status "Active" ;
+    foaf:homepage <https://knowwheregraph.org/> .
+
+kgr:kwg-society a schema1:KnowledgeGraph ;
+    rdfs:label "KnowWhereGraph Society" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "Demographic and public health layers from KnowWhereGraph, covering US Census statistical areas, county-level public health indicators, hospitals, public health departments, and federally qualified health centers." ;
+    dcterms:identifier "kwg-society" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:kwg-society.graph,
+        kgr:kwg-society.tpf ;
+    schema1:name "KnowWhereGraph Society" ;
+    skos:inScheme "environment",
+        "geographic information systems",
+        "human populations",
+        "organisms",
+        "public health",
+        "social determinants of health" ;
+    adms:status "Active" ;
+    foaf:homepage <https://knowwheregraph.org/> .
 
 kgr:l1000fwd a schema1:DataSource ;
     rdfs:label "L1000FWD" ;
@@ -18235,9 +18486,10 @@ kgr:maude a schema1:DataSource ;
     dcterms:description "The U.S. FDA database of medical device adverse event reports. It houses mandatory reports submitted by device manufacturers, importers, and device user facilities, along with voluntary reports from healthcare professionals, patients, and consumers. The data are searchable through a public web interface and are also released as downloadable data files and via an API." ;
     dcterms:identifier "maude" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-10-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:maude.data,
         kgr:maudekg.graph,
+        kgr:medical-device-kg.graph,
         kgr:openfda.apis,
         kgr:openfda.downloads ;
     schema1:name "MAUDE (Manufacturer and User Facility Device Experience)" ;
@@ -18617,6 +18869,24 @@ kgr:mediadive a schema1:DataSource ;
         "systems biology" ;
     adms:status "Active" ;
     foaf:homepage <https://mediadive.dsmz.de/> .
+
+kgr:medical-device-kg a schema1:KnowledgeGraph ;
+    rdfs:label "Medical Device Knowledge Graph" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "Public FDA medical-device data in one linked graph, covering clearances and approvals, UDI device records, MAUDE adverse events, recalls, establishments, standards, and 21 CFR." ;
+    dcterms:identifier "medical-device-kg" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:medical-device-kg.graph,
+        kgr:medical-device-kg.sparql,
+        kgr:medical-device-kg.tpf ;
+    schema1:name "Medical Device Knowledge Graph" ;
+    skos:inScheme "biomedical",
+        "pharmacology",
+        "pharmacovigilance",
+        "public health" ;
+    adms:status "Active" ;
+    foaf:homepage <https://bmedesign.org/knowledgegraph> .
 
 kgr:medispan-gpi a schema1:DataSource ;
     rdfs:label "Medi-Span Generic Product Identifier" ;
@@ -19898,6 +20168,7 @@ kgr:mondo a schema1:Ontology ;
         kgr:mondo.sssom,
         kgr:mydisease.api,
         kgr:ncatsgardkg.graph,
+        kgr:nestkg.graph,
         kgr:nlm-ckn.graph,
         kgr:np-kg.graph.networkx,
         kgr:np-kg.graph.tsv,
@@ -21283,10 +21554,11 @@ kgr:ndcd a schema1:DataSource ;
     dcterms:description "The FDA National Drug Code Directory is a comprehensive database maintained by the U.S. Food and Drug Administration containing information about finished drug products, unfinished drugs, and compounded drug products. Drug establishments are required to provide FDA with current lists of all drugs using unique three-segment National Drug Code (NDC) numbers. The directory includes prescription and over-the-counter drugs, approved and unapproved drugs, and repackaged and relabeled drugs. The database is updated daily and provides essential drug identification and regulatory information for healthcare professionals, researchers, and regulatory compliance." ;
     dcterms:identifier "ndcd" ;
     dcterms:license <https://www.fda.gov/about-fda/about-website/website-policies> ;
-    dcterms:modified "2026-10-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:athena.vocabularies,
         kgr:dailymed.spl_files,
+        kgr:fda-drug-biologic-kg.graph,
         kgr:mychem.api,
         kgr:ndcd.api,
         kgr:ndcd.excel,
@@ -21372,6 +21644,24 @@ kgr:neo a schema1:Resource ;
         "proteomics" ;
     adms:status "Active" ;
     foaf:homepage <https://github.com/geneontology/neo/> .
+
+kgr:nestkg a schema1:KnowledgeGraph ;
+    rdfs:label "NeST KG" ;
+    dcterms:created "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:description "The NeST (Nested Systems in Tumors) Knowledge Graph converts the NeST hierarchical map of cancer protein systems into RDF, together with the IAS (Integrated Association Stringency) protein-association network from which the map was derived. It captures the nested containment hierarchy of protein systems, their member proteins, per-system cancer-mutation statistics and MONDO-typed cancer associations, and ~210k scored protein-protein associations as reified statements." ;
+    dcterms:identifier "nestkg" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
+    schema1:hasPart kgr:nestkg.graph,
+        kgr:nestkg.sparql,
+        kgr:nestkg.tpf ;
+    schema1:name "NeST KG" ;
+    skos:inScheme "biomedical",
+        "cancer",
+        "protein interactions",
+        "proteomics" ;
+    adms:status "Active" ;
+    foaf:homepage <https://www.ndexbio.org/viewer/networks/9a8f5326-aa6e-11ea-aaef-0ac135e8bacf> .
 
 kgr:netpath a schema1:DataSource ;
     rdfs:label "NetPath" ;
@@ -21542,8 +21832,9 @@ kgr:nhpn a schema1:DataSource ;
     dcterms:description "The National Highway Planning Network (NHPN) is a geospatial network database of line features representing just over 450,000 miles of highways across the United States, maintained by the Federal Highway Administration (FHWA) of the U.S. Department of Transportation. It includes the National Highway System (NHS), the Interstate System, the Strategic Highway Network (STRAHNET), NHS Intermodal Connectors, and all roads classified as principal or rural minor arterial. The data is assembled from road networks submitted by State Departments of Transportation as part of their Highway Performance Monitoring System (HPMS) submissions. NHPN is used as an upstream geospatial source for KnowWhereGraph." ;
     dcterms:identifier "nhpn" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:knowwheregraph.graph,
+        kgr:kwg-places.graph,
         kgr:nhpn.geojson,
         kgr:nhpn.shp ;
     schema1:name "National Highway Planning Network" ;
@@ -21901,8 +22192,9 @@ kgr:noaa-ncei a schema1:DataSource ;
     dcterms:description "The NOAA National Centers for Environmental Information (NCEI) is the U.S. government's archive and steward for environmental data, hosting one of the most significant collections of oceanic, atmospheric, climate, weather, and geophysical data on Earth. NCEI preserves and provides access to records including the Storm Events Database, historical hurricane and tropical cyclone tracks (IBTrACS), climate summaries, and a broad range of monitoring products. These data are an upstream source for the KnowWhereGraph project." ;
     dcterms:identifier "noaa-ncei" ;
     dcterms:license "US Government Work (public domain)" ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:knowwheregraph.graph,
+        kgr:kwg-environment.graph,
         kgr:noaa-ncei.data-search,
         kgr:noaa-ncei.ibtracs,
         kgr:noaa-ncei.storm-events ;
@@ -23971,9 +24263,10 @@ kgr:openfda a schema1:Aggregator ;
     dcterms:identifier "openfda" ;
     dcterms:isReferencedBy <doi:10.1093/jamia/ocv153> ;
     dcterms:license <https://open.fda.gov/license/> ;
-    dcterms:modified "2026-10-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:klocd.portal,
         kgr:maude.data,
+        kgr:medical-device-kg.graph,
         kgr:mps-db.portal,
         kgr:ndcd.api,
         kgr:onco.all_json,
@@ -23999,8 +24292,9 @@ kgr:openfema a schema1:DataSource ;
     dcterms:description "OpenFEMA is the U.S. Federal Emergency Management Agency's open-data program, providing public access to FEMA's program data. It publishes datasets covering federal disaster declarations, individual and public assistance, hazard mitigation, flood insurance, and other emergency-management programs. Data are distributed as downloadable files and through a versioned RESTful API. OpenFEMA is an upstream source for KnowWhereGraph." ;
     dcterms:identifier "openfema" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:knowwheregraph.graph,
+        kgr:kwg-hazards.graph,
         kgr:openfema.api,
         kgr:openfema.datasets ;
     schema1:name "OpenFEMA" ;
@@ -27684,7 +27978,7 @@ kgr:pubchem a schema1:DataSource ;
     dcterms:identifier "pubchem" ;
     dcterms:isReferencedBy <doi:10.1093/nar/gky1033> ;
     dcterms:license <https://www.ncbi.nlm.nih.gov/home/about/policies/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:alzkb.browser,
         kgr:alzkb.data,
         kgr:babel.compendia,
@@ -27709,6 +28003,7 @@ kgr:pubchem a schema1:DataSource ;
         kgr:entrez.eutils,
         kgr:entrez.web,
         kgr:excape-db.dataset,
+        kgr:fda-substance-kg.graph,
         kgr:foodb.data.csv,
         kgr:foodb.data.json,
         kgr:foodb.data.mysql,
@@ -28715,8 +29010,9 @@ kgr:reliefweb a schema1:DataSource ;
     dcterms:description "ReliefWeb is the humanitarian information service operated by the United Nations Office for the Coordination of Humanitarian Affairs (UN OCHA). It aggregates situation reports, disaster and crisis updates, maps, infographics, and humanitarian job and training announcements from thousands of trusted sources worldwide. Its content is openly accessible through the ReliefWeb website and a public REST API covering reports, disasters, jobs, and training records. ReliefWeb is an upstream data source for the KnowWhereGraph project." ;
     dcterms:identifier "reliefweb" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:knowwheregraph.graph,
+        kgr:kwg-hazards.graph,
         kgr:reliefweb.api,
         kgr:reliefweb.site ;
     schema1:name "ReliefWeb" ;
@@ -29582,12 +29878,13 @@ kgr:rxnorm a schema1:DataSource ;
     dcterms:description "RxNorm is the National Library of Medicine's standardized nomenclature for clinical drugs, providing normalized names and unique concept identifiers (RxCUIs) for medications. Developed to support interoperability between healthcare systems, RxNorm links its standardized drug names to the vocabularies commonly used in pharmacy management and drug interaction software, including First Databank, Micromedex, Multum, and Gold Standard Drug Database. By providing links between these diverse vocabularies, RxNorm enables seamless communication between systems that do not use the same software or terminology. RxNorm organizes drug information into a hierarchy of term types representing different levels of specificity, from ingredients through clinical drug components to specific branded and generic products. The nomenclature covers prescription drugs, over-the-counter medications, and now includes the United States Pharmacopeia Compendial Nomenclature containing all Active Pharmaceutical Ingredients. RxNorm is updated monthly with new drug products, revisions to existing entries, and retirement of obsolete terms to maintain currency with the evolving pharmaceutical landscape. The system supports multiple use cases including electronic health records, e-prescribing, pharmacy management systems, drug interaction checking, clinical decision support, and public health surveillance." ;
     dcterms:identifier "rxnorm" ;
     dcterms:isReferencedBy <PMID:21515544> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:aeolus.standardized_data,
         kgr:athena.vocabularies,
         kgr:babel.compendia,
         kgr:dailymed.spl_files,
+        kgr:fda-substance-kg.graph,
         kgr:imo-knowledge-graph.data,
         kgr:labeledin.annotated-xml,
         kgr:labeledin.crowdsourced,
@@ -31340,8 +31637,9 @@ kgr:ssurgo a schema1:DataSource ;
     dcterms:description "The Soil Survey Geographic Database (SSURGO) is a detailed digital soil-survey dataset produced by the USDA Natural Resources Conservation Service (NRCS). It provides spatial map units and associated tabular attributes describing the physical and chemical properties of soils across the United States, generally at scales from 1:12,000 to 1:63,360. SSURGO is the most detailed level of the USDA soil-survey series and is widely used in land management, agriculture, and environmental modeling. It serves as an upstream data source for KnowWhereGraph." ;
     dcterms:identifier "ssurgo" ;
     dcterms:license <https://www.usa.gov/government-works> ;
-    dcterms:modified "2026-09-23T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:hasPart kgr:knowwheregraph.graph,
+        kgr:kwg-environment.graph,
         kgr:sawgraph.graph,
         kgr:ssurgo.download,
         kgr:ssurgo.websoilsurvey ;
@@ -33633,10 +33931,11 @@ kgr:unii a schema1:DataSource ;
     dcterms:identifier "unii" ;
     dcterms:isReferencedBy <doi:10.1093/nar/gkaa962>,
         <https://www.fda.gov/science-research/fda-grand-rounds/fdas-global-substance-registration-system-gsrs-unique-ingredient-identifiers-uniis-uniquely-define> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:9606> ;
     schema1:hasPart kgr:babel.compendia,
         kgr:dailymed.spl_files,
+        kgr:fda-substance-kg.graph,
         kgr:mechreponet.kg,
         kgr:mychem.api,
         kgr:mygene.api,
@@ -33668,7 +33967,7 @@ kgr:uniprot a schema1:DataSource ;
     dcterms:identifier "uniprot" ;
     dcterms:isReferencedBy <doi:10.1093/nar/gkae1010> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T00:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-21T00:00:00+00:00"^^xsd:dateTime ;
     schema1:about <NCBITaxon:10090>,
         <NCBITaxon:10116>,
         <NCBITaxon:3702>,
@@ -33718,6 +34017,7 @@ kgr:uniprot a schema1:DataSource ;
         kgr:genecards.gene.annotations,
         kgr:genecards.web.interface,
         kgr:genereviews.genes-uniprot,
+        kgr:glygenkg.graph,
         kgr:goa.ftp,
         kgr:goa.human,
         kgr:goa.mapping-files,
@@ -33989,6 +34289,8 @@ kgr:us-census a schema1:DataSource ;
         kgr:cdc-svi.data,
         kgr:geoconnex.graph,
         kgr:knowwheregraph.graph,
+        kgr:kwg-places.graph,
+        kgr:kwg-society.graph,
         kgr:nikg.graph,
         kgr:ruralkg.graph,
         kgr:sawgraph.graph,
@@ -36021,10 +36323,25 @@ kgr:babel.kgx a schema1:GraphProduct ;
     dcterms:description "Babel compendia in KGX JSON Lines format, with node and edge files for each Biolink type." ;
     schema1:url <https://stars.renci.org/var/babel_outputs/latest/kgx/> .
 
+kgr:babel.okn.graph a schema1:GraphProduct ;
+    rdfs:label "Babel KG (HDT)" ;
+    dcterms:description "Babel KG, the RDF form of the Babel cliques, as an HDT file from the Proto-OKN FRINK platform (CC BY 4.0). The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/babel/latest/export/data.hdt> .
+
+kgr:babel.sparql a schema1:ProgrammingInterface ;
+    rdfs:label "Babel KG SPARQL" ;
+    dcterms:description "SPARQL endpoint for Babel KG, the RDF form of the Babel cliques served by the Proto-OKN FRINK platform." ;
+    schema1:url <https://apps.okn.us/babel/sparql> .
+
 kgr:babel.synonyms a schema1:Product ;
     rdfs:label "Babel Synonyms" ;
     dcterms:description "Synonym files for each Babel type, one JSON object per CURIE with its names, Biolink types, preferred name and clique size, as loaded into the Name Resolver. Includes DrugChemical and GeneProtein conflated versions." ;
     schema1:url <https://stars.renci.org/var/babel_outputs/latest/synonyms/> .
+
+kgr:babel.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "Babel KG TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for Babel KG, the RDF form of the Babel cliques served by the Proto-OKN FRINK platform." ;
+    schema1:url <https://apps.okn.us/kgf/babel/latest/tpf> .
 
 kgr:bacdive.api a schema1:ProgrammingInterface ;
     rdfs:label "BacDive API" ;
@@ -38282,6 +38599,21 @@ kgr:cog.portal a schema1:GraphicalInterface ;
     rdfs:label "COG Project Portal" ;
     dcterms:description "NCBI web interface for exploring the 2024 COG update and project resources." ;
     schema1:url <https://www.ncbi.nlm.nih.gov/research/cog> .
+
+kgr:cognitive-kb.graph a schema1:GraphProduct ;
+    rdfs:label "Cognitive Active Inference knowledge base (HDT)" ;
+    dcterms:description "Cognitive Active Inference knowledge base, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/cognitive-kb/latest/export/data.hdt> .
+
+kgr:cognitive-kb.sparql a schema1:ProgrammingInterface ;
+    rdfs:label "Cognitive Active Inference knowledge base SPARQL" ;
+    dcterms:description "SPARQL endpoint for Cognitive Active Inference knowledge base" ;
+    schema1:url <https://apps.okn.us/cognitive-kb/sparql> .
+
+kgr:cognitive-kb.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "Cognitive Active Inference knowledge base TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for Cognitive Active Inference knowledge base" ;
+    schema1:url <https://apps.okn.us/kgf/cognitive-kb/latest/tpf> .
 
 kgr:cohd.api a schema1:ProgrammingInterface ;
     rdfs:label "COHD API" ;
@@ -41334,6 +41666,36 @@ kgr:fbsp.owl a schema1:OntologyProduct ;
     dcterms:description "Fly taxonomy in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/fbsp.owl> .
 
+kgr:fda-animal-health-kg.graph a schema1:GraphProduct ;
+    rdfs:label "FDA Animal Health Knowledge Graph (HDT)" ;
+    dcterms:description "FDA Animal Health Knowledge Graph, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/fda-animal-health-kg/latest/export/data.hdt> .
+
+kgr:fda-animal-health-kg.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "FDA Animal Health Knowledge Graph TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for FDA Animal Health Knowledge Graph" ;
+    schema1:url <https://apps.okn.us/kgf/fda-animal-health-kg/latest/tpf> .
+
+kgr:fda-compliance-kg.graph a schema1:GraphProduct ;
+    rdfs:label "FDA Compliance Knowledge Graph (HDT)" ;
+    dcterms:description "FDA Compliance Knowledge Graph, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/fda-compliance-kg/latest/export/data.hdt> .
+
+kgr:fda-compliance-kg.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "FDA Compliance Knowledge Graph TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for FDA Compliance Knowledge Graph" ;
+    schema1:url <https://apps.okn.us/kgf/fda-compliance-kg/latest/tpf> .
+
+kgr:fda-food-cosmetic-kg.graph a schema1:GraphProduct ;
+    rdfs:label "FDA Food and Cosmetic Knowledge Graph (HDT)" ;
+    dcterms:description "FDA Food and Cosmetic Knowledge Graph, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/fda-food-cosmetic-kg/latest/export/data.hdt> .
+
+kgr:fda-food-cosmetic-kg.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "FDA Food and Cosmetic Knowledge Graph TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for FDA Food and Cosmetic Knowledge Graph" ;
+    schema1:url <https://apps.okn.us/kgf/fda-food-cosmetic-kg/latest/tpf> .
+
 kgr:fda-orange-book.data-files a schema1:Product ;
     rdfs:label "FDA Orange Book Data Files" ;
     dcterms:description "FDA Orange Book data files and appendices for approved drug products, therapeutic equivalence evaluations, patents, exclusivity, and related regulatory information." ;
@@ -41363,6 +41725,21 @@ kgr:fda-orphan-drugs.search a schema1:GraphicalInterface ;
     rdfs:label "Orphan Drug Designations and Approvals Search" ;
     dcterms:description "Web search form for the orphan drug designation database, searchable by product name, sponsor, designated indication, and designation or exclusivity date range, with results shown as a condensed list, a detailed list, or a downloadable spreadsheet." ;
     schema1:url <https://www.accessdata.fda.gov/scripts/opdlisting/oopd/> .
+
+kgr:fda-substance-kg.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "FDA Substance Knowledge Graph TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for FDA Substance Knowledge Graph" ;
+    schema1:url <https://apps.okn.us/kgf/fda-substance-kg/latest/tpf> .
+
+kgr:fda-tobacco-kg.graph a schema1:GraphProduct ;
+    rdfs:label "FDA Tobacco Knowledge Graph (HDT)" ;
+    dcterms:description "FDA Tobacco Knowledge Graph, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/fda-tobacco-kg/latest/export/data.hdt> .
+
+kgr:fda-tobacco-kg.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "FDA Tobacco Knowledge Graph TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for FDA Tobacco Knowledge Graph" ;
+    schema1:url <https://apps.okn.us/kgf/fda-tobacco-kg/latest/tpf> .
 
 kgr:fideo.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "FIDEO KGX graph (KG-Bioportal)" ;
@@ -42398,6 +42775,16 @@ kgr:glygen.site a schema1:GraphicalInterface ;
     dcterms:description "Web interface for exploring GlyGen data" ;
     schema1:url <https://glygen.org/> .
 
+kgr:glygenkg.sparql a schema1:ProgrammingInterface ;
+    rdfs:label "GlyGen KG SPARQL" ;
+    dcterms:description "SPARQL endpoint for GlyGen KG" ;
+    schema1:url <https://apps.okn.us/glygenkg/sparql> .
+
+kgr:glygenkg.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "GlyGen KG TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for GlyGen KG" ;
+    schema1:url <https://apps.okn.us/kgf/glygenkg/latest/tpf> .
+
 kgr:glytoucan.api a schema1:ProgrammingInterface ;
     rdfs:label "GlyTouCan API" ;
     dcterms:description "Public REST API (documented via Swagger UI) for programmatic access to GlyTouCan glycan structures and accession numbers." ;
@@ -42657,6 +43044,11 @@ kgr:gpn-star.software a schema1:ProcessProduct ;
 
 kgr:gramene a "Organization" ;
     rdfs:label "Gramene Project" .
+
+kgr:graphmert-diabetes.sparql a schema1:ProgrammingInterface ;
+    rdfs:label "GraphMERT Diabetes KG SPARQL" ;
+    dcterms:description "SPARQL endpoint for GraphMERT Diabetes KG" ;
+    schema1:url <https://apps.okn.us/graphmert-diabetes/sparql> .
 
 kgr:greenclaims.dataset a schema1:Product ;
     rdfs:label "Greenwashing Detection Dataset (GitHub)" ;
@@ -44900,6 +45292,26 @@ kgr:knowwheregraph.sparql a schema1:ProgrammingInterface ;
     dcterms:description "SPARQL endpoint with GeoSPARQL support for querying KnowWhereGraph data and performing geospatial queries, served via the FRINK (Proto-OKN) platform" ;
     schema1:url <https://apps.okn.us/spatialkg/sparql> .
 
+kgr:kwg-environment.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "KnowWhereGraph Environment TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for KnowWhereGraph Environment" ;
+    schema1:url <https://apps.okn.us/kgf/kwg-environment/latest/tpf> .
+
+kgr:kwg-hazards.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "KnowWhereGraph Hazards TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for KnowWhereGraph Hazards" ;
+    schema1:url <https://apps.okn.us/kgf/kwg-hazards/latest/tpf> .
+
+kgr:kwg-places.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "KnowWhereGraph Places TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for KnowWhereGraph Places" ;
+    schema1:url <https://apps.okn.us/kgf/kwg-places/latest/tpf> .
+
+kgr:kwg-society.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "KnowWhereGraph Society TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for KnowWhereGraph Society" ;
+    schema1:url <https://apps.okn.us/kgf/kwg-society/latest/tpf> .
+
 kgr:labeledin.corpus-html a schema1:GraphicalInterface ;
     rdfs:label "LabeledIn Visual HTML Corpus" ;
     dcterms:description "Single-page HTML view of the LabeledIn corpus that visually presents the annotated drug labels and their linked indications." ;
@@ -45536,6 +45948,16 @@ kgr:mediacloud.search a schema1:GraphicalInterface ;
     rdfs:label "Media Cloud Search" ;
     dcterms:description "Web tool for retrieving online news stories and analyzing and visualizing how digital news covers a topic across the Online News Archive; free with an account." ;
     schema1:url <https://search.mediacloud.org/> .
+
+kgr:medical-device-kg.sparql a schema1:ProgrammingInterface ;
+    rdfs:label "Medical Device Knowledge Graph SPARQL" ;
+    dcterms:description "SPARQL endpoint for Medical Device Knowledge Graph" ;
+    schema1:url <https://apps.okn.us/medical-device-kg/sparql> .
+
+kgr:medical-device-kg.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "Medical Device Knowledge Graph TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for Medical Device Knowledge Graph" ;
+    schema1:url <https://apps.okn.us/kgf/medical-device-kg/latest/tpf> .
 
 kgr:medispan-gpi.commercial_data a schema1:Product ;
     rdfs:label "Medi-Span GPI Commercial Data" ;
@@ -47001,6 +47423,16 @@ kgr:ndfrt.kg-bioportal a schema1:GraphProduct ;
     rdfs:label "VANDF KGX graph (KG-Bioportal)" ;
     dcterms:description "KGX TSV transform of Veterans Health Administration National Drug File (VANDF), produced by KG-Bioportal from the BioPortal submission. The archive contains VANDF_nodes.tsv and VANDF_edges.tsv." ;
     schema1:url <https://github.com/ncbo/kg-bioportal/releases/download/data-2026.07/VANDF.tar.gz> .
+
+kgr:nestkg.sparql a schema1:ProgrammingInterface ;
+    rdfs:label "NeST KG SPARQL" ;
+    dcterms:description "SPARQL endpoint for NeST KG" ;
+    schema1:url <https://apps.okn.us/nestkg/sparql> .
+
+kgr:nestkg.tpf a schema1:ProgrammingInterface ;
+    rdfs:label "NeST KG TPF" ;
+    dcterms:description "Triple Pattern Fragments endpoint for NeST KG" ;
+    schema1:url <https://apps.okn.us/kgf/nestkg/latest/tpf> .
 
 kgr:netpath.pathways a schema1:Product ;
     rdfs:label "NetPath Pathway Data" ;
@@ -55633,6 +56065,11 @@ kgr:fda a "Organization" ;
     rdfs:label "FDA Center for Drug Evaluation and Research",
         "FDA Substance Registration System Team" .
 
+kgr:fda-drug-event-kg.code a schema1:ProcessProduct ;
+    rdfs:label "FDA-kg pipeline" ;
+    dcterms:description "Source code, ontology and registry entries for the FDA regulated-products knowledge graphs, including the pipeline that builds this graph from FAERS and VAERS reports." ;
+    schema1:url <https://github.com/medical-device-design/FDA-kg> .
+
 kgr:foodkg.sparql a schema1:ProgrammingInterface ;
     rdfs:label "FoodKG SPARQL Endpoint" ;
     dcterms:description "Public Blazegraph SPARQL endpoint for querying FoodKG recipes, ingredients and nutrition data (namespace kb)." ;
@@ -56287,6 +56724,11 @@ kgr:ndfrt.umls a schema1:Product ;
     rdfs:label "VANDF in UMLS" ;
     dcterms:description "VANDF drug terminology data distributed through UMLS Metathesaurus" ;
     schema1:url <https://www.nlm.nih.gov/research/umls/> .
+
+kgr:nestkg.graph a schema1:GraphProduct ;
+    rdfs:label "NeST KG (HDT)" ;
+    dcterms:description "NeST KG, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/nestkg/latest/export/data.hdt> .
 
 kgr:nextprot.api a schema1:ProgrammingInterface ;
     rdfs:label "neXtProt API" ;
@@ -59700,6 +60142,11 @@ kgr:geneshot.generif a schema1:Product ;
     dcterms:description "Human gene to PubMed article associations from NCBI GeneRIF, with dates replaced by publication dates." ;
     schema1:url <https://s3.amazonaws.com/mssm-data/generif.tsv> .
 
+kgr:glygenkg.graph a schema1:GraphProduct ;
+    rdfs:label "GlyGen KG (HDT)" ;
+    dcterms:description "GlyGen KG, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/glygenkg/latest/export/data.hdt> .
+
 kgr:gnbr.graph a schema1:GraphProduct ;
     rdfs:label "GNBR graph" ;
     dcterms:description "Text-mined biomedical knowledge graph of gene–disease–drug relationships (semantic themes)" ;
@@ -59834,6 +60281,11 @@ kgr:medi.matrix_indication_list a schema1:Product ;
     rdfs:label "Matrix Indication List" ;
     dcterms:description "Matrix indication list spreadsheet from the medic v1.0.1 release" ;
     schema1:url <https://github.com/marcello-deluca/medic/releases/download/v1.0.1/matrix_indication_list.xlsx> .
+
+kgr:medical-device-kg.graph a schema1:GraphProduct ;
+    rdfs:label "Medical Device Knowledge Graph (HDT)" ;
+    dcterms:description "Medical Device Knowledge Graph, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/medical-device-kg/latest/export/data.hdt> .
 
 kgr:mgmlink.code a schema1:ProcessProduct ;
     rdfs:label "MGMLink code" ;
@@ -60681,6 +61133,11 @@ kgr:fbbi.owl a schema1:OntologyProduct ;
     dcterms:description "Biological Imaging Methods Ontology in OWL format" ;
     schema1:url <http://purl.obolibrary.org/obo/fbbi.owl> .
 
+kgr:fda-drug-biologic-kg.graph a schema1:GraphProduct ;
+    rdfs:label "FDA Drug and Biologic Knowledge Graph (HDT)" ;
+    dcterms:description "FDA Drug and Biologic Knowledge Graph, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/fda-drug-biologic-kg/latest/export/data.hdt> .
+
 kgr:fma.owl a schema1:OntologyProduct ;
     rdfs:label "fma.owl" ;
     dcterms:description "Foundational Model of Anatomy Ontology in OWL format" ;
@@ -60790,6 +61247,11 @@ kgr:kinace.interactions a schema1:GraphProduct ;
     rdfs:label "KiNet Full Interaction Dataset" ;
     dcterms:description "CSV download of the full KiNet human kinase-substrate interaction dataset with source database, evidence, and PMID reference fields" ;
     schema1:url <https://raw.githubusercontent.com/GauravPandeyLab/KiNet/master/data/ksi_source_full_dataset.csv> .
+
+kgr:kwg-hazards.graph a schema1:GraphProduct ;
+    rdfs:label "KnowWhereGraph Hazards (HDT)" ;
+    dcterms:description "KnowWhereGraph Hazards, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/kwg-hazards/latest/export/data.hdt> .
 
 kgr:l1000fwd.drug-metadata a schema1:Product ;
     rdfs:label "L1000FWD Drug Metadata" ;
@@ -61186,6 +61648,11 @@ kgr:epsd.download a schema1:Product ;
     dcterms:description "Download page for complete phosphorylation site datasets and annotation data from EPSD 2.0" ;
     schema1:url <https://epsd.biocuckoo.cn/Download.php> .
 
+kgr:fda-substance-kg.graph a schema1:GraphProduct ;
+    rdfs:label "FDA Substance Knowledge Graph (HDT)" ;
+    dcterms:description "FDA Substance Knowledge Graph, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/fda-substance-kg/latest/export/data.hdt> .
+
 kgr:fiokg.graph a schema1:GraphProduct ;
     rdfs:label "SAWGraph FRS Knowledge Graph" ;
     dcterms:description "The SAWGraph Facilities and Industries Ontology (FIO) / Facility Registry Service (FRS) knowledge graph, an RDF (Turtle) graph representing US facilities from EPA's Facility Registry Service together with their NAICS and SIC industry classifications and spatial locations. It is served through the SAWGraph FRS SPARQL and Triple Pattern Fragments endpoints." ;
@@ -61365,6 +61832,11 @@ kgr:kg-ebi-gene2pheno.nodes.kgx a schema1:GraphProduct ;
     rdfs:label "EBI gene2pheno KGX nodes" ;
     dcterms:description "KGX nodes file for EBI Gene2Phenotype KG" ;
     schema1:url <https://github.com/biothings/pending.api/blob/translator-output/plugins/ebi_gene2phenotype/EBIgene2pheno_kgx_nodes.jsonl> .
+
+kgr:kwg-society.graph a schema1:GraphProduct ;
+    rdfs:label "KnowWhereGraph Society (HDT)" ;
+    dcterms:description "KnowWhereGraph Society, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/kwg-society/latest/export/data.hdt> .
 
 kgr:linked-discoveries.site a schema1:GraphicalInterface ;
     rdfs:label "Linked Discoveries Web Interface" ;
@@ -61634,6 +62106,16 @@ kgr:kg-enp.graph a schema1:GraphProduct ;
     rdfs:label "ENPKG RDF Knowledge Graph" ;
     dcterms:description "RDF knowledge graph of the Experimental Natural Products Knowledge Graph, integrating experimental LC-MS/MS spectra and GNPS-based annotations, ISDB-LOTUS structural annotations, taxonomic and bioactivity metadata, cross-linked to Wikidata and served from the public GraphDB/SPARQL endpoint." ;
     schema1:url <https://enpkg.commons-lab.org/graphdb> .
+
+kgr:kwg-environment.graph a schema1:GraphProduct ;
+    rdfs:label "KnowWhereGraph Environment (HDT)" ;
+    dcterms:description "KnowWhereGraph Environment, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/kwg-environment/latest/export/data.hdt> .
+
+kgr:kwg-places.graph a schema1:GraphProduct ;
+    rdfs:label "KnowWhereGraph Places (HDT)" ;
+    dcterms:description "KnowWhereGraph Places, as an HDT file from the Proto-OKN FRINK platform. The product URL always resolves to the latest release." ;
+    schema1:url <https://apps.okn.us/kgf/kwg-places/latest/export/data.hdt> .
 
 kgr:markerdb.sequence_variants.tsv a schema1:Product ;
     rdfs:label "MarkerDB Genetic Biomarkers TSV" ;

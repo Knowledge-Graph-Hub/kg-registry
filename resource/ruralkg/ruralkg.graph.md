@@ -22,6 +22,7 @@ original_source:
   source: national-directory-mental-health-facilities
 - relation_type: prov:hadPrimarySource
   source: rural-urban-continuum-codes
+product_file_size: 9374918
 product_url: https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt
 secondary_source:
 - relation_type: prov:wasInfluencedBy

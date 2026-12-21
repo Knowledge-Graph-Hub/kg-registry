@@ -200,6 +200,7 @@ products:
     source: epa-aqs
   - relation_type: prov:hadPrimarySource
     source: noaa-ncei
+  product_file_size: 219849505490
   product_url: https://apps.okn.us/kgf/kwg-environment/latest/export/data.hdt
 - category: GraphProduct
   description: KnowWhereGraph Hazards, as an HDT file from the Proto-OKN FRINK platform.
@@ -216,6 +217,7 @@ products:
     source: openfema
   - relation_type: prov:hadPrimarySource
     source: reliefweb
+  product_file_size: 12091085892
   product_url: https://apps.okn.us/kgf/kwg-hazards/latest/export/data.hdt
 - category: GraphProduct
   description: KnowWhereGraph Places, as an HDT file from the Proto-OKN FRINK platform.
@@ -236,6 +238,7 @@ products:
     source: gnis
   - relation_type: prov:hadPrimarySource
     source: nhpn
+  product_file_size: 14090410461
   product_url: https://apps.okn.us/kgf/kwg-places/latest/export/data.hdt
 - category: GraphProduct
   description: KnowWhereGraph Society, as an HDT file from the Proto-OKN FRINK platform.
@@ -254,6 +257,7 @@ products:
     source: cdc-places
   - relation_type: prov:hadPrimarySource
     source: hifld
+  product_file_size: 228897419
   product_url: https://apps.okn.us/kgf/kwg-society/latest/export/data.hdt
 publications:
 - authors:

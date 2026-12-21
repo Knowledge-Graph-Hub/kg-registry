@@ -546,6 +546,7 @@ products:
     source: ndcd
   - relation_type: prov:hadPrimarySource
     source: dailymed
+  product_file_size: 4232527309
   product_url: https://apps.okn.us/kgf/fda-drug-biologic-kg/latest/export/data.hdt
 semantic_farm_prefixes:
 - dailymed

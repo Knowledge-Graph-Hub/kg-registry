@@ -64,14 +64,11 @@ products:
     source: noaa-ncei
   product_url: https://www.ncei.noaa.gov/products/international-best-track-archive
   warnings:
-  - 'File was not able to be retrieved when checked on 2026-12-17: Error connecting
+  - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
     to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
     without response''))'
   - 'File was not able to be retrieved when checked on 2026-10-28: Timeout connecting
     to URL'
-  - 'File was not able to be retrieved when checked on 2026-12-21: Error connecting
-    to URL: (''Connection aborted.'', RemoteDisconnected(''Remote end closed connection
-    without response''))'
 - category: GraphProduct
   description: KnowWhereGraph knowledge graph with 29+ billion RDF triples integrating
     30+ environmental and geospatial data layers accessible through SPARQL endpoint
@@ -143,6 +140,7 @@ products:
     source: epa-aqs
   - relation_type: prov:hadPrimarySource
     source: noaa-ncei
+  product_file_size: 219849505490
   product_url: https://apps.okn.us/kgf/kwg-environment/latest/export/data.hdt
 ---
 # NOAA National Centers for Environmental Information

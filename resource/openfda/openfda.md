@@ -219,6 +219,7 @@ products:
     source: maude
   - relation_type: prov:hadPrimarySource
     source: openfda
+  product_file_size: 22010491367
   product_url: https://apps.okn.us/kgf/medical-device-kg/latest/export/data.hdt
 publications:
 - authors:

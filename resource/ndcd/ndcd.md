@@ -51,7 +51,9 @@ products:
   product_url: https://www.accessdata.fda.gov/cder/ndctext.zip
 - category: Product
   compression: zip
-  description: Downloadable NDC database files (product.xls and package.xls) containing finished drug product information. Despite the .xls extension, the files are tab-delimited text.
+  description: Downloadable NDC database files (product.xls and package.xls) containing
+    finished drug product information. Despite the .xls extension, the files are tab-delimited
+    text.
   format: tsv
   id: ndcd.excel
   name: NDC Database Excel File
@@ -172,9 +174,10 @@ products:
     source: unii
   product_url: https://open.fda.gov/data/downloads/
 - category: ProgrammingInterface
-  description: MyChem.info REST API (v1) for querying chemical and drug annotation records
-    by keyword, field or identifier (InChIKey, ChEMBL, DrugBank, PubChem, ChEBI and UNII IDs),
-    with batch queries over POST. Data in each record keep the license of their original source.
+  description: MyChem.info REST API (v1) for querying chemical and drug annotation
+    records by keyword, field or identifier (InChIKey, ChEMBL, DrugBank, PubChem,
+    ChEBI and UNII IDs), with batch queries over POST. Data in each record keep the
+    license of their original source.
   format: json
   id: mychem.api
   infores_id: mychem-info
@@ -226,6 +229,7 @@ products:
     source: ndcd
   - relation_type: prov:hadPrimarySource
     source: dailymed
+  product_file_size: 4232527309
   product_url: https://apps.okn.us/kgf/fda-drug-biologic-kg/latest/export/data.hdt
 rrid: SCR_013721
 synonyms:

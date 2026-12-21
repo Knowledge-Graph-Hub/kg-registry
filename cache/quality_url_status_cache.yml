@@ -7307,6 +7307,13 @@ https://apps.naaccr.org/data-dictionary/:
   ok: true
   source: cache
   status_code: 200
+https://apps.okn.us/babel/sparql:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: 'HEAD request failed: HTTPSConnectionPool(host=''apps.okn.us'', port=443):
+    Read timed out. (read timeout=8.0); GET request failed: HTTPSConnectionPool(host=''apps.okn.us'',
+    port=443): Read timed out. (read timeout=8.0)'
+  ok: false
+  status_code: null
 https://apps.okn.us/biobricks-aopwiki/sparql:
   checked_at: '2026-12-08T21:36:52Z'
   error: null
@@ -7361,6 +7368,11 @@ https://apps.okn.us/climatemodelskg/sparql:
   ok: true
   source: cache
   status_code: 429
+https://apps.okn.us/cognitive-kb/sparql:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: GET returned HTTP 404
+  ok: false
+  status_code: 404
 https://apps.okn.us/digcfdekg/sparql:
   checked_at: '2026-12-16T22:16:34Z'
   error: GET returned HTTP 404
@@ -7397,6 +7409,18 @@ https://apps.okn.us/geoconnex/sparql:
   ok: true
   source: cache
   status_code: 429
+https://apps.okn.us/glygenkg/sparql:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: GET returned HTTP 404
+  ok: false
+  status_code: 404
+https://apps.okn.us/graphmert-diabetes/sparql:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: 'HEAD request failed: HTTPSConnectionPool(host=''apps.okn.us'', port=443):
+    Read timed out. (read timeout=8.0); GET request failed: HTTPSConnectionPool(host=''apps.okn.us'',
+    port=443): Read timed out. (read timeout=8.0)'
+  ok: false
+  status_code: null
 https://apps.okn.us/hydrologykg/sparql:
   checked_at: '2026-12-08T21:36:58Z'
   error: null
@@ -7409,53 +7433,83 @@ https://apps.okn.us/identifier-mappings/sparql:
   ok: true
   source: cache
   status_code: 429
+https://apps.okn.us/kgf/babel/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/babel/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
 https://apps.okn.us/kgf/biobricks-aopwiki/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/biobricks-ice/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/biobricks-mesh/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/biobricks-pubchem-annotations/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/biobricks-tox21/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/biobricks-toxcast/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/biohealth/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/biomarkerkg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/climatemodelskg/latest/export/data.hdt:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/climatemodelskg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
+  error: null
+  ok: true
+  source: cache
+  status_code: 200
+https://apps.okn.us/kgf/cognitive-kb/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/cognitive-kb/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
   error: null
   ok: true
   status_code: 200
@@ -7475,9 +7529,66 @@ https://apps.okn.us/kgf/dreamkg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/evoweb/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
+  error: null
+  ok: true
+  source: cache
+  status_code: 200
+https://apps.okn.us/kgf/fda-animal-health-kg/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/fda-animal-health-kg/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/fda-compliance-kg/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/fda-compliance-kg/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/fda-drug-biologic-kg/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/fda-food-cosmetic-kg/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/fda-food-cosmetic-kg/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/fda-substance-kg/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/fda-substance-kg/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/fda-tobacco-kg/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/fda-tobacco-kg/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
   error: null
   ok: true
   status_code: 200
@@ -7485,19 +7596,33 @@ https://apps.okn.us/kgf/fiokg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/export/data.hdt:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/gene-expression-atlas-okn/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/geoconnex/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
+  error: null
+  ok: true
+  source: cache
+  status_code: 200
+https://apps.okn.us/kgf/glygenkg/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/glygenkg/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
   error: null
   ok: true
   status_code: 200
@@ -7505,6 +7630,7 @@ https://apps.okn.us/kgf/hydrologykg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/identifier-mappings/latest/export/data.hdt:
   checked_at: '2026-12-16T22:16:34Z'
@@ -7514,6 +7640,57 @@ https://apps.okn.us/kgf/identifier-mappings/latest/export/data.hdt:
   status_code: 200
 https://apps.okn.us/kgf/identifier-mappings/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
+  error: null
+  ok: true
+  source: cache
+  status_code: 200
+https://apps.okn.us/kgf/kwg-environment/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/kwg-environment/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/kwg-hazards/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/kwg-hazards/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/kwg-places/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/kwg-places/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/kwg-society/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/kwg-society/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/medical-device-kg/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/medical-device-kg/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
   error: null
   ok: true
   status_code: 200
@@ -7527,19 +7704,33 @@ https://apps.okn.us/kgf/nasa-gesdisc-kg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/ncipidkg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/nde/latest/export/data.hdt:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/nde/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
+  error: null
+  ok: true
+  source: cache
+  status_code: 200
+https://apps.okn.us/kgf/nestkg/latest/export/data.hdt:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
+https://apps.okn.us/kgf/nestkg/latest/tpf:
+  checked_at: '2026-12-21T18:47:03Z'
   error: null
   ok: true
   status_code: 200
@@ -7547,106 +7738,127 @@ https://apps.okn.us/kgf/nikg/latest/export/data.hdt:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/nikg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/oard-kg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/pankgraph/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/phaseskg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/prokn/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/rdkg/latest/export/data.hdt:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/rdkg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/ruralkg/latest/export/data.hdt:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/ruralkg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/sawgraph/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/scales/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/securechainkg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/sockg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/spatialkg/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/spoke-genelab/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/spoke-okn/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/sudokn/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/ubergraph/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/ufokn/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/kgf/wildlifekn/latest/tpf:
   checked_at: '2026-12-21T18:30:36Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/ldf/biobricks-aopwiki:
   checked_at: '2026-12-08T21:37:00Z'
@@ -7894,6 +8106,11 @@ https://apps.okn.us/maudekg/sparql:
   ok: true
   source: cache
   status_code: 200
+https://apps.okn.us/medical-device-kg/sparql:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
 https://apps.okn.us/nasa-gesdisc-kg/sparql:
   checked_at: '2026-12-08T21:37:02Z'
   error: null
@@ -7912,6 +8129,13 @@ https://apps.okn.us/nde/sparql:
   ok: true
   source: cache
   status_code: 429
+https://apps.okn.us/nestkg/sparql:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: 'HEAD request failed: HTTPSConnectionPool(host=''apps.okn.us'', port=443):
+    Read timed out. (read timeout=8.0); GET request failed: HTTPSConnectionPool(host=''apps.okn.us'',
+    port=443): Read timed out. (read timeout=8.0)'
+  ok: false
+  status_code: null
 https://apps.okn.us/nikg/sparql:
   checked_at: '2026-12-08T21:37:02Z'
   error: null
@@ -7952,6 +8176,7 @@ https://apps.okn.us/rdkg/sparql:
   checked_at: '2026-12-21T18:30:37Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://apps.okn.us/ruralkg/sparql:
   checked_at: '2026-12-08T21:37:02Z'
@@ -9091,6 +9316,11 @@ https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-12-495:
   error: null
   ok: true
   source: cache
+  status_code: 200
+https://bmedesign.org/knowledgegraph:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
   status_code: 200
 https://bridge2ai.org/:
   checked_at: '2026-12-08T21:37:09Z'
@@ -14240,6 +14470,7 @@ https://frink-kgf.apps.renci.org/wikidata/latest/tpf:
   checked_at: '2026-12-21T18:30:37Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://frink.apps.renci.org/biobricks-aopwiki/sparql:
   checked_at: '2026-06-25T15:59:09Z'
@@ -16611,6 +16842,11 @@ https://git.bioconductor.org/packages/psygenet2r:
   error: null
   ok: true
   source: cache
+  status_code: 200
+https://github.com/ActiveInferenceInstitute/cognitive:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
   status_code: 200
 https://github.com/AgriculturalSemantics/agro:
   checked_at: '2026-12-08T21:38:13Z'
@@ -20440,6 +20676,11 @@ https://github.com/mediacloud/api-client:
   ok: true
   source: cache
   status_code: 429
+https://github.com/medical-device-design/FDA-kg:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
 https://github.com/metaphacts/semopenalex:
   checked_at: '2026-12-08T21:38:36Z'
   error: null
@@ -23114,6 +23355,7 @@ https://github.com/wangjl99/RDKG:
   checked_at: '2026-12-21T18:30:37Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://github.com/westlake-repl/SaProt:
   checked_at: '2026-12-16T22:16:47Z'
@@ -27946,6 +28188,11 @@ https://openpredict.semanticscience.org/openapi.json:
   ok: true
   source: cache
   status_code: 200
+https://openreview.net/forum?id=tnXSdDhvqc:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
 https://openrisknet.org/e-infrastructure/services/133/:
   checked_at: '2026-08-06T18:25:27Z'
   error: null
@@ -29334,6 +29581,7 @@ https://qlever.dev/api/wikidata:
   checked_at: '2026-12-21T18:30:37Z'
   error: GET returned HTTP 404
   ok: false
+  source: cache
   status_code: 404
 https://qlever.earthmetabolome.org/api/metrin-kg:
   checked_at: '2026-12-08T21:40:15Z'
@@ -30173,16 +30421,19 @@ https://registry.okn.us/registry/kgs/biohealth/:
   checked_at: '2026-12-21T18:30:37Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://registry.okn.us/registry/kgs/climatemodelskg/:
   checked_at: '2026-12-21T18:30:37Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://registry.okn.us/registry/kgs/nikg/:
   checked_at: '2026-12-21T18:30:37Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://registry.okn.us/registry/kgs/okn-void/:
   checked_at: '2026-12-08T21:40:28Z'
@@ -30194,11 +30445,13 @@ https://registry.okn.us/registry/kgs/rdkg/:
   checked_at: '2026-12-21T18:30:37Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://registry.okn.us/registry/kgs/ruralkg/:
   checked_at: '2026-12-21T18:30:37Z'
   error: null
   ok: true
+  source: cache
   status_code: 200
 https://registry.opendata.aws/obis/:
   checked_at: '2026-12-08T21:40:28Z'
@@ -39182,6 +39435,11 @@ https://www.glycoinfo.org/GlycoRDF/:
   ok: true
   source: cache
   status_code: 200
+https://www.glygen.org/:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
+  status_code: 200
 https://www.google.com/maps:
   checked_at: '2026-12-08T21:41:36Z'
   error: null
@@ -40507,6 +40765,11 @@ https://www.ndexbio.org/index.html#/networkset/7bc65b82-2a2f-11ed-ac45-0ac135e8b
   error: null
   ok: true
   source: cache
+  status_code: 200
+https://www.ndexbio.org/viewer/networks/9a8f5326-aa6e-11ea-aaef-0ac135e8bacf:
+  checked_at: '2026-12-21T18:47:03Z'
+  error: null
+  ok: true
   status_code: 200
 https://www.nescent.org/phenoscape/Main_Page:
   checked_at: '2026-12-08T21:41:44Z'

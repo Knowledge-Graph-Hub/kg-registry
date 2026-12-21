@@ -11,5 +11,7 @@ product_url: https://clowder.edap-cluster.com/files/6616d945e4b063812d70fcb5?dat
 warnings:
 - File was not able to be retrieved when checked on 2026-12-17_ HTTP 404 error when
   accessing file
+- File was not able to be retrieved when checked on 2026-12-21_ Timeout connecting
+  to URL
 layout: product_detail
 ---

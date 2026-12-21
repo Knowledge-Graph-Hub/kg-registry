@@ -770,6 +770,7 @@ products:
     source: dsstoxdb
   - relation_type: prov:wasInfluencedBy
     source: rxnorm
+  product_file_size: 1243450291
   product_url: https://apps.okn.us/kgf/fda-substance-kg/latest/export/data.hdt
 publications:
 - authors:

@@ -148,6 +148,7 @@ products:
     source: epa-aqs
   - relation_type: prov:hadPrimarySource
     source: noaa-ncei
+  product_file_size: 219849505490
   product_url: https://apps.okn.us/kgf/kwg-environment/latest/export/data.hdt
 publications:
 - id: doi:10.1080/10106049.2011.562309

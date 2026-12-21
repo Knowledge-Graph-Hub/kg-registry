@@ -121,6 +121,7 @@ products:
     source: cdc-places
   - relation_type: prov:hadPrimarySource
     source: hifld
+  product_file_size: 228897419
   product_url: https://apps.okn.us/kgf/kwg-society/latest/export/data.hdt
 ---
 # Homeland Infrastructure Foundation-Level Data (HIFLD)
